@@ -1,0 +1,69 @@
+{
+  "providerId": "vercel-ai-sdk",
+  "providerName": "Vercel AI SDK",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "unreachable",
+  "llmsTxtUrls": [
+    "https://ai-sdk.dev/llms.txt"
+  ],
+  "llmsTxtError": "https://ai-sdk.dev/llms.txt: The operation was aborted due to timeout",
+  "docCount": 0,
+  "docs": [],
+  "releases": [
+    {
+      "id": "release:vercel/ai:@ai-sdk/zai@3.0.69",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/zai@3.0.69",
+      "title": "ai @ai-sdk/zai@3.0.69",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.69",
+      "publishedAt": "2026-12-12T03:01:32Z",
+      "summary": "Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92 @ai-sdk/openai-compatible@3.0.105"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/xai@5.0.62",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/xai@5.0.62",
+      "title": "ai @ai-sdk/xai@5.0.62",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.62",
+      "publishedAt": "2026-12-12T03:01:29Z",
+      "summary": "Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.209",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/workflow-harness@1.0.209",
+      "title": "ai @ai-sdk/workflow-harness@1.0.209",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.209",
+      "publishedAt": "2026-12-12T03:01:25Z",
+      "summary": "Patch Changes @ai-sdk/harness@1.0.209"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.127",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/workflow@2.0.127",
+      "title": "ai @ai-sdk/workflow@2.0.127",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.127",
+      "publishedAt": "2026-12-12T03:01:22Z",
+      "summary": "Patch Changes d18fcc9 : refactor: replace remaining local record guards with shared isRecord Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependenci..."
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/vue@4.0.195",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/vue@4.0.195",
+      "title": "ai @ai-sdk/vue@4.0.195",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.195",
+      "publishedAt": "2026-12-12T03:01:19Z",
+      "summary": "Patch Changes Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependencies [ d18fcc9 ] Updated dependencies [ 8f41d40 ] Updated dependencies [ 2a7964a ..."
+    }
+  ]
+}

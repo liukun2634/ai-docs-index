@@ -1,0 +1,297 @@
+import type { ApiPayload, CapabilityEntry, CapabilityStatus, ProviderApiRecord } from '../types';
+import type { MatrixCategoryFilter, UiState } from '../state';
+import { categoryBadgeMeta, esc, formatNumber } from '../utils/format';
+
+function statusDotClass(status: CapabilityStatus): string {
+  switch (status) {
+    case 'supported':
+      return 'bg-emerald-500';
+    case 'beta':
+      return 'bg-amber-500';
+    case 'via_integration':
+      return 'bg-sky-500';
+    case 'n/a':
+      return 'bg-zinc-400';
+  }
+}
+
+function renderCellActions(entry: CapabilityEntry, providerName: string, capLabel: string): string {
+  if (!entry.humanUrl) {
+    return `<span class="text-[11px] font-mono text-zinc-400">N/A</span>`;
+  }
+
+  const hasMd = Boolean(entry.mdUrl);
+  const copyTarget = entry.mdUrl || entry.humanUrl;
+
+  return `
+    <div class="mt-2 flex items-center gap-1.5">
+      <a
+        href="${esc(entry.humanUrl)}"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1 rounded-md border border-zinc-200 dark:border-zinc-700/80 bg-zinc-50 dark:bg-zinc-800/80 hover:border-zinc-400 dark:hover:border-zinc-600 px-2 py-0.5 text-[11px] font-medium text-zinc-700 dark:text-zinc-200 transition-colors"
+        title="Open official ${esc(providerName)} ${esc(capLabel)} docs"
+      >
+        <span>Doc</span>
+        <span class="text-[10px] opacity-70">↗</span>
+      </a>
+      <button
+        type="button"
+        data-copy="${esc(copyTarget)}"
+        data-copy-label="${hasMd ? `Copied raw .md URL (${providerName})` : `Copied doc URL (${providerName})`}"
+        class="inline-flex items-center gap-1 rounded-md border px-2 py-0.5 font-mono text-[10px] transition-colors cursor-pointer ${
+          hasMd
+            ? 'border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300'
+            : 'border-zinc-200 dark:border-zinc-800 bg-transparent hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-500 dark:text-zinc-400'
+        }"
+        title="${hasMd ? `Copy raw Markdown URL: ${esc(entry.mdUrl)}` : 'No .md mirror published — copy canonical URL'}"
+      >
+        ${hasMd ? 'Copy .md' : 'Copy URL'}
+      </button>
+    </div>
+  `;
+}
+
+function renderDesktopRow(provider: ProviderApiRecord, api: ApiPayload): string {
+  const catMeta = categoryBadgeMeta(provider.category);
+
+  const cells = api.capabilityColumns
+    .map((col) => {
+      const entry = provider.capabilities[col.key];
+      return `
+      <td class="p-3 align-top border-l border-zinc-100 dark:border-zinc-800/70 min-w-[185px]">
+        <div class="flex items-start gap-1.5">
+          <span class="mt-1.5 h-1.5 w-1.5 rounded-full shrink-0 ${statusDotClass(entry.status)}"></span>
+          <span class="text-xs text-zinc-700 dark:text-zinc-300 leading-snug">${esc(entry.label)}</span>
+        </div>
+        ${renderCellActions(entry, provider.name, col.shortLabel)}
+      </td>
+      `;
+    })
+    .join('');
+
+  return `
+  <tr class="border-t border-zinc-200/80 dark:border-zinc-800/80 hover:bg-zinc-50/70 dark:hover:bg-zinc-900/40 transition-colors">
+    <th scope="row" class="sticky left-0 z-10 bg-white dark:bg-zinc-950 p-3.5 text-left align-top min-w-[230px] max-w-[250px] shadow-[1px_0_0_0_rgba(113,113,122,0.18)]">
+      <div class="flex items-center justify-between gap-2">
+        <a
+          href="${esc(provider.docsHomeUrl)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-semibold text-sm text-zinc-900 dark:text-zinc-100 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
+        >${esc(provider.name)} ↗</a>
+      </div>
+      <div class="mt-1.5 flex flex-wrap items-center gap-1.5">
+        <span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-mono ${catMeta.classes}">
+          ${esc(catMeta.label)}
+        </span>
+        ${
+          provider.docsMcpServer
+            ? `<button
+                type="button"
+                data-copy="${esc(provider.docsMcpServer.url)}"
+                data-copy-label="Copied ${esc(provider.name)} Docs MCP URL"
+                class="inline-flex items-center rounded border border-sky-500/30 bg-sky-500/10 px-1.5 py-0.5 text-[10px] font-mono text-sky-700 dark:text-sky-300 hover:bg-sky-500/20 cursor-pointer"
+                title="Copy official Docs MCP endpoint: ${esc(provider.docsMcpServer.url)}"
+              >Docs MCP</button>`
+            : ''
+        }
+      </div>
+      <div class="mt-2 flex items-center gap-2">
+        ${
+          provider.indexedDocCount > 0
+            ? `<button
+                type="button"
+                data-action="open-drawer"
+                data-provider="${esc(provider.id)}"
+                class="inline-flex items-center gap-1 text-[11px] font-mono text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer"
+              >Browse ${esc(formatNumber(provider.indexedDocCount))} .md docs →</button>`
+            : provider.llmsTxt
+              ? `<a href="${esc(provider.llmsTxt.url)}" target="_blank" rel="noopener" class="text-[11px] font-mono text-zinc-400 hover:underline">llms.txt ↗</a>`
+              : `<span class="text-[11px] font-mono text-zinc-400">Curated HTML index</span>`
+        }
+      </div>
+    </th>
+    ${cells}
+  </tr>
+  `;
+}
+
+function renderMobileCard(provider: ProviderApiRecord, api: ApiPayload): string {
+  const catMeta = categoryBadgeMeta(provider.category);
+  const capItems = api.capabilityColumns
+    .map((col) => {
+      const entry = provider.capabilities[col.key];
+      return `
+      <div class="rounded-lg border border-zinc-200/70 dark:border-zinc-800/80 bg-zinc-50/50 dark:bg-zinc-900/50 p-2.5">
+        <div class="flex items-center gap-1.5 text-[11px] font-mono font-semibold text-zinc-500 dark:text-zinc-400">
+          <span class="h-1.5 w-1.5 rounded-full ${statusDotClass(entry.status)}"></span>
+          <span>${esc(col.shortLabel)}</span>
+        </div>
+        <div class="mt-1 text-xs text-zinc-800 dark:text-zinc-200 leading-snug">${esc(entry.label)}</div>
+        ${renderCellActions(entry, provider.name, col.shortLabel)}
+      </div>
+      `;
+    })
+    .join('');
+
+  return `
+  <article class="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-4">
+    <div class="flex items-start justify-between gap-2 mb-3">
+      <div>
+        <a href="${esc(provider.docsHomeUrl)}" target="_blank" rel="noopener" class="font-semibold text-base text-zinc-950 dark:text-zinc-50">
+          ${esc(provider.name)} ↗
+        </a>
+        <div class="mt-1 flex flex-wrap items-center gap-1.5">
+          <span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-mono ${catMeta.classes}">
+            ${esc(catMeta.label)}
+          </span>
+          ${
+            provider.docsMcpServer
+              ? `<button type="button" data-copy="${esc(provider.docsMcpServer.url)}" data-copy-label="Copied Docs MCP URL" class="rounded border border-sky-500/30 bg-sky-500/10 px-1.5 py-0.5 text-[10px] font-mono text-sky-700 dark:text-sky-300">Docs MCP</button>`
+              : ''
+          }
+        </div>
+      </div>
+      ${
+        provider.indexedDocCount > 0
+          ? `<button
+              type="button"
+              data-action="open-drawer"
+              data-provider="${esc(provider.id)}"
+              class="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-mono text-emerald-700 dark:text-emerald-300"
+            >${esc(formatNumber(provider.indexedDocCount))} .md</button>`
+          : ''
+      }
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      ${capItems}
+    </div>
+  </article>
+  `;
+}
+
+export function renderCapabilityMatrix(api: ApiPayload, state: UiState): string {
+  const categoryTabs: Array<{ key: MatrixCategoryFilter; label: string }> = [
+    { key: 'all', label: `All (${api.providers.length})` },
+    {
+      key: 'model_lab',
+      label: `Model Labs (${api.providers.filter((p) => p.category === 'model_lab').length})`,
+    },
+    {
+      key: 'agent_harness',
+      label: `Agent Harnesses (${api.providers.filter((p) => p.category === 'agent_harness').length})`,
+    },
+    {
+      key: 'protocol',
+      label: `Protocols (${api.providers.filter((p) => p.category === 'protocol').length})`,
+    },
+    {
+      key: 'framework',
+      label: `Frameworks (${api.providers.filter((p) => p.category === 'framework').length})`,
+    },
+  ];
+
+  const filteredProviders = api.providers.filter((p) => {
+    if (state.matrixCategory !== 'all' && p.category !== state.matrixCategory) return false;
+    if (state.matrixMdOnly) {
+      const hasAnyMd = Object.values(p.capabilities).some((c) => Boolean(c.mdUrl));
+      if (!hasAnyMd) return false;
+    }
+    return true;
+  });
+
+  const colHeaders = api.capabilityColumns
+    .map(
+      (col) => `
+      <th scope="col" class="p-3 text-left border-l border-zinc-200/70 dark:border-zinc-800/80 min-w-[185px]">
+        <div class="font-mono text-xs font-semibold text-zinc-900 dark:text-zinc-100">${esc(col.label)}</div>
+        <div class="mt-0.5 text-[11px] font-normal text-zinc-500 dark:text-zinc-400 line-clamp-1" title="${esc(col.description)}">
+          ${esc(col.description)}
+        </div>
+      </th>
+    `,
+    )
+    .join('');
+
+  return `
+  <section id="matrix" class="mx-auto max-w-[1440px] px-4 sm:px-6 py-10 scroll-mt-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
+      <div>
+        <div class="text-xs font-mono uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-semibold">
+          Cross-Vendor Engineering Jump Matrix
+        </div>
+        <h2 class="mt-1 text-xl sm:text-2xl font-bold tracking-tight text-zinc-950 dark:text-zinc-50">
+          One-Click Official Docs &amp; Raw <code class="font-mono text-lg">.md</code> Mirrors
+        </h2>
+        <p class="mt-1 text-xs sm:text-sm text-zinc-600 dark:text-zinc-400">
+          Jump straight to the exact official spec page in your browser, or copy the raw Markdown URL to feed directly into your coding agent.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="flex flex-wrap gap-1 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1">
+          ${categoryTabs
+            .map(
+              (tab) => `
+              <button
+                type="button"
+                data-action="set-matrix-cat"
+                data-cat="${tab.key}"
+                class="rounded-lg px-2.5 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                  state.matrixCategory === tab.key
+                    ? 'bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900'
+                    : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
+                }"
+              >${esc(tab.label)}</button>
+            `,
+            )
+            .join('')}
+        </div>
+
+        <button
+          type="button"
+          data-action="toggle-matrix-md"
+          class="inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-mono transition-colors cursor-pointer ${
+            state.matrixMdOnly
+              ? 'border-emerald-500/50 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+              : 'border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400'
+          }"
+        >
+          <span class="h-2 w-2 rounded-full ${state.matrixMdOnly ? 'bg-emerald-500' : 'bg-zinc-400'}"></span>
+          <span>Raw .md Mirrors Only</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="flex flex-wrap items-center gap-4 text-[11px] font-mono text-zinc-500 dark:text-zinc-400 mb-3">
+      <span class="inline-flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Native Official Support</span>
+      <span class="inline-flex items-center gap-1.5"><span class="h-2 w-2 rounded-full bg-sky-500"></span>Via Harness / Compatible SDK</span>
+      <span class="inline-flex items-center gap-1.5"><span class="px-1.5 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300">Copy .md</span>Verified Raw Markdown Endpoint</span>
+    </div>
+
+    <!-- Desktop Matrix -->
+    <div class="hidden lg:block rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 overflow-x-auto shadow-xs">
+      <table class="w-full border-collapse">
+        <thead>
+          <tr class="bg-zinc-50/90 dark:bg-zinc-900/80">
+            <th scope="col" class="sticky left-0 z-20 bg-zinc-50 dark:bg-zinc-900 p-3.5 text-left font-mono text-xs font-semibold text-zinc-700 dark:text-zinc-200 shadow-[1px_0_0_0_rgba(113,113,122,0.18)]">
+              Provider / Ecosystem
+            </th>
+            ${colHeaders}
+          </tr>
+        </thead>
+        <tbody>
+          ${filteredProviders.map((p) => renderDesktopRow(p, api)).join('')}
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Mobile / Tablet Cards -->
+    <div class="grid lg:hidden grid-cols-1 gap-4">
+      ${filteredProviders.map((p) => renderMobileCard(p, api)).join('')}
+    </div>
+  </section>
+  `;
+}

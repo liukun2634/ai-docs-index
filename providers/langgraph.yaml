@@ -1,0 +1,89 @@
+id: langgraph
+name: LangGraph
+category: framework
+order: 12
+tagline: Stateful Pregel graph & Functional API runtime for durable agents, human-in-the-loop interrupts, checkpointers, and subgraphs.
+docsHomeUrl: https://docs.langchain.com/oss/python/langgraph/overview
+changelogUrl: https://docs.langchain.com/oss/python/langgraph/changelog-py
+llmsTxt:
+  url: https://langchain-ai.github.io/langgraph/llms.txt
+  expectedDomains:
+    - langchain-ai.github.io
+    - docs.langchain.com
+  rawMdPattern: Append .md to docs.langchain.com/oss/python/langgraph/* URLs
+canonicalSdks:
+  - language: Python
+    packageName: langgraph
+    installCmd: pip install -U langgraph
+    repo: langchain-ai/langgraph
+    docsUrl: https://docs.langchain.com/oss/python/langgraph/quickstart
+    preferredApi: StateGraph / @entrypoint + @task Functional API
+  - language: TypeScript
+    packageName: "@langchain/langgraph"
+    installCmd: npm install @langchain/langgraph @langchain/core
+    repo: langchain-ai/langgraphjs
+    docsUrl: https://docs.langchain.com/oss/python/langgraph/overview
+    preferredApi: new StateGraph(StateAnnotation)
+deprecatedTraps:
+  - legacyTarget: Legacy langchain AgentExecutor / initialize_agent chains
+    severity: critical
+    replacement: Use LangGraph StateGraph, Functional API (@entrypoint), or create_react_agent
+    reason: Legacy AgentExecutor is deprecated and lacks durable checkpointing, interrupts, and subgraph state isolation.
+    migrationUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents.md
+  - legacyTarget: Mutating graph state in-place without checkpointer / reducer awareness
+    severity: warning
+    replacement: Return state update dicts / Command(goto=..., update=...) with explicit state reducers
+    reason: Concurrent branches and time-travel replay depend on deterministic state reducers and checkpointers.
+    migrationUrl: https://docs.langchain.com/oss/python/langgraph/persistence.md
+capabilities:
+  prompt_caching:
+    status: via_integration
+    label: Via ChatAnthropic / ChatOpenAI model cache options
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/overview
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/overview.md
+  tool_calling:
+    status: supported
+    label: ToolNode, parallel branches, & Command routing
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents.md
+  structured_outputs:
+    status: supported
+    label: Pydantic / TypedDict state & with_structured_output
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents.md
+  agents_subagents:
+    status: supported
+    label: Isolated Subgraphs, Supervisor, & Pregel runtime
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/use-subgraphs
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/use-subgraphs.md
+  compaction_context:
+    status: supported
+    label: Short-term Checkpointers + cross-thread Memory Stores
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/add-memory
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/add-memory.md
+  mcp:
+    status: supported
+    label: langchain-mcp-adapters multi-server tool loading
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/overview
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/overview.md
+  evals:
+    status: supported
+    label: Deterministic graph tests & LangSmith trace evals
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/test
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/test.md
+highlights:
+  - title: Workflows and Agents Design Patterns
+    category: architecture
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/workflows-agents.md
+    summary: Prompt chaining, parallelization, orchestrator-workers, evaluator-optimizer, and autonomous loops.
+  - title: Subgraphs & Multi-Agent State Isolation
+    category: agents
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/use-subgraphs
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/use-subgraphs.md
+    summary: Compose child graphs with private message histories and explicit parent-child state handoffs.
+  - title: Persistence, Checkpointers & Interrupts
+    category: architecture
+    humanUrl: https://docs.langchain.com/oss/python/langgraph/interrupts
+    mdUrl: https://docs.langchain.com/oss/python/langgraph/interrupts.md
+    summary: Pause agent execution cleanly for human-in-the-loop approval and resume from durable checkpoints.

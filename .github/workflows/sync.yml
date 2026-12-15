@@ -1,0 +1,51 @@
+name: Sync AI Docs Index
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-ai-docs-index
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync official llms.txt indexes & GitHub SDK releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run sync
+
+      - name: Validate unit tests & production build
+        run: |
+          npm test
+          npm run build:pages
+
+      - name: Commit updated snapshots and static feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots/ public/api.json public/changes.json public/feed.xml
+          if git diff --cached --quiet; then
+            echo "No snapshot or feed changes detected."
+          else
+            git commit -m "chore(sync): update live llms.txt snapshots and SDK release feeds"
+            git push origin HEAD:main
+          fi

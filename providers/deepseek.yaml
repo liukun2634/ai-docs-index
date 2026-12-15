@@ -1,0 +1,85 @@
+id: deepseek
+name: DeepSeek
+category: model_lab
+order: 4
+tagline: OpenAI- and Anthropic-compatible reasoning & chat APIs with automatic disk-backed KV prefix caching.
+docsHomeUrl: https://api-docs.deepseek.com/
+changelogUrl: https://api-docs.deepseek.com/news/news250120
+llmsTxt:
+  url: https://api-docs.deepseek.com/llms.txt
+  expectedDomains:
+    - api-docs.deepseek.com
+canonicalSdks:
+  - language: Python
+    packageName: openai (base_url=https://api.deepseek.com)
+    installCmd: pip install openai
+    docsUrl: https://api-docs.deepseek.com/
+    preferredApi: OpenAI(api_key=..., base_url="https://api.deepseek.com")
+  - language: Python
+    packageName: anthropic (base_url=https://api.deepseek.com/anthropic)
+    installCmd: pip install anthropic
+    docsUrl: https://api-docs.deepseek.com/guides/anthropic_api
+    preferredApi: Anthropic(base_url="https://api.deepseek.com/anthropic")
+deprecatedTraps:
+  - legacyTarget: Appending reasoning_content back into messages[] on next turn
+    severity: critical
+    replacement: Strip reasoning_content before sending assistant messages in subsequent turns
+    reason: DeepSeek reasoning API rejects or degrades requests if previous turn reasoning_content is echoed in input messages.
+    migrationUrl: https://api-docs.deepseek.com/guides/reasoning_model
+  - legacyTarget: Passing temperature / top_p as hard constraints on reasoning models
+    severity: warning
+    replacement: Rely on default sampling for deepseek-reasoner; check tool-call support version
+    reason: Sampling parameters like temperature/top_p are ignored or unsupported on certain reasoning endpoints.
+    migrationUrl: https://api-docs.deepseek.com/guides/reasoning_model
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Zero-config automatic disk KV prefix cache
+    humanUrl: https://api-docs.deepseek.com/guides/kv_cache
+    mdUrl: null
+  tool_calling:
+    status: supported
+    label: OpenAI-compatible function calling + strict mode (beta)
+    humanUrl: https://api-docs.deepseek.com/guides/function_calling
+    mdUrl: null
+  structured_outputs:
+    status: supported
+    label: JSON Output mode (response_format json_object)
+    humanUrl: https://api-docs.deepseek.com/guides/json_mode
+    mdUrl: null
+  agents_subagents:
+    status: via_integration
+    label: Via Anthropic API compatibility (Claude Code / Agent SDKs)
+    humanUrl: https://api-docs.deepseek.com/guides/anthropic_api
+    mdUrl: null
+  compaction_context:
+    status: via_integration
+    label: 128K context + client/harness compaction
+    humanUrl: https://api-docs.deepseek.com/quick_start/pricing
+    mdUrl: null
+  mcp:
+    status: via_integration
+    label: Via OpenAI Agents SDK, Claude Code, or MCP client
+    humanUrl: https://api-docs.deepseek.com/guides/anthropic_api
+    mdUrl: null
+  evals:
+    status: via_integration
+    label: OpenAI-compatible evals & open-weight benchmarks
+    humanUrl: https://github.com/deepseek-ai/DeepSeek-V3
+    mdUrl: https://raw.githubusercontent.com/deepseek-ai/DeepSeek-V3/main/README.md
+highlights:
+  - title: Context Caching on Disk (KV Cache)
+    category: architecture
+    humanUrl: https://api-docs.deepseek.com/guides/kv_cache
+    mdUrl: null
+    summary: Automatic 64-token block prefix caching with cache_hit / cache_miss token accounting in every response.
+  - title: Reasoning Model Multi-Turn & Tool Guide
+    category: agents
+    humanUrl: https://api-docs.deepseek.com/guides/reasoning_model
+    mdUrl: null
+    summary: Handling reasoning_content alongside tool calls and multi-turn message arrays cleanly.
+  - title: Anthropic API Compatibility Endpoint
+    category: quickstart
+    humanUrl: https://api-docs.deepseek.com/guides/anthropic_api
+    mdUrl: null
+    summary: Point Claude Code or @anthropic-ai/sdk directly at https://api.deepseek.com/anthropic.

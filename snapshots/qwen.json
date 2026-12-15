@@ -1,0 +1,66 @@
+{
+  "providerId": "qwen",
+  "providerName": "Qwen (Alibaba)",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "not_published",
+  "llmsTxtUrls": [],
+  "docCount": 0,
+  "docs": [],
+  "releases": [
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.26",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.26",
+      "title": "Qwen-Agent v0.0.26",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.26",
+      "publishedAt": "2025-05-29T09:36:00Z",
+      "summary": "bugfix: support set sse_read_timeout and automatic reconnection for mcp"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.25",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.25",
+      "title": "Qwen-Agent v0.0.25",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.25",
+      "publishedAt": "2025-05-22T10:29:30Z",
+      "summary": "support streamable-http for mcp change license to apache 2.0"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.24",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.24",
+      "title": "Qwen-Agent v0.0.24",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.24",
+      "publishedAt": "2025-05-19T11:19:10Z",
+      "summary": "allow tool response to be empty string add a fallback for invalid tool call output support resource in mcp server as tool support transformers models, audio input, and fix openvino"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.23",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.23",
+      "title": "Qwen-Agent v0.0.23",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.23",
+      "publishedAt": "2025-05-16T04:48:21Z",
+      "summary": "fix missing dashscope api_key after creating fncall_agent with qwen3"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.22",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.22",
+      "title": "Qwen-Agent v0.0.22",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.22",
+      "publishedAt": "2025-05-08T13:21:46Z",
+      "summary": "add Qwen3 examples and MCP cookbooks change keygen model in rag bugfix: pass reasoning_content to oai interface"
+    }
+  ]
+}

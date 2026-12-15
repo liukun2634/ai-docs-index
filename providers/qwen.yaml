@@ -1,0 +1,77 @@
+id: qwen
+name: Qwen (Alibaba)
+category: model_lab
+order: 5
+tagline: Qwen3 open-weight & DashScope cloud models, hybrid thinking mode, and Qwen-Agent MCP framework.
+docsHomeUrl: https://qwen.readthedocs.io/en/latest/
+changelogUrl: https://qwen.readthedocs.io/en/latest/getting_started/changelog.html
+canonicalSdks:
+  - language: Python
+    packageName: openai (DashScope compatible-mode)
+    installCmd: pip install openai
+    docsUrl: https://www.alibabacloud.com/help/en/model-studio/use-qwen-by-calling-api
+    preferredApi: OpenAI(base_url="https://dashscope-intl.aliyuncs.com/compatible-mode/v1")
+  - language: Python
+    packageName: qwen-agent
+    installCmd: pip install -U "qwen-agent[gui,rag,code_interpreter,mcp]"
+    repo: QwenLM/Qwen-Agent
+    docsUrl: https://github.com/QwenLM/Qwen-Agent
+    preferredApi: 'Assistant(llm=..., function_list=[{"mcpServers": ...}])'
+deprecatedTraps:
+  - legacyTarget: Legacy dashscope.Generation custom payload when portable OpenAI SDK works
+    severity: warning
+    replacement: Use OpenAI compatible-mode endpoint (/compatible-mode/v1) for chat, tools, and structured JSON
+    reason: Compatible-mode works seamlessly with standard OpenAI SDKs, LangGraph, and Vercel AI SDK.
+    migrationUrl: https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope
+  - legacyTarget: Leaving <think>...</think> blocks in historical user/assistant context during local serving
+    severity: warning
+    replacement: Enable vLLM/SGLang reasoning parser (--reasoning-parser qwen3) and strip historical thoughts
+    reason: Qwen3 hybrid thinking guidelines recommend keeping only final assistant outputs in prior turn history.
+    migrationUrl: https://qwen.readthedocs.io/en/latest/
+capabilities:
+  prompt_caching:
+    status: supported
+    label: DashScope explicit & implicit context cache
+    humanUrl: https://www.alibabacloud.com/help/en/model-studio/context-cache
+    mdUrl: null
+  tool_calling:
+    status: supported
+    label: Parallel function calling + Hermes/native vLLM parser
+    humanUrl: https://qwen.readthedocs.io/en/latest/framework/function_call.html
+    mdUrl: null
+  structured_outputs:
+    status: supported
+    label: JSON Schema & json_object via DashScope / vLLM
+    humanUrl: https://www.alibabacloud.com/help/en/model-studio/json-mode
+    mdUrl: null
+  agents_subagents:
+    status: supported
+    label: Qwen-Agent multi-agent router & code interpreter
+    humanUrl: https://github.com/QwenLM/Qwen-Agent
+    mdUrl: https://raw.githubusercontent.com/QwenLM/Qwen-Agent/main/README.md
+  compaction_context:
+    status: supported
+    label: Up to 1M context (QwenLong / YaRN) + RAG memory
+    humanUrl: https://qwen.readthedocs.io/en/latest/
+    mdUrl: null
+  mcp:
+    status: supported
+    label: Native mcpServers config inside Qwen-Agent
+    humanUrl: https://github.com/QwenLM/Qwen-Agent
+    mdUrl: https://raw.githubusercontent.com/QwenLM/Qwen-Agent/main/README.md
+  evals:
+    status: supported
+    label: EvalScope benchmark & agent evaluation suite
+    humanUrl: https://qwen.readthedocs.io/en/latest/
+    mdUrl: null
+highlights:
+  - title: Qwen Official Technical Documentation
+    category: quickstart
+    humanUrl: https://qwen.readthedocs.io/en/latest/
+    mdUrl: null
+    summary: Quantization, vLLM/SGLang deployment, hybrid thinking budgets (enable_thinking), and tool parsers.
+  - title: Qwen-Agent Framework & MCP Integration
+    category: agents
+    humanUrl: https://github.com/QwenLM/Qwen-Agent
+    mdUrl: https://raw.githubusercontent.com/QwenLM/Qwen-Agent/main/README.md
+    summary: Official agent framework supporting MCP servers, function calling, code interpreter, and 1M-token RAG.

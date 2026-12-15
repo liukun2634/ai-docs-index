@@ -1,0 +1,93 @@
+id: google-gemini
+name: Google Gemini
+category: model_lab
+order: 3
+tagline: Gemini API & AI Studio via unified Google GenAI SDKs, Interactions API, and 95% implicit caching.
+docsHomeUrl: https://aistudio.google.com/docs/get-started
+changelogUrl: https://aistudio.google.com/docs/changelog
+llmsTxt:
+  url: https://aistudio.google.com/llms.txt
+  expectedDomains:
+    - aistudio.google.com
+    - ai.google.dev
+  rawMdPattern: Append .md to aistudio.google.com/docs/* and /api-reference/* URLs
+docsMcpServer:
+  url: https://gemini-api-docs-mcp.dev
+  transport: Streamable HTTP
+  installHint: npx add-mcp "https://gemini-api-docs-mcp.dev"
+canonicalSdks:
+  - language: Python
+    packageName: google-genai
+    installCmd: pip install google-genai
+    repo: googleapis/python-genai
+    docsUrl: https://aistudio.google.com/docs/get-started
+    preferredApi: client.interactions.create(...)
+  - language: TypeScript
+    packageName: "@google/genai"
+    installCmd: npm install @google/genai
+    repo: googleapis/js-genai
+    docsUrl: https://aistudio.google.com/docs/get-started
+    preferredApi: ai.interactions.create(...)
+deprecatedTraps:
+  - legacyTarget: google-generativeai (Python) / @google/generative-ai (JS)
+    severity: critical
+    replacement: Install google-genai (Python) or @google/genai (TypeScript/JS)
+    reason: Legacy SDKs are deprecated and lack Gemini 3/4 Interactions API, unified Vertex+Developer auth, and tool retrieval.
+    migrationUrl: https://aistudio.google.com/docs/coding-agents.md
+  - legacyTarget: Defaulting new agent workflows to legacy generateContent
+    severity: warning
+    replacement: Prefer the Interactions API (client.interactions) for new workflows
+    reason: Official Gemini llms.txt designates client.interactions as default; generateContent is retained for existing integrations.
+    migrationUrl: https://aistudio.google.com/docs/get-started.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Implicit prefix cache (up to 95% off) + explicit cache
+    humanUrl: https://aistudio.google.com/docs/caching
+    mdUrl: https://aistudio.google.com/docs/caching.md
+  tool_calling:
+    status: supported
+    label: Function calling + on-demand tool retrieval
+    humanUrl: https://aistudio.google.com/docs/function-calling
+    mdUrl: https://aistudio.google.com/docs/function-calling.md
+  structured_outputs:
+    status: supported
+    label: JSON Schema structured output + Decisions API
+    humanUrl: https://aistudio.google.com/docs/structured-output
+    mdUrl: https://aistudio.google.com/docs/structured-output.md
+  agents_subagents:
+    status: supported
+    label: Interactions API stateful loops & ADK integration
+    humanUrl: https://aistudio.google.com/docs/coding-agents
+    mdUrl: https://aistudio.google.com/docs/coding-agents.md
+  compaction_context:
+    status: supported
+    label: 1M+ context + dynamic tool schema retrieval
+    humanUrl: https://aistudio.google.com/docs/tool-retrieval
+    mdUrl: https://aistudio.google.com/docs/tool-retrieval.md
+  mcp:
+    status: supported
+    label: Native SDK MCP tool adapter + Gemini Docs MCP
+    humanUrl: https://aistudio.google.com/docs/coding-agents
+    mdUrl: https://aistudio.google.com/docs/coding-agents.md
+  evals:
+    status: supported
+    label: Decisions API & structured batch evaluation
+    humanUrl: https://aistudio.google.com/api-reference/decisions
+    mdUrl: https://aistudio.google.com/api-reference/decisions.md
+highlights:
+  - title: Coding Agent Setup for Gemini API
+    category: agents
+    humanUrl: https://aistudio.google.com/docs/coding-agents
+    mdUrl: https://aistudio.google.com/docs/coding-agents.md
+    summary: Official instructions preventing coding agents from generating deprecated google-generativeai imports.
+  - title: Dynamic Tool Retrieval
+    category: architecture
+    humanUrl: https://aistudio.google.com/docs/tool-retrieval
+    mdUrl: https://aistudio.google.com/docs/tool-retrieval.md
+    summary: Search and load tool schemas on demand so large tool catalogs do not bloat prompt tokens.
+  - title: Implicit & Explicit Context Caching
+    category: architecture
+    humanUrl: https://aistudio.google.com/docs/caching
+    mdUrl: https://aistudio.google.com/docs/caching.md
+    summary: Prompt-prefix engineering on the Interactions API for automatic cache reuse.

@@ -1,0 +1,2503 @@
+{
+  "providerId": "mcp",
+  "providerName": "Model Context Protocol (MCP)",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "ok",
+  "llmsTxtUrls": [
+    "https://modelcontextprotocol.io/llms.txt"
+  ],
+  "docCount": 366,
+  "docs": [
+    {
+      "title": "Antitrust Policy",
+      "url": "https://modelcontextprotocol.io/community/antitrust",
+      "mdUrl": "https://modelcontextprotocol.io/community/antitrust.md",
+      "section": "General",
+      "description": "MCP Project Antitrust Policy for participants and contributors"
+    },
+    {
+      "title": "Group Charter Template",
+      "url": "https://modelcontextprotocol.io/community/charter-template",
+      "mdUrl": "https://modelcontextprotocol.io/community/charter-template.md",
+      "section": "General",
+      "description": "The charter template for MCP working groups and interest groups, and how to submit a charter."
+    },
+    {
+      "title": "Communication",
+      "url": "https://modelcontextprotocol.io/community/communication",
+      "mdUrl": "https://modelcontextprotocol.io/community/communication.md",
+      "section": "General",
+      "description": "The MCP project's communication channels, when a channel may be private, and where decisions are recorded."
+    },
+    {
+      "title": "Contributing to MCP",
+      "url": "https://modelcontextprotocol.io/community/contributing",
+      "mdUrl": "https://modelcontextprotocol.io/community/contributing.md",
+      "section": "General",
+      "description": "How to contribute to the Model Context Protocol specification, docs and SDKs."
+    },
+    {
+      "title": "Contributor Ladder",
+      "url": "https://modelcontextprotocol.io/community/contributor-ladder",
+      "mdUrl": "https://modelcontextprotocol.io/community/contributor-ladder.md",
+      "section": "General",
+      "description": "The contributor roles in the MCP project, what each requires and grants, and how people move between them."
+    },
+    {
+      "title": "Design Principles",
+      "url": "https://modelcontextprotocol.io/community/design-principles",
+      "mdUrl": "https://modelcontextprotocol.io/community/design-principles.md",
+      "section": "General",
+      "description": "The core design principles that guide the development of the Model Context Protocol."
+    },
+    {
+      "title": "Feature Lifecycle and Deprecation",
+      "url": "https://modelcontextprotocol.io/community/feature-lifecycle",
+      "mdUrl": "https://modelcontextprotocol.io/community/feature-lifecycle.md",
+      "section": "General",
+      "description": "How individual MCP specification features move through Active, Deprecated, and Removed states, and the timeline implementers can plan against."
+    },
+    {
+      "title": "Governance and Stewardship",
+      "url": "https://modelcontextprotocol.io/community/governance",
+      "mdUrl": "https://modelcontextprotocol.io/community/governance.md",
+      "section": "General",
+      "description": "Learn about the Model Context Protocol's governance structure and how to participate in the community"
+    },
+    {
+      "title": "Agents Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/agents",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/agents.md",
+      "section": "General",
+      "description": "Charter for the MCP Agents Interest Group."
+    },
+    {
+      "title": "Authorization Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/auth",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/auth.md",
+      "section": "General",
+      "description": "Charter for the MCP Authorization Interest Group."
+    },
+    {
+      "title": "Enterprise Interest Group Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/enterprise",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/enterprise.md",
+      "section": "General",
+      "description": "Charter for the MCP Enterprise Interest Group."
+    },
+    {
+      "title": "Financial Services Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/financial-services",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/financial-services.md",
+      "section": "General",
+      "description": "Charter for the MCP Financial Services Interest Group."
+    },
+    {
+      "title": "Scientific Computing Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/scientific-computing",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/scientific-computing.md",
+      "section": "General",
+      "description": "Charter for the MCP Scientific Computing Interest Group."
+    },
+    {
+      "title": "Security Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/security",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/security.md",
+      "section": "General",
+      "description": "Charter for the MCP Security Interest Group."
+    },
+    {
+      "title": "Tool Annotations Charter",
+      "url": "https://modelcontextprotocol.io/community/interest-groups/tool-annotations",
+      "mdUrl": "https://modelcontextprotocol.io/community/interest-groups/tool-annotations.md",
+      "section": "General",
+      "description": "Charter for the MCP Tool Annotations Interest Group."
+    },
+    {
+      "title": "Project Policies",
+      "url": "https://modelcontextprotocol.io/community/policies",
+      "mdUrl": "https://modelcontextprotocol.io/community/policies.md",
+      "section": "General",
+      "description": "The standing policies that apply to everyone who takes part in the MCP project, and where each one is defined."
+    },
+    {
+      "title": "Release Cycle",
+      "url": "https://modelcontextprotocol.io/community/release-cycle",
+      "mdUrl": "https://modelcontextprotocol.io/community/release-cycle.md",
+      "section": "General",
+      "description": "Release milestones and deadlines for SEP authors and SDK maintainers."
+    },
+    {
+      "title": "SDK Tiers",
+      "url": "https://modelcontextprotocol.io/community/sdk-tiers",
+      "mdUrl": "https://modelcontextprotocol.io/community/sdk-tiers.md",
+      "section": "General",
+      "description": "What each SDK tier requires, how conformance is measured, how an SDK moves between tiers, and the issue labels SDK repositories must use."
+    },
+    {
+      "title": "SEP Guidelines",
+      "url": "https://modelcontextprotocol.io/community/sep-guidelines",
+      "mdUrl": "https://modelcontextprotocol.io/community/sep-guidelines.md",
+      "section": "General",
+      "description": "When a Specification Enhancement Proposal is required and the procedure a proposal follows from pull request to Final."
+    },
+    {
+      "title": "MCP Apps Working Group Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/apps",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/apps.md",
+      "section": "General",
+      "description": "Charter for the MCP Apps Working Group."
+    },
+    {
+      "title": "Core Primitives Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/core-primitives",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/core-primitives.md",
+      "section": "General",
+      "description": "Charter for the MCP Core Primitives Working Group."
+    },
+    {
+      "title": "File Uploads Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/file-uploads",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/file-uploads.md",
+      "section": "General",
+      "description": "Charter for the MCP File Uploads Working Group."
+    },
+    {
+      "title": "Filesystems Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/filesystems",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/filesystems.md",
+      "section": "General",
+      "description": "Charter for the MCP Filesystems Working Group."
+    },
+    {
+      "title": "Governance Working Group Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/governance",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/governance.md",
+      "section": "General",
+      "description": "Charter for the MCP Governance Working Group."
+    },
+    {
+      "title": "Infrastructure Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/infrastructure",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/infrastructure.md",
+      "section": "General",
+      "description": "Charter for the MCP Infrastructure Working Group."
+    },
+    {
+      "title": "Inspector V2 Working Group Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/inspector-v2",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/inspector-v2.md",
+      "section": "General",
+      "description": "Charter for the Inspector V2 Working Group, a Working Group of the Model Context Protocol community."
+    },
+    {
+      "title": "Interceptors Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/interceptors",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/interceptors.md",
+      "section": "General",
+      "description": "Charter for the MCP Interceptors Working Group."
+    },
+    {
+      "title": "Working Groups Overview",
+      "url": "https://modelcontextprotocol.io/community/working-groups/overview",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/overview.md",
+      "section": "General",
+      "description": "Current MCP working groups, their leads, channels, and focus."
+    },
+    {
+      "title": "Progressive Disclosure Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/progressive-disclosure",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/progressive-disclosure.md",
+      "section": "General",
+      "description": "Charter for the MCP Progressive Disclosure Working Group."
+    },
+    {
+      "title": "Registry Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/registry",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/registry.md",
+      "section": "General",
+      "description": "Charter for the MCP Registry Working Group."
+    },
+    {
+      "title": "SDK Working Group Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/sdk.md",
+      "section": "General",
+      "description": "Charter for the MCP SDK Working Group."
+    },
+    {
+      "title": "Server Card Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/server-card",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/server-card.md",
+      "section": "General",
+      "description": "Charter for the MCP Server Card Working Group."
+    },
+    {
+      "title": "Skills Over MCP Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/skills-over-mcp",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/skills-over-mcp.md",
+      "section": "General",
+      "description": "Charter for the MCP Skills Over MCP Working Group."
+    },
+    {
+      "title": "Tasks and Events Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/tasks-events",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/tasks-events.md",
+      "section": "General",
+      "description": "Charter for the MCP Tasks and Events Working Group."
+    },
+    {
+      "title": "Transports Charter",
+      "url": "https://modelcontextprotocol.io/community/working-groups/transports",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-groups/transports.md",
+      "section": "General",
+      "description": "Charter for the MCP Transports Working Group."
+    },
+    {
+      "title": "Working Groups and Interest Groups",
+      "url": "https://modelcontextprotocol.io/community/working-interest-groups",
+      "mdUrl": "https://modelcontextprotocol.io/community/working-interest-groups.md",
+      "section": "General",
+      "description": "The MCP project's working groups and interest groups, how to join or start one, and the operating rules every group follows."
+    },
+    {
+      "title": "Roadmap",
+      "url": "https://modelcontextprotocol.io/development/roadmap",
+      "mdUrl": "https://modelcontextprotocol.io/development/roadmap.md",
+      "section": "General",
+      "description": "The Model Context Protocol roadmap, covering the priority areas Core Maintainers and Working Groups are driving for the next specification release and how they shape SEP review."
+    },
+    {
+      "title": "Build an MCP client",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/develop/build-client",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/develop/build-client.md",
+      "section": "General",
+      "description": "Get started building your own client that can integrate with all MCP servers."
+    },
+    {
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/develop/build-server",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/develop/build-server.md",
+      "section": "General",
+      "description": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    {
+      "title": "Build with Agent Skills",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/develop/build-with-agent-skills",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/develop/build-with-agent-skills.md",
+      "section": "General",
+      "description": "Use agent skills to guide AI coding assistants through MCP server design and implementation"
+    },
+    {
+      "title": "Client Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/develop/clients/client-best-practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/develop/clients/client-best-practices.md",
+      "section": "General",
+      "description": "Patterns for scaling MCP host applications across many servers and tools."
+    },
+    {
+      "title": "Connect to local MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/develop/connect-local-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/develop/connect-local-servers.md",
+      "section": "General",
+      "description": "Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations"
+    },
+    {
+      "title": "Connect to remote MCP Servers",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/develop/connect-remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/develop/connect-remote-servers.md",
+      "section": "General",
+      "description": "Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/getting-started/intro",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/getting-started/intro.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture overview",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/learn/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/learn/architecture.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP clients",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/learn/client-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/learn/client-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/learn/server-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/learn/server-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/learn/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/learn/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SDKs",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/sdk.md",
+      "section": "General",
+      "description": "Official SDKs for building with Model Context Protocol"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/tools/debugging",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/tools/debugging.md",
+      "section": "General",
+      "description": "A comprehensive guide to debugging Model Context Protocol (MCP) integrations"
+    },
+    {
+      "title": "MCP Inspector",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/tools/inspector",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/tools/inspector.md",
+      "section": "General",
+      "description": "In-depth guide to using the MCP Inspector for testing and debugging Model Context Protocol servers"
+    },
+    {
+      "title": "Understanding Authorization in MCP",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/tutorials/security/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/tutorials/security/authorization.md",
+      "section": "General",
+      "description": "Learn how to implement secure authorization for MCP servers using OAuth 2.1 to protect sensitive resources and operations"
+    },
+    {
+      "title": "Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2024-11-05/tutorials/security/security_best_practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2024-11-05/tutorials/security/security_best_practices.md",
+      "section": "General",
+      "description": "Security considerations, attack vectors, and best practices for MCP implementations"
+    },
+    {
+      "title": "Build an MCP client",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/develop/build-client",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/develop/build-client.md",
+      "section": "General",
+      "description": "Get started building your own client that can integrate with all MCP servers."
+    },
+    {
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/develop/build-server",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/develop/build-server.md",
+      "section": "General",
+      "description": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    {
+      "title": "Build with Agent Skills",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/develop/build-with-agent-skills",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/develop/build-with-agent-skills.md",
+      "section": "General",
+      "description": "Use agent skills to guide AI coding assistants through MCP server design and implementation"
+    },
+    {
+      "title": "Client Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/develop/clients/client-best-practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/develop/clients/client-best-practices.md",
+      "section": "General",
+      "description": "Patterns for scaling MCP host applications across many servers and tools."
+    },
+    {
+      "title": "Connect to local MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/develop/connect-local-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/develop/connect-local-servers.md",
+      "section": "General",
+      "description": "Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations"
+    },
+    {
+      "title": "Connect to remote MCP Servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/develop/connect-remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/develop/connect-remote-servers.md",
+      "section": "General",
+      "description": "Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/getting-started/intro",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/getting-started/intro.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture overview",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/learn/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/learn/architecture.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP clients",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/learn/client-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/learn/client-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/learn/server-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/learn/server-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/learn/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/learn/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SDKs",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/sdk.md",
+      "section": "General",
+      "description": "Official SDKs for building with Model Context Protocol"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/tools/debugging",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/tools/debugging.md",
+      "section": "General",
+      "description": "A comprehensive guide to debugging Model Context Protocol (MCP) integrations"
+    },
+    {
+      "title": "MCP Inspector",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/tools/inspector",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/tools/inspector.md",
+      "section": "General",
+      "description": "In-depth guide to using the MCP Inspector for testing and debugging Model Context Protocol servers"
+    },
+    {
+      "title": "Understanding Authorization in MCP",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/tutorials/security/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/tutorials/security/authorization.md",
+      "section": "General",
+      "description": "Learn how to implement secure authorization for MCP servers using OAuth 2.1 to protect sensitive resources and operations"
+    },
+    {
+      "title": "Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2025-03-26/tutorials/security/security_best_practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-03-26/tutorials/security/security_best_practices.md",
+      "section": "General",
+      "description": "Security considerations, attack vectors, and best practices for MCP implementations"
+    },
+    {
+      "title": "Build an MCP client",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/develop/build-client",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/develop/build-client.md",
+      "section": "General",
+      "description": "Get started building your own client that can integrate with all MCP servers."
+    },
+    {
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/develop/build-server",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/develop/build-server.md",
+      "section": "General",
+      "description": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    {
+      "title": "Build with Agent Skills",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/develop/build-with-agent-skills",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/develop/build-with-agent-skills.md",
+      "section": "General",
+      "description": "Use agent skills to guide AI coding assistants through MCP server design and implementation"
+    },
+    {
+      "title": "Client Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/develop/clients/client-best-practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/develop/clients/client-best-practices.md",
+      "section": "General",
+      "description": "Patterns for scaling MCP host applications across many servers and tools."
+    },
+    {
+      "title": "Connect to local MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/develop/connect-local-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/develop/connect-local-servers.md",
+      "section": "General",
+      "description": "Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations"
+    },
+    {
+      "title": "Connect to remote MCP Servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/develop/connect-remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/develop/connect-remote-servers.md",
+      "section": "General",
+      "description": "Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/getting-started/intro",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/getting-started/intro.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture overview",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/learn/architecture.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP clients",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/client-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/learn/client-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/server-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/learn/server-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/learn/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/learn/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SDKs",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/sdk.md",
+      "section": "General",
+      "description": "Official SDKs for building with Model Context Protocol"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/tools/debugging",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/tools/debugging.md",
+      "section": "General",
+      "description": "A comprehensive guide to debugging Model Context Protocol (MCP) integrations"
+    },
+    {
+      "title": "MCP Inspector",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/tools/inspector",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/tools/inspector.md",
+      "section": "General",
+      "description": "In-depth guide to using the MCP Inspector for testing and debugging Model Context Protocol servers"
+    },
+    {
+      "title": "Understanding Authorization in MCP",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/tutorials/security/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/tutorials/security/authorization.md",
+      "section": "General",
+      "description": "Learn how to implement secure authorization for MCP servers using OAuth 2.1 to protect sensitive resources and operations"
+    },
+    {
+      "title": "Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2025-06-18/tutorials/security/security_best_practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-06-18/tutorials/security/security_best_practices.md",
+      "section": "General",
+      "description": "Security considerations, attack vectors, and best practices for MCP implementations"
+    },
+    {
+      "title": "Build an MCP client",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-client",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-client.md",
+      "section": "General",
+      "description": "Get started building your own client that can integrate with all MCP servers."
+    },
+    {
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-server",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-server.md",
+      "section": "General",
+      "description": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    {
+      "title": "Build with Agent Skills",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-with-agent-skills",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/develop/build-with-agent-skills.md",
+      "section": "General",
+      "description": "Use agent skills to guide AI coding assistants through MCP server design and implementation"
+    },
+    {
+      "title": "Client Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/clients/client-best-practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/develop/clients/client-best-practices.md",
+      "section": "General",
+      "description": "Patterns for scaling MCP host applications across many servers and tools."
+    },
+    {
+      "title": "Connect to local MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/connect-local-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/develop/connect-local-servers.md",
+      "section": "General",
+      "description": "Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations"
+    },
+    {
+      "title": "Connect to remote MCP Servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/develop/connect-remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/develop/connect-remote-servers.md",
+      "section": "General",
+      "description": "Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/getting-started/intro",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/getting-started/intro.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture overview",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/learn/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/learn/architecture.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP clients",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/learn/client-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/learn/client-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/learn/server-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/learn/server-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/learn/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/learn/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SDKs",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/sdk.md",
+      "section": "General",
+      "description": "Official SDKs for building with Model Context Protocol"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/tools/debugging",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/tools/debugging.md",
+      "section": "General",
+      "description": "A comprehensive guide to debugging Model Context Protocol (MCP) integrations"
+    },
+    {
+      "title": "MCP Inspector",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/tools/inspector",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/tools/inspector.md",
+      "section": "General",
+      "description": "In-depth guide to using the MCP Inspector for testing and debugging Model Context Protocol servers"
+    },
+    {
+      "title": "Understanding Authorization in MCP",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/authorization.md",
+      "section": "General",
+      "description": "Learn how to implement secure authorization for MCP servers using OAuth 2.1 to protect sensitive resources and operations"
+    },
+    {
+      "title": "Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices.md",
+      "section": "General",
+      "description": "Security considerations, attack vectors, and best practices for MCP implementations"
+    },
+    {
+      "title": "Build an MCP client",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client.md",
+      "section": "General",
+      "description": "Get started building your own client that can integrate with all MCP servers."
+    },
+    {
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server.md",
+      "section": "General",
+      "description": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    {
+      "title": "Build with Agent Skills",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-with-agent-skills",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-with-agent-skills.md",
+      "section": "General",
+      "description": "Use agent skills to guide AI coding assistants through MCP server design and implementation"
+    },
+    {
+      "title": "Client Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md",
+      "section": "General",
+      "description": "Patterns for scaling MCP host applications across many servers and tools."
+    },
+    {
+      "title": "Connect to local MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers.md",
+      "section": "General",
+      "description": "Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations"
+    },
+    {
+      "title": "Connect to remote MCP Servers",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-remote-servers.md",
+      "section": "General",
+      "description": "Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture overview",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP clients",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/learn/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SDKs",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/sdk.md",
+      "section": "General",
+      "description": "Official SDKs for building with Model Context Protocol"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging.md",
+      "section": "General",
+      "description": "A comprehensive guide to debugging Model Context Protocol (MCP) integrations"
+    },
+    {
+      "title": "MCP Inspector",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector.md",
+      "section": "General",
+      "description": "Interactive developer tooling for testing and debugging MCP servers, in the browser, on the command line, and in the terminal"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/authorization.md",
+      "section": "General",
+      "description": "How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients"
+    },
+    {
+      "title": "CLI client",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/cli",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/cli.md",
+      "section": "General",
+      "description": "Scripting the MCP Inspector: methods, output formats, exit codes, and CI recipes"
+    },
+    {
+      "title": "Configuration and flags",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/configuration",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/configuration.md",
+      "section": "General",
+      "description": "Catalog vs. config files, which client owns which flag, and every environment variable"
+    },
+    {
+      "title": "Load testing",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing.md",
+      "section": "General",
+      "description": "Call a tool, or a weighted mix of tools, resources and prompts, repeatedly and concurrently from the web client, the CLI or mcpdo, and read the latency and error-rate summary"
+    },
+    {
+      "title": "mcpdo connection client",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/mcpdo",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/mcpdo.md",
+      "section": "General",
+      "description": "Connect to an MCP server once, then run many commands against that named connection"
+    },
+    {
+      "title": "Protocol eras",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/protocol-eras",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/protocol-eras.md",
+      "section": "General",
+      "description": "How the Inspector negotiates legacy vs. modern MCP, and how every feature is handled between protocol eras"
+    },
+    {
+      "title": "Recipes",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes.md",
+      "section": "General",
+      "description": "Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo"
+    },
+    {
+      "title": "Security",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/security",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/security.md",
+      "section": "General",
+      "description": "The Inspector's threat model in one place, covering the web backend, Docker, secret storage, stdio servers, and the mcpdo daemon"
+    },
+    {
+      "title": "TUI client",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/tui",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/tui.md",
+      "section": "General",
+      "description": "The terminal MCP Inspector: navigation, tabs, and keyboard reference"
+    },
+    {
+      "title": "Web client",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web.md",
+      "section": "General",
+      "description": "A tab-by-tab walkthrough of the graphical MCP Inspector"
+    },
+    {
+      "title": "Understanding Authorization in MCP",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization.md",
+      "section": "General",
+      "description": "Learn how to implement secure authorization for MCP servers using OAuth 2.1 to protect sensitive resources and operations"
+    },
+    {
+      "title": "Local Server Security",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/local-server-security",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/local-server-security.md",
+      "section": "General",
+      "description": "Practical defaults for running MCP servers safely on your own machine."
+    },
+    {
+      "title": "Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices.md",
+      "section": "General",
+      "description": "Security considerations, attack vectors, and best practices for MCP implementations"
+    },
+    {
+      "title": "Build an MCP client",
+      "url": "https://modelcontextprotocol.io/docs/draft/develop/build-client",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/develop/build-client.md",
+      "section": "General",
+      "description": "Get started building your own client that can integrate with all MCP servers."
+    },
+    {
+      "title": "Build an MCP server",
+      "url": "https://modelcontextprotocol.io/docs/draft/develop/build-server",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/develop/build-server.md",
+      "section": "General",
+      "description": "Get started building your own server to use in Claude for Desktop and other clients."
+    },
+    {
+      "title": "Build with Agent Skills",
+      "url": "https://modelcontextprotocol.io/docs/draft/develop/build-with-agent-skills",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/develop/build-with-agent-skills.md",
+      "section": "General",
+      "description": "Use agent skills to guide AI coding assistants through MCP server design and implementation"
+    },
+    {
+      "title": "Client Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/draft/develop/clients/client-best-practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/develop/clients/client-best-practices.md",
+      "section": "General",
+      "description": "Patterns for scaling MCP host applications across many servers and tools."
+    },
+    {
+      "title": "Connect to local MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/draft/develop/connect-local-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/develop/connect-local-servers.md",
+      "section": "General",
+      "description": "Learn how to extend Claude Desktop with local MCP servers to enable file system access and other powerful integrations"
+    },
+    {
+      "title": "Connect to remote MCP Servers",
+      "url": "https://modelcontextprotocol.io/docs/draft/develop/connect-remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/develop/connect-remote-servers.md",
+      "section": "General",
+      "description": "Learn how to connect Claude to remote MCP servers and extend its capabilities with internet-hosted tools and data sources"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/draft/getting-started/intro",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/getting-started/intro.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture overview",
+      "url": "https://modelcontextprotocol.io/docs/draft/learn/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/learn/architecture.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP clients",
+      "url": "https://modelcontextprotocol.io/docs/draft/learn/client-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/learn/client-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Understanding MCP servers",
+      "url": "https://modelcontextprotocol.io/docs/draft/learn/server-concepts",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/learn/server-concepts.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning",
+      "url": "https://modelcontextprotocol.io/docs/draft/learn/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/learn/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SDKs",
+      "url": "https://modelcontextprotocol.io/docs/draft/sdk",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/sdk.md",
+      "section": "General",
+      "description": "Official SDKs for building with Model Context Protocol"
+    },
+    {
+      "title": "Debugging",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/debugging",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/debugging.md",
+      "section": "General",
+      "description": "A comprehensive guide to debugging Model Context Protocol (MCP) integrations"
+    },
+    {
+      "title": "MCP Inspector",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector.md",
+      "section": "General",
+      "description": "Interactive developer tooling for testing and debugging MCP servers, in the browser, on the command line, and in the terminal"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/authorization.md",
+      "section": "General",
+      "description": "How the MCP Inspector performs OAuth, re-authorizes mid-session, and shares tokens between its clients"
+    },
+    {
+      "title": "CLI client",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/cli",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/cli.md",
+      "section": "General",
+      "description": "Scripting the MCP Inspector: methods, output formats, exit codes, and CI recipes"
+    },
+    {
+      "title": "Configuration and flags",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/configuration",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/configuration.md",
+      "section": "General",
+      "description": "Catalog vs. config files, which client owns which flag, and every environment variable"
+    },
+    {
+      "title": "Load testing",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/load-testing",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/load-testing.md",
+      "section": "General",
+      "description": "Call a tool, or a weighted mix of tools, resources and prompts, repeatedly and concurrently from the web client, the CLI or mcpdo, and read the latency and error-rate summary"
+    },
+    {
+      "title": "mcpdo connection client",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/mcpdo",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/mcpdo.md",
+      "section": "General",
+      "description": "Connect to an MCP server once, then run many commands against that named connection"
+    },
+    {
+      "title": "Protocol eras",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/protocol-eras",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/protocol-eras.md",
+      "section": "General",
+      "description": "How the Inspector negotiates legacy vs. modern MCP, and how every feature is handled between protocol eras"
+    },
+    {
+      "title": "Recipes",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/recipes",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/recipes.md",
+      "section": "General",
+      "description": "Practical guides for transports, importing configs, reviewing MCP Apps, Docker, network hosting, and persistent connections with mcpdo"
+    },
+    {
+      "title": "Security",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/security",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/security.md",
+      "section": "General",
+      "description": "The Inspector's threat model in one place, covering the web backend, Docker, secret storage, stdio servers, and the mcpdo daemon"
+    },
+    {
+      "title": "TUI client",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/tui",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/tui.md",
+      "section": "General",
+      "description": "The terminal MCP Inspector: navigation, tabs, and keyboard reference"
+    },
+    {
+      "title": "Web client",
+      "url": "https://modelcontextprotocol.io/docs/draft/tools/inspector/web",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tools/inspector/web.md",
+      "section": "General",
+      "description": "A tab-by-tab walkthrough of the graphical MCP Inspector"
+    },
+    {
+      "title": "Understanding Authorization in MCP",
+      "url": "https://modelcontextprotocol.io/docs/draft/tutorials/security/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tutorials/security/authorization.md",
+      "section": "General",
+      "description": "Learn how to implement secure authorization for MCP servers using OAuth 2.1 to protect sensitive resources and operations"
+    },
+    {
+      "title": "Local Server Security",
+      "url": "https://modelcontextprotocol.io/docs/draft/tutorials/security/local-server-security",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tutorials/security/local-server-security.md",
+      "section": "General",
+      "description": "Practical defaults for running MCP servers safely on your own machine."
+    },
+    {
+      "title": "Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices",
+      "mdUrl": "https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices.md",
+      "section": "General",
+      "description": "Security considerations, attack vectors, and best practices for MCP implementations"
+    },
+    {
+      "title": "Example Servers",
+      "url": "https://modelcontextprotocol.io/examples",
+      "mdUrl": "https://modelcontextprotocol.io/examples.md",
+      "section": "General",
+      "description": "A list of example servers and implementations"
+    },
+    {
+      "title": "Build an MCP App",
+      "url": "https://modelcontextprotocol.io/extensions/apps/build",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/apps/build.md",
+      "section": "General",
+      "description": "Getting started guide for building interactive UI applications with MCP Apps"
+    },
+    {
+      "title": "MCP Apps",
+      "url": "https://modelcontextprotocol.io/extensions/apps/overview",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/apps/overview.md",
+      "section": "General",
+      "description": "Interactive UI applications that render inside MCP hosts like Claude Desktop"
+    },
+    {
+      "title": "Enterprise-Managed Authorization",
+      "url": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization.md",
+      "section": "General",
+      "description": "Centralized access control for MCP in enterprise environments via identity providers"
+    },
+    {
+      "title": "OAuth Client Credentials",
+      "url": "https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials.md",
+      "section": "General",
+      "description": "Machine-to-machine authentication for MCP using the OAuth 2.0 client credentials flow"
+    },
+    {
+      "title": "Authorization Extensions",
+      "url": "https://modelcontextprotocol.io/extensions/auth/overview",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/auth/overview.md",
+      "section": "General",
+      "description": "Supplementary authorization mechanisms for the Model Context Protocol"
+    },
+    {
+      "title": "Extension Support Matrix",
+      "url": "https://modelcontextprotocol.io/extensions/client-matrix",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/client-matrix.md",
+      "section": "General",
+      "description": "Which MCP clients implement which official extensions"
+    },
+    {
+      "title": "Events",
+      "url": "https://modelcontextprotocol.io/extensions/events/overview",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/events/overview.md",
+      "section": "General",
+      "description": "Subscribe to events in upstream systems and react when they happen"
+    },
+    {
+      "title": "Extensions Overview",
+      "url": "https://modelcontextprotocol.io/extensions/overview",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/overview.md",
+      "section": "General",
+      "description": "Optional extensions to the Model Context Protocol"
+    },
+    {
+      "title": "Skills",
+      "url": "https://modelcontextprotocol.io/extensions/skills/overview",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/skills/overview.md",
+      "section": "General",
+      "description": "Discover and read Agent Skills from MCP servers"
+    },
+    {
+      "title": "Tasks",
+      "url": "https://modelcontextprotocol.io/extensions/tasks/overview",
+      "mdUrl": "https://modelcontextprotocol.io/extensions/tasks/overview.md",
+      "section": "General",
+      "description": "Asynchronous task execution for long-running MCP operations"
+    },
+    {
+      "title": "The MCP Registry",
+      "url": "https://modelcontextprotocol.io/registry/about",
+      "mdUrl": "https://modelcontextprotocol.io/registry/about.md",
+      "section": "General"
+    },
+    {
+      "title": "How to Authenticate When Publishing to the Official MCP Registry",
+      "url": "https://modelcontextprotocol.io/registry/authentication",
+      "mdUrl": "https://modelcontextprotocol.io/registry/authentication.md",
+      "section": "General"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "url": "https://modelcontextprotocol.io/registry/faq",
+      "mdUrl": "https://modelcontextprotocol.io/registry/faq.md",
+      "section": "General"
+    },
+    {
+      "title": "How to Automate Publishing with GitHub Actions",
+      "url": "https://modelcontextprotocol.io/registry/github-actions",
+      "mdUrl": "https://modelcontextprotocol.io/registry/github-actions.md",
+      "section": "General"
+    },
+    {
+      "title": "The MCP Registry Moderation Policy",
+      "url": "https://modelcontextprotocol.io/registry/moderation-policy",
+      "mdUrl": "https://modelcontextprotocol.io/registry/moderation-policy.md",
+      "section": "General"
+    },
+    {
+      "title": "MCP Registry Supported Package Types",
+      "url": "https://modelcontextprotocol.io/registry/package-types",
+      "mdUrl": "https://modelcontextprotocol.io/registry/package-types.md",
+      "section": "General"
+    },
+    {
+      "title": "Quickstart: Publish an MCP Server to the MCP Registry",
+      "url": "https://modelcontextprotocol.io/registry/quickstart",
+      "mdUrl": "https://modelcontextprotocol.io/registry/quickstart.md",
+      "section": "General"
+    },
+    {
+      "title": "MCP Registry Aggregators",
+      "url": "https://modelcontextprotocol.io/registry/registry-aggregators",
+      "mdUrl": "https://modelcontextprotocol.io/registry/registry-aggregators.md",
+      "section": "General"
+    },
+    {
+      "title": "Publishing Remote Servers",
+      "url": "https://modelcontextprotocol.io/registry/remote-servers",
+      "mdUrl": "https://modelcontextprotocol.io/registry/remote-servers.md",
+      "section": "General"
+    },
+    {
+      "title": "Official MCP Registry Terms of Service",
+      "url": "https://modelcontextprotocol.io/registry/terms-of-service",
+      "mdUrl": "https://modelcontextprotocol.io/registry/terms-of-service.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning Published MCP Servers",
+      "url": "https://modelcontextprotocol.io/registry/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/registry/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "SEP-1024: MCP Client Security Requirements for Local Server Installation",
+      "url": "https://modelcontextprotocol.io/seps/1024-mcp-client-security-requirements-for-local-server-",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1024-mcp-client-security-requirements-for-local-server-.md",
+      "section": "General",
+      "description": "MCP Client Security Requirements for Local Server Installation"
+    },
+    {
+      "title": "SEP-1034: Support default values for all primitive types in elicitation schemas",
+      "url": "https://modelcontextprotocol.io/seps/1034--support-default-values-for-all-primitive-types-in",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1034--support-default-values-for-all-primitive-types-in.md",
+      "section": "General",
+      "description": "Support default values for all primitive types in elicitation schemas"
+    },
+    {
+      "title": "SEP-1036: URL Mode Elicitation for secure out-of-band interactions",
+      "url": "https://modelcontextprotocol.io/seps/1036-url-mode-elicitation-for-secure-out-of-band-intera",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1036-url-mode-elicitation-for-secure-out-of-band-intera.md",
+      "section": "General",
+      "description": "URL Mode Elicitation for secure out-of-band interactions"
+    },
+    {
+      "title": "SEP-1046: Support OAuth client credentials flow in authorization",
+      "url": "https://modelcontextprotocol.io/seps/1046-support-oauth-client-credentials-flow-in-authoriza",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1046-support-oauth-client-credentials-flow-in-authoriza.md",
+      "section": "General",
+      "description": "Support OAuth client credentials flow in authorization"
+    },
+    {
+      "title": "SEP-1302: Formalize Working Groups and Interest Groups in MCP Governance",
+      "url": "https://modelcontextprotocol.io/seps/1302-formalize-working-groups-and-interest-groups-in-mc",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1302-formalize-working-groups-and-interest-groups-in-mc.md",
+      "section": "General",
+      "description": "Formalize Working Groups and Interest Groups in MCP Governance"
+    },
+    {
+      "title": "SEP-1303: Input Validation Errors as Tool Execution Errors",
+      "url": "https://modelcontextprotocol.io/seps/1303-input-validation-errors-as-tool-execution-errors",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1303-input-validation-errors-as-tool-execution-errors.md",
+      "section": "General",
+      "description": "Input Validation Errors as Tool Execution Errors"
+    },
+    {
+      "title": "SEP-1319: Decouple Request Payload from RPC Methods Definition",
+      "url": "https://modelcontextprotocol.io/seps/1319-decouple-request-payload-from-rpc-methods-definiti",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1319-decouple-request-payload-from-rpc-methods-definiti.md",
+      "section": "General",
+      "description": "Decouple Request Payload from RPC Methods Definition"
+    },
+    {
+      "title": "SEP-1330: Elicitation Enum Schema Improvements and Standards Compliance",
+      "url": "https://modelcontextprotocol.io/seps/1330-elicitation-enum-schema-improvements-and-standards",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1330-elicitation-enum-schema-improvements-and-standards.md",
+      "section": "General",
+      "description": "Elicitation Enum Schema Improvements and Standards Compliance"
+    },
+    {
+      "title": "SEP-1577: Sampling With Tools",
+      "url": "https://modelcontextprotocol.io/seps/1577--sampling-with-tools",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1577--sampling-with-tools.md",
+      "section": "General",
+      "description": "Sampling With Tools"
+    },
+    {
+      "title": "SEP-1613: Establish JSON Schema 2020-12 as Default Dialect for MCP",
+      "url": "https://modelcontextprotocol.io/seps/1613-establish-json-schema-2020-12-as-default-dialect-f",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1613-establish-json-schema-2020-12-as-default-dialect-f.md",
+      "section": "General",
+      "description": "Establish JSON Schema 2020-12 as Default Dialect for MCP"
+    },
+    {
+      "title": "SEP-1686: Tasks",
+      "url": "https://modelcontextprotocol.io/seps/1686-tasks",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1686-tasks.md",
+      "section": "General",
+      "description": "Tasks"
+    },
+    {
+      "title": "SEP-1699: Support SSE polling via server-side disconnect",
+      "url": "https://modelcontextprotocol.io/seps/1699-support-sse-polling-via-server-side-disconnect",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1699-support-sse-polling-via-server-side-disconnect.md",
+      "section": "General",
+      "description": "Support SSE polling via server-side disconnect"
+    },
+    {
+      "title": "SEP-1730: SDKs Tiering System",
+      "url": "https://modelcontextprotocol.io/seps/1730-sdks-tiering-system",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1730-sdks-tiering-system.md",
+      "section": "General",
+      "description": "SDKs Tiering System"
+    },
+    {
+      "title": "SEP-1850: PR-Based SEP Workflow",
+      "url": "https://modelcontextprotocol.io/seps/1850-pr-based-sep-workflow",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1850-pr-based-sep-workflow.md",
+      "section": "General",
+      "description": "PR-Based SEP Workflow"
+    },
+    {
+      "title": "SEP-1865: MCP Apps - Interactive User Interfaces for MCP",
+      "url": "https://modelcontextprotocol.io/seps/1865-mcp-apps-interactive-user-interfaces-for-mcp",
+      "mdUrl": "https://modelcontextprotocol.io/seps/1865-mcp-apps-interactive-user-interfaces-for-mcp.md",
+      "section": "General",
+      "description": "MCP Apps - Interactive User Interfaces for MCP"
+    },
+    {
+      "title": "SEP-2085: Governance Succession and Amendment Procedures",
+      "url": "https://modelcontextprotocol.io/seps/2085-governance-succession-and-amendment",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2085-governance-succession-and-amendment.md",
+      "section": "General",
+      "description": "Governance Succession and Amendment Procedures"
+    },
+    {
+      "title": "SEP-2106: Tools `inputSchema` & `outputSchema` Conform to JSON Schema 2020-12",
+      "url": "https://modelcontextprotocol.io/seps/2106-json-schema-2020-12",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2106-json-schema-2020-12.md",
+      "section": "General",
+      "description": "Tools `inputSchema` & `outputSchema` Conform to JSON Schema 2020-12"
+    },
+    {
+      "title": "SEP-2127: MCP Server Cards - HTTP Server Discovery",
+      "url": "https://modelcontextprotocol.io/seps/2127-mcp-server-cards",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2127-mcp-server-cards.md",
+      "section": "General",
+      "description": "MCP Server Cards - HTTP Server Discovery"
+    },
+    {
+      "title": "SEP-2133: Extensions",
+      "url": "https://modelcontextprotocol.io/seps/2133-extensions",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2133-extensions.md",
+      "section": "General",
+      "description": "Extensions"
+    },
+    {
+      "title": "SEP-2148: MCP Contributor Ladder",
+      "url": "https://modelcontextprotocol.io/seps/2148-contributor-ladder",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2148-contributor-ladder.md",
+      "section": "General",
+      "description": "MCP Contributor Ladder"
+    },
+    {
+      "title": "SEP-2149: MCP Group Governance and Charter Template",
+      "url": "https://modelcontextprotocol.io/seps/2149-working-group-charter-template",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2149-working-group-charter-template.md",
+      "section": "General",
+      "description": "MCP Group Governance and Charter Template"
+    },
+    {
+      "title": "SEP-2164: Standardize Resource Not Found Error Code",
+      "url": "https://modelcontextprotocol.io/seps/2164-resource-not-found-error",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2164-resource-not-found-error.md",
+      "section": "General",
+      "description": "Standardize Resource Not Found Error Code"
+    },
+    {
+      "title": "SEP-2207: OIDC-Flavored Refresh Token Guidance",
+      "url": "https://modelcontextprotocol.io/seps/2207-oidc-refresh-token-guidance",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2207-oidc-refresh-token-guidance.md",
+      "section": "General",
+      "description": "OIDC-Flavored Refresh Token Guidance"
+    },
+    {
+      "title": "SEP-2243: HTTP Header Standardization for Streamable HTTP Transport",
+      "url": "https://modelcontextprotocol.io/seps/2243-http-standardization",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2243-http-standardization.md",
+      "section": "General",
+      "description": "HTTP Header Standardization for Streamable HTTP Transport"
+    },
+    {
+      "title": "SEP-2260: Require Server requests to be associated with a Client request.",
+      "url": "https://modelcontextprotocol.io/seps/2260-Require-Server-requests-to-be-associated-with-Client-requests",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2260-Require-Server-requests-to-be-associated-with-Client-requests.md",
+      "section": "General",
+      "description": "Require Server requests to be associated with a Client request."
+    },
+    {
+      "title": "SEP-2322: Multi Round-Trip Requests",
+      "url": "https://modelcontextprotocol.io/seps/2322-MRTR",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2322-MRTR.md",
+      "section": "General",
+      "description": "Multi Round-Trip Requests"
+    },
+    {
+      "title": "SEP-2468: Recommend Issuer (iss) Parameter in MCP Auth Responses",
+      "url": "https://modelcontextprotocol.io/seps/2468-recommend-issuer-claim-for-auth",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2468-recommend-issuer-claim-for-auth.md",
+      "section": "General",
+      "description": "Recommend Issuer (iss) Parameter in MCP Auth Responses"
+    },
+    {
+      "title": "SEP-2484: Require Conformance Tests for Standards Track SEPs to Reach Final Status",
+      "url": "https://modelcontextprotocol.io/seps/2484-conformance-tests-required-for-final-seps",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2484-conformance-tests-required-for-final-seps.md",
+      "section": "General",
+      "description": "Require Conformance Tests for Standards Track SEPs to Reach Final Status"
+    },
+    {
+      "title": "SEP-2549: TTL for List Results",
+      "url": "https://modelcontextprotocol.io/seps/2549-TTL-for-list-results",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2549-TTL-for-list-results.md",
+      "section": "General",
+      "description": "TTL for List Results"
+    },
+    {
+      "title": "SEP-2567: Sessionless MCP via Explicit State Handles",
+      "url": "https://modelcontextprotocol.io/seps/2567-sessionless-mcp",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2567-sessionless-mcp.md",
+      "section": "General",
+      "description": "Sessionless MCP via Explicit State Handles"
+    },
+    {
+      "title": "SEP-2575: Make MCP Stateless",
+      "url": "https://modelcontextprotocol.io/seps/2575-stateless-mcp",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2575-stateless-mcp.md",
+      "section": "General",
+      "description": "Make MCP Stateless"
+    },
+    {
+      "title": "SEP-2577: Deprecate Roots, Sampling, and Logging",
+      "url": "https://modelcontextprotocol.io/seps/2577-deprecate-roots-sampling-and-logging",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2577-deprecate-roots-sampling-and-logging.md",
+      "section": "General",
+      "description": "Deprecate Roots, Sampling, and Logging"
+    },
+    {
+      "title": "SEP-2596: Specification Feature Lifecycle and Deprecation Policy",
+      "url": "https://modelcontextprotocol.io/seps/2596-spec-feature-lifecycle-and-deprecation",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2596-spec-feature-lifecycle-and-deprecation.md",
+      "section": "General",
+      "description": "Specification Feature Lifecycle and Deprecation Policy"
+    },
+    {
+      "title": "SEP-2640: Skills Extension",
+      "url": "https://modelcontextprotocol.io/seps/2640-skills-extension",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2640-skills-extension.md",
+      "section": "General",
+      "description": "Skills Extension"
+    },
+    {
+      "title": "SEP-2663: Tasks Extension",
+      "url": "https://modelcontextprotocol.io/seps/2663-tasks-extension",
+      "mdUrl": "https://modelcontextprotocol.io/seps/2663-tasks-extension.md",
+      "section": "General",
+      "description": "Tasks Extension"
+    },
+    {
+      "title": "SEP-3392: Extension Lifecycle",
+      "url": "https://modelcontextprotocol.io/seps/3392-extension-lifecycle",
+      "mdUrl": "https://modelcontextprotocol.io/seps/3392-extension-lifecycle.md",
+      "section": "General",
+      "description": "Extension Lifecycle"
+    },
+    {
+      "title": "SEP-3398: Release Cycle Updates",
+      "url": "https://modelcontextprotocol.io/seps/3398-release-cycle-updates",
+      "mdUrl": "https://modelcontextprotocol.io/seps/3398-release-cycle-updates.md",
+      "section": "General",
+      "description": "Release Cycle Updates"
+    },
+    {
+      "title": "SEP-3415: Events Extension",
+      "url": "https://modelcontextprotocol.io/seps/3415-events-extension",
+      "mdUrl": "https://modelcontextprotocol.io/seps/3415-events-extension.md",
+      "section": "General",
+      "description": "Events Extension"
+    },
+    {
+      "title": "SEP-414: Document OpenTelemetry Trace Context Propagation Conventions",
+      "url": "https://modelcontextprotocol.io/seps/414-request-meta",
+      "mdUrl": "https://modelcontextprotocol.io/seps/414-request-meta.md",
+      "section": "General",
+      "description": "Document OpenTelemetry Trace Context Propagation Conventions"
+    },
+    {
+      "title": "SEP-932: Model Context Protocol Governance",
+      "url": "https://modelcontextprotocol.io/seps/932-model-context-protocol-governance",
+      "mdUrl": "https://modelcontextprotocol.io/seps/932-model-context-protocol-governance.md",
+      "section": "General",
+      "description": "Model Context Protocol Governance"
+    },
+    {
+      "title": "SEP-973: Expose additional metadata for Implementations, Resources, Tools and Prompts",
+      "url": "https://modelcontextprotocol.io/seps/973-expose-additional-metadata-for-implementations-res",
+      "mdUrl": "https://modelcontextprotocol.io/seps/973-expose-additional-metadata-for-implementations-res.md",
+      "section": "General",
+      "description": "Expose additional metadata for Implementations, Resources, Tools and Prompts"
+    },
+    {
+      "title": "SEP-985: Align OAuth 2.0 Protected Resource Metadata with RFC 9728",
+      "url": "https://modelcontextprotocol.io/seps/985-align-oauth-20-protected-resource-metadata-with-rf",
+      "mdUrl": "https://modelcontextprotocol.io/seps/985-align-oauth-20-protected-resource-metadata-with-rf.md",
+      "section": "General",
+      "description": "Align OAuth 2.0 Protected Resource Metadata with RFC 9728"
+    },
+    {
+      "title": "SEP-986: Specify Format for Tool Names",
+      "url": "https://modelcontextprotocol.io/seps/986-specify-format-for-tool-names",
+      "mdUrl": "https://modelcontextprotocol.io/seps/986-specify-format-for-tool-names.md",
+      "section": "General",
+      "description": "Specify Format for Tool Names"
+    },
+    {
+      "title": "SEP-990: Enable enterprise IdP policy controls during MCP OAuth flows",
+      "url": "https://modelcontextprotocol.io/seps/990-enable-enterprise-idp-policy-controls-during-mcp-o",
+      "mdUrl": "https://modelcontextprotocol.io/seps/990-enable-enterprise-idp-policy-controls-during-mcp-o.md",
+      "section": "General",
+      "description": "Enable enterprise IdP policy controls during MCP OAuth flows"
+    },
+    {
+      "title": "SEP-991: Enable URL-based Client Registration using OAuth Client ID Metadata Documents",
+      "url": "https://modelcontextprotocol.io/seps/991-enable-url-based-client-registration-using-oauth-c",
+      "mdUrl": "https://modelcontextprotocol.io/seps/991-enable-url-based-client-registration-using-oauth-c.md",
+      "section": "General",
+      "description": "Enable URL-based Client Registration using OAuth Client ID Metadata Documents"
+    },
+    {
+      "title": "SEP-994: Shared Communication Practices/Guidelines",
+      "url": "https://modelcontextprotocol.io/seps/994-shared-communication-practicesguidelines",
+      "mdUrl": "https://modelcontextprotocol.io/seps/994-shared-communication-practicesguidelines.md",
+      "section": "General",
+      "description": "Shared Communication Practices/Guidelines"
+    },
+    {
+      "title": "Specification Enhancement Proposals (SEPs)",
+      "url": "https://modelcontextprotocol.io/seps",
+      "mdUrl": "https://modelcontextprotocol.io/seps/index.md",
+      "section": "General",
+      "description": "Index of all MCP Specification Enhancement Proposals"
+    },
+    {
+      "title": "Architecture",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/architecture/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Lifecycle",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic/lifecycle",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/lifecycle.md",
+      "section": "General"
+    },
+    {
+      "title": "Messages",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic/messages",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/messages.md",
+      "section": "General"
+    },
+    {
+      "title": "Transports",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic/transports",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/transports.md",
+      "section": "General"
+    },
+    {
+      "title": "Cancellation",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic/utilities/cancellation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/utilities/cancellation.md",
+      "section": "General"
+    },
+    {
+      "title": "Ping",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic/utilities/ping",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/utilities/ping.md",
+      "section": "General"
+    },
+    {
+      "title": "Progress",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/basic/utilities/progress",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/basic/utilities/progress.md",
+      "section": "General"
+    },
+    {
+      "title": "Roots",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/client/roots",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/client/roots.md",
+      "section": "General"
+    },
+    {
+      "title": "Sampling",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/client/sampling",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/client/sampling.md",
+      "section": "General"
+    },
+    {
+      "title": "Specification",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server/prompts",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/prompts.md",
+      "section": "General"
+    },
+    {
+      "title": "Resources",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server/resources",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/resources.md",
+      "section": "General"
+    },
+    {
+      "title": "Tools",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server/tools",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/tools.md",
+      "section": "General"
+    },
+    {
+      "title": "Completion",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server/utilities/completion",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/utilities/completion.md",
+      "section": "General"
+    },
+    {
+      "title": "Logging",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server/utilities/logging",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/utilities/logging.md",
+      "section": "General"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://modelcontextprotocol.io/specification/2024-11-05/server/utilities/pagination",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2024-11-05/server/utilities/pagination.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/architecture/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Lifecycle",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic/lifecycle",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/lifecycle.md",
+      "section": "General"
+    },
+    {
+      "title": "Transports",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic/transports",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/transports.md",
+      "section": "General"
+    },
+    {
+      "title": "Cancellation",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic/utilities/cancellation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/utilities/cancellation.md",
+      "section": "General"
+    },
+    {
+      "title": "Ping",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic/utilities/ping",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/utilities/ping.md",
+      "section": "General"
+    },
+    {
+      "title": "Progress",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/basic/utilities/progress",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/basic/utilities/progress.md",
+      "section": "General"
+    },
+    {
+      "title": "Key Changes",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/changelog",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/changelog.md",
+      "section": "General"
+    },
+    {
+      "title": "Roots",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/client/roots",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/client/roots.md",
+      "section": "General"
+    },
+    {
+      "title": "Sampling",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/client/sampling",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/client/sampling.md",
+      "section": "General"
+    },
+    {
+      "title": "Specification",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server/prompts",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/prompts.md",
+      "section": "General"
+    },
+    {
+      "title": "Resources",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server/resources",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/resources.md",
+      "section": "General"
+    },
+    {
+      "title": "Tools",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server/tools",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/tools.md",
+      "section": "General"
+    },
+    {
+      "title": "Completion",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server/utilities/completion",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/utilities/completion.md",
+      "section": "General"
+    },
+    {
+      "title": "Logging",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server/utilities/logging",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/utilities/logging.md",
+      "section": "General"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://modelcontextprotocol.io/specification/2025-03-26/server/utilities/pagination",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-03-26/server/utilities/pagination.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/architecture/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Lifecycle",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle.md",
+      "section": "General"
+    },
+    {
+      "title": "Transports",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports.md",
+      "section": "General"
+    },
+    {
+      "title": "Cancellation",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/cancellation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/cancellation.md",
+      "section": "General"
+    },
+    {
+      "title": "Ping",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/ping",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/ping.md",
+      "section": "General"
+    },
+    {
+      "title": "Progress",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/progress",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/basic/utilities/progress.md",
+      "section": "General"
+    },
+    {
+      "title": "Key Changes",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/changelog",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/changelog.md",
+      "section": "General"
+    },
+    {
+      "title": "Elicitation",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/client/elicitation.md",
+      "section": "General"
+    },
+    {
+      "title": "Roots",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/client/roots.md",
+      "section": "General"
+    },
+    {
+      "title": "Sampling",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/client/sampling.md",
+      "section": "General"
+    },
+    {
+      "title": "Specification",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Schema Reference",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/schema",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/schema.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/prompts",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/prompts.md",
+      "section": "General"
+    },
+    {
+      "title": "Resources",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/resources.md",
+      "section": "General"
+    },
+    {
+      "title": "Tools",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/tools.md",
+      "section": "General"
+    },
+    {
+      "title": "Completion",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/completion",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/completion.md",
+      "section": "General"
+    },
+    {
+      "title": "Logging",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/logging",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/logging.md",
+      "section": "General"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/pagination",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/pagination.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/architecture/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Lifecycle",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle.md",
+      "section": "General"
+    },
+    {
+      "title": "Transports",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports.md",
+      "section": "General"
+    },
+    {
+      "title": "Cancellation",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/cancellation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/cancellation.md",
+      "section": "General"
+    },
+    {
+      "title": "Ping",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/ping",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/ping.md",
+      "section": "General"
+    },
+    {
+      "title": "Progress",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/progress",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/progress.md",
+      "section": "General"
+    },
+    {
+      "title": "Tasks",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/tasks",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/basic/utilities/tasks.md",
+      "section": "General"
+    },
+    {
+      "title": "Key Changes",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/changelog",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/changelog.md",
+      "section": "General"
+    },
+    {
+      "title": "Elicitation",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/client/elicitation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/client/elicitation.md",
+      "section": "General"
+    },
+    {
+      "title": "Roots",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/client/roots",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/client/roots.md",
+      "section": "General"
+    },
+    {
+      "title": "Sampling",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/client/sampling",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/client/sampling.md",
+      "section": "General"
+    },
+    {
+      "title": "Specification",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Schema Reference",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/schema",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/schema.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/prompts",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/prompts.md",
+      "section": "General"
+    },
+    {
+      "title": "Resources",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/resources",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/resources.md",
+      "section": "General"
+    },
+    {
+      "title": "Tools",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools.md",
+      "section": "General"
+    },
+    {
+      "title": "Completion",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/utilities/completion",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/utilities/completion.md",
+      "section": "General"
+    },
+    {
+      "title": "Logging",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/utilities/logging",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/utilities/logging.md",
+      "section": "General"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/utilities/pagination",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2025-11-25/server/utilities/pagination.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization Server Discovery",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/authorization-server-discovery",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/authorization-server-discovery.md",
+      "section": "General"
+    },
+    {
+      "title": "Client Registration",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/client-registration",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/client-registration.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization Security Considerations",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Cancellation",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/cancellation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/cancellation.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Multi Round-Trip Requests",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/mrtr",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/mrtr.md",
+      "section": "General"
+    },
+    {
+      "title": "Progress",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/progress",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/progress.md",
+      "section": "General"
+    },
+    {
+      "title": "Subscriptions",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/subscriptions",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/patterns/subscriptions.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/index.md",
+      "section": "General"
+    },
+    {
+      "title": "stdio",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio.md",
+      "section": "General"
+    },
+    {
+      "title": "Streamable HTTP",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning and Compatibility",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "Key Changes",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/changelog.md",
+      "section": "General"
+    },
+    {
+      "title": "Elicitation",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation.md",
+      "section": "General"
+    },
+    {
+      "title": "Roots",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/client/roots",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/client/roots.md",
+      "section": "General"
+    },
+    {
+      "title": "Sampling",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/client/sampling",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/client/sampling.md",
+      "section": "General"
+    },
+    {
+      "title": "Deprecated Features",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/deprecated",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/deprecated.md",
+      "section": "General"
+    },
+    {
+      "title": "Specification",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Schema Reference",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/schema.md",
+      "section": "General"
+    },
+    {
+      "title": "Discovery",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/discover",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/discover.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/prompts",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/prompts.md",
+      "section": "General"
+    },
+    {
+      "title": "Resources",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/resources",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/resources.md",
+      "section": "General"
+    },
+    {
+      "title": "Tools",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md",
+      "section": "General"
+    },
+    {
+      "title": "Caching",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/caching",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/caching.md",
+      "section": "General"
+    },
+    {
+      "title": "Completion",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/completion",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/completion.md",
+      "section": "General"
+    },
+    {
+      "title": "Logging",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/logging",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/logging.md",
+      "section": "General"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/pagination",
+      "mdUrl": "https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/pagination.md",
+      "section": "General"
+    },
+    {
+      "title": "Architecture",
+      "url": "https://modelcontextprotocol.io/specification/draft/architecture",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/architecture/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization Server Discovery",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/authorization/authorization-server-discovery",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/authorization/authorization-server-discovery.md",
+      "section": "General"
+    },
+    {
+      "title": "Client Registration",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/authorization/client-registration",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/authorization/client-registration.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/authorization",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/authorization/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Authorization Security Considerations",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/authorization/security-considerations",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/authorization/security-considerations.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Cancellation",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/patterns/cancellation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/patterns/cancellation.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/patterns",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/patterns/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Multi Round-Trip Requests",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/patterns/mrtr",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/patterns/mrtr.md",
+      "section": "General"
+    },
+    {
+      "title": "Progress",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/patterns/progress",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/patterns/progress.md",
+      "section": "General"
+    },
+    {
+      "title": "Subscriptions",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/patterns/subscriptions",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/patterns/subscriptions.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/transports",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/transports/index.md",
+      "section": "General"
+    },
+    {
+      "title": "stdio",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/transports/stdio",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/transports/stdio.md",
+      "section": "General"
+    },
+    {
+      "title": "Streamable HTTP",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/transports/streamable-http",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/transports/streamable-http.md",
+      "section": "General"
+    },
+    {
+      "title": "Versioning and Compatibility",
+      "url": "https://modelcontextprotocol.io/specification/draft/basic/versioning",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/basic/versioning.md",
+      "section": "General"
+    },
+    {
+      "title": "Changelog",
+      "url": "https://modelcontextprotocol.io/specification/draft/changelog",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/changelog.md",
+      "section": "General"
+    },
+    {
+      "title": "Elicitation",
+      "url": "https://modelcontextprotocol.io/specification/draft/client/elicitation",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/client/elicitation.md",
+      "section": "General"
+    },
+    {
+      "title": "Roots",
+      "url": "https://modelcontextprotocol.io/specification/draft/client/roots",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/client/roots.md",
+      "section": "General"
+    },
+    {
+      "title": "Sampling",
+      "url": "https://modelcontextprotocol.io/specification/draft/client/sampling",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/client/sampling.md",
+      "section": "General"
+    },
+    {
+      "title": "Deprecated Features",
+      "url": "https://modelcontextprotocol.io/specification/draft/deprecated",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/deprecated.md",
+      "section": "General"
+    },
+    {
+      "title": "Specification",
+      "url": "https://modelcontextprotocol.io/specification/draft",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Schema Reference",
+      "url": "https://modelcontextprotocol.io/specification/draft/schema",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/schema.md",
+      "section": "General"
+    },
+    {
+      "title": "Discovery",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/discover",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/discover.md",
+      "section": "General"
+    },
+    {
+      "title": "Overview",
+      "url": "https://modelcontextprotocol.io/specification/draft/server",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/index.md",
+      "section": "General"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/prompts",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/prompts.md",
+      "section": "General"
+    },
+    {
+      "title": "Resources",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/resources",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/resources.md",
+      "section": "General"
+    },
+    {
+      "title": "Tools",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/tools",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/tools.md",
+      "section": "General"
+    },
+    {
+      "title": "Caching",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/utilities/caching",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/utilities/caching.md",
+      "section": "General"
+    },
+    {
+      "title": "Completion",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/utilities/completion",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/utilities/completion.md",
+      "section": "General"
+    },
+    {
+      "title": "Logging",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/utilities/logging",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/utilities/logging.md",
+      "section": "General"
+    },
+    {
+      "title": "Pagination",
+      "url": "https://modelcontextprotocol.io/specification/draft/server/utilities/pagination",
+      "mdUrl": "https://modelcontextprotocol.io/specification/draft/server/utilities/pagination.md",
+      "section": "General"
+    }
+  ],
+  "releases": [
+    {
+      "id": "release:modelcontextprotocol/typescript-sdk:v2.5.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "tag": "v2.5.0",
+      "title": "typescript-sdk 2.5.0",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+      "publishedAt": "2026-12-08T15:44:59Z",
+      "summary": "Package Version @modelcontextprotocol/client 2.5.0 @modelcontextprotocol/server 2.5.0 @modelcontextprotocol/core 2.5.0 @modelcontextprotocol/server-legacy 2.5.0 @modelcontextpro..."
+    },
+    {
+      "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server-legacy@2.5.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "tag": "@modelcontextprotocol/server-legacy@2.5.0",
+      "title": "typescript-sdk @modelcontextprotocol/server-legacy@2.5.0",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.5.0",
+      "publishedAt": "2026-12-08T15:38:59Z",
+      "summary": "Patch Changes Updated dependencies [ bb3111f ]: @modelcontextprotocol/core@2.5.0"
+    },
+    {
+      "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/core@2.5.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "tag": "@modelcontextprotocol/core@2.5.0",
+      "title": "typescript-sdk @modelcontextprotocol/core@2.5.0",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.5.0",
+      "publishedAt": "2026-12-08T15:38:53Z",
+      "summary": "Patch Changes #3254 bb3111f Thanks @ochafik ! - The package manifests now declare sideEffects , so bundlers can leave out the modules an app does not use. The Cloudflare Workers..."
+    },
+    {
+      "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/codemod@2.5.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "tag": "@modelcontextprotocol/codemod@2.5.0",
+      "title": "typescript-sdk @modelcontextprotocol/codemod@2.5.0",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.5.0",
+      "publishedAt": "2026-12-08T15:38:50Z",
+      "summary": "No content."
+    },
+    {
+      "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server@2.5.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "tag": "@modelcontextprotocol/server@2.5.0",
+      "title": "typescript-sdk @modelcontextprotocol/server@2.5.0",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.5.0",
+      "publishedAt": "2026-12-08T15:38:47Z",
+      "summary": "Minor Changes #2370 2ada652 Thanks @mattzcarey ! - Add a logger option to Client , McpServer , createMcpHandler and the built-in OAuth providers such as ClientCredentialsProvide..."
+    },
+    {
+      "id": "release:modelcontextprotocol/python-sdk:v2.3.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.3.0",
+      "title": "python-sdk v2.3.0",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0",
+      "publishedAt": "2026-10-02T22:02:27Z",
+      "summary": "pip install -U mcp . Docs: https://py.sdk.modelcontextprotocol.io/ Mostly fixes, plus three new options. A few things behave differently, so skim these first: Behaviour changes ..."
+    },
+    {
+      "id": "release:modelcontextprotocol/python-sdk:v2.2.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.2.0",
+      "title": "python-sdk v2.2.0",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.2.0",
+      "publishedAt": "2026-09-07T15:53:57Z",
+      "summary": "pip install -U mcp . Docs: https://py.sdk.modelcontextprotocol.io/ A few defaults changed in this release. If you run a server or client on 2.x, skim these first: Behaviour chan..."
+    },
+    {
+      "id": "release:modelcontextprotocol/python-sdk:v1.30.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v1.30.0",
+      "title": "python-sdk v1.30.0",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0",
+      "publishedAt": "2026-09-07T14:03:59Z",
+      "summary": "Maintenance release of the 1.x line. 2.x is the current line; 1.x docs are at https://py.sdk.modelcontextprotocol.io/v1/ . A few defaults changed in this release. If you run a s..."
+    },
+    {
+      "id": "release:modelcontextprotocol/python-sdk:v2.0.1",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.0.1",
+      "title": "python-sdk v2.0.1",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.1",
+      "publishedAt": "2026-08-26T10:42:44Z",
+      "summary": "One off backport of the FastMCP import warning for 2.0.x , this is due to a lot of people running into this error and making issues on other repos about it. Ideally either pin m..."
+    },
+    {
+      "id": "release:modelcontextprotocol/python-sdk:v2.1.1",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.1.1",
+      "title": "python-sdk v2.1.1",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.1",
+      "publishedAt": "2026-08-25T15:58:21Z",
+      "summary": "What's Changed Point imports of mcp.server.fastmcp at the migration guide by @maxisbey in #3388 Full Changelog : v2.1.0...v2.1.1"
+    }
+  ]
+}

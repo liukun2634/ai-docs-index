@@ -1,0 +1,3780 @@
+{
+  "providerId": "xai",
+  "providerName": "xAI (Grok)",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "ok",
+  "llmsTxtUrls": [
+    "https://docs.x.ai/llms.txt"
+  ],
+  "docCount": 605,
+  "docs": [
+    {
+      "title": "API catalog",
+      "url": "https://docs.grok.com/.well-known/api-catalog",
+      "mdUrl": null,
+      "section": "Machine-readable resources",
+      "description": "RFC 9727 linkset for the Grok API"
+    },
+    {
+      "title": "MCP server card",
+      "url": "https://docs.grok.com/.well-known/mcp/server-card.json",
+      "mdUrl": null,
+      "section": "Machine-readable resources",
+      "description": "connection metadata for the MCP server"
+    },
+    {
+      "title": "MCP server",
+      "url": "https://docs.grok.com/api/mcp",
+      "mdUrl": null,
+      "section": "Machine-readable resources",
+      "description": "Model Context Protocol server with docs search and retrieval tools"
+    },
+    {
+      "title": "Get started — Overview",
+      "url": "https://docs.grok.com/build",
+      "mdUrl": "https://docs.grok.com/build.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Enterprise — Billing groups",
+      "url": "https://docs.grok.com/build/agents-window/account/enterprise/billing-groups",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/enterprise/billing-groups.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Cyber safeguards",
+      "url": "https://docs.grok.com/build/agents-window/account/enterprise/cyber-safeguards",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/enterprise/cyber-safeguards.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Service accounts",
+      "url": "https://docs.grok.com/build/agents-window/account/enterprise/service-accounts",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/enterprise/service-accounts.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "APIs — Admin API — Organization API",
+      "url": "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Models and pricing — Legacy Grok Build plans",
+      "url": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "APIs — Admin API",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/admin-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/admin-api.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Admin API — AI Code Tracking API",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/ai-code-tracking-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/ai-code-tracking-api.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Admin API — Analytics API",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/analytics-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/analytics-api.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Teams — Analytics",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/analytics",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/analytics.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — Dashboard",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/dashboard",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/dashboard.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — Members, roles and seats",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/members",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/members.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Team pricing",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/pricing.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Identity and access — SCIM",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/scim",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/scim.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — Set up a team",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/setup",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/setup.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — SSO",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/sso",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/sso.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Agent SDK",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk.md",
+      "section": "Agent SDK",
+      "description": "Build, test, and deploy bots and agents as code with the Agent SDK."
+    },
+    {
+      "title": "Build with a coding agent",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/building-with-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/building-with-agents.md",
+      "section": "Agent SDK",
+      "description": "Delegate Agent SDK creation, capability work, verification, and measured improvement to a coding agent."
+    },
+    {
+      "title": "Changelog",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/changelog",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/changelog.md",
+      "section": "Agent SDK",
+      "description": "Changelog for @grok/agent-sdk releases."
+    },
+    {
+      "title": "Deployment",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/deployment",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/deployment.md",
+      "section": "Agent SDK",
+      "description": "Deploy an Agent SDK project from Git with Grok Build-managed hosting, or run one secure process on your own infrastructure."
+    },
+    {
+      "title": "Evals",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/evals",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/evals.md",
+      "section": "Agent SDK",
+      "description": "Measure and Improve agent behavior with Evals"
+    },
+    {
+      "title": "Peer agents",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/agent-to-agent",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/agent-to-agent.md",
+      "section": "Agent SDK",
+      "description": "Let one Agent SDK agent consult an independent specialist, continue its session, or call its deterministic tools."
+    },
+    {
+      "title": "Bitbucket",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/bitbucket",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/bitbucket.md",
+      "section": "Agent SDK",
+      "description": "Review pull requests, answer comments, and triage pushes on Bitbucket Cloud or Data Center."
+    },
+    {
+      "title": "Grok Build cloud agents",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/cloud-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/cloud-agents.md",
+      "section": "Agent SDK",
+      "description": "Let an Agent SDK agent hand coding work to Grok Build cloud agents and steer them: mount the extension and pick the repositories it may touch."
+    },
+    {
+      "title": "Convert a Grok Build automation",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/convert-automation",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/convert-automation.md",
+      "section": "Agent SDK",
+      "description": "Turn a dashboard Automation into an Agent SDK project, then reconnect its actions and triggers."
+    },
+    {
+      "title": "GitHub",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/github",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/github.md",
+      "section": "Agent SDK",
+      "description": "Let your agent read pull requests and CI, then write back reviews, comments, and checks."
+    },
+    {
+      "title": "GitLab",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/gitlab",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/gitlab.md",
+      "section": "Agent SDK",
+      "description": "Review merge requests, answer notes, and triage failed pipelines on GitLab.com or self-managed GitLab."
+    },
+    {
+      "title": "Self-improvement",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/improve",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/improve.md",
+      "section": "Agent SDK",
+      "description": "Let an agent propose a change to its own source through a branch and pull request, with review and deployment kept separate."
+    },
+    {
+      "title": "Jev",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/jev",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/jev.md",
+      "section": "Agent SDK",
+      "description": "Use typed Jev decisions to filter findings, route pull requests, and gate review actions."
+    },
+    {
+      "title": "Host MCP OAuth",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/mcp-oauth",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/mcp-oauth.md",
+      "section": "Agent SDK",
+      "description": "Authorize a private MCP server locally, constrain its tools, and choose where its credentials live."
+    },
+    {
+      "title": "Migrate an early-alpha project",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/migrate",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/migrate.md",
+      "section": "Agent SDK",
+      "description": "Move a hosted Agent SDK architecture v1 project to v2 through a reviewed pull request."
+    },
+    {
+      "title": "OpenTelemetry",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/opentelemetry",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/opentelemetry.md",
+      "section": "Agent SDK",
+      "description": "Export traces, metrics, and logs to an OTLP collector and tag them per turn."
+    },
+    {
+      "title": "PagerDuty",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md",
+      "section": "Agent SDK",
+      "description": "Respond to PagerDuty incidents by investigating a page, following it through acknowledgement and resolution, and ignoring your own actions."
+    },
+    {
+      "title": "Per-user MCP connections",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/per-user-connections",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/per-user-connections.md",
+      "section": "Agent SDK",
+      "description": "Call Grok Build-managed MCP connectors as the signed-in person who sent the message."
+    },
+    {
+      "title": "Slack",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/slack",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/slack.md",
+      "section": "Agent SDK",
+      "description": "Wake your agent from mentions, DMs, and watched posts, then reply in the thread."
+    },
+    {
+      "title": "Microsoft Teams",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/teams",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/teams.md",
+      "section": "Agent SDK",
+      "description": "Answer mentions, personal chats, and watched channel posts in Microsoft Teams with your own Azure Bot."
+    },
+    {
+      "title": "Webhooks & custom channels",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/webhooks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/webhooks.md",
+      "section": "Agent SDK",
+      "description": "Receive provider events, keep one conversation per domain object, and deliver agent replies back out."
+    },
+    {
+      "title": "Workload identity (OIDC)",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/workload-identity",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/workload-identity.md",
+      "section": "Agent SDK",
+      "description": "Mint short-lived OIDC tokens from a deployed Agent SDK agent to authenticate with cloud providers and external services without static keys."
+    },
+    {
+      "title": "Hillclimbing",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/hillclimbing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/hillclimbing.md",
+      "section": "Agent SDK",
+      "description": "Iteratively improve agent behavior with evals"
+    },
+    {
+      "title": "Build a PR reviewer",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/quickstart",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/quickstart.md",
+      "section": "Agent SDK",
+      "description": "Create an Agent SDK bot or agent that reviews pull requests by complexity, approves safe changes, and handles GitHub webhook events."
+    },
+    {
+      "title": "Access",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/access",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/access.md",
+      "section": "Agent SDK",
+      "description": "Who can view, deploy, and manage a deployed bot."
+    },
+    {
+      "title": "Agent config",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/agent-config",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/agent-config.md",
+      "section": "Agent SDK",
+      "description": "defineAgent at bot/agent.ts: the model, local workspace, and programmatic serving."
+    },
+    {
+      "title": "Artifacts",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/artifacts",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/artifacts.md",
+      "section": "Agent SDK",
+      "description": "Declare, tag, list, stream, and download durable agent outputs."
+    },
+    {
+      "title": "Channels",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/channels",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/channels.md",
+      "section": "Agent SDK",
+      "description": "Define custom channel routes, schemas, state, events, and authentication."
+    },
+    {
+      "title": "CLI",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/cli",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/cli.md",
+      "section": "Agent SDK",
+      "description": "Look up Agent SDK commands, targets, flags, outputs, and exit status."
+    },
+    {
+      "title": "MCP connections",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/connections",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/connections.md",
+      "section": "Agent SDK",
+      "description": "Pull in tools from MCP servers: remote, stdio, the signed-in Grok Build account's connectors, and peer agents."
+    },
+    {
+      "title": "Evals",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/evals",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/evals.md",
+      "section": "Agent SDK",
+      "description": "Define eval cases, drive turns, assert trajectories, and interpret results."
+    },
+    {
+      "title": "Extensions",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/extensions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/extensions.md",
+      "section": "Agent SDK",
+      "description": "Mount a namespaced package of tools, skills, connections, and other agent capabilities, then inspect or override what it adds."
+    },
+    {
+      "title": "Hooks",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/hooks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/hooks.md",
+      "section": "Agent SDK",
+      "description": "Run code after session events for audit logs, metrics, and transcript mirrors."
+    },
+    {
+      "title": "HTTP API",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api.md",
+      "section": "Agent SDK",
+      "description": "Public session, discovery, and channel routes callers use."
+    },
+    {
+      "title": "Instructions",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/instructions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/instructions.md",
+      "section": "Agent SDK",
+      "description": "The always-on system prompt: authoring forms, how a local turn and a turn in the cloud receive it, and what makes instructions hold up."
+    },
+    {
+      "title": "Limits",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md",
+      "section": "Agent SDK",
+      "description": "How many deployments and deploys a team can have on Grok Build-managed hosting, and the error a deploy returns at the cap."
+    },
+    {
+      "title": "Memory",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/memory",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/memory.md",
+      "section": "Agent SDK",
+      "description": "Journal every turn so later sessions can read what earlier ones did."
+    },
+    {
+      "title": "Playground",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/playground",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/playground.md",
+      "section": "Agent SDK",
+      "description": "The built-in web UI: chat with streaming, Try buttons and slash commands, session replay, and dev-mode dispatch."
+    },
+    {
+      "title": "Project layout",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/project-layout",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/project-layout.md",
+      "section": "Agent SDK",
+      "description": "The canonical bot/ folder layout and its path-derived naming rules."
+    },
+    {
+      "title": "Schedules & reminders",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/schedules",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/schedules.md",
+      "section": "Agent SDK",
+      "description": "Cron-driven runs defined at deploy time, and per-session durable wakes created at runtime."
+    },
+    {
+      "title": "Sessions, events, and streaming",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/sessions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/sessions.md",
+      "section": "Agent SDK",
+      "description": "Understand how conversations continue, how events stream, and where session data lives."
+    },
+    {
+      "title": "Skills",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/skills",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/skills.md",
+      "section": "Agent SDK",
+      "description": "On-demand procedures the model loads only when relevant, in three authoring forms."
+    },
+    {
+      "title": "Subagents",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/subagents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/subagents.md",
+      "section": "Agent SDK",
+      "description": "Specialist child agents the model delegates to mid-turn, each its own directory under bot/subagents/."
+    },
+    {
+      "title": "Tools",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/tools",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/tools.md",
+      "section": "Agent SDK",
+      "description": "Define typed actions the model can call, control their dry-run effects, and call any server tool without a model turn."
+    },
+    {
+      "title": "Review pull requests with owners policies",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/templates/agentic-owners",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/templates/agentic-owners.md",
+      "section": "Agent SDK",
+      "description": "Scaffold the agent, commit .agentic-owners policies, and let it risk-tier PRs, request the owners, and approve what the policy allows."
+    },
+    {
+      "title": "Review and triage templates",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/templates/reviews",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/templates/reviews.md",
+      "section": "Agent SDK",
+      "description": "Scaffold a pull request reviewer or an issue triager, try it locally, and deploy it."
+    },
+    {
+      "title": "Fix common agent problems",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/troubleshooting",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/troubleshooting.md",
+      "section": "Agent SDK",
+      "description": "Match the symptom to one corrective action, then inspect the session trace when the first fix is not enough."
+    },
+    {
+      "title": "Agent — Agent review",
+      "url": "https://docs.grok.com/build/agents-window/agent/agent-review",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/agent-review.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Agents Window",
+      "url": "https://docs.grok.com/build/agents-window/agent/agents-window",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/agents-window.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Debugging",
+      "url": "https://docs.grok.com/build/agents-window/agent/debug-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/debug-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Design mode",
+      "url": "https://docs.grok.com/build/agents-window/agent/design-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/design-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Overview",
+      "url": "https://docs.grok.com/build/agents-window/agent/overview",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/overview.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Planning",
+      "url": "https://docs.grok.com/build/agents-window/agent/plan-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/plan-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Projects",
+      "url": "https://docs.grok.com/build/agents-window/agent/projects",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/projects.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Prompting",
+      "url": "https://docs.grok.com/build/agents-window/agent/prompting",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/prompting.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Security",
+      "url": "https://docs.grok.com/build/agents-window/agent/security",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/security.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Security — Run modes",
+      "url": "https://docs.grok.com/build/agents-window/agent/security/run-modes",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/security/run-modes.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Browser",
+      "url": "https://docs.grok.com/build/agents-window/agent/tools/browser",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/tools/browser.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Canvases",
+      "url": "https://docs.grok.com/build/agents-window/agent/tools/canvas",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/tools/canvas.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Search",
+      "url": "https://docs.grok.com/build/agents-window/agent/tools/search",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/tools/search.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Terminal",
+      "url": "https://docs.grok.com/build/agents-window/agent/tools/terminal",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/tools/terminal.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Voice chat",
+      "url": "https://docs.grok.com/build/agents-window/agent/voice-chat",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent/voice-chat.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "APIs — API overview",
+      "url": "https://docs.grok.com/build/agents-window/api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API",
+      "url": "https://docs.grok.com/build/agents-window/api/origin",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API — Acting as users",
+      "url": "https://docs.grok.com/build/agents-window/api/origin/acting-as-users",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin/acting-as-users.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API — API changelog",
+      "url": "https://docs.grok.com/build/agents-window/api/origin/changelog",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin/changelog.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API — Grants API",
+      "url": "https://docs.grok.com/build/agents-window/api/origin/grants-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin/grants-api.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API — Origin MCP",
+      "url": "https://docs.grok.com/build/agents-window/api/origin/mcp",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin/mcp.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API — Origin MCP tools",
+      "url": "https://docs.grok.com/build/agents-window/api/origin/mcp/tools",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin/mcp/tools.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Origin API — Migration API",
+      "url": "https://docs.grok.com/build/agents-window/api/origin/migrations",
+      "mdUrl": "https://docs.grok.com/build/agents-window/api/origin/migrations.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Code review — PR routing and approval",
+      "url": "https://docs.grok.com/build/agents-window/approval-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/approval-agents.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Code review — Bugbot",
+      "url": "https://docs.grok.com/build/agents-window/bugbot",
+      "mdUrl": "https://docs.grok.com/build/agents-window/bugbot.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Models and pricing — Bugbot legacy pricing",
+      "url": "https://docs.grok.com/build/agents-window/bugbot/legacy-pricing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Cloud Agents — Overview",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Cloud Agents API",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/api/endpoints.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Cloud Agents API — v0 API",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/api/v0",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/api/v0.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "APIs — Cloud Agents API — Webhooks",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/api/webhooks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/api/webhooks.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Apps",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/apps",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/apps.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Automations",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/automations",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/automations.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Environment setup — Base configuration",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/base-configuration",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/base-configuration.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Best practices",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/best-practices",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/best-practices.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Builds",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/builds",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/builds.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Builds — Incremental builds",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/builds/incremental",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/builds/incremental.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Capabilities",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/capabilities",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/capabilities.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Environment setup — Configuration in code",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/configuration-in-code",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/configuration-in-code.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Environment setup — Docker image",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/docker-image",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/docker-image.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Security — HTTP secrets",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/http-secrets",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/http-secrets.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Security — OIDC tokens",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/identity",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/identity.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Capabilities — Agent metadata",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/metadata",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/metadata.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Mobile",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/mobile",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/mobile.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Security — Private connectivity",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Capabilities — Access other repositories",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/repo-access",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/repo-access.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Security — Secrets and network",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/security-network",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/security-network.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Security — Overview",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/security",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/security.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — Overview",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Choose where agents run",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/choose-runtime",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/choose-runtime.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — Computer use",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/computer-use",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/computer-use.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — Integrations",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/integrations",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/integrations.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — Kubernetes",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/kubernetes",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/kubernetes.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — My machines",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/my-machines",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/my-machines.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — Pools",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/pool.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Self-hosted machines — Worker command reference",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/worker-reference",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/worker-reference.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Settings",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/settings",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/settings.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Environment setup",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/setup",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/setup.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Security — VPN configuration",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/vpn",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/vpn.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Environment setup — Windows Cloud Agents",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/windows",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/windows.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Get started — Migrate from VS Code",
+      "url": "https://docs.grok.com/build/agents-window/configuration/migrations/vscode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/configuration/migrations/vscode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Worktrees",
+      "url": "https://docs.grok.com/build/agents-window/configuration/worktrees",
+      "mdUrl": "https://docs.grok.com/build/agents-window/configuration/worktrees.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Models and pricing — Grok Build Router",
+      "url": "https://docs.grok.com/build/agents-window/cursor-router",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cursor-router.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Customize — Overview",
+      "url": "https://docs.grok.com/build/agents-window/customize-cursor",
+      "mdUrl": "https://docs.grok.com/build/agents-window/customize-cursor.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — AWS Bedrock",
+      "url": "https://docs.grok.com/build/agents-window/customizing/aws-bedrock",
+      "mdUrl": "https://docs.grok.com/build/agents-window/customizing/aws-bedrock.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Enterprise — Overview",
+      "url": "https://docs.grok.com/build/agents-window/enterprise",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Admin setup guide",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/admin-setup-guide",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/admin-setup-guide.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — HIPAA BAA",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/baa",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/baa.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Compliance and monitoring",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/compliance-and-monitoring.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Controls by surface",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Deployment patterns",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/deployment-patterns",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/deployment-patterns.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Endpoint security",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/endpoint-security",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/endpoint-security.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Identity and access",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/identity-and-access-management",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/identity-and-access-management.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — LLM safety and controls",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/llm-safety-and-controls",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/llm-safety-and-controls.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Models and integrations",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Network configuration",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/network-configuration",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/network-configuration.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — OpenTelemetry export",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — OpenTelemetry export — Wire reference",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export/wire",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/opentelemetry-export/wire.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Organization groups",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/organization-groups",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/organization-groups.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Organizations",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/organizations",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/organizations.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Per-repository controls",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/per-repository-controls",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/per-repository-controls.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Pooled usage",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/pooled-usage",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/pooled-usage.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Privacy and data governance",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Security hardening",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/security-hardening",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/security-hardening.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Teams vs Enterprise",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Tenancy restriction",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/tenancy-restriction",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/tenancy-restriction.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "SDKs — Run Grok Build in your evals",
+      "url": "https://docs.grok.com/build/agents-window/evals",
+      "mdUrl": "https://docs.grok.com/build/agents-window/evals.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Customize — Extension API",
+      "url": "https://docs.grok.com/build/agents-window/extension-api",
+      "mdUrl": "https://docs.grok.com/build/agents-window/extension-api.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Quickstart",
+      "url": "https://docs.grok.com/build/agents-window/get-started/quickstart",
+      "mdUrl": "https://docs.grok.com/build/agents-window/get-started/quickstart.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Cloud Agents",
+      "url": "https://docs.grok.com/build/agents-window/guides/cloud-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/cloud-agents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Code modernization",
+      "url": "https://docs.grok.com/build/agents-window/guides/code-modernization",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/code-modernization.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Code review",
+      "url": "https://docs.grok.com/build/agents-window/guides/code-review",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/code-review.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Code understanding",
+      "url": "https://docs.grok.com/build/agents-window/guides/code-understanding",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/code-understanding.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Languages — C#",
+      "url": "https://docs.grok.com/build/agents-window/guides/csharp",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/csharp.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Data science",
+      "url": "https://docs.grok.com/build/agents-window/guides/data-science",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/data-science.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Debugging",
+      "url": "https://docs.grok.com/build/agents-window/guides/debugging",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/debugging.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Roles — Designers",
+      "url": "https://docs.grok.com/build/agents-window/guides/designers",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/designers.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Documentation",
+      "url": "https://docs.grok.com/build/agents-window/guides/documentation",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/documentation.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Languages — iOS and macOS (Swift)",
+      "url": "https://docs.grok.com/build/agents-window/guides/ios-macos-swift",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/ios-macos-swift.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Languages — Java",
+      "url": "https://docs.grok.com/build/agents-window/guides/java",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/java.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Languages — JavaScript and TypeScript",
+      "url": "https://docs.grok.com/build/agents-window/guides/javascript-typescript",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/javascript-typescript.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Roles — Product managers",
+      "url": "https://docs.grok.com/build/agents-window/guides/product-managers",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/product-managers.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Prototyping",
+      "url": "https://docs.grok.com/build/agents-window/guides/prototyping",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/prototyping.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Languages — Python",
+      "url": "https://docs.grok.com/build/agents-window/guides/python",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/python.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Roles — Sales engineers",
+      "url": "https://docs.grok.com/build/agents-window/guides/sales-engineers",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/sales-engineers.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Roles — Support",
+      "url": "https://docs.grok.com/build/agents-window/guides/support",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/support.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Test generation",
+      "url": "https://docs.grok.com/build/agents-window/guides/test-generation",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/test-generation.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Guides — Tasks — Web development",
+      "url": "https://docs.grok.com/build/agents-window/guides/web-development",
+      "mdUrl": "https://docs.grok.com/build/agents-window/guides/web-development.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Help center",
+      "url": "https://docs.grok.com/build/agents-window/help",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Account and billing — Billing and payments",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/billing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/billing.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Bugbot usage-based billing",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/bugbot-usage-based-billing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/bugbot-usage-based-billing.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Change your email address",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/change-email",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/change-email.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Grok Build Start",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/cursor-start",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/cursor-start.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Delete your account",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/delete-account",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/delete-account.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Enterprise billing",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/enterprise",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/enterprise.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Mobile subscriptions",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/on-demand-usage-for-mobile-subscriptions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/on-demand-usage-for-mobile-subscriptions.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Usage-based charges",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/overages",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/overages.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Payment issues",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/payment-issues",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/payment-issues.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Plan not updated after payment",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/payment-not-applied",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/payment-not-applied.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Pricing and plans",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Account and billing — Profiles",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/profiles",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/profiles.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — Members, roles and seats — Manage your team",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/teams-management",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/teams-management.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — Set up a team — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/teams-setup",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/account-and-billing/teams-setup.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Agent — Agent mode",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/agent",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/agent.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Concepts — Agentic coding",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/agentic-coding",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/agentic-coding.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Concepts — AI pair programming",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Ask mode",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/ask-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/ask-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Cloud Agents — Automations — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/automations",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/automations.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Learn — Concepts — Background agents",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/background-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/background-agents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Browser — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/browser",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/browser.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Code review — Bugbot — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/bugbot",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/bugbot.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Overview — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Learn — Concepts — Coding agents",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/coding-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/coding-agents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Conversation search",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/conversation-search",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/conversation-search.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Debugging — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/debug-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/debug-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Max mode on legacy plans",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/max-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/max-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Cloud Agents — Mobile — Grok Build for iOS",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/mobile-app",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/mobile-app.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Learn — Concepts — Multi-agent coding",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/multi-agent",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/multi-agent.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Planning — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/plan-mode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/plan-mode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Agent — Projects — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/projects",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/projects.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Self-hosted machines — Overview — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/self-hosted-machines",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/self-hosted-machines.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Tools — Shared transcripts",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/shared-transcripts",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/shared-transcripts.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Side chats",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/side-chats",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/side-chats.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Tab completion",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/tab",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/tab.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Tools — Terminal — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/terminal",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/terminal.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Concepts — Vibe coding",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/vibe-coding",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/vibe-coding.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — @ mentions and context",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/context",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/context.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Extensions",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/extensions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/extensions.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Ignore files — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/ignore-files",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/ignore-files.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Keyboard shortcuts — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/keyboard-shortcuts",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/keyboard-shortcuts.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — MCP — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/mcp",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/mcp.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Plugins — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/plugins",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/plugins.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Rules — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/rules",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/rules.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Skills — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/skills",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/skills.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Themes and appearance",
+      "url": "https://docs.grok.com/build/agents-window/help/customization/themes",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/customization/themes.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Build an AI coding agent",
+      "url": "https://docs.grok.com/build/agents-window/help/getting-started/build-ai-coding-agent",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/getting-started/build-ai-coding-agent.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Your first project",
+      "url": "https://docs.grok.com/build/agents-window/help/getting-started/first-project",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/getting-started/first-project.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Download and install",
+      "url": "https://docs.grok.com/build/agents-window/help/getting-started/install",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/getting-started/install.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Migrate from JetBrains",
+      "url": "https://docs.grok.com/build/agents-window/help/getting-started/migrate-jetbrains",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/getting-started/migrate-jetbrains.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Get started — Migrate from VS Code — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/getting-started/migrate-vscode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/getting-started/migrate-vscode.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Integrations — Quick guides — Git",
+      "url": "https://docs.grok.com/build/agents-window/help/integrations/git",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/integrations/git.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Quick guides — Git hosts",
+      "url": "https://docs.grok.com/build/agents-window/help/integrations/github-gitlab",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/integrations/github-gitlab.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Quick guides — Linear, Slack and Notion",
+      "url": "https://docs.grok.com/build/agents-window/help/integrations/third-party",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/integrations/third-party.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Models and pricing — Bring your own API key",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Models and pricing — Available models",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/available-models",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/available-models.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok Build Router — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/cursor-router",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/cursor-router.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok 4.5 — When to use it",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-5",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-5.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok 4.6 — When to use it",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-6",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-6.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok 4.7 — When to use it",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-7",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/grok-4-7.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Usage and limits",
+      "url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Compromised account",
+      "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/account-compromised",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/security-and-privacy/account-compromised.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Compliance documents",
+      "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/compliance",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/security-and-privacy/compliance.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Marketplace security",
+      "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/marketplace-security",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/security-and-privacy/marketplace-security.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Privacy and data governance — Privacy and data",
+      "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/security-and-privacy/privacy.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Security and compliance — Regions and model availability",
+      "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/regions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/security-and-privacy/regions.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Teams — SSO — Quick guide",
+      "url": "https://docs.grok.com/build/agents-window/help/security-and-privacy/sso",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/security-and-privacy/sso.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Troubleshooting — Agent troubleshooting",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/agent-issues",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/agent-issues.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Extension conflicts",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/extensions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/extensions.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Installation and startup",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/install-issues",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/install-issues.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Minimum version policy",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/minimum-version",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/minimum-version.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Network, proxy and remote",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/network",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/network.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Performance",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/performance",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/performance.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Reporting a bug",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/reporting-bugs",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/reporting-bugs.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Troubleshooting — Tab completions",
+      "url": "https://docs.grok.com/build/agents-window/help/troubleshooting/tab-issues",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/troubleshooting/tab-issues.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Hooks",
+      "url": "https://docs.grok.com/build/agents-window/hooks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/hooks.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Integrations — Azure DevOps",
+      "url": "https://docs.grok.com/build/agents-window/integrations/azure-devops",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/azure-devops.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Bitbucket",
+      "url": "https://docs.grok.com/build/agents-window/integrations/bitbucket",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/bitbucket.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Enterprise — Grok Build Blame",
+      "url": "https://docs.grok.com/build/agents-window/integrations/cursor-blame",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/cursor-blame.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Integrations — GitHub",
+      "url": "https://docs.grok.com/build/agents-window/integrations/github",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/github.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — GitLab",
+      "url": "https://docs.grok.com/build/agents-window/integrations/gitlab",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/gitlab.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — JetBrains",
+      "url": "https://docs.grok.com/build/agents-window/integrations/jetbrains",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/jetbrains.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Jira",
+      "url": "https://docs.grok.com/build/agents-window/integrations/jira",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/jira.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Linear",
+      "url": "https://docs.grok.com/build/agents-window/integrations/linear",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/linear.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Microsoft Teams",
+      "url": "https://docs.grok.com/build/agents-window/integrations/microsoft-teams",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/microsoft-teams.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Notion",
+      "url": "https://docs.grok.com/build/agents-window/integrations/notion",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/notion.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Slack",
+      "url": "https://docs.grok.com/build/agents-window/integrations/slack",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/slack.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Tailscale",
+      "url": "https://docs.grok.com/build/agents-window/integrations/tailscale",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/tailscale.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Integrations — Xcode",
+      "url": "https://docs.grok.com/build/agents-window/integrations/xcode",
+      "mdUrl": "https://docs.grok.com/build/agents-window/integrations/xcode.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Learn — Course overview",
+      "url": "https://docs.grok.com/build/agents-window/learn",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Agents",
+      "url": "https://docs.grok.com/build/agents-window/learn/agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/agents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Context",
+      "url": "https://docs.grok.com/build/agents-window/learn/context",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/context.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Developing features",
+      "url": "https://docs.grok.com/build/agents-window/learn/creating-features",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/creating-features.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Customizing agents",
+      "url": "https://docs.grok.com/build/agents-window/learn/customizing-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/customizing-agents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Finding and fixing bugs",
+      "url": "https://docs.grok.com/build/agents-window/learn/finding-fixing-bugs",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/finding-fixing-bugs.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Hallucinations",
+      "url": "https://docs.grok.com/build/agents-window/learn/hallucination-limitations",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/hallucination-limitations.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — How AI models work",
+      "url": "https://docs.grok.com/build/agents-window/learn/how-ai-models-work",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/how-ai-models-work.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Putting it all together",
+      "url": "https://docs.grok.com/build/agents-window/learn/putting-it-together",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/putting-it-together.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Reviewing and testing code",
+      "url": "https://docs.grok.com/build/agents-window/learn/reviewing-testing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/reviewing-testing.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Tokens and pricing",
+      "url": "https://docs.grok.com/build/agents-window/learn/tokens-pricing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/tokens-pricing.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Tool calling",
+      "url": "https://docs.grok.com/build/agents-window/learn/tool-calling",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/tool-calling.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Understanding your codebase",
+      "url": "https://docs.grok.com/build/agents-window/learn/understanding-your-codebase",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/understanding-your-codebase.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Learn — Working with agents",
+      "url": "https://docs.grok.com/build/agents-window/learn/working-with-agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/learn/working-with-agents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — MCP",
+      "url": "https://docs.grok.com/build/agents-window/mcp",
+      "mdUrl": "https://docs.grok.com/build/agents-window/mcp.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — MCP — Install links",
+      "url": "https://docs.grok.com/build/agents-window/mcp/install-links",
+      "mdUrl": "https://docs.grok.com/build/agents-window/mcp/install-links.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Models and pricing — Models and pricing",
+      "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models-and-pricing.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Claude Opus 5.5",
+      "url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Claude Sonnet 5.5",
+      "url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Composer 2.5",
+      "url": "https://docs.grok.com/build/agents-window/models/cursor-composer-2-5",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/cursor-composer-2-5.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Gemini 4 Carbon",
+      "url": "https://docs.grok.com/build/agents-window/models/gemini-4-carbon",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/gemini-4-carbon.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — GPT-6.2 Sol",
+      "url": "https://docs.grok.com/build/agents-window/models/gpt-6-2-sol",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/gpt-6-2-sol.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — GPT-6.3 Astra",
+      "url": "https://docs.grok.com/build/agents-window/models/gpt-6-3-astra",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/gpt-6-3-astra.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok 4.5",
+      "url": "https://docs.grok.com/build/agents-window/models/grok-4-5",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/grok-4-5.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok 4.6",
+      "url": "https://docs.grok.com/build/agents-window/models/grok-4-6",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/grok-4-6.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Grok 4.7",
+      "url": "https://docs.grok.com/build/agents-window/models/grok-4-7",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/grok-4-7.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Muse Ember 1.1",
+      "url": "https://docs.grok.com/build/agents-window/models/muse-ember-1-1",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/muse-ember-1-1.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Models and pricing — Muse Wonder",
+      "url": "https://docs.grok.com/build/agents-window/models/muse-wonder",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/muse-wonder.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Origin — Overview",
+      "url": "https://docs.grok.com/build/agents-window/origin",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Access policies",
+      "url": "https://docs.grok.com/build/agents-window/origin/access-policies",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/access-policies.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Agents",
+      "url": "https://docs.grok.com/build/agents-window/origin/agents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/agents.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Apps",
+      "url": "https://docs.grok.com/build/agents-window/origin/apps",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/apps.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Apps — Build an app",
+      "url": "https://docs.grok.com/build/agents-window/origin/apps/build-app",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/apps/build-app.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Apps — Publish",
+      "url": "https://docs.grok.com/build/agents-window/origin/apps/publish",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/apps/publish.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Browse",
+      "url": "https://docs.grok.com/build/agents-window/origin/browse",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/browse.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI optimizer",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci-optimizer.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Origin CLI",
+      "url": "https://docs.grok.com/build/agents-window/origin/cli",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/cli.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Origin CLI — Commands",
+      "url": "https://docs.grok.com/build/agents-window/origin/cli/reference/commands",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/cli/reference/commands.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Origin CLI — Pull requests",
+      "url": "https://docs.grok.com/build/agents-window/origin/cli/reference/pull-requests",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/cli/reference/pull-requests.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Origin CLI — Stacks",
+      "url": "https://docs.grok.com/build/agents-window/origin/cli/reference/stacks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/cli/reference/stacks.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CloneKit CI",
+      "url": "https://docs.grok.com/build/agents-window/origin/clonekit-ci",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/clonekit-ci.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Code tours",
+      "url": "https://docs.grok.com/build/agents-window/origin/code-tours",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/code-tours.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Create a repository",
+      "url": "https://docs.grok.com/build/agents-window/origin/create-repository",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/create-repository.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Git",
+      "url": "https://docs.grok.com/build/agents-window/origin/git",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/git.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — gt CLI",
+      "url": "https://docs.grok.com/build/agents-window/origin/gt-cli",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/gt-cli.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Mirror GitHub",
+      "url": "https://docs.grok.com/build/agents-window/origin/mirror-github",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/mirror-github.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Pull requests",
+      "url": "https://docs.grok.com/build/agents-window/origin/pull-requests",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/pull-requests.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — Settings",
+      "url": "https://docs.grok.com/build/agents-window/origin/settings",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/settings.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Customize — Plugins",
+      "url": "https://docs.grok.com/build/agents-window/plugins",
+      "mdUrl": "https://docs.grok.com/build/agents-window/plugins.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Integrations — Deeplinks",
+      "url": "https://docs.grok.com/build/agents-window/reference/deeplinks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/deeplinks.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Reference — Ignore files",
+      "url": "https://docs.grok.com/build/agents-window/reference/ignore-file",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/ignore-file.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Keyboard shortcuts",
+      "url": "https://docs.grok.com/build/agents-window/reference/keyboard-shortcuts",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/keyboard-shortcuts.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Permissions",
+      "url": "https://docs.grok.com/build/agents-window/reference/permissions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/permissions.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Plugins manifest",
+      "url": "https://docs.grok.com/build/agents-window/reference/plugins",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/plugins.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Sandbox",
+      "url": "https://docs.grok.com/build/agents-window/reference/sandbox",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/sandbox.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Reference — Third-party hooks",
+      "url": "https://docs.grok.com/build/agents-window/reference/third-party-hooks",
+      "mdUrl": "https://docs.grok.com/build/agents-window/reference/third-party-hooks.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Code review — Rollouts",
+      "url": "https://docs.grok.com/build/agents-window/rollouts",
+      "mdUrl": "https://docs.grok.com/build/agents-window/rollouts.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Customize — Rules",
+      "url": "https://docs.grok.com/build/agents-window/rules",
+      "mdUrl": "https://docs.grok.com/build/agents-window/rules.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "SDKs — Bridge",
+      "url": "https://docs.grok.com/build/agents-window/sdk/bridge",
+      "mdUrl": "https://docs.grok.com/build/agents-window/sdk/bridge.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "SDKs — Changelog",
+      "url": "https://docs.grok.com/build/agents-window/sdk/changelog",
+      "mdUrl": "https://docs.grok.com/build/agents-window/sdk/changelog.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "SDKs — Python",
+      "url": "https://docs.grok.com/build/agents-window/sdk/python",
+      "mdUrl": "https://docs.grok.com/build/agents-window/sdk/python.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "SDKs — TypeScript",
+      "url": "https://docs.grok.com/build/agents-window/sdk/typescript",
+      "mdUrl": "https://docs.grok.com/build/agents-window/sdk/typescript.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Code review — Security review",
+      "url": "https://docs.grok.com/build/agents-window/security-review",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security-review.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Access and identity — Security overview",
+      "url": "https://docs.grok.com/build/agents-window/security",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — API keys and service tokens",
+      "url": "https://docs.grok.com/build/agents-window/security/api-keys",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/api-keys.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Network controls",
+      "url": "https://docs.grok.com/build/agents-window/security/network-controls",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/network-controls.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — OAuth applications",
+      "url": "https://docs.grok.com/build/agents-window/security/oauth-applications",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/oauth-applications.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Session management",
+      "url": "https://docs.grok.com/build/agents-window/security/sessions",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/sessions.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Trusted issuers",
+      "url": "https://docs.grok.com/build/agents-window/security/trusted-issuers",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/trusted-issuers.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Trusted issuers — CLI sign-in",
+      "url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/cli",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/trusted-issuers/cli.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Trusted issuers — Token exchange",
+      "url": "https://docs.grok.com/build/agents-window/security/trusted-issuers/token-exchange",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/trusted-issuers/token-exchange.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Access and identity — Workload identity",
+      "url": "https://docs.grok.com/build/agents-window/security/workload-identity",
+      "mdUrl": "https://docs.grok.com/build/agents-window/security/workload-identity.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Customize — Skills",
+      "url": "https://docs.grok.com/build/agents-window/skills",
+      "mdUrl": "https://docs.grok.com/build/agents-window/skills.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Customize — Subagents",
+      "url": "https://docs.grok.com/build/agents-window/subagents",
+      "mdUrl": "https://docs.grok.com/build/agents-window/subagents.md",
+      "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Code review — Vulnerability remediation",
+      "url": "https://docs.grok.com/build/agents-window/vulnerability-remediation",
+      "mdUrl": "https://docs.grok.com/build/agents-window/vulnerability-remediation.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Agents and automation — Headless and scripting",
+      "url": "https://docs.grok.com/build/cli/headless-scripting",
+      "mdUrl": "https://docs.grok.com/build/cli/headless-scripting.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Reference — CLI reference",
+      "url": "https://docs.grok.com/build/cli/reference",
+      "mdUrl": "https://docs.grok.com/build/cli/reference.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Reference — Terminal support",
+      "url": "https://docs.grok.com/build/cli/terminal-support",
+      "mdUrl": "https://docs.grok.com/build/cli/terminal-support.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Security and enterprise — Enterprise deployments",
+      "url": "https://docs.grok.com/build/enterprise",
+      "mdUrl": "https://docs.grok.com/build/enterprise.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Agents and automation — Agent messaging",
+      "url": "https://docs.grok.com/build/features/agent-messaging",
+      "mdUrl": "https://docs.grok.com/build/features/agent-messaging.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Background tasks",
+      "url": "https://docs.grok.com/build/features/background-tasks",
+      "mdUrl": "https://docs.grok.com/build/features/background-tasks.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Agents and automation — Cloud send",
+      "url": "https://docs.grok.com/build/features/cloud-send",
+      "mdUrl": "https://docs.grok.com/build/features/cloud-send.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Agent dashboard",
+      "url": "https://docs.grok.com/build/features/dashboard",
+      "mdUrl": "https://docs.grok.com/build/features/dashboard.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Customize — Hooks",
+      "url": "https://docs.grok.com/build/features/hooks",
+      "mdUrl": "https://docs.grok.com/build/features/hooks.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Customize — MCP servers",
+      "url": "https://docs.grok.com/build/features/mcp-servers",
+      "mdUrl": "https://docs.grok.com/build/features/mcp-servers.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Security and enterprise — Permissions",
+      "url": "https://docs.grok.com/build/features/permissions",
+      "mdUrl": "https://docs.grok.com/build/features/permissions.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Plan mode",
+      "url": "https://docs.grok.com/build/features/plan-mode",
+      "mdUrl": "https://docs.grok.com/build/features/plan-mode.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Customize — AGENTS.md",
+      "url": "https://docs.grok.com/build/features/project-rules",
+      "mdUrl": "https://docs.grok.com/build/features/project-rules.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Remote control",
+      "url": "https://docs.grok.com/build/features/remote-control",
+      "mdUrl": "https://docs.grok.com/build/features/remote-control.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Security and enterprise — Sandbox",
+      "url": "https://docs.grok.com/build/features/sandbox",
+      "mdUrl": "https://docs.grok.com/build/features/sandbox.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Sessions",
+      "url": "https://docs.grok.com/build/features/sessions",
+      "mdUrl": "https://docs.grok.com/build/features/sessions.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Customize — Skills and plugins",
+      "url": "https://docs.grok.com/build/features/skills-plugins-marketplaces",
+      "mdUrl": "https://docs.grok.com/build/features/skills-plugins-marketplaces.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Customize — Status line",
+      "url": "https://docs.grok.com/build/features/status-line",
+      "mdUrl": "https://docs.grok.com/build/features/status-line.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Agents and automation — Subagents",
+      "url": "https://docs.grok.com/build/features/subagents",
+      "mdUrl": "https://docs.grok.com/build/features/subagents.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Customize — Theming",
+      "url": "https://docs.grok.com/build/features/theming",
+      "mdUrl": "https://docs.grok.com/build/features/theming.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Agents and automation — Workflows",
+      "url": "https://docs.grok.com/build/features/workflows",
+      "mdUrl": "https://docs.grok.com/build/features/workflows.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Agents and automation — Worktrees",
+      "url": "https://docs.grok.com/build/features/worktrees",
+      "mdUrl": "https://docs.grok.com/build/features/worktrees.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Keyboard shortcuts",
+      "url": "https://docs.grok.com/build/keyboard-shortcuts",
+      "mdUrl": "https://docs.grok.com/build/keyboard-shortcuts.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Everyday use — Modes and commands",
+      "url": "https://docs.grok.com/build/modes-and-commands",
+      "mdUrl": "https://docs.grok.com/build/modes-and-commands.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Get started — Getting started",
+      "url": "https://docs.grok.com/build/overview",
+      "mdUrl": "https://docs.grok.com/build/overview.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Reference — Settings",
+      "url": "https://docs.grok.com/build/settings",
+      "mdUrl": "https://docs.grok.com/build/settings.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Reference — Settings — Settings reference",
+      "url": "https://docs.grok.com/build/settings/reference",
+      "mdUrl": "https://docs.grok.com/build/settings/reference.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Security and enterprise — ZDR video storage",
+      "url": "https://docs.grok.com/build/settings/zdr-video-storage",
+      "mdUrl": "https://docs.grok.com/build/settings/zdr-video-storage.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Get started — What’s new",
+      "url": "https://docs.grok.com/build/whats-new",
+      "mdUrl": "https://docs.grok.com/build/whats-new.md",
+      "section": "Grok Build — Terminal UI"
+    },
+    {
+      "title": "Account and help — Manage billing",
+      "url": "https://docs.grok.com/console/billing",
+      "mdUrl": "https://docs.grok.com/console/billing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Collections — Collections in the console",
+      "url": "https://docs.grok.com/console/collections",
+      "mdUrl": "https://docs.grok.com/console/collections.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — Usage explorer",
+      "url": "https://docs.grok.com/console/usage",
+      "mdUrl": "https://docs.grok.com/console/usage.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — Cookbook",
+      "url": "https://docs.grok.com/cookbook",
+      "mdUrl": "https://docs.grok.com/cookbook.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Article to Read-Along",
+      "url": "https://docs.grok.com/cookbook/examples/article-to-read-along",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/article-to-read-along.md",
+      "section": "Cookbook",
+      "description": "Turn any article into audio that highlights each word as it's spoken, using the per-character timestamps from text to speech, and click a word to jump there."
+    },
+    {
+      "title": "Bug Report to Fix",
+      "url": "https://docs.grok.com/cookbook/examples/bug-report-to-fix",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/bug-report-to-fix.md",
+      "section": "Cookbook",
+      "description": "Describe a bug in a small repo, and watch Grok reproduce it with a failing test, fix it, and rerun the tests, checking every command before it runs."
+    },
+    {
+      "title": "Company to Call Brief",
+      "url": "https://docs.grok.com/cookbook/examples/company-to-call-brief",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/company-to-call-brief.md",
+      "section": "Cookbook",
+      "description": "Prep for a sales call with a one-page brief, as Grok searches the web and 𝕏 and looks up the account through CRM functions that run in your app."
+    },
+    {
+      "title": "CSV to Answers",
+      "url": "https://docs.grok.com/cookbook/examples/csv-to-answers",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/csv-to-answers.md",
+      "section": "Cookbook",
+      "description": "Drop in a CSV and ask questions about it. Grok writes and runs pandas in a sandbox, shows the code it ran, and answers with computed numbers and a chart."
+    },
+    {
+      "title": "Database over MCP",
+      "url": "https://docs.grok.com/cookbook/examples/database-over-mcp",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/database-over-mcp.md",
+      "section": "Cookbook",
+      "description": "Serve a SQLite database as a small MCP server that only reads, and watch Grok list its tables, read their schemas, and run SQL through it to answer a question."
+    },
+    {
+      "title": "Docs to Cited Answers",
+      "url": "https://docs.grok.com/cookbook/examples/docs-to-cited-answers",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/docs-to-cited-answers.md",
+      "section": "Cookbook",
+      "description": "Ask questions about a folder of documents and get answers that cite the passages they came from, with a metadata filter that decides which documents count."
+    },
+    {
+      "title": "Live Interpreter",
+      "url": "https://docs.grok.com/cookbook/examples/live-interpreter",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/live-interpreter.md",
+      "section": "Cookbook",
+      "description": "Speak one language and hear Grok say it in another a moment later, from a page that connects straight to the realtime voice API with a short-lived token."
+    },
+    {
+      "title": "Meeting to Action Items",
+      "url": "https://docs.grok.com/cookbook/examples/meeting-to-action-items",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/meeting-to-action-items.md",
+      "section": "Cookbook",
+      "description": "Caption a call live by speaker, keep a running list of decisions and action items, and ask questions whose answers link to the moment in the transcript."
+    },
+    {
+      "title": "Photo to Talking Character",
+      "url": "https://docs.grok.com/cookbook/examples/photo-to-talking-character",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/photo-to-talking-character.md",
+      "section": "Cookbook",
+      "description": "Make a drawing, a mascot, or a pet photo talk in a voice you pick, and have a second character answer, using reference-to-video from Grok image & video models."
+    },
+    {
+      "title": "Photo to Time-Lapse",
+      "url": "https://docs.grok.com/cookbook/examples/photo-to-time-lapse",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/photo-to-time-lapse.md",
+      "section": "Cookbook",
+      "description": "Turn one photo into a time-lapse, like a street through the four seasons, by editing it for each stage and pinning every edit in one Grok video."
+    },
+    {
+      "title": "Podcast from a Link",
+      "url": "https://docs.grok.com/cookbook/examples/podcast-from-a-link",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/podcast-from-a-link.md",
+      "section": "Cookbook",
+      "description": "Turn an article or a PDF into a two-host podcast episode, and watch it being written and recorded live in a small web app."
+    },
+    {
+      "title": "Product Photo to Video Ad",
+      "url": "https://docs.grok.com/cookbook/examples/product-video-ad",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/product-video-ad.md",
+      "section": "Cookbook",
+      "description": "Turn one product photo into a vertical video ad with a voiceover, as Grok writes the brief, places the product in three scenes, picks one, and animates it."
+    },
+    {
+      "title": "Prompt Caching",
+      "url": "https://docs.grok.com/cookbook/examples/prompt-caching",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/prompt-caching.md",
+      "section": "Cookbook",
+      "description": "Play one 30-message chat three ways to see what the prompt cache saves, how the time at the top of the system prompt breaks it, and what compaction costs."
+    },
+    {
+      "title": "Prompt Injection Defenses",
+      "url": "https://docs.grok.com/cookbook/examples/prompt-injection-defenses",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/prompt-injection-defenses.md",
+      "section": "Cookbook",
+      "description": "Watch poisoned pages try to make an agent leak private data, see each of four defenses miss an attack another catches, and stop all ten with all four on."
+    },
+    {
+      "title": "Reasoning Effort Evals",
+      "url": "https://docs.grok.com/cookbook/examples/reasoning-effort-evals",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/reasoning-effort-evals.md",
+      "section": "Cookbook",
+      "description": "Run a prompt's test cases at every reasoning effort, grade the answers with code checks and a judge, and find the cheapest effort that's still good enough."
+    },
+    {
+      "title": "Receipts to Spreadsheet",
+      "url": "https://docs.grok.com/cookbook/examples/receipts-to-spreadsheet",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/receipts-to-spreadsheet.md",
+      "section": "Cookbook",
+      "description": "Turn receipt photos and PDF invoices into a spreadsheet that adds up, with Grok reading each one twice and flagging the cells where the reads disagree."
+    },
+    {
+      "title": "Refund Agent with Human Approval",
+      "url": "https://docs.grok.com/cookbook/examples/refund-agent-human-approval",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/refund-agent-human-approval.md",
+      "section": "Cookbook",
+      "description": "Build a support agent that stops before a refund, waits for a person to approve it, and resumes the same run from a stored response, even after a restart."
+    },
+    {
+      "title": "Reviews to Themes",
+      "url": "https://docs.grok.com/cookbook/examples/reviews-to-themes",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/reviews-to-themes.md",
+      "section": "Cookbook",
+      "description": "Turn a thousand app reviews into ranked themes with counts, trends, and quotes by labeling every review in one Batch API job."
+    },
+    {
+      "title": "Screenshot to React Component",
+      "url": "https://docs.grok.com/cookbook/examples/screenshot-to-component",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/screenshot-to-component.md",
+      "section": "Cookbook",
+      "description": "Turn a screenshot of a UI into a React component styled with Tailwind, then have Grok compare the result with the original and fix what doesn't match."
+    },
+    {
+      "title": "Storyboard to Short Film",
+      "url": "https://docs.grok.com/cookbook/examples/storyboard-to-film",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/storyboard-to-film.md",
+      "section": "Cookbook",
+      "description": "Turn a one-line premise into a four-shot short film with keyframes, image-to-video, and narration from Grok image & video models, and watch it being made in a small web app."
+    },
+    {
+      "title": "Topics to Morning Briefing",
+      "url": "https://docs.grok.com/cookbook/examples/topics-to-morning-briefing",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/topics-to-morning-briefing.md",
+      "section": "Cookbook",
+      "description": "Turn a few topics into a two-minute spoken briefing from 𝕏 and the web, with Grok skipping the stories it already told you about and a cost cap on every run."
+    },
+    {
+      "title": "Video Dubbing",
+      "url": "https://docs.grok.com/cookbook/examples/video-dubbing",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/video-dubbing.md",
+      "section": "Cookbook",
+      "description": "Dub a video into another language, with each line timed to the original speech, shortened by Grok when it runs long, and mixed over the original background."
+    },
+    {
+      "title": "Mobile Voice Apps",
+      "url": "https://docs.grok.com/cookbook/examples/voice-agent-mobile",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/voice-agent-mobile.md",
+      "section": "Cookbook",
+      "description": "Native iOS and Android apps for real-time voice conversations with Grok, plus text-to-speech on iOS."
+    },
+    {
+      "title": "Phone Voice Agent",
+      "url": "https://docs.grok.com/cookbook/examples/voice-agent-phone",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/voice-agent-phone.md",
+      "section": "Cookbook",
+      "description": "A voice agent you can call on the phone, using Twilio."
+    },
+    {
+      "title": "Web Voice Agent",
+      "url": "https://docs.grok.com/cookbook/examples/voice-agent-web",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/voice-agent-web.md",
+      "section": "Cookbook",
+      "description": "A React client with swappable Python and Node.js backends that talk to the Voice Agent API over WebSocket."
+    },
+    {
+      "title": "WebRTC Voice Agent",
+      "url": "https://docs.grok.com/cookbook/examples/voice-agent-webrtc",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/voice-agent-webrtc.md",
+      "section": "Cookbook",
+      "description": "A low-latency browser voice agent that uses WebRTC between the browser and a server, which connects to the Grok API over WebSocket."
+    },
+    {
+      "title": "𝕏 Post to Fact-Check",
+      "url": "https://docs.grok.com/cookbook/examples/x-post-fact-check",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/x-post-fact-check.md",
+      "section": "Cookbook",
+      "description": "Paste a link to a post on 𝕏, and Grok checks each claim on the web and on 𝕏 at the same time and writes a note where every sentence cites a source."
+    },
+    {
+      "title": "𝕏 Sentiment Tracker",
+      "url": "https://docs.grok.com/cookbook/examples/x-sentiment-tracker",
+      "mdUrl": "https://docs.grok.com/cookbook/examples/x-sentiment-tracker.md",
+      "section": "Cookbook",
+      "description": "Score the sentiment about any topic from live 𝕏 posts with Grok's X Search tool, on a dashboard with a score for every post and the sentiment day by day."
+    },
+    {
+      "title": "Run in production — Async requests",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/async",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/async.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Batch API",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/batch-api",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/batch-api.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Context compaction",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/context-compaction",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/context-compaction.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Custom moderation",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/custom-moderation-controls",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/custom-moderation-controls.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Deferred completions",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/deferred-chat-completions",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/deferred-chat-completions.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — mTLS authentication",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/mtls",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/mtls.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Priority processing",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/priority-processing",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/priority-processing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Prompt caching",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Prompt caching — Best practices and FAQ",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/best-practices.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Prompt caching — How it works",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/how-it-works",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/how-it-works.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Prompt caching — Maximizing cache hits",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Prompt caching — What breaks caching",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/multi-turn",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/multi-turn.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Prompt caching — Usage and pricing",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/usage-and-pricing",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/prompt-caching/usage-and-pricing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Regional endpoints",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/regions",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/regions.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — Troubleshooting reasoning",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/troubleshooting-reasoning",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/troubleshooting-reasoning.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — Troubleshooting tool call IDs",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/troubleshooting-tool-call-ids",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/troubleshooting-tool-call-ids.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Output watermarking",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/watermarking",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/watermarking.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — WebSocket mode",
+      "url": "https://docs.grok.com/developers/advanced-api-usage/websocket-mode",
+      "mdUrl": "https://docs.grok.com/developers/advanced-api-usage/websocket-mode.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — Community integrations",
+      "url": "https://docs.grok.com/developers/community",
+      "mdUrl": "https://docs.grok.com/developers/community.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — Community integrations — Google Cloud Vertex AI",
+      "url": "https://docs.grok.com/developers/community/google-cloud-vertex-ai",
+      "mdUrl": "https://docs.grok.com/developers/community/google-cloud-vertex-ai.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — Community integrations — Microsoft Foundry",
+      "url": "https://docs.grok.com/developers/community/microsoft-foundry",
+      "mdUrl": "https://docs.grok.com/developers/community/microsoft-foundry.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — Cost tracking",
+      "url": "https://docs.grok.com/developers/cost-tracking",
+      "mdUrl": "https://docs.grok.com/developers/cost-tracking.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — Debugging errors",
+      "url": "https://docs.grok.com/developers/debugging",
+      "mdUrl": "https://docs.grok.com/developers/debugging.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — Docs MCP",
+      "url": "https://docs.grok.com/developers/docs-mcp",
+      "mdUrl": "https://docs.grok.com/developers/docs-mcp.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — FAQ — Accounts",
+      "url": "https://docs.grok.com/developers/faq/accounts",
+      "mdUrl": "https://docs.grok.com/developers/faq/accounts.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — FAQ — Billing",
+      "url": "https://docs.grok.com/developers/faq/billing",
+      "mdUrl": "https://docs.grok.com/developers/faq/billing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — FAQ",
+      "url": "https://docs.grok.com/developers/faq/general",
+      "mdUrl": "https://docs.grok.com/developers/faq/general.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — FAQ — Data and privacy",
+      "url": "https://docs.grok.com/developers/faq/security",
+      "mdUrl": "https://docs.grok.com/developers/faq/security.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Account and help — FAQ — Team management",
+      "url": "https://docs.grok.com/developers/faq/team-management",
+      "mdUrl": "https://docs.grok.com/developers/faq/team-management.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Files",
+      "url": "https://docs.grok.com/developers/files",
+      "mdUrl": "https://docs.grok.com/developers/files.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Collections",
+      "url": "https://docs.grok.com/developers/files/collections",
+      "mdUrl": "https://docs.grok.com/developers/files/collections.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Collections — Collections via API",
+      "url": "https://docs.grok.com/developers/files/collections/api",
+      "mdUrl": "https://docs.grok.com/developers/files/collections/api.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Collections — Collection metadata",
+      "url": "https://docs.grok.com/developers/files/collections/metadata",
+      "mdUrl": "https://docs.grok.com/developers/files/collections/metadata.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Managing files",
+      "url": "https://docs.grok.com/developers/files/managing-files",
+      "mdUrl": "https://docs.grok.com/developers/files/managing-files.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Public URLs",
+      "url": "https://docs.grok.com/developers/files/public-urls",
+      "mdUrl": "https://docs.grok.com/developers/files/public-urls.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Grok 4.7",
+      "url": "https://docs.grok.com/developers/grok-4-7",
+      "mdUrl": "https://docs.grok.com/developers/grok-4-7.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Management API — Using the Management API",
+      "url": "https://docs.grok.com/developers/management-api-guide",
+      "mdUrl": "https://docs.grok.com/developers/management-api-guide.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Get started — Release notes — Image quality retirement (Nov 2)",
+      "url": "https://docs.grok.com/developers/migration/imagine-image-quality-nov-2",
+      "mdUrl": "https://docs.grok.com/developers/migration/imagine-image-quality-nov-2.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Release notes — Model retirement (May 15)",
+      "url": "https://docs.grok.com/developers/migration/may-15-retirement",
+      "mdUrl": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Custom voices",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/custom-voices",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/custom-voices.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Ephemeral tokens",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/ephemeral-tokens",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/ephemeral-tokens.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Speech to speech",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Speech to speech — Prompting guide",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/prompting-guide",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/prompting-guide.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Speech to speech — SIP phone calls",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/sip",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/sip.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Speech to text",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Text to speech",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Voice — Overview",
+      "url": "https://docs.grok.com/developers/model-capabilities/audio/voice",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/audio/voice.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Files and collections — Chat with files",
+      "url": "https://docs.grok.com/developers/model-capabilities/files/chat-with-files",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/files/chat-with-files.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Image editing",
+      "url": "https://docs.grok.com/developers/model-capabilities/images/editing",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/images/editing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Image generation",
+      "url": "https://docs.grok.com/developers/model-capabilities/images/generation",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/images/generation.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Multi-image editing",
+      "url": "https://docs.grok.com/developers/model-capabilities/images/multi-image-editing",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/images/multi-image-editing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Image prompting guide",
+      "url": "https://docs.grok.com/developers/model-capabilities/images/prompting-guide",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/images/prompting-guide.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Image understanding",
+      "url": "https://docs.grok.com/developers/model-capabilities/images/understanding",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/images/understanding.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Overview",
+      "url": "https://docs.grok.com/developers/model-capabilities/imagine",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/imagine.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Generated media",
+      "url": "https://docs.grok.com/developers/model-capabilities/imagine/files",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/imagine/files.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Generated media — Files as input",
+      "url": "https://docs.grok.com/developers/model-capabilities/imagine/files/inputs",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/imagine/files/inputs.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Generated media — Saving output",
+      "url": "https://docs.grok.com/developers/model-capabilities/imagine/files/outputs",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/imagine/files/outputs.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Chat Completions (legacy)",
+      "url": "https://docs.grok.com/developers/model-capabilities/legacy/chat-completions",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/legacy/chat-completions.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Best practices",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/best-practices",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/best-practices.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Migrate to the Responses API",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/comparison",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/comparison.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Text generation",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/generate-text",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/generate-text.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Multi-agent",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/multi-agent",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/multi-agent.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Reasoning",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/reasoning",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/reasoning.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Streaming",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/streaming",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/streaming.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Text and reasoning — Structured outputs",
+      "url": "https://docs.grok.com/developers/model-capabilities/text/structured-outputs",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/text/structured-outputs.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Video editing",
+      "url": "https://docs.grok.com/developers/model-capabilities/video/editing",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/video/editing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Video extension",
+      "url": "https://docs.grok.com/developers/model-capabilities/video/extension",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/video/extension.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Video generation",
+      "url": "https://docs.grok.com/developers/model-capabilities/video/generation",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/video/generation.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Image to video",
+      "url": "https://docs.grok.com/developers/model-capabilities/video/image-to-video",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/video/image-to-video.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Video overview",
+      "url": "https://docs.grok.com/developers/model-capabilities/video/overview",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/video/overview.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Images and video — Reference to video",
+      "url": "https://docs.grok.com/developers/model-capabilities/video/reference-to-video",
+      "mdUrl": "https://docs.grok.com/developers/model-capabilities/video/reference-to-video.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Models",
+      "url": "https://docs.grok.com/developers/models",
+      "mdUrl": "https://docs.grok.com/developers/models.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Pricing",
+      "url": "https://docs.grok.com/developers/pricing",
+      "mdUrl": "https://docs.grok.com/developers/pricing.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Quickstart",
+      "url": "https://docs.grok.com/developers/quickstart",
+      "mdUrl": "https://docs.grok.com/developers/quickstart.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Run in production — Rate limits",
+      "url": "https://docs.grok.com/developers/rate-limits",
+      "mdUrl": "https://docs.grok.com/developers/rate-limits.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Release notes",
+      "url": "https://docs.grok.com/developers/release-notes",
+      "mdUrl": "https://docs.grok.com/developers/release-notes.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Collections API — Overview",
+      "url": "https://docs.grok.com/developers/rest-api-reference/collections",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/collections.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Collections API — Collection management",
+      "url": "https://docs.grok.com/developers/rest-api-reference/collections/collection",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/collections/collection.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Collections API — Search in collections",
+      "url": "https://docs.grok.com/developers/rest-api-reference/collections/search",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/collections/search.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Files",
+      "url": "https://docs.grok.com/developers/rest-api-reference/files",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/files.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Files — Get file content",
+      "url": "https://docs.grok.com/developers/rest-api-reference/files/download",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/files/download.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Files — List files",
+      "url": "https://docs.grok.com/developers/rest-api-reference/files/manage",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/files/manage.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Files — Upload a file",
+      "url": "https://docs.grok.com/developers/rest-api-reference/files/upload",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/files/upload.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Overview",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Batches",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/batches",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/batches.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Chat completions",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Images",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/images",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/images.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Legacy and deprecated",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/legacy",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/legacy.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Models",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/models",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/models.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Account",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/other",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/other.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Responses",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/responses",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/responses.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Videos",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/videos",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/videos.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Inference API — Voice",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/voice",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/inference/voice.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Management API — Overview",
+      "url": "https://docs.grok.com/developers/rest-api-reference/management",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/management.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Management API — Audit logs",
+      "url": "https://docs.grok.com/developers/rest-api-reference/management/audit",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/management/audit.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Management API — Accounts and authorization",
+      "url": "https://docs.grok.com/developers/rest-api-reference/management/auth",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/management/auth.md",
+      "section": "API reference"
+    },
+    {
+      "title": "Management API — Billing",
+      "url": "https://docs.grok.com/developers/rest-api-reference/management/billing",
+      "mdUrl": "https://docs.grok.com/developers/rest-api-reference/management/billing.md",
+      "section": "API reference"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK",
+      "url": "https://docs.grok.com/developers/sdk/typescript",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Configuration and errors",
+      "url": "https://docs.grok.com/developers/sdk/typescript/configuration",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/configuration.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Files and batch",
+      "url": "https://docs.grok.com/developers/sdk/typescript/files-and-batch",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/files-and-batch.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Images and video",
+      "url": "https://docs.grok.com/developers/sdk/typescript/images-and-video",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/images-and-video.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Models and account",
+      "url": "https://docs.grok.com/developers/sdk/typescript/models-and-account",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/models-and-account.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Responses and streaming",
+      "url": "https://docs.grok.com/developers/sdk/typescript/responses",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/responses.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Structured outputs",
+      "url": "https://docs.grok.com/developers/sdk/typescript/structured-outputs",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/structured-outputs.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Tools",
+      "url": "https://docs.grok.com/developers/sdk/typescript/tools",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/tools.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "SDKs and integrations — TypeScript SDK — Voice",
+      "url": "https://docs.grok.com/developers/sdk/typescript/voice",
+      "mdUrl": "https://docs.grok.com/developers/sdk/typescript/voice.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Advanced usage",
+      "url": "https://docs.grok.com/developers/tools/advanced-usage",
+      "mdUrl": "https://docs.grok.com/developers/tools/advanced-usage.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Citations",
+      "url": "https://docs.grok.com/developers/tools/citations",
+      "mdUrl": "https://docs.grok.com/developers/tools/citations.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Code execution",
+      "url": "https://docs.grok.com/developers/tools/code-execution",
+      "mdUrl": "https://docs.grok.com/developers/tools/code-execution.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Collections search",
+      "url": "https://docs.grok.com/developers/tools/collections-search",
+      "mdUrl": "https://docs.grok.com/developers/tools/collections-search.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Function calling",
+      "url": "https://docs.grok.com/developers/tools/function-calling",
+      "mdUrl": "https://docs.grok.com/developers/tools/function-calling.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Image generation",
+      "url": "https://docs.grok.com/developers/tools/image-generation",
+      "mdUrl": "https://docs.grok.com/developers/tools/image-generation.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Overview",
+      "url": "https://docs.grok.com/developers/tools/overview",
+      "mdUrl": "https://docs.grok.com/developers/tools/overview.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Remote MCP",
+      "url": "https://docs.grok.com/developers/tools/remote-mcp",
+      "mdUrl": "https://docs.grok.com/developers/tools/remote-mcp.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Streaming and sync",
+      "url": "https://docs.grok.com/developers/tools/streaming-and-sync",
+      "mdUrl": "https://docs.grok.com/developers/tools/streaming-and-sync.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Tool usage details",
+      "url": "https://docs.grok.com/developers/tools/tool-usage-details",
+      "mdUrl": "https://docs.grok.com/developers/tools/tool-usage-details.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — Web search",
+      "url": "https://docs.grok.com/developers/tools/web-search",
+      "mdUrl": "https://docs.grok.com/developers/tools/web-search.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Tools — X search",
+      "url": "https://docs.grok.com/developers/tools/x-search",
+      "mdUrl": "https://docs.grok.com/developers/tools/x-search.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Work with your Bot — Approvals and privacy",
+      "url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
+      "mdUrl": "https://docs.grok.com/grok-bot/approvals-security-and-privacy.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Apps",
+      "url": "https://docs.grok.com/grok-bot/apps",
+      "mdUrl": "https://docs.grok.com/grok-bot/apps.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Create and manage Bots",
+      "url": "https://docs.grok.com/grok-bot/bots",
+      "mdUrl": "https://docs.grok.com/grok-bot/bots.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Message and collaborate",
+      "url": "https://docs.grok.com/grok-bot/chat-and-collaboration",
+      "mdUrl": "https://docs.grok.com/grok-bot/chat-and-collaboration.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Use the computer and apps",
+      "url": "https://docs.grok.com/grok-bot/computer-and-apps",
+      "mdUrl": "https://docs.grok.com/grok-bot/computer-and-apps.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Manage computers",
+      "url": "https://docs.grok.com/grok-bot/computers",
+      "mdUrl": "https://docs.grok.com/grok-bot/computers.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Everywhere you work — Team Bots — Create and share a Team Bot",
+      "url": "https://docs.grok.com/grok-bot/create-a-team-bot",
+      "mdUrl": "https://docs.grok.com/grok-bot/create-a-team-bot.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Reference and help — Deep links",
+      "url": "https://docs.grok.com/grok-bot/deep-links",
+      "mdUrl": "https://docs.grok.com/grok-bot/deep-links.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Deploy to your organization",
+      "url": "https://docs.grok.com/grok-bot/deployment",
+      "mdUrl": "https://docs.grok.com/grok-bot/deployment.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Reference and help — FAQ",
+      "url": "https://docs.grok.com/grok-bot/faq",
+      "mdUrl": "https://docs.grok.com/grok-bot/faq.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Files and results",
+      "url": "https://docs.grok.com/grok-bot/files-and-results",
+      "mdUrl": "https://docs.grok.com/grok-bot/files-and-results.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Get started — Get started",
+      "url": "https://docs.grok.com/grok-bot/get-started",
+      "mdUrl": "https://docs.grok.com/grok-bot/get-started.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Get started — How Grok Bot works",
+      "url": "https://docs.grok.com/grok-bot/how-grok-bot-works",
+      "mdUrl": "https://docs.grok.com/grok-bot/how-grok-bot-works.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Identity and access",
+      "url": "https://docs.grok.com/grok-bot/identity-and-access",
+      "mdUrl": "https://docs.grok.com/grok-bot/identity-and-access.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Inference hooks",
+      "url": "https://docs.grok.com/grok-bot/inference-hooks",
+      "mdUrl": "https://docs.grok.com/grok-bot/inference-hooks.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — When your Bot takes initiative",
+      "url": "https://docs.grok.com/grok-bot/initiative",
+      "mdUrl": "https://docs.grok.com/grok-bot/initiative.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Pages — Make and share a page",
+      "url": "https://docs.grok.com/grok-bot/make-and-share-a-page",
+      "mdUrl": "https://docs.grok.com/grok-bot/make-and-share-a-page.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Reference and help — MCP support",
+      "url": "https://docs.grok.com/grok-bot/mcp",
+      "mdUrl": "https://docs.grok.com/grok-bot/mcp.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Everywhere you work — Meetings",
+      "url": "https://docs.grok.com/grok-bot/meetings",
+      "mdUrl": "https://docs.grok.com/grok-bot/meetings.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Everywhere you work — Microsoft Teams",
+      "url": "https://docs.grok.com/grok-bot/microsoft-teams",
+      "mdUrl": "https://docs.grok.com/grok-bot/microsoft-teams.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Everywhere you work — Grok Bot for mobile",
+      "url": "https://docs.grok.com/grok-bot/mobile",
+      "mdUrl": "https://docs.grok.com/grok-bot/mobile.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Okta Verify and FastPass",
+      "url": "https://docs.grok.com/grok-bot/okta-fastpass",
+      "mdUrl": "https://docs.grok.com/grok-bot/okta-fastpass.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Get started — Overview",
+      "url": "https://docs.grok.com/grok-bot/overview",
+      "mdUrl": "https://docs.grok.com/grok-bot/overview.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Pages",
+      "url": "https://docs.grok.com/grok-bot/pages",
+      "mdUrl": "https://docs.grok.com/grok-bot/pages.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Private networks",
+      "url": "https://docs.grok.com/grok-bot/private-networks",
+      "mdUrl": "https://docs.grok.com/grok-bot/private-networks.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — TLS-inspecting proxies",
+      "url": "https://docs.grok.com/grok-bot/proxies",
+      "mdUrl": "https://docs.grok.com/grok-bot/proxies.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Reference and help — Routine triggers",
+      "url": "https://docs.grok.com/grok-bot/routine-triggers",
+      "mdUrl": "https://docs.grok.com/grok-bot/routine-triggers.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security",
+      "url": "https://docs.grok.com/grok-bot/security",
+      "mdUrl": "https://docs.grok.com/grok-bot/security.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Approvals and auto-review",
+      "url": "https://docs.grok.com/grok-bot/security/approvals-and-auto-review",
+      "mdUrl": "https://docs.grok.com/grok-bot/security/approvals-and-auto-review.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Bot computers",
+      "url": "https://docs.grok.com/grok-bot/security/bot-computers",
+      "mdUrl": "https://docs.grok.com/grok-bot/security/bot-computers.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Data and privacy",
+      "url": "https://docs.grok.com/grok-bot/security/data-and-privacy",
+      "mdUrl": "https://docs.grok.com/grok-bot/security/data-and-privacy.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Logging and audit",
+      "url": "https://docs.grok.com/grok-bot/security/logging-and-audit",
+      "mdUrl": "https://docs.grok.com/grok-bot/security/logging-and-audit.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Network and connectivity",
+      "url": "https://docs.grok.com/grok-bot/security/network-and-connectivity",
+      "mdUrl": "https://docs.grok.com/grok-bot/security/network-and-connectivity.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Security — Recommended configuration",
+      "url": "https://docs.grok.com/grok-bot/security/recommended-configuration",
+      "mdUrl": "https://docs.grok.com/grok-bot/security/recommended-configuration.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Reference and help — Settings and notifications",
+      "url": "https://docs.grok.com/grok-bot/settings-and-notifications",
+      "mdUrl": "https://docs.grok.com/grok-bot/settings-and-notifications.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Skills and routines",
+      "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations",
+      "mdUrl": "https://docs.grok.com/grok-bot/skills-routines-and-automations.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Everywhere you work — Tag @bot on X",
+      "url": "https://docs.grok.com/grok-bot/tag-on-x",
+      "mdUrl": "https://docs.grok.com/grok-bot/tag-on-x.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Everywhere you work — Team Bots",
+      "url": "https://docs.grok.com/grok-bot/team-bots",
+      "mdUrl": "https://docs.grok.com/grok-bot/team-bots.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Admin overview",
+      "url": "https://docs.grok.com/grok-bot/teams-and-enterprises",
+      "mdUrl": "https://docs.grok.com/grok-bot/teams-and-enterprises.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Reference and help — Troubleshooting",
+      "url": "https://docs.grok.com/grok-bot/troubleshooting",
+      "mdUrl": "https://docs.grok.com/grok-bot/troubleshooting.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Get started — Use cases",
+      "url": "https://docs.grok.com/grok-bot/use-cases",
+      "mdUrl": "https://docs.grok.com/grok-bot/use-cases.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Work with your Bot — Vault and secure sign-in",
+      "url": "https://docs.grok.com/grok-bot/vault",
+      "mdUrl": "https://docs.grok.com/grok-bot/vault.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Business and Enterprise — Connector management",
+      "url": "https://docs.grok.com/grok/connector-management",
+      "mdUrl": "https://docs.grok.com/grok/connector-management.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Overview",
+      "url": "https://docs.grok.com/grok/connectors",
+      "mdUrl": "https://docs.grok.com/grok/connectors.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Custom MCP tunneling",
+      "url": "https://docs.grok.com/grok/connectors/custom-mcp-tunneling",
+      "mdUrl": "https://docs.grok.com/grok/connectors/custom-mcp-tunneling.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Gmail and Google Calendar",
+      "url": "https://docs.grok.com/grok/connectors/gmail-google-calendar",
+      "mdUrl": "https://docs.grok.com/grok/connectors/gmail-google-calendar.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Google Drive",
+      "url": "https://docs.grok.com/grok/connectors/google-drive",
+      "mdUrl": "https://docs.grok.com/grok/connectors/google-drive.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Microsoft Teams",
+      "url": "https://docs.grok.com/grok/connectors/microsoft-teams",
+      "mdUrl": "https://docs.grok.com/grok/connectors/microsoft-teams.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — OneDrive",
+      "url": "https://docs.grok.com/grok/connectors/onedrive",
+      "mdUrl": "https://docs.grok.com/grok/connectors/onedrive.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Outlook Mail and Calendar",
+      "url": "https://docs.grok.com/grok/connectors/outlook",
+      "mdUrl": "https://docs.grok.com/grok/connectors/outlook.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — Salesforce",
+      "url": "https://docs.grok.com/grok/connectors/salesforce",
+      "mdUrl": "https://docs.grok.com/grok/connectors/salesforce.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Connectors — SharePoint",
+      "url": "https://docs.grok.com/grok/connectors/sharepoint",
+      "mdUrl": "https://docs.grok.com/grok/connectors/sharepoint.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Get started — FAQ",
+      "url": "https://docs.grok.com/grok/faq",
+      "mdUrl": "https://docs.grok.com/grok/faq.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Business and Enterprise — Licenses and users",
+      "url": "https://docs.grok.com/grok/management",
+      "mdUrl": "https://docs.grok.com/grok/management.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Business and Enterprise — Organization management",
+      "url": "https://docs.grok.com/grok/organization",
+      "mdUrl": "https://docs.grok.com/grok/organization.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Get started — Welcome",
+      "url": "https://docs.grok.com/grok/overview",
+      "mdUrl": "https://docs.grok.com/grok/overview.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "Business and Enterprise — Business user guide",
+      "url": "https://docs.grok.com/grok/user-guide",
+      "mdUrl": "https://docs.grok.com/grok/user-guide.md",
+      "section": "Grok apps"
+    },
+    {
+      "title": "llms-full.txt",
+      "url": "https://docs.grok.com/llms-full.txt",
+      "mdUrl": "https://docs.grok.com/llms-full.txt",
+      "section": "Optional",
+      "description": "every documentation page concatenated into one markdown file (large)"
+    },
+    {
+      "title": "OpenAPI specification",
+      "url": "https://docs.grok.com/openapi.json",
+      "mdUrl": null,
+      "section": "Machine-readable resources",
+      "description": "OpenAPI schema for the Grok API (https://api.x.ai)"
+    },
+    {
+      "title": "Get started — Overview",
+      "url": "https://docs.grok.com/overview",
+      "mdUrl": "https://docs.grok.com/overview.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Sitemap",
+      "url": "https://docs.grok.com/sitemap.xml",
+      "mdUrl": null,
+      "section": "Machine-readable resources",
+      "description": "all documentation page URLs"
+    },
+    {
+      "title": "Manage your plan — App Store",
+      "url": "https://docs.grok.com/x-subscription/app-store",
+      "mdUrl": "https://docs.grok.com/x-subscription/app-store.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Manage your plan — Cancel",
+      "url": "https://docs.grok.com/x-subscription/cancel",
+      "mdUrl": "https://docs.grok.com/x-subscription/cancel.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans and usage — Grok Build token rate",
+      "url": "https://docs.grok.com/x-subscription/cursor-token-rate",
+      "mdUrl": "https://docs.grok.com/x-subscription/cursor-token-rate.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — Do I have to switch?",
+      "url": "https://docs.grok.com/x-subscription/do-i-have-to-switch",
+      "mdUrl": "https://docs.grok.com/x-subscription/do-i-have-to-switch.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — Eligibility",
+      "url": "https://docs.grok.com/x-subscription/eligibility",
+      "mdUrl": "https://docs.grok.com/x-subscription/eligibility.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — Enterprise unification",
+      "url": "https://docs.grok.com/x-subscription/enterprise",
+      "mdUrl": "https://docs.grok.com/x-subscription/enterprise.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans and usage — Extra usage and top-ups",
+      "url": "https://docs.grok.com/x-subscription/extra-usage",
+      "mdUrl": "https://docs.grok.com/x-subscription/extra-usage.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Sign-in and help — FAQ",
+      "url": "https://docs.grok.com/x-subscription/faq",
+      "mdUrl": "https://docs.grok.com/x-subscription/faq.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Manage your plan — Google Play",
+      "url": "https://docs.grok.com/x-subscription/google-play",
+      "mdUrl": "https://docs.grok.com/x-subscription/google-play.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans — Grok Bot sign-in",
+      "url": "https://docs.grok.com/x-subscription/grok-bot-sign-in",
+      "mdUrl": "https://docs.grok.com/x-subscription/grok-bot-sign-in.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Plans — Grok Bot on The X Subscription",
+      "url": "https://docs.grok.com/x-subscription/grok-bot",
+      "mdUrl": "https://docs.grok.com/x-subscription/grok-bot.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Manage your plan — Invoices and refunds",
+      "url": "https://docs.grok.com/x-subscription/invoices-and-refunds",
+      "mdUrl": "https://docs.grok.com/x-subscription/invoices-and-refunds.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Manage your plan — Managing your subscription",
+      "url": "https://docs.grok.com/x-subscription/manage",
+      "mdUrl": "https://docs.grok.com/x-subscription/manage.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — Several Grok Build accounts",
+      "url": "https://docs.grok.com/x-subscription/multiple-cursor-accounts",
+      "mdUrl": "https://docs.grok.com/x-subscription/multiple-cursor-accounts.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — Overview",
+      "url": "https://docs.grok.com/x-subscription/overview",
+      "mdUrl": "https://docs.grok.com/x-subscription/overview.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Manage your plan — Payment methods",
+      "url": "https://docs.grok.com/x-subscription/payment-methods",
+      "mdUrl": "https://docs.grok.com/x-subscription/payment-methods.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans and usage — Prepaid balance",
+      "url": "https://docs.grok.com/x-subscription/prepaid-balance",
+      "mdUrl": "https://docs.grok.com/x-subscription/prepaid-balance.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans and usage — Pricing",
+      "url": "https://docs.grok.com/x-subscription/pricing",
+      "mdUrl": "https://docs.grok.com/x-subscription/pricing.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans — Refer friends",
+      "url": "https://docs.grok.com/x-subscription/referral-program",
+      "mdUrl": "https://docs.grok.com/x-subscription/referral-program.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Sign-in and help — Sign-in domains",
+      "url": "https://docs.grok.com/x-subscription/sign-in-domains",
+      "mdUrl": "https://docs.grok.com/x-subscription/sign-in-domains.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Sign-in and help — The new sign-in",
+      "url": "https://docs.grok.com/x-subscription/sign-in",
+      "mdUrl": "https://docs.grok.com/x-subscription/sign-in.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans and usage — Spending caps and alerts",
+      "url": "https://docs.grok.com/x-subscription/spending-caps",
+      "mdUrl": "https://docs.grok.com/x-subscription/spending-caps.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Manage your plan — Team plans and seats",
+      "url": "https://docs.grok.com/x-subscription/team-plans",
+      "mdUrl": "https://docs.grok.com/x-subscription/team-plans.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — Unify your accounts",
+      "url": "https://docs.grok.com/x-subscription/unify-accounts",
+      "mdUrl": "https://docs.grok.com/x-subscription/unify-accounts.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Manage your plan — Upgrade or downgrade",
+      "url": "https://docs.grok.com/x-subscription/upgrade-or-downgrade",
+      "mdUrl": "https://docs.grok.com/x-subscription/upgrade-or-downgrade.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "Plans and usage — Usage limits",
+      "url": "https://docs.grok.com/x-subscription/usage-limits",
+      "mdUrl": "https://docs.grok.com/x-subscription/usage-limits.md",
+      "section": "Grok — The X Subscription"
+    },
+    {
+      "title": "About the subscription — X Premium customers",
+      "url": "https://docs.grok.com/x-subscription/x-premium",
+      "mdUrl": "https://docs.grok.com/x-subscription/x-premium.md",
+      "section": "Grok — The X Subscription"
+    }
+  ],
+  "releases": [
+    {
+      "id": "release:xai-org/xai-sdk-python:v1.21.0",
+      "providerId": "xai",
+      "providerName": "xAI (Grok)",
+      "repo": "xai-org/xai-sdk-python",
+      "tag": "v1.21.0",
+      "title": "xai-sdk-python v1.21.0",
+      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.21.0",
+      "publishedAt": "2026-10-23T19:47:17Z",
+      "summary": "What's Changed Update changelog by @Omar-V2 in #220 Add safety_identifier to chat.create by @rokujix in #221 Add guidelines to chat.create by @rokujix in #229 Allow protobuf 7 b..."
+    },
+    {
+      "id": "release:xai-org/xai-sdk-python:v1.20.0",
+      "providerId": "xai",
+      "providerName": "xAI (Grok)",
+      "repo": "xai-org/xai-sdk-python",
+      "tag": "v1.20.0",
+      "title": "xai-sdk-python v1.20.0",
+      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.20.0",
+      "publishedAt": "2026-09-24T18:05:54Z",
+      "summary": "What's Changed Update changelog by @Omar-V2 in #199 Fetch the correct version from PyPI in the release workflow by @Omar-V2 in #200 Update changelog by @Omar-V2 in #201 Add last..."
+    },
+    {
+      "id": "release:xai-org/xai-sdk-python:v1.19.0",
+      "providerId": "xai",
+      "providerName": "xAI (Grok)",
+      "repo": "xai-org/xai-sdk-python",
+      "tag": "v1.19.0",
+      "title": "xai-sdk-python v1.19.0",
+      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.19.0",
+      "publishedAt": "2026-08-18T18:02:24Z",
+      "summary": "What's Changed Update README examples to use grok-4.6 by @gyang-xai in #191 Set tool_call_id when replaying tool outputs via chat.append(response) by @Omar-V2 in #192 Add qualit..."
+    },
+    {
+      "id": "release:xai-org/xai-sdk-python:v1.18.0",
+      "providerId": "xai",
+      "providerName": "xAI (Grok)",
+      "repo": "xai-org/xai-sdk-python",
+      "tag": "v1.18.0",
+      "title": "xai-sdk-python v1.18.0",
+      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.18.0",
+      "publishedAt": "2026-08-13T01:27:00Z",
+      "summary": "What's Changed Accept xhigh reasoning_effort and add grok-4.6 to ChatModel by @gyang-xai in #189 chore: bump version to 1.18.0 by @gyang-xai in #190 Full Changelog : v1.17.1...v..."
+    },
+    {
+      "id": "release:xai-org/xai-sdk-python:v1.17.1",
+      "providerId": "xai",
+      "providerName": "xAI (Grok)",
+      "repo": "xai-org/xai-sdk-python",
+      "tag": "v1.17.1",
+      "title": "xai-sdk-python v1.17.1",
+      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.17.1",
+      "publishedAt": "2026-07-14T17:02:47Z",
+      "summary": "Release version 1.17.1 of the xAI Python SDK"
+    }
+  ]
+}

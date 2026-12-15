@@ -1,0 +1,382 @@
+{
+  "providerId": "langgraph",
+  "providerName": "LangGraph",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "ok",
+  "llmsTxtUrls": [
+    "https://langchain-ai.github.io/langgraph/llms.txt"
+  ],
+  "docCount": 43,
+  "docs": [
+    {
+      "title": "Memory",
+      "url": "https://docs.langchain.com/oss/python/langgraph/add-memory",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/add-memory.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Build a custom RAG agent with LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/agentic-rag",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/agentic-rag.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Application structure",
+      "url": "https://docs.langchain.com/oss/python/langgraph/application-structure",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/application-structure.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Backward compatibility",
+      "url": "https://docs.langchain.com/oss/python/langgraph/backward-compatibility",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/backward-compatibility.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Case studies",
+      "url": "https://docs.langchain.com/oss/python/langgraph/case-studies",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/case-studies.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Changelog",
+      "url": "https://docs.langchain.com/oss/python/langgraph/changelog-js",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/changelog-js.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Changelog",
+      "url": "https://docs.langchain.com/oss/python/langgraph/changelog-py",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/changelog-py.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Checkpointers",
+      "url": "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/checkpointers.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Choosing between Graph and Functional APIs",
+      "url": "https://docs.langchain.com/oss/python/langgraph/choosing-apis",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/choosing-apis.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Deployment",
+      "url": "https://docs.langchain.com/oss/python/langgraph/deploy",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/deploy.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "GRAPH_RECURSION_LIMIT",
+      "url": "https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "INVALID_CHAT_HISTORY",
+      "url": "https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CHAT_HISTORY",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CHAT_HISTORY.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "INVALID_CONCURRENT_GRAPH_UPDATE",
+      "url": "https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CONCURRENT_GRAPH_UPDATE",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CONCURRENT_GRAPH_UPDATE.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "INVALID_GRAPH_NODE_RETURN_VALUE",
+      "url": "https://docs.langchain.com/oss/python/langgraph/errors/INVALID_GRAPH_NODE_RETURN_VALUE",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/errors/INVALID_GRAPH_NODE_RETURN_VALUE.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "MISSING_CHECKPOINTER",
+      "url": "https://docs.langchain.com/oss/python/langgraph/errors/MISSING_CHECKPOINTER",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/errors/MISSING_CHECKPOINTER.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "MULTIPLE_SUBGRAPHS",
+      "url": "https://docs.langchain.com/oss/python/langgraph/errors/MULTIPLE_SUBGRAPHS",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/errors/MULTIPLE_SUBGRAPHS.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Event streaming",
+      "url": "https://docs.langchain.com/oss/python/langgraph/event-streaming",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/event-streaming.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Fault tolerance",
+      "url": "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/fault-tolerance.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Custom stream channels",
+      "url": "https://docs.langchain.com/oss/python/langgraph/frontend/custom-stream-channels",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/frontend/custom-stream-channels.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Graph execution",
+      "url": "https://docs.langchain.com/oss/python/langgraph/frontend/graph-execution",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/frontend/graph-execution.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Overview",
+      "url": "https://docs.langchain.com/oss/python/langgraph/frontend/overview",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/frontend/overview.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Functional API overview",
+      "url": "https://docs.langchain.com/oss/python/langgraph/functional-api",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/functional-api.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Graph API overview",
+      "url": "https://docs.langchain.com/oss/python/langgraph/graph-api",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/graph-api.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Install LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/install",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/install.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Interrupts",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/interrupts.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Run a local server",
+      "url": "https://docs.langchain.com/oss/python/langgraph/local-server",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/local-server.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "LangSmith Observability",
+      "url": "https://docs.langchain.com/oss/python/langgraph/observability",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/observability.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "LangGraph overview",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/overview.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/persistence.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "LangGraph runtime",
+      "url": "https://docs.langchain.com/oss/python/langgraph/pregel",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/pregel.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Quickstart",
+      "url": "https://docs.langchain.com/oss/python/langgraph/quickstart",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/quickstart.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Build a custom SQL agent",
+      "url": "https://docs.langchain.com/oss/python/langgraph/sql-agent",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/sql-agent.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Stores",
+      "url": "https://docs.langchain.com/oss/python/langgraph/stores",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/stores.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Streaming",
+      "url": "https://docs.langchain.com/oss/python/langgraph/streaming",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/streaming.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "LangSmith Studio",
+      "url": "https://docs.langchain.com/oss/python/langgraph/studio",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/studio.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Test",
+      "url": "https://docs.langchain.com/oss/python/langgraph/test",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/test.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Thinking in LangGraph",
+      "url": "https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Agent Chat UI",
+      "url": "https://docs.langchain.com/oss/python/langgraph/ui",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/ui.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Use the functional API",
+      "url": "https://docs.langchain.com/oss/python/langgraph/use-functional-api",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/use-functional-api.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Use the graph API",
+      "url": "https://docs.langchain.com/oss/python/langgraph/use-graph-api",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/use-graph-api.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Subgraphs",
+      "url": "https://docs.langchain.com/oss/python/langgraph/use-subgraphs",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/use-subgraphs.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Use time-travel",
+      "url": "https://docs.langchain.com/oss/python/langgraph/use-time-travel",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/use-time-travel.md",
+      "section": "LangGraph (Python)"
+    },
+    {
+      "title": "Workflows and agents",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "mdUrl": "https://docs.langchain.com/oss/python/langgraph/workflows-agents.md",
+      "section": "LangGraph (Python)"
+    }
+  ],
+  "releases": [
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.2",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-cli@1.10.2",
+      "title": "langgraphjs @langchain/langgraph-cli@1.10.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-cli%401.10.2",
+      "publishedAt": "2026-12-15T02:03:54Z",
+      "summary": "Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-api@1.10.2"
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/react@2.1.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/react@2.1.1",
+      "title": "langgraphjs @langchain/react@2.1.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Freact%402.1.1",
+      "publishedAt": "2026-12-15T02:03:51Z",
+      "summary": "Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-sdk@1.18.3"
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-api@1.10.2",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-api@1.10.2",
+      "title": "langgraphjs @langchain/langgraph-api@1.10.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-api%401.10.2",
+      "publishedAt": "2026-12-15T02:03:48Z",
+      "summary": "Patch Changes #3602 cf5894b Thanks @eliornl ! - The warning for the deprecated thread stream routes no longer sends @langchain/vue , @langchain/svelte and @langchain/angular 1.x..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.3",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-sdk@1.18.3",
+      "title": "langgraphjs @langchain/langgraph-sdk@1.18.3",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-sdk%401.18.3",
+      "publishedAt": "2026-12-15T02:03:45Z",
+      "summary": "Patch Changes #3602 cf5894b Thanks @eliornl ! - @langchain/vue , @langchain/svelte and @langchain/angular are no longer maintained, so the README and the deprecation notes on Ht..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.2",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-ui@1.10.2",
+      "title": "langgraphjs @langchain/langgraph-ui@1.10.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-ui%401.10.2",
+      "publishedAt": "2026-12-15T02:03:42Z",
+      "summary": "No changes in this release."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:checkpointconformance==0.0.3",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpointconformance==0.0.3",
+      "title": "langgraph langgraph-checkpoint-conformance==0.0.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "publishedAt": "2026-12-14T23:05:17Z",
+      "summary": "Initial release"
+    },
+    {
+      "id": "release:langchain-ai/langgraph:checkpoint==4.4.0",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpoint==4.4.0",
+      "title": "langgraph langgraph-checkpoint==4.4.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+      "publishedAt": "2026-12-14T22:29:11Z",
+      "summary": "Changes since checkpoint==4.3.2 release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty g..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:1.3.3",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "1.3.3",
+      "title": "langgraph langgraph==1.3.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+      "publishedAt": "2026-12-12T00:30:23Z",
+      "summary": "Changes since 1.3.2 release(langgraph): 1.3.3 ( #10141 ) feat(langgraph): deprecate v3 event streaming ( #10137 ) fix(langgraph): let two runs on one TranscriptChannel thread bo..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:sdk==0.4.17",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "sdk==0.4.17",
+      "title": "langgraph langgraph-sdk==0.4.17",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
+      "publishedAt": "2026-12-12T00:27:42Z",
+      "summary": "Changes since sdk==0.4.16 release(langgraph): 1.3.3 ( #10141 ) release(sdk-py): 0.4.17 ( #10140 ) feat(sdk-py): deprecate client.threads.stream() ( #10138 ) chore(deps): bump la..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:cli==0.5.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "cli==0.5.1",
+      "title": "langgraph langgraph-cli==0.5.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+      "publishedAt": "2026-12-11T00:26:40Z",
+      "summary": "Changes since cli==0.5.0 release(cli): 0.5.1 ( #10114 ) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra ( #10113 ) fix(cli): honor --agent-server-type for --i..."
+    }
+  ]
+}

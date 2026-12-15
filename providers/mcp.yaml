@@ -1,0 +1,89 @@
+id: mcp
+name: Model Context Protocol (MCP)
+shortName: MCP
+category: protocol
+order: 7
+tagline: Open standard for connecting AI hosts and agents to tools, resources, prompts, elicitation, and OAuth 2.1 servers.
+docsHomeUrl: https://modelcontextprotocol.io/docs/getting-started/intro
+changelogUrl: https://modelcontextprotocol.io/specification/2026-07-28/changelog
+llmsTxt:
+  url: https://modelcontextprotocol.io/llms.txt
+  expectedDomains:
+    - modelcontextprotocol.io
+  rawMdPattern: Append .md to modelcontextprotocol.io/docs/* and /specification/* URLs
+canonicalSdks:
+  - language: TypeScript
+    packageName: "@modelcontextprotocol/sdk"
+    installCmd: npm install @modelcontextprotocol/sdk zod
+    repo: modelcontextprotocol/typescript-sdk
+    docsUrl: https://modelcontextprotocol.io/docs/develop/build-server
+    preferredApi: McpServer + StreamableHTTPServerTransport / StdioServerTransport
+  - language: Python
+    packageName: mcp
+    installCmd: uv add "mcp[cli]"
+    repo: modelcontextprotocol/python-sdk
+    docsUrl: https://modelcontextprotocol.io/docs/develop/build-server
+    preferredApi: FastMCP("server-name")
+deprecatedTraps:
+  - legacyTarget: Legacy HTTP+SSE dual-endpoint transport (2024-11-05 /sse + /messages)
+    severity: critical
+    replacement: Implement Streamable HTTP transport (single MCP endpoint) or stdio
+    reason: Standalone HTTP+SSE transport was superseded by Streamable HTTP for stateless/resumable remote servers.
+    migrationUrl: https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/index.md
+  - legacyTarget: Custom ad-hoc bearer auth query params on remote MCP servers
+    severity: warning
+    replacement: Follow MCP OAuth 2.1 Authorization & Protected Resource Metadata spec
+    reason: Standard MCP clients discover auth via RFC 9728 resource metadata and OAuth 2.1 PKCE flows.
+    migrationUrl: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization.md
+capabilities:
+  prompt_caching:
+    status: via_integration
+    label: Stable tool/resource ordering in MCP host clients
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md
+  tool_calling:
+    status: supported
+    label: Typed inputSchema + outputSchema + tool annotations
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture.md
+  structured_outputs:
+    status: supported
+    label: Structured tool content & client elicitation schemas
+    humanUrl: https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation
+    mdUrl: https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation.md
+  agents_subagents:
+    status: supported
+    label: Sampling, roots, elicitation, & multi-server hosts
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md
+  compaction_context:
+    status: supported
+    label: On-demand Resources & paginated list_tools scaling
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md
+  mcp:
+    status: supported
+    label: Reference 2026-07-28 Specification & Transports
+    humanUrl: https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/index
+    mdUrl: https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/index.md
+  evals:
+    status: supported
+    label: MCP Inspector CLI & concurrent load testing
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing.md
+highlights:
+  - title: MCP Architecture Overview (2026-07-28)
+    category: architecture
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture.md
+    summary: Core primitives (Tools, Resources, Prompts, Sampling, Elicitation) and lifecycle negotiation.
+  - title: Client Best Practices at Scale
+    category: agents
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md
+    summary: Scaling MCP host applications across dozens of servers without exhausting prompt context.
+  - title: OAuth 2.1 Authorization Tutorial
+    category: architecture
+    humanUrl: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization
+    mdUrl: https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization.md
+    summary: Securing internet-hosted Streamable HTTP MCP servers with OAuth 2.1.

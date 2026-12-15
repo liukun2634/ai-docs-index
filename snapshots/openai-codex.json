@@ -1,0 +1,1606 @@
+{
+  "providerId": "openai-codex",
+  "providerName": "OpenAI Codex",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "ok",
+  "llmsTxtUrls": [
+    "https://developers.openai.com/codex/llms.txt"
+  ],
+  "docCount": 220,
+  "docs": [
+    {
+      "title": "Codex for Open Source",
+      "url": "https://developers.openai.com/community/codex-for-oss",
+      "mdUrl": null,
+      "section": "Community",
+      "description": "Open-source maintainers can apply for API credits, six months of ChatGPT Pro with Codex, and Codex Security."
+    },
+    {
+      "title": "ChatGPT",
+      "url": "https://learn.chatgpt.com/docs",
+      "mdUrl": "https://learn.chatgpt.com/docs.md",
+      "section": "Overview",
+      "description": "Use ChatGPT for ambitious work and software development"
+    },
+    {
+      "title": "Administration",
+      "url": "https://learn.chatgpt.com/docs/administration",
+      "mdUrl": "https://learn.chatgpt.com/docs/administration.md",
+      "section": "Administration",
+      "description": "Set access and policy boundaries for ChatGPT, Codex developer tools, APIs, plugins, and connected systems"
+    },
+    {
+      "title": "Agent approvals & security",
+      "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+      "mdUrl": "https://learn.chatgpt.com/docs/agent-approvals-security.md",
+      "section": "Agent Approvals Security",
+      "description": "How to securely operate Codex with sandboxing, approvals, and network controls"
+    },
+    {
+      "title": "Custom instructions with AGENTS.md",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+      "mdUrl": "https://learn.chatgpt.com/docs/agent-configuration/agents-md.md",
+      "section": "Agent Configuration",
+      "description": "Give Codex extra instructions and context for your project"
+    },
+    {
+      "title": "Rules",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/rules",
+      "mdUrl": "https://learn.chatgpt.com/docs/agent-configuration/rules.md",
+      "section": "Agent Configuration",
+      "description": "Control which commands Codex can run outside the sandbox"
+    },
+    {
+      "title": "Fast and Ultrafast modes",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/speed",
+      "mdUrl": "https://learn.chatgpt.com/docs/agent-configuration/speed.md",
+      "section": "Agent Configuration",
+      "description": "Choose a speed in the ChatGPT or Codex composer and check which models and plans support Ultrafast."
+    },
+    {
+      "title": "Subagents",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+      "mdUrl": "https://learn.chatgpt.com/docs/agent-configuration/subagents.md",
+      "section": "Agent Configuration",
+      "description": "Use subagents in ChatGPT and Codex, and configure custom Codex agents"
+    },
+    {
+      "title": "Use ChatGPT and Codex with Amazon Bedrock",
+      "url": "https://learn.chatgpt.com/docs/amazon-bedrock",
+      "mdUrl": "https://learn.chatgpt.com/docs/amazon-bedrock.md",
+      "section": "Amazon Bedrock",
+      "description": "Configure local tasks in ChatGPT and Codex to use OpenAI models available through Amazon Bedrock."
+    },
+    {
+      "title": "Annotations Extensibility",
+      "url": "https://learn.chatgpt.com/docs/annotations-extensibility",
+      "mdUrl": "https://learn.chatgpt.com/docs/annotations-extensibility.md",
+      "section": "Annotations Extensibility",
+      "description": "Customize website selection, context, and controls for browser annotations"
+    },
+    {
+      "title": "Codex App Server",
+      "url": "https://learn.chatgpt.com/docs/app-server",
+      "mdUrl": "https://learn.chatgpt.com/docs/app-server.md",
+      "section": "App Server",
+      "description": "Embed Codex into your product with the app-server protocol"
+    },
+    {
+      "title": "ChatGPT desktop app",
+      "url": "https://learn.chatgpt.com/docs/app",
+      "mdUrl": "https://learn.chatgpt.com/docs/app.md",
+      "section": "App",
+      "description": "Use the ChatGPT desktop app for projects, files, and long-running work."
+    },
+    {
+      "title": "Appshots",
+      "url": "https://learn.chatgpt.com/docs/appshots",
+      "mdUrl": "https://learn.chatgpt.com/docs/appshots.md",
+      "section": "Appshots",
+      "description": "Give ChatGPT context from apps on macOS and Windows"
+    },
+    {
+      "title": "Work with files",
+      "url": "https://learn.chatgpt.com/docs/artifacts-viewer",
+      "mdUrl": "https://learn.chatgpt.com/docs/artifacts-viewer.md",
+      "section": "Artifacts Viewer",
+      "description": "Create, preview, and refine documents, presentations, spreadsheets, and PDF files in ChatGPT"
+    },
+    {
+      "title": "Authentication",
+      "url": "https://learn.chatgpt.com/docs/auth",
+      "mdUrl": "https://learn.chatgpt.com/docs/auth.md",
+      "section": "Auth",
+      "description": "Sign-in methods for ChatGPT web and Codex clients"
+    },
+    {
+      "title": "Scheduled tasks",
+      "url": "https://learn.chatgpt.com/docs/automations",
+      "mdUrl": "https://learn.chatgpt.com/docs/automations.md",
+      "section": "Automations",
+      "description": "Run tasks on a schedule or from supported app events in ChatGPT"
+    },
+    {
+      "title": "Browser",
+      "url": "https://learn.chatgpt.com/docs/browser",
+      "mdUrl": "https://learn.chatgpt.com/docs/browser.md",
+      "section": "Browser",
+      "description": "Let ChatGPT research and interact with websites"
+    },
+    {
+      "title": "Build plugins",
+      "url": "https://learn.chatgpt.com/docs/build-plugins",
+      "mdUrl": "https://learn.chatgpt.com/docs/build-plugins.md",
+      "section": "Build Plugins",
+      "description": "Turn a repeatable workflow into a plugin, test it, and refine it in ChatGPT."
+    },
+    {
+      "title": "Build skills",
+      "url": "https://learn.chatgpt.com/docs/build-skills",
+      "mdUrl": "https://learn.chatgpt.com/docs/build-skills.md",
+      "section": "Build Skills",
+      "description": "Give ChatGPT and Codex new capabilities and expertise"
+    },
+    {
+      "title": "Browser extension",
+      "url": "https://learn.chatgpt.com/docs/chrome-extension",
+      "mdUrl": "https://learn.chatgpt.com/docs/chrome-extension.md",
+      "section": "Chrome Extension",
+      "description": "Use Chrome, Edge, Brave, Opera, or Vivaldi with ChatGPT"
+    },
+    {
+      "title": "CLI customization",
+      "url": "https://learn.chatgpt.com/docs/cli-customization",
+      "mdUrl": "https://learn.chatgpt.com/docs/cli-customization.md",
+      "section": "Cli Customization",
+      "description": "Customize the Codex terminal interface, editor, completions, and shortcuts"
+    },
+    {
+      "title": "Codex Cloud",
+      "url": "https://learn.chatgpt.com/docs/cloud",
+      "mdUrl": "https://learn.chatgpt.com/docs/cloud.md",
+      "section": "Cloud",
+      "description": "Run coding tasks in the cloud, review results, and get started with Codex Cloud."
+    },
+    {
+      "title": "Codex Cloud (Legacy): internet access",
+      "url": "https://learn.chatgpt.com/docs/cloud/internet-access",
+      "mdUrl": "https://learn.chatgpt.com/docs/cloud/internet-access.md",
+      "section": "Cloud",
+      "description": "Control internet access for tasks in Codex Cloud (Legacy)"
+    },
+    {
+      "title": "Code review",
+      "url": "https://learn.chatgpt.com/docs/code-review",
+      "mdUrl": "https://learn.chatgpt.com/docs/code-review.md",
+      "section": "Code Review",
+      "description": "Understand pull requests, investigate findings, and review local changes"
+    },
+    {
+      "title": "Codex manual (Markdown)",
+      "url": "https://learn.chatgpt.com/docs/codex-manual",
+      "mdUrl": "https://learn.chatgpt.com/docs/codex-manual.md",
+      "section": "Documentation sets",
+      "description": "Machine-oriented condensed manual generated from the ChatGPT and Codex docs set."
+    },
+    {
+      "title": "Codex SDK",
+      "url": "https://learn.chatgpt.com/docs/codex-sdk",
+      "mdUrl": "https://learn.chatgpt.com/docs/codex-sdk.md",
+      "section": "Codex Sdk",
+      "description": "Programmatically control local Codex agents"
+    },
+    {
+      "title": "Codex CLI",
+      "url": "https://learn.chatgpt.com/docs/codex/cli",
+      "mdUrl": "https://learn.chatgpt.com/docs/codex/cli.md",
+      "section": "Cli",
+      "description": "Use Codex from your terminal and scripts."
+    },
+    {
+      "title": "Codex IDE extension",
+      "url": "https://learn.chatgpt.com/docs/codex/ide",
+      "mdUrl": "https://learn.chatgpt.com/docs/codex/ide.md",
+      "section": "Ide",
+      "description": "Use Codex beside your code and editor context."
+    },
+    {
+      "title": "Computer Use",
+      "url": "https://learn.chatgpt.com/docs/computer-use",
+      "mdUrl": "https://learn.chatgpt.com/docs/computer-use.md",
+      "section": "Computer Use",
+      "description": "Let ChatGPT use desktop apps while it works"
+    },
+    {
+      "title": "Advanced Configuration",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-advanced",
+      "mdUrl": "https://learn.chatgpt.com/docs/config-file/config-advanced.md",
+      "section": "Config File",
+      "description": "More advanced configuration options for Codex local clients"
+    },
+    {
+      "title": "Config basics",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-basic",
+      "mdUrl": "https://learn.chatgpt.com/docs/config-file/config-basic.md",
+      "section": "Config File",
+      "description": "Learn the basics of configuring your local Codex client"
+    },
+    {
+      "title": "Configuration Reference",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-reference",
+      "mdUrl": "https://learn.chatgpt.com/docs/config-file/config-reference.md",
+      "section": "Config File",
+      "description": "Complete reference for Codex config.toml and requirements.toml"
+    },
+    {
+      "title": "Sample Configuration",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-sample",
+      "mdUrl": "https://learn.chatgpt.com/docs/config-file/config-sample.md",
+      "section": "Config File",
+      "description": "A complete example config.toml you can copy and adapt"
+    },
+    {
+      "title": "Environment variables",
+      "url": "https://learn.chatgpt.com/docs/config-file/environment-variables",
+      "mdUrl": "https://learn.chatgpt.com/docs/config-file/environment-variables.md",
+      "section": "Config File",
+      "description": "Environment variables supported by Codex"
+    },
+    {
+      "title": "Configuration",
+      "url": "https://learn.chatgpt.com/docs/configuration",
+      "mdUrl": "https://learn.chatgpt.com/docs/configuration.md",
+      "section": "Configuration",
+      "description": "Configure ChatGPT and Codex developer tools, reusable workflows, and external tools"
+    },
+    {
+      "title": "Custom Prompts",
+      "url": "https://learn.chatgpt.com/docs/custom-prompts",
+      "mdUrl": "https://learn.chatgpt.com/docs/custom-prompts.md",
+      "section": "Custom Prompts",
+      "description": "Deprecated. Use skills for reusable prompts"
+    },
+    {
+      "title": "Computer History",
+      "url": "https://learn.chatgpt.com/docs/customization/computer-history",
+      "mdUrl": "https://learn.chatgpt.com/docs/customization/computer-history.md",
+      "section": "Customization",
+      "description": "Turn recent computer activity into memories and a timeline that ChatGPT and Codex can use."
+    },
+    {
+      "title": "Memories",
+      "url": "https://learn.chatgpt.com/docs/customization/memories",
+      "mdUrl": "https://learn.chatgpt.com/docs/customization/memories.md",
+      "section": "Customization",
+      "description": "How ChatGPT and Codex carry useful context forward across chats"
+    },
+    {
+      "title": "Customization",
+      "url": "https://learn.chatgpt.com/docs/customization/overview",
+      "mdUrl": "https://learn.chatgpt.com/docs/customization/overview.md",
+      "section": "Customization",
+      "description": "How to customize Codex with project guidance, skills, MCP, and subagents"
+    },
+    {
+      "title": "Models and Trusted Access",
+      "url": "https://learn.chatgpt.com/docs/cyber-safety",
+      "mdUrl": "https://learn.chatgpt.com/docs/cyber-safety.md",
+      "section": "Cyber Safety",
+      "description": "Understand Daybreak Blue and Daybreak Red access, cyber models, and Trusted Access for Cyber"
+    },
+    {
+      "title": "Recommended configuration",
+      "url": "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration",
+      "mdUrl": "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration.md",
+      "section": "Cyber Safety",
+      "description": "Configure isolation, least-privilege permissions, and guardrails for authorized cybersecurity work"
+    },
+    {
+      "title": "Command line options",
+      "url": "https://learn.chatgpt.com/docs/developer-commands?surface=cli",
+      "mdUrl": "https://learn.chatgpt.com/docs/developer-commands.md?surface=cli",
+      "section": "Cli",
+      "description": "Options and flags for the Codex terminal client"
+    },
+    {
+      "title": "Codex IDE extension commands",
+      "url": "https://learn.chatgpt.com/docs/developer-commands?surface=ide",
+      "mdUrl": "https://learn.chatgpt.com/docs/developer-commands.md?surface=ide",
+      "section": "Ide",
+      "description": "Reference for Codex IDE extension commands and keyboard shortcuts"
+    },
+    {
+      "title": "Developer settings",
+      "url": "https://learn.chatgpt.com/docs/developer-settings",
+      "mdUrl": "https://learn.chatgpt.com/docs/developer-settings.md",
+      "section": "Developer Settings",
+      "description": "Configure development settings across ChatGPT and Codex clients"
+    },
+    {
+      "title": "Codex IDE extension settings",
+      "url": "https://learn.chatgpt.com/docs/developer-settings?surface=ide",
+      "mdUrl": "https://learn.chatgpt.com/docs/developer-settings.md?surface=ide",
+      "section": "Ide",
+      "description": "Reference for Codex IDE extension settings"
+    },
+    {
+      "title": "Developers",
+      "url": "https://learn.chatgpt.com/docs/developers",
+      "mdUrl": "https://learn.chatgpt.com/docs/developers.md",
+      "section": "Developers",
+      "description": "Configure development workflows, environments, extensions, and integrations"
+    },
+    {
+      "title": "Meet dots",
+      "url": "https://learn.chatgpt.com/docs/dots",
+      "mdUrl": "https://learn.chatgpt.com/docs/dots.md",
+      "section": "Dots",
+      "description": "An always-on agent that keeps work moving and asks for your input when a decision needs you."
+    },
+    {
+      "title": "Message your dot",
+      "url": "https://learn.chatgpt.com/docs/dots/channels",
+      "mdUrl": "https://learn.chatgpt.com/docs/dots/channels.md",
+      "section": "Dots",
+      "description": "Message or call your dot in ChatGPT, and connect other contact methods."
+    },
+    {
+      "title": "Connect computers and apps to your dot",
+      "url": "https://learn.chatgpt.com/docs/dots/computers-and-apps",
+      "mdUrl": "https://learn.chatgpt.com/docs/dots/computers-and-apps.md",
+      "section": "Dots",
+      "description": "Use your dot's cloud computer, connect your own computer, and manage app access."
+    },
+    {
+      "title": "Control your dot",
+      "url": "https://learn.chatgpt.com/docs/dots/controls",
+      "mdUrl": "https://learn.chatgpt.com/docs/dots/controls.md",
+      "section": "Dots",
+      "description": "Review work, set custom rules, manage permissions, and stop or delete your dot."
+    },
+    {
+      "title": "Get started with your dot",
+      "url": "https://learn.chatgpt.com/docs/dots/getting-started",
+      "mdUrl": "https://learn.chatgpt.com/docs/dots/getting-started.md",
+      "section": "Dots",
+      "description": "Set up your dot and learn how to work with it over time."
+    },
+    {
+      "title": "Tasks and memory",
+      "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
+      "mdUrl": "https://learn.chatgpt.com/docs/dots/tasks-and-memory.md",
+      "section": "Dots",
+      "description": "Understand assigned work, recurring tasks, and your dot's context"
+    },
+    {
+      "title": "Access tokens",
+      "url": "https://learn.chatgpt.com/docs/enterprise/access-tokens",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/access-tokens.md",
+      "section": "Enterprise",
+      "description": "Create and manage access tokens for Codex programmatic workflows"
+    },
+    {
+      "title": "Using the Admin plugin in ChatGPT",
+      "url": "https://learn.chatgpt.com/docs/enterprise/admin-plugin",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/admin-plugin.md",
+      "section": "Enterprise",
+      "description": "Manage supported administrative workflows, permissions, and approvals in ChatGPT"
+    },
+    {
+      "title": "Admin rollout guide",
+      "url": "https://learn.chatgpt.com/docs/enterprise/admin-setup",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/admin-setup.md",
+      "section": "Enterprise",
+      "description": "Plan, configure, and verify a ChatGPT Enterprise rollout across workspace and developer surfaces"
+    },
+    {
+      "title": "Agent Security",
+      "url": "https://learn.chatgpt.com/docs/enterprise/agent-security",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/agent-security.md",
+      "section": "Enterprise",
+      "description": "Manage Global policies and environment settings for ChatGPT and Codex"
+    },
+    {
+      "title": "Analytics API",
+      "url": "https://learn.chatgpt.com/docs/enterprise/analytics-api",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/analytics-api.md",
+      "section": "Enterprise",
+      "description": "Understand aggregated workspace reporting and Analytics API access"
+    },
+    {
+      "title": "Plugin controls",
+      "url": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors.md",
+      "section": "Enterprise",
+      "description": "Choose plugins for your team's work and manage who can install them, use connected apps, and take actions"
+    },
+    {
+      "title": "Set up and manage @ChatGPT in Slack and Microsoft Teams",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams.md",
+      "section": "Enterprise",
+      "description": "Install @ChatGPT, configure shared access, and manage your Slack or Microsoft Teams deployment."
+    },
+    {
+      "title": "Manage ChatGPT Space, pages, and slides",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-space",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/chatgpt-space.md",
+      "section": "Enterprise",
+      "description": "Manage Library sharing permissions in Space, understand existing-access limits, and help members share pages and slide decks."
+    },
+    {
+      "title": "ChatGPT cloud security",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security.md",
+      "section": "Enterprise",
+      "description": "Review cloud execution boundaries, connected accounts, browser and network controls, data retention, and audit visibility for ChatGPT"
+    },
+    {
+      "title": "ChatGPT local security",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security.md",
+      "section": "Enterprise",
+      "description": "Review local execution, device and browser access, managed policies, data handling, and audit limitations for ChatGPT"
+    },
+    {
+      "title": "ChatGPT task overview",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview.md",
+      "section": "Enterprise",
+      "description": "Understand local and cloud execution, network access, connected apps, privacy, and data retention for ChatGPT in Enterprise and Edu workspaces"
+    },
+    {
+      "title": "ChatGPT usage and cost",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost.md",
+      "section": "Enterprise",
+      "description": "Understand shared credit consumption, billing impact, spending controls, and role-based adoption planning for ChatGPT"
+    },
+    {
+      "title": "Local computer access for Work Cloud and dots",
+      "url": "https://learn.chatgpt.com/docs/enterprise/cloud-local-access",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/cloud-local-access.md",
+      "section": "Enterprise",
+      "description": "Review shared policies and compatibility, then enable local computer access separately for Work and dots"
+    },
+    {
+      "title": "Compliance API and audit events",
+      "url": "https://learn.chatgpt.com/docs/enterprise/compliance-api",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/compliance-api.md",
+      "section": "Enterprise",
+      "description": "Understand the purpose and administration boundary of the Compliance API"
+    },
+    {
+      "title": "Self-host Codex configuration for your team",
+      "url": "https://learn.chatgpt.com/docs/enterprise/configuration-server",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/configuration-server.md",
+      "section": "Enterprise",
+      "description": "Serve configuration defaults and required settings to Codex from an HTTPS endpoint you operate."
+    },
+    {
+      "title": "Connect to a gateway",
+      "url": "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway.md",
+      "section": "Enterprise",
+      "description": "Configure a model gateway and authenticate with native gateway OAuth, an API key, or a credential helper."
+    },
+    {
+      "title": "Connect Codex to Google Cloud Vertex AI",
+      "url": "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai.md",
+      "section": "Enterprise",
+      "description": "Configure Codex to send model requests through your Google Cloud project."
+    },
+    {
+      "title": "Desktop browser policies",
+      "url": "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies.md",
+      "section": "Enterprise",
+      "description": "Deploy and verify supported Chrome policies for the built-in desktop browser"
+    },
+    {
+      "title": "Manage dots permissions and capabilities",
+      "url": "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide.md",
+      "section": "Enterprise",
+      "description": "Configure dots access, manage personal dots, and review usage and admin activity in your Enterprise workspace."
+    },
+    {
+      "title": "Safety and security in dots",
+      "url": "https://learn.chatgpt.com/docs/enterprise/dots-security",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/dots-security.md",
+      "section": "Enterprise",
+      "description": "Review dots security controls, data handling, and audit and offboarding considerations"
+    },
+    {
+      "title": "Dynamic groups",
+      "url": "https://learn.chatgpt.com/docs/enterprise/dynamic-groups",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/dynamic-groups.md",
+      "section": "Enterprise",
+      "description": "Automatically manage group membership using SCIM user attributes"
+    },
+    {
+      "title": "Understand ChatGPT education plans",
+      "url": "https://learn.chatgpt.com/docs/enterprise/education-plans",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/education-plans.md",
+      "section": "Enterprise",
+      "description": "Compare education plans, help members get access, and manage work across multiple workspaces."
+    },
+    {
+      "title": "Gateway compatibility requirements",
+      "url": "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility.md",
+      "section": "Enterprise",
+      "description": "Check the gateway requirements for Codex"
+    },
+    {
+      "title": "Governance",
+      "url": "https://learn.chatgpt.com/docs/enterprise/governance",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/governance.md",
+      "section": "Enterprise",
+      "description": "Choose the appropriate analytics, usage, and audit surface for each administration question"
+    },
+    {
+      "title": "GPTs and Sharing",
+      "url": "https://learn.chatgpt.com/docs/enterprise/gpts-and-sharing",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/gpts-and-sharing.md",
+      "section": "Enterprise",
+      "description": "Manage GPT sharing, ownership, connected apps, and third-party actions across your workspace."
+    },
+    {
+      "title": "Groups and provisioning",
+      "url": "https://learn.chatgpt.com/docs/enterprise/groups-and-provisioning",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/groups-and-provisioning.md",
+      "section": "Enterprise",
+      "description": "Understand group membership sources and their workspace access boundary"
+    },
+    {
+      "title": "Best practices for ChatGPT Edu workspace configuration in higher education",
+      "url": "https://learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions.md",
+      "section": "Enterprise",
+      "description": "Configure higher education permissions with recommended roles, role matrices, and Admin plugin prompts"
+    },
+    {
+      "title": "Manage app updates",
+      "url": "https://learn.chatgpt.com/docs/enterprise/manage-app-updates",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/manage-app-updates.md",
+      "section": "Enterprise",
+      "description": "Control how your organization updates the ChatGPT desktop app on macOS and Windows"
+    },
+    {
+      "title": "Managed configuration",
+      "url": "https://learn.chatgpt.com/docs/enterprise/managed-configuration",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/managed-configuration.md",
+      "section": "Enterprise",
+      "description": "Configure requirements and defaults in Agent security and manage advanced or device-local settings"
+    },
+    {
+      "title": "Import and sync plugins from GitHub",
+      "url": "https://learn.chatgpt.com/docs/enterprise/plugin-management",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/plugin-management.md",
+      "section": "Enterprise",
+      "description": "Import and sync workspace plugins from GitHub"
+    },
+    {
+      "title": "Prisma AIRS",
+      "url": "https://learn.chatgpt.com/docs/enterprise/prisma-airs",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/prisma-airs.md",
+      "section": "Enterprise",
+      "description": "Connect Palo Alto Networks Prisma AIRS to scan Codex prompts"
+    },
+    {
+      "title": "Roles and workspace permissions",
+      "url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions.md",
+      "section": "Enterprise",
+      "description": "Separate ChatGPT workspace access from local runtime, API, plugin, and source-system controls"
+    },
+    {
+      "title": "Roll out a gateway",
+      "url": "https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway.md",
+      "section": "Enterprise",
+      "description": "Distribute and verify a Codex gateway connection for your organization"
+    },
+    {
+      "title": "Codex security cookbook",
+      "url": "https://learn.chatgpt.com/docs/enterprise/security-cookbook",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/security-cookbook.md",
+      "section": "Enterprise",
+      "description": "Configure, verify, and combine enterprise controls for Codex access, files, services, and actions"
+    },
+    {
+      "title": "Advanced deployments",
+      "url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview.md",
+      "section": "Enterprise",
+      "description": "Choose how local Codex clients authenticate, where model requests go, and how to roll out the configuration to your team."
+    },
+    {
+      "title": "Service accounts",
+      "url": "https://learn.chatgpt.com/docs/enterprise/service-accounts",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/service-accounts.md",
+      "section": "Enterprise",
+      "description": "Set up and manage service accounts for Codex automation in your ChatGPT workspace"
+    },
+    {
+      "title": "Workspace connections",
+      "url": "https://learn.chatgpt.com/docs/enterprise/shared-connections",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/shared-connections.md",
+      "section": "Enterprise",
+      "description": "Connect company-managed accounts for team tasks and ChatGPT in Slack and Microsoft Teams"
+    },
+    {
+      "title": "Sites administration",
+      "url": "https://learn.chatgpt.com/docs/enterprise/sites",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/sites.md",
+      "section": "Enterprise",
+      "description": "Plan site access, review publishing decisions, and maintain sites in your workspace"
+    },
+    {
+      "title": "Skill controls",
+      "url": "https://learn.chatgpt.com/docs/enterprise/skills",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/skills.md",
+      "section": "Enterprise",
+      "description": "Compare ChatGPT workspace, local filesystem, and plugin skill controls"
+    },
+    {
+      "title": "Set up and manage teams and Team Tasks",
+      "url": "https://learn.chatgpt.com/docs/enterprise/teams",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/teams.md",
+      "section": "Enterprise",
+      "description": "Set team and task permissions, configure shared connections, and create and manage recurring Team Tasks."
+    },
+    {
+      "title": "Usage insights for ChatGPT and Codex",
+      "url": "https://learn.chatgpt.com/docs/enterprise/usage-insights",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/usage-insights.md",
+      "section": "Enterprise",
+      "description": "Understand usage and credit consumption across ChatGPT and Codex, and assess the value of your team's workflows"
+    },
+    {
+      "title": "ChatGPT usage limits and spend controls",
+      "url": "https://learn.chatgpt.com/docs/enterprise/usage-limits",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/usage-limits.md",
+      "section": "Enterprise",
+      "description": "Understand when ChatGPT workspace credit controls can affect plan-dependent Codex usage"
+    },
+    {
+      "title": "User lifecycle management",
+      "url": "https://learn.chatgpt.com/docs/enterprise/user-lifecycle",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/user-lifecycle.md",
+      "section": "Enterprise",
+      "description": "Provision employees, update group-based permissions, and remove workspace access and Codex tokens"
+    },
+    {
+      "title": "Deploy the Windows app and Codex CLI",
+      "url": "https://learn.chatgpt.com/docs/enterprise/windows-deployment",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/windows-deployment.md",
+      "section": "Enterprise",
+      "description": "Deploy the Windows desktop app and Codex CLI with Intune, SCCM, or another enterprise management tool"
+    },
+    {
+      "title": "ChatGPT admin FAQ",
+      "url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq.md",
+      "section": "Enterprise",
+      "description": "Manage access, data, governance, observability, usage, and incident controls for ChatGPT"
+    },
+    {
+      "title": "Workspace analytics",
+      "url": "https://learn.chatgpt.com/docs/enterprise/workspace-analytics",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/workspace-analytics.md",
+      "section": "Enterprise",
+      "description": "Compare ChatGPT workspace analytics, Codex analytics, reporting APIs, and audit records"
+    },
+    {
+      "title": "Workspace model availability",
+      "url": "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability",
+      "mdUrl": "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability.md",
+      "section": "Enterprise",
+      "description": "Separate model access across ChatGPT, Codex in the ChatGPT desktop app, Codex CLI, the IDE extension, Codex cloud, and the OpenAI API Platform"
+    },
+    {
+      "title": "Codex Cloud (Legacy)",
+      "url": "https://learn.chatgpt.com/docs/environments/cloud-environment",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/cloud-environment.md",
+      "section": "Environments",
+      "description": "Configure legacy environments for Code Review and the Linear and GitHub integrations"
+    },
+    {
+      "title": "Cloud environments",
+      "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/cloud-environments.md",
+      "section": "Environments",
+      "description": "Create, configure, and share reusable environments for tasks in Codex Cloud"
+    },
+    {
+      "title": "Set up a dev box",
+      "url": "https://learn.chatgpt.com/docs/environments/dev-box",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/dev-box.md",
+      "section": "Environments",
+      "description": "Connect Codex to a persistent remote development host over SSH, using a private Amazon EC2 instance as an example."
+    },
+    {
+      "title": "Worktrees",
+      "url": "https://learn.chatgpt.com/docs/environments/git-worktrees",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/git-worktrees.md",
+      "section": "Environments",
+      "description": "Use Git worktrees in Codex to run chats in parallel"
+    },
+    {
+      "title": "Local environments",
+      "url": "https://learn.chatgpt.com/docs/environments/local-environment",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/local-environment.md",
+      "section": "Environments",
+      "description": "Configure common actions and setup scripts for worktrees"
+    },
+    {
+      "title": "Codex environments",
+      "url": "https://learn.chatgpt.com/docs/environments/modes",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/modes.md",
+      "section": "Environments",
+      "description": "Choose where a Codex chat runs and how its files stay isolated"
+    },
+    {
+      "title": "Run Codex with an NFS home directory",
+      "url": "https://learn.chatgpt.com/docs/environments/network-file-systems",
+      "mdUrl": "https://learn.chatgpt.com/docs/environments/network-file-systems.md",
+      "section": "Environments",
+      "description": "Configure a shared Codex home for interactive work across Linux hosts."
+    },
+    {
+      "title": "Model Context Protocol",
+      "url": "https://learn.chatgpt.com/docs/extend/mcp",
+      "mdUrl": "https://learn.chatgpt.com/docs/extend/mcp.md",
+      "section": "Extend",
+      "description": "Connect ChatGPT and Codex to your tools and information."
+    },
+    {
+      "title": "Record & Replay",
+      "url": "https://learn.chatgpt.com/docs/extend/record-and-replay",
+      "mdUrl": "https://learn.chatgpt.com/docs/extend/record-and-replay.md",
+      "section": "Extend",
+      "description": "Show ChatGPT or Codex a workflow once and turn it into a reusable skill"
+    },
+    {
+      "title": "Feature Maturity",
+      "url": "https://learn.chatgpt.com/docs/feature-maturity",
+      "mdUrl": "https://learn.chatgpt.com/docs/feature-maturity.md",
+      "section": "Feature Maturity",
+      "description": "How to interpret feature maturity levels in ChatGPT releases"
+    },
+    {
+      "title": "Features",
+      "url": "https://learn.chatgpt.com/docs/features",
+      "mdUrl": "https://learn.chatgpt.com/docs/features.md",
+      "section": "Features",
+      "description": "Explore workflows, capabilities, commands, and settings in ChatGPT"
+    },
+    {
+      "title": "Codex Micro",
+      "url": "https://learn.chatgpt.com/docs/features/codex-micro",
+      "mdUrl": "https://learn.chatgpt.com/docs/features/codex-micro.md",
+      "section": "Features",
+      "description": "Your command center for Codex chats."
+    },
+    {
+      "title": "Composer Predictions",
+      "url": "https://learn.chatgpt.com/docs/features/composer-predictions",
+      "mdUrl": "https://learn.chatgpt.com/docs/features/composer-predictions.md",
+      "section": "Features",
+      "description": "Get suggestions for your next message."
+    },
+    {
+      "title": "Skydive",
+      "url": "https://learn.chatgpt.com/docs/features/skydive",
+      "mdUrl": "https://learn.chatgpt.com/docs/features/skydive.md",
+      "section": "Features",
+      "description": "Control your Mac by voice and steer ChatGPT as it works."
+    },
+    {
+      "title": "ChatGPT Voice",
+      "url": "https://learn.chatgpt.com/docs/features/voice",
+      "mdUrl": "https://learn.chatgpt.com/docs/features/voice.md",
+      "section": "Features",
+      "description": "Talk to ChatGPT or Codex in the desktop app."
+    },
+    {
+      "title": "Get started with ChatGPT",
+      "url": "https://learn.chatgpt.com/docs/get-started-with-chatgpt",
+      "mdUrl": "https://learn.chatgpt.com/docs/get-started-with-chatgpt.md",
+      "section": "Get Started With Chatgpt",
+      "description": "Choose thinking effort for a quick answer or a longer task, add context, and refine the result."
+    },
+    {
+      "title": "Codex GitHub Action",
+      "url": "https://learn.chatgpt.com/docs/github-action",
+      "mdUrl": "https://learn.chatgpt.com/docs/github-action.md",
+      "section": "Github Action",
+      "description": "Trigger Codex actions from GitHub Events"
+    },
+    {
+      "title": "Glossary",
+      "url": "https://learn.chatgpt.com/docs/glossary",
+      "mdUrl": "https://learn.chatgpt.com/docs/glossary.md",
+      "section": "Glossary",
+      "description": "Definitions for common Codex terms and concepts"
+    },
+    {
+      "title": "Hooks",
+      "url": "https://learn.chatgpt.com/docs/hooks",
+      "mdUrl": "https://learn.chatgpt.com/docs/hooks.md",
+      "section": "Hooks",
+      "description": "Run scripts or MCP tools during the Codex lifecycle"
+    },
+    {
+      "title": "Image generation",
+      "url": "https://learn.chatgpt.com/docs/image-generation",
+      "mdUrl": "https://learn.chatgpt.com/docs/image-generation.md",
+      "section": "Image Generation",
+      "description": "Generate and edit images in ChatGPT"
+    },
+    {
+      "title": "Image inputs",
+      "url": "https://learn.chatgpt.com/docs/image-inputs",
+      "mdUrl": "https://learn.chatgpt.com/docs/image-inputs.md",
+      "section": "Image Inputs",
+      "description": "Attach screenshots, diagrams, and visual references to ChatGPT prompts"
+    },
+    {
+      "title": "Import from another agent",
+      "url": "https://learn.chatgpt.com/docs/import",
+      "mdUrl": "https://learn.chatgpt.com/docs/import.md",
+      "section": "Import",
+      "description": "Bring supported setup and recent work from another agent into ChatGPT or Codex."
+    },
+    {
+      "title": "Integrated terminal",
+      "url": "https://learn.chatgpt.com/docs/integrated-terminal",
+      "mdUrl": "https://learn.chatgpt.com/docs/integrated-terminal.md",
+      "section": "Integrated Terminal",
+      "description": "Run commands and inspect output without leaving your chat"
+    },
+    {
+      "title": "ChatGPT desktop app for Linux",
+      "url": "https://learn.chatgpt.com/docs/linux/linux-app",
+      "mdUrl": "https://learn.chatgpt.com/docs/linux/linux-app.md",
+      "section": "Linux",
+      "description": "Install and update ChatGPT on supported Ubuntu, Debian, Fedora, and Arch Linux desktop distributions"
+    },
+    {
+      "title": "Combined ChatGPT docs",
+      "url": "https://learn.chatgpt.com/docs/llms-full.txt",
+      "mdUrl": "https://learn.chatgpt.com/docs/llms-full.txt",
+      "section": "Documentation sets",
+      "description": "Single-file Markdown export of ChatGPT and Codex guides and references."
+    },
+    {
+      "title": "Long-running work",
+      "url": "https://learn.chatgpt.com/docs/long-running-work",
+      "mdUrl": "https://learn.chatgpt.com/docs/long-running-work.md",
+      "section": "Long Running Work",
+      "description": "Keep multi-step work focused with clear outcomes and completion criteria"
+    },
+    {
+      "title": "Codex MCP server removal",
+      "url": "https://learn.chatgpt.com/docs/mcp-server",
+      "mdUrl": "https://learn.chatgpt.com/docs/mcp-server.md",
+      "section": "Mcp Server",
+      "description": "Migrate from the removed Codex MCP server to the app server"
+    },
+    {
+      "title": "Moving your custom GPT workflows to plugins",
+      "url": "https://learn.chatgpt.com/docs/migrate-custom-gpts",
+      "mdUrl": "https://learn.chatgpt.com/docs/migrate-custom-gpts.md",
+      "section": "Migrate Custom Gpts",
+      "description": "Guidance for Enterprise admins preparing their workspace and GPT creators migrating, testing, and sharing replacement plugins."
+    },
+    {
+      "title": "Codex on mobile",
+      "url": "https://learn.chatgpt.com/docs/mobile",
+      "mdUrl": "https://learn.chatgpt.com/docs/mobile.md",
+      "section": "Mobile",
+      "description": "Start, guide, approve, and review Codex tasks on a connected computer from your phone."
+    },
+    {
+      "title": "Model selection",
+      "url": "https://learn.chatgpt.com/docs/model-selection",
+      "mdUrl": "https://learn.chatgpt.com/docs/model-selection.md",
+      "section": "Model Selection",
+      "description": "Find the right model for your use case"
+    },
+    {
+      "title": "Models",
+      "url": "https://learn.chatgpt.com/docs/models",
+      "mdUrl": "https://learn.chatgpt.com/docs/models.md",
+      "section": "Models",
+      "description": "Choose a model and thinking effort in ChatGPT or Codex"
+    },
+    {
+      "title": "Non-interactive mode",
+      "url": "https://learn.chatgpt.com/docs/non-interactive-mode",
+      "mdUrl": "https://learn.chatgpt.com/docs/non-interactive-mode.md",
+      "section": "Non Interactive Mode",
+      "description": "Use `codex exec` to run Codex in scripts and CI"
+    },
+    {
+      "title": "Notifications",
+      "url": "https://learn.chatgpt.com/docs/notifications",
+      "mdUrl": "https://learn.chatgpt.com/docs/notifications.md",
+      "section": "Notifications",
+      "description": "Choose how ChatGPT notifies you when work needs attention"
+    },
+    {
+      "title": "Open Source",
+      "url": "https://learn.chatgpt.com/docs/open-source",
+      "mdUrl": "https://learn.chatgpt.com/docs/open-source.md",
+      "section": "Open Source",
+      "description": "Open-source components of Codex and where to collaborate"
+    },
+    {
+      "title": "Permissions",
+      "url": "https://learn.chatgpt.com/docs/permission-modes",
+      "mdUrl": "https://learn.chatgpt.com/docs/permission-modes.md",
+      "section": "Permission Modes",
+      "description": "Choose what ChatGPT can do on your computer and when it asks for approval"
+    },
+    {
+      "title": "Permissions",
+      "url": "https://learn.chatgpt.com/docs/permissions",
+      "mdUrl": "https://learn.chatgpt.com/docs/permissions.md",
+      "section": "Permissions",
+      "description": "Configure beta Codex permission profiles for filesystem and network access"
+    },
+    {
+      "title": "Personalize ChatGPT",
+      "url": "https://learn.chatgpt.com/docs/personalize",
+      "mdUrl": "https://learn.chatgpt.com/docs/personalize.md",
+      "section": "Personalize",
+      "description": "Set preferences and carry useful context across chats"
+    },
+    {
+      "title": "Pets",
+      "url": "https://learn.chatgpt.com/docs/pets",
+      "mdUrl": "https://learn.chatgpt.com/docs/pets.md",
+      "section": "Pets",
+      "description": "Choose a companion, start chats from your desktop, and follow activity"
+    },
+    {
+      "title": "Plugins",
+      "url": "https://learn.chatgpt.com/docs/plugins",
+      "mdUrl": "https://learn.chatgpt.com/docs/plugins.md",
+      "section": "Plugins",
+      "description": "Browse, install, and use plugins on supported ChatGPT and Codex surfaces"
+    },
+    {
+      "title": "Pricing",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "mdUrl": "https://learn.chatgpt.com/docs/pricing.md",
+      "section": "Pricing",
+      "description": "Compare ChatGPT and Codex plans, usage limits, credits, and feature availability."
+    },
+    {
+      "title": "Projects and chats",
+      "url": "https://learn.chatgpt.com/docs/projects",
+      "mdUrl": "https://learn.chatgpt.com/docs/projects.md",
+      "section": "Projects",
+      "description": "Keep related chats, files, and sources together in ChatGPT"
+    },
+    {
+      "title": "Prompting",
+      "url": "https://learn.chatgpt.com/docs/prompting",
+      "mdUrl": "https://learn.chatgpt.com/docs/prompting.md",
+      "section": "Prompting",
+      "description": "Write prompts for quick answers, multi-step tasks, and coding in ChatGPT and Codex"
+    },
+    {
+      "title": "Quickstart",
+      "url": "https://learn.chatgpt.com/docs/quickstart",
+      "mdUrl": "https://learn.chatgpt.com/docs/quickstart.md",
+      "section": "Quickstart",
+      "description": "Sign in to ChatGPT on the web, on desktop, or on your phone and send your first message."
+    },
+    {
+      "title": "ChatGPT desktop app commands",
+      "url": "https://learn.chatgpt.com/docs/reference/commands",
+      "mdUrl": "https://learn.chatgpt.com/docs/reference/commands.md",
+      "section": "App",
+      "description": "Reference for commands and keyboard shortcuts"
+    },
+    {
+      "title": "ChatGPT desktop app settings",
+      "url": "https://learn.chatgpt.com/docs/reference/settings",
+      "mdUrl": "https://learn.chatgpt.com/docs/reference/settings.md",
+      "section": "App",
+      "description": "Configure app behavior and preferences"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://learn.chatgpt.com/docs/reference/troubleshooting",
+      "mdUrl": "https://learn.chatgpt.com/docs/reference/troubleshooting.md",
+      "section": "Reference",
+      "description": "FAQ and fixes for common ChatGPT desktop app issues"
+    },
+    {
+      "title": "Remote connections",
+      "url": "https://learn.chatgpt.com/docs/remote-connections",
+      "mdUrl": "https://learn.chatgpt.com/docs/remote-connections.md",
+      "section": "Remote Connections",
+      "description": "Use Codex on mobile to access work on a connected computer, or connect the ChatGPT desktop app to projects over SSH"
+    },
+    {
+      "title": "Sandbox",
+      "url": "https://learn.chatgpt.com/docs/sandboxing",
+      "mdUrl": "https://learn.chatgpt.com/docs/sandboxing.md",
+      "section": "Sandboxing",
+      "description": "How sandboxing works across ChatGPT and Codex clients"
+    },
+    {
+      "title": "Auto-review",
+      "url": "https://learn.chatgpt.com/docs/sandboxing/auto-review",
+      "mdUrl": "https://learn.chatgpt.com/docs/sandboxing/auto-review.md",
+      "section": "Sandboxing",
+      "description": "How Codex reviews approval requests and how to configure the reviewer's policy"
+    },
+    {
+      "title": "Security",
+      "url": "https://learn.chatgpt.com/docs/security-administration",
+      "mdUrl": "https://learn.chatgpt.com/docs/security-administration.md",
+      "section": "Security Administration",
+      "description": "Manage permissions, security, and safety controls for ChatGPT and Codex developer tools"
+    },
+    {
+      "title": "Codex Security",
+      "url": "https://learn.chatgpt.com/docs/security",
+      "mdUrl": "https://learn.chatgpt.com/docs/security.md",
+      "section": "Security",
+      "description": "Scan code, investigate findings, and review fixes with Codex Security."
+    },
+    {
+      "title": "Codex Security CLI quickstart",
+      "url": "https://learn.chatgpt.com/docs/security/cli",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli.md",
+      "section": "Security",
+      "description": "Sign in, scan a local repository, and review the scan scope and findings."
+    },
+    {
+      "title": "Run bulk security scans",
+      "url": "https://learn.chatgpt.com/docs/security/cli/bulk-scans",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli/bulk-scans.md",
+      "section": "Security",
+      "description": "Discover GitHub repositories or run resumable security scans from a CSV inventory."
+    },
+    {
+      "title": "Codex Security CI/CD overview",
+      "url": "https://learn.chatgpt.com/docs/security/cli/ci",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli/ci.md",
+      "section": "Security",
+      "description": "Choose a CI integration, prepare scan access, and decide how findings and scan coverage affect your pipeline."
+    },
+    {
+      "title": "Run Codex Security in GitHub Actions",
+      "url": "https://learn.chatgpt.com/docs/security/cli/ci/github",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli/ci/github.md",
+      "section": "Security",
+      "description": "Scan pull requests and repositories with the Codex Security Action, save reports, upload SARIF, and configure enforcement."
+    },
+    {
+      "title": "Run Codex Security in GitLab CI/CD",
+      "url": "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli/ci/gitlab.md",
+      "section": "Security",
+      "description": "Scan GitLab merge requests and branches, publish SARIF findings, and optionally open draft merge requests with verified fixes."
+    },
+    {
+      "title": "Codex Security CLI FAQ",
+      "url": "https://learn.chatgpt.com/docs/security/cli/faq",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli/faq.md",
+      "section": "Security",
+      "description": "Answers about Codex Security scans, findings, false positives, coverage, cost, and CI."
+    },
+    {
+      "title": "Codex Security CLI reference",
+      "url": "https://learn.chatgpt.com/docs/security/cli/reference",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/cli/reference.md",
+      "section": "Security",
+      "description": "Arguments, output formats, scan artifacts, and exit codes for the Codex Security CLI."
+    },
+    {
+      "title": "Daybreak Defense Factory FAQ",
+      "url": "https://learn.chatgpt.com/docs/security/faq",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/faq.md",
+      "section": "Security",
+      "description": "Understand cloud scan results, validation, patches, and commit monitoring."
+    },
+    {
+      "title": "Review findings and fixes in Daybreak",
+      "url": "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/findings-and-fixes.md",
+      "section": "Security",
+      "description": "Triage a finding, compare evidence from different scanners, and review a patch before opening a pull request."
+    },
+    {
+      "title": "Daybreak notifications",
+      "url": "https://learn.chatgpt.com/docs/security/notifications",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/notifications.md",
+      "section": "Security",
+      "description": "Connect a webhook to Daybreak, choose scan events, and use JSON schemas and examples to build your receiver."
+    },
+    {
+      "title": "Codex Security plugin quickstart",
+      "url": "https://learn.chatgpt.com/docs/security/plugin",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin.md",
+      "section": "Security",
+      "description": "Install the Codex Security plugin, run your first read-only scan, and review the result in Codex."
+    },
+    {
+      "title": "Codex Security plugin changelog",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/changelog",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/changelog.md",
+      "section": "Security",
+      "description": "Notable user-facing changes to the Codex Security plugin."
+    },
+    {
+      "title": "Review code changes for security",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/code-changes",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/code-changes.md",
+      "section": "Security",
+      "description": "Review pull requests and local changes for security regressions manually or in CI/CD."
+    },
+    {
+      "title": "Run a deep security scan",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/deep-scans",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/deep-scans.md",
+      "section": "Security",
+      "description": "Run repeated security reviews of a repository or folder and set limits on concurrency and duration."
+    },
+    {
+      "title": "Export and track security findings",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/export-findings",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/export-findings.md",
+      "section": "Security",
+      "description": "Export scan results or create issues and draft advisories."
+    },
+    {
+      "title": "Fix and verify security findings",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/fix-findings",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/fix-findings.md",
+      "section": "Security",
+      "description": "Generate a patch for a finding and verify that it fixes the issue."
+    },
+    {
+      "title": "Run a Codex Security scan",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/scans",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/scans.md",
+      "section": "Security",
+      "description": "Scan a repository."
+    },
+    {
+      "title": "Propose security hardening",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/security-hardening",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/security-hardening.md",
+      "section": "Security",
+      "description": "Compare architectural changes and their security and engineering tradeoffs."
+    },
+    {
+      "title": "Triage a backlog",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/triage-backlog.md",
+      "section": "Security",
+      "description": "Review existing security findings against a repository and order follow-up work."
+    },
+    {
+      "title": "Write vulnerability reports",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports.md",
+      "section": "Security",
+      "description": "Turn findings, disclosure notes, source, and proof-of-concept material into vulnerability reports with supporting evidence."
+    },
+    {
+      "title": "Use the Codex Security workbench",
+      "url": "https://learn.chatgpt.com/docs/security/plugin/workbench",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/plugin/workbench.md",
+      "section": "Security",
+      "description": "Start security scans, review findings, and inspect repository history in the Codex desktop app."
+    },
+    {
+      "title": "Import scanner findings into Daybreak",
+      "url": "https://learn.chatgpt.com/docs/security/scanner-imports",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/scanner-imports.md",
+      "section": "Security",
+      "description": "Connect Wiz, Snyk Open Source, or Endor Labs, upload a scanner report, and choose which assessed findings to share."
+    },
+    {
+      "title": "Codex Security TypeScript SDK",
+      "url": "https://learn.chatgpt.com/docs/security/sdk",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/sdk.md",
+      "section": "Security",
+      "description": "Run Codex Security scans from TypeScript, select targets, inspect results, and manage scan lifecycle."
+    },
+    {
+      "title": "Security Review",
+      "url": "https://learn.chatgpt.com/docs/security/security-review",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/security-review.md",
+      "section": "Security",
+      "description": "Configure and run security reviews for GitHub pull requests."
+    },
+    {
+      "title": "Set up Daybreak Defense Factory",
+      "url": "https://learn.chatgpt.com/docs/security/setup",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/setup.md",
+      "section": "Security",
+      "description": "Connect GitHub, run your first security scan, and choose how to check future changes."
+    },
+    {
+      "title": "Improve the repository threat model",
+      "url": "https://learn.chatgpt.com/docs/security/threat-model",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/threat-model.md",
+      "section": "Security",
+      "description": "Add deployment context and security assumptions to a monitored repository's threat model."
+    },
+    {
+      "title": "Sign in with ChatGPT",
+      "url": "https://learn.chatgpt.com/docs/sign-in-with-chatgpt",
+      "mdUrl": "https://learn.chatgpt.com/docs/sign-in-with-chatgpt.md",
+      "section": "Sign In With Chatgpt",
+      "description": "Use your ChatGPT account in other apps, with usage limits that keep you in control."
+    },
+    {
+      "title": "Sites",
+      "url": "https://learn.chatgpt.com/docs/sites",
+      "mdUrl": "https://learn.chatgpt.com/docs/sites.md",
+      "section": "Sites",
+      "description": "Build and share a website by describing it in ChatGPT or Codex"
+    },
+    {
+      "title": "Create a site",
+      "url": "https://learn.chatgpt.com/docs/sites/creating-a-site",
+      "mdUrl": "https://learn.chatgpt.com/docs/sites/creating-a-site.md",
+      "section": "Sites",
+      "description": "Describe, build, and refine a website in ChatGPT or Codex"
+    },
+    {
+      "title": "Data and connections",
+      "url": "https://learn.chatgpt.com/docs/sites/data-and-connections",
+      "mdUrl": "https://learn.chatgpt.com/docs/sites/data-and-connections.md",
+      "section": "Sites",
+      "description": "Save records, connect apps, and add sign-in to your site"
+    },
+    {
+      "title": "Manage a site",
+      "url": "https://learn.chatgpt.com/docs/sites/managing-a-site",
+      "mdUrl": "https://learn.chatgpt.com/docs/sites/managing-a-site.md",
+      "section": "Sites",
+      "description": "Review analytics, change domains and settings, and manage site versions"
+    },
+    {
+      "title": "Publish and share",
+      "url": "https://learn.chatgpt.com/docs/sites/publishing-and-sharing",
+      "mdUrl": "https://learn.chatgpt.com/docs/sites/publishing-and-sharing.md",
+      "section": "Sites",
+      "description": "Review your site, choose its audience, and collaborate with editors"
+    },
+    {
+      "title": "Usage and cost",
+      "url": "https://learn.chatgpt.com/docs/sites/usage-and-cost",
+      "mdUrl": "https://learn.chatgpt.com/docs/sites/usage-and-cost.md",
+      "section": "Sites",
+      "description": "Check hosting allowances and usage rates for Sites, and estimate your monthly cost"
+    },
+    {
+      "title": "Skills & Plugins",
+      "url": "https://learn.chatgpt.com/docs/skills-and-plugins",
+      "mdUrl": "https://learn.chatgpt.com/docs/skills-and-plugins.md",
+      "section": "Skills And Plugins",
+      "description": "Add reusable workflows, expertise, and connected tools to ChatGPT and Codex"
+    },
+    {
+      "title": "ChatGPT Space",
+      "url": "https://learn.chatgpt.com/docs/space",
+      "mdUrl": "https://learn.chatgpt.com/docs/space.md",
+      "section": "Space",
+      "description": "A home for your pages, slides, files, and shared work with ChatGPT"
+    },
+    {
+      "title": "Work with agents in Space",
+      "url": "https://learn.chatgpt.com/docs/space/agents",
+      "mdUrl": "https://learn.chatgpt.com/docs/space/agents.md",
+      "section": "Space",
+      "description": "Ask ChatGPT or a dot to draft, research, and revise a page"
+    },
+    {
+      "title": "Collaborate in Space",
+      "url": "https://learn.chatgpt.com/docs/space/collaboration",
+      "mdUrl": "https://learn.chatgpt.com/docs/space/collaboration.md",
+      "section": "Space",
+      "description": "Share pages, slides, and Spaces with the right people and permissions"
+    },
+    {
+      "title": "Get started with ChatGPT Space",
+      "url": "https://learn.chatgpt.com/docs/space/getting-started",
+      "mdUrl": "https://learn.chatgpt.com/docs/space/getting-started.md",
+      "section": "Space",
+      "description": "Create a page or slide deck, add your context, and work with ChatGPT"
+    },
+    {
+      "title": "Work with pages",
+      "url": "https://learn.chatgpt.com/docs/space/pages",
+      "mdUrl": "https://learn.chatgpt.com/docs/space/pages.md",
+      "section": "Space",
+      "description": "Create, organize, and edit pages with ChatGPT and collaborators"
+    },
+    {
+      "title": "Review GitHub pull requests with Codex",
+      "url": "https://learn.chatgpt.com/docs/third-party/github",
+      "mdUrl": "https://learn.chatgpt.com/docs/third-party/github.md",
+      "section": "Third Party",
+      "description": "Set up Code Review and Security Review for GitHub pull requests, request reviews with @codex review and @codex security review, enable automatic reviews, and write custom review rules in AGENTS.md."
+    },
+    {
+      "title": "Review GitLab merge requests with Codex",
+      "url": "https://learn.chatgpt.com/docs/third-party/gitlab",
+      "mdUrl": "https://learn.chatgpt.com/docs/third-party/gitlab.md",
+      "section": "Third Party",
+      "description": "Set up Code Review for GitLab merge requests, request reviews with @codex review, enable automatic reviews, and write custom review rules in AGENTS.md."
+    },
+    {
+      "title": "Use Codex in Linear",
+      "url": "https://learn.chatgpt.com/docs/third-party/linear",
+      "mdUrl": "https://learn.chatgpt.com/docs/third-party/linear.md",
+      "section": "Third Party",
+      "description": "Run Codex chats from Linear issues"
+    },
+    {
+      "title": "Use ChatGPT in Slack",
+      "url": "https://learn.chatgpt.com/docs/third-party/slack",
+      "mdUrl": "https://learn.chatgpt.com/docs/third-party/slack.md",
+      "section": "Third Party",
+      "description": "Start requests in Slack and delegate repository work to Codex Cloud"
+    },
+    {
+      "title": "Use ChatGPT for work",
+      "url": "https://learn.chatgpt.com/docs/use-chatgpt-for-work",
+      "mdUrl": "https://learn.chatgpt.com/docs/use-chatgpt-for-work.md",
+      "section": "Use Chatgpt For Work",
+      "description": "Get the most out of ChatGPT and learn how to use it for work."
+    },
+    {
+      "title": "Visualizations",
+      "url": "https://learn.chatgpt.com/docs/visualizations",
+      "mdUrl": "https://learn.chatgpt.com/docs/visualizations.md",
+      "section": "Visualizations",
+      "description": "Turn ideas and information into interactive visual explanations in ChatGPT"
+    },
+    {
+      "title": "Web search",
+      "url": "https://learn.chatgpt.com/docs/web-search",
+      "mdUrl": "https://learn.chatgpt.com/docs/web-search.md",
+      "section": "Web Search",
+      "description": "Search the web while you work in ChatGPT"
+    },
+    {
+      "title": "ChatGPT on the web",
+      "url": "https://learn.chatgpt.com/docs/web",
+      "mdUrl": "https://learn.chatgpt.com/docs/web.md",
+      "section": "Web",
+      "description": "Use ChatGPT on the web to research, analyze, and create files."
+    },
+    {
+      "title": "Site tools",
+      "url": "https://learn.chatgpt.com/docs/webmcp",
+      "mdUrl": "https://learn.chatgpt.com/docs/webmcp.md",
+      "section": "Webmcp",
+      "description": "Use WebMCP to give AI agents a direct way to work with your website"
+    },
+    {
+      "title": "What's new",
+      "url": "https://learn.chatgpt.com/docs/whats-new",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new.md",
+      "section": "Whats New",
+      "description": "A weekly digest of ChatGPT and Codex features that can change how you work"
+    },
+    {
+      "title": "Chat and Work are now in one place",
+      "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/chat-and-work.md",
+      "section": "Whats New",
+      "description": "Go from a quick question to creating files or taking action on the web in the same ChatGPT conversation."
+    },
+    {
+      "title": "DevDay 2026",
+      "url": "https://learn.chatgpt.com/docs/whats-new/devday-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/devday-2026.md",
+      "section": "Whats New",
+      "description": "DevDay updates across ChatGPT, Codex, Sites, plugins, the API, and Enterprise."
+    },
+    {
+      "title": "Text your dot",
+      "url": "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026.md",
+      "section": "Whats New",
+      "description": "Reach your dot through iMessage or RCS on Android."
+    },
+    {
+      "title": "Create your dot in the ChatGPT mobile app",
+      "url": "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026.md",
+      "section": "Whats New",
+      "description": "This week in dots: mobile setup, more context from ChatGPT and Codex, and improvements to browsing, notifications, and everyday use."
+    },
+    {
+      "title": "GPT-6.2",
+      "url": "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol.md",
+      "section": "Whats New",
+      "description": "See what GPT-6.2 brings to the Responses API, Codex, and ChatGPT Work, including conversation settings, speed options, and model availability."
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra.md",
+      "section": "Whats New",
+      "description": "GPT-6.3 Astra brings stronger coding and design skills to ChatGPT, Codex, and the API. It can now analyze audio and video directly."
+    },
+    {
+      "title": "November 2–6, 2026",
+      "url": "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026.md",
+      "section": "Whats New",
+      "description": "Reply and share on iOS, give feedback in conversation, and continue tasks more reliably on Windows."
+    },
+    {
+      "title": "October 26–30, 2026",
+      "url": "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026.md",
+      "section": "Whats New"
+    },
+    {
+      "title": "October 5–9, 2026",
+      "url": "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026.md",
+      "section": "Whats New"
+    },
+    {
+      "title": "September 28–October 2, 2026",
+      "url": "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
+      "mdUrl": "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026.md",
+      "section": "Whats New"
+    },
+    {
+      "title": "ChatGPT desktop app for Windows",
+      "url": "https://learn.chatgpt.com/docs/windows/windows-app",
+      "mdUrl": "https://learn.chatgpt.com/docs/windows/windows-app.md",
+      "section": "App",
+      "description": "Use ChatGPT on Windows with native sandbox and PowerShell support"
+    },
+    {
+      "title": "Windows sandbox",
+      "url": "https://learn.chatgpt.com/docs/windows/windows-sandbox",
+      "mdUrl": "https://learn.chatgpt.com/docs/windows/windows-sandbox.md",
+      "section": "Windows",
+      "description": "Configure and troubleshoot the native Codex sandbox on Windows"
+    },
+    {
+      "title": "WSL",
+      "url": "https://learn.chatgpt.com/docs/windows/wsl",
+      "mdUrl": "https://learn.chatgpt.com/docs/windows/wsl.md",
+      "section": "Windows",
+      "description": "Run and troubleshoot Codex in Windows Subsystem for Linux"
+    },
+    {
+      "title": "Working with agents",
+      "url": "https://learn.chatgpt.com/docs/working-with-agents",
+      "mdUrl": "https://learn.chatgpt.com/docs/working-with-agents.md",
+      "section": "Working With Agents",
+      "description": "Understand how AI agents work and how to guide them while staying in control."
+    },
+    {
+      "title": "Best practices",
+      "url": "https://learn.chatgpt.com/guides/best-practices",
+      "mdUrl": "https://learn.chatgpt.com/guides/best-practices.md",
+      "section": "Learn",
+      "description": "Getting started with Codex and proven practices for better results"
+    },
+    {
+      "title": "Building an AI-Native Engineering Team",
+      "url": "https://learn.chatgpt.com/guides/build-ai-native-engineering-team",
+      "mdUrl": "https://learn.chatgpt.com/guides/build-ai-native-engineering-team.md",
+      "section": "Guides",
+      "description": "How coding agents speed up the software development lifecycle"
+    },
+    {
+      "title": "Prompting GPT-6.2 in Codex",
+      "url": "https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra",
+      "mdUrl": "https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra.md",
+      "section": "Learn",
+      "description": "Choose reasoning effort, delegate parallel work, and refine visual assets with the GPT-6.2 model family in Codex."
+    },
+    {
+      "title": "From concept art to editable SVGs and 3D scenes",
+      "url": "https://learn.chatgpt.com/guides/svg-3d-design",
+      "mdUrl": "https://learn.chatgpt.com/guides/svg-3d-design.md",
+      "section": "Learn",
+      "description": "Use GPT Image references and Astra to design editable icons, animate SVG illustrations with JavaScript, and art direct 3D scenes."
+    },
+    {
+      "title": "Resources",
+      "url": "https://learn.chatgpt.com/resources",
+      "mdUrl": "https://learn.chatgpt.com/resources.md",
+      "section": "Resources",
+      "description": "Find Codex videos, community programs, and OpenAI resources"
+    },
+    {
+      "title": "ChatGPT use cases",
+      "url": "https://learn.chatgpt.com/use-cases/llms.txt",
+      "mdUrl": "https://learn.chatgpt.com/use-cases/llms.txt",
+      "section": "Documentation sets",
+      "description": "Generated index of practical ChatGPT and Codex workflows and curated collections."
+    },
+    {
+      "title": "Videos",
+      "url": "https://learn.chatgpt.com/videos",
+      "mdUrl": "https://learn.chatgpt.com/videos.md",
+      "section": "Videos",
+      "description": "Learn how to use ChatGPT and Codex with demos, walkthroughs, and talks"
+    }
+  ],
+  "releases": [
+    {
+      "id": "release:openai/codex:rust-v0.179.0-alpha.4",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.179.0-alpha.4",
+      "title": "codex rust-v0.179.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "publishedAt": "2026-12-15T14:08:41Z",
+      "summary": "Release 0.179.0-alpha.4"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.179.0-alpha.3",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.179.0-alpha.3",
+      "title": "codex 0.179.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "publishedAt": "2026-12-15T04:11:44Z",
+      "summary": "Release 0.179.0-alpha.3"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.179.0-alpha.2",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.179.0-alpha.2",
+      "title": "codex 0.179.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "publishedAt": "2026-12-14T22:13:53Z",
+      "summary": "Release 0.179.0-alpha.2"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.178.0-alpha.7",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.178.0-alpha.7",
+      "title": "codex 0.178.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "publishedAt": "2026-12-14T20:15:22Z",
+      "summary": "Release 0.178.0-alpha.7"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.180.0-alpha.1",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.180.0-alpha.1",
+      "title": "codex rust-v0.180.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+      "publishedAt": "2026-12-14T19:24:01Z",
+      "summary": "Release 0.180.0-alpha.1"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+id: openai-codex
+name: OpenAI Codex
+category: agent_harness
+order: 9
+tagline: Open-source Rust CLI, Codex SDK, IDE & cloud coding agent with AGENTS.md, sandbox rules, Skills, and subagents.
+docsHomeUrl: https://developers.openai.com/codex
+changelogUrl: https://github.com/openai/codex/releases
+llmsTxt:
+  url: https://developers.openai.com/codex/llms.txt
+  expectedDomains:
+    - developers.openai.com
+    - learn.chatgpt.com
+  rawMdPattern: Append .md to learn.chatgpt.com/docs/* pages indexed by codex/llms.txt
+canonicalSdks:
+  - language: CLI
+    packageName: "@openai/codex"
+    installCmd: npm install -g @openai/codex
+    repo: openai/codex
+    docsUrl: https://developers.openai.com/codex
+    preferredApi: codex / codex exec "..."
+  - language: TypeScript
+    packageName: "@openai/codex-sdk"
+    installCmd: npm install @openai/codex-sdk
+    docsUrl: https://learn.chatgpt.com/docs/codex-sdk
+    preferredApi: new Codex() -> startThread()
+deprecatedTraps:
+  - legacyTarget: Legacy Custom Prompts (custom-prompts.md)
+    severity: warning
+    replacement: Author portable Agent Skills (SKILL.md) under .agents/skills or ~/.codex/skills
+    reason: Custom Prompts are officially marked deprecated in Codex docs in favor of reusable Skills.
+    migrationUrl: https://learn.chatgpt.com/docs/build-skills.md
+  - legacyTarget: Disabling OS sandbox globally instead of declarative approval rules
+    severity: warning
+    replacement: Configure granular sandbox & command rules in config.toml / agent-configuration/rules
+    reason: Scoped rules allow safe command prefixes outside the sandbox while keeping untrusted execution isolated.
+    migrationUrl: https://learn.chatgpt.com/docs/agent-approvals-security.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Responses API prefix reuse across CLI turns
+    humanUrl: https://developers.openai.com/api/docs/guides/prompt-caching
+    mdUrl: https://developers.openai.com/api/docs/guides/prompt-caching.md
+  tool_calling:
+    status: supported
+    label: Sandboxed shell, apply_patch, & lifecycle hooks
+    humanUrl: https://learn.chatgpt.com/docs/hooks
+    mdUrl: https://learn.chatgpt.com/docs/hooks.md
+  structured_outputs:
+    status: supported
+    label: codex exec --output-schema & Codex SDK typed runs
+    humanUrl: https://learn.chatgpt.com/docs/codex-sdk
+    mdUrl: https://learn.chatgpt.com/docs/codex-sdk.md
+  agents_subagents:
+    status: supported
+    label: Parallel subagents & custom Codex agent profiles
+    humanUrl: https://learn.chatgpt.com/docs/agent-configuration/subagents
+    mdUrl: https://learn.chatgpt.com/docs/agent-configuration/subagents.md
+  compaction_context:
+    status: supported
+    label: Hierarchical AGENTS.md + automatic Responses compaction
+    humanUrl: https://learn.chatgpt.com/docs/agent-configuration/agents-md
+    mdUrl: https://learn.chatgpt.com/docs/agent-configuration/agents-md.md
+  mcp:
+    status: supported
+    label: config.toml MCP servers & lifecycle MCP hooks
+    humanUrl: https://learn.chatgpt.com/docs/extend/mcp
+    mdUrl: https://learn.chatgpt.com/docs/extend/mcp.md
+  evals:
+    status: supported
+    label: Headless CI automation & sandboxed verification
+    humanUrl: https://learn.chatgpt.com/docs/agent-approvals-security
+    mdUrl: https://learn.chatgpt.com/docs/agent-approvals-security.md
+highlights:
+  - title: Custom Instructions with AGENTS.md
+    category: architecture
+    humanUrl: https://learn.chatgpt.com/docs/agent-configuration/agents-md
+    mdUrl: https://learn.chatgpt.com/docs/agent-configuration/agents-md.md
+    summary: Directory-scoped instruction discovery and repository conventions for Codex and compatible agents.
+  - title: Subagents & Custom Agent Configuration
+    category: agents
+    humanUrl: https://learn.chatgpt.com/docs/agent-configuration/subagents
+    mdUrl: https://learn.chatgpt.com/docs/agent-configuration/subagents.md
+    summary: Delegate parallel tasks and configure specialized subagent profiles in Codex.
+  - title: Agent Approvals, Sandboxing & Security
+    category: architecture
+    humanUrl: https://learn.chatgpt.com/docs/agent-approvals-security
+    mdUrl: https://learn.chatgpt.com/docs/agent-approvals-security.md
+    summary: OS-level Seatbelt/Landlock/Windows sandboxing, network boundaries, and command rules.

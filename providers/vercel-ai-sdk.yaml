@@ -1,0 +1,77 @@
+id: vercel-ai-sdk
+name: Vercel AI SDK
+category: framework
+order: 11
+tagline: Unified TypeScript toolkit (ai) for generateText, streamText, structured Output, ToolLoopAgent, and MCP clients.
+docsHomeUrl: https://ai-sdk.dev/docs/introduction
+changelogUrl: https://github.com/vercel/ai/releases
+llmsTxt:
+  url: https://ai-sdk.dev/llms.txt
+  expectedDomains:
+    - ai-sdk.dev
+    - sdk.vercel.ai
+canonicalSdks:
+  - language: TypeScript
+    packageName: ai
+    installCmd: npm install ai zod @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google
+    repo: vercel/ai
+    docsUrl: https://ai-sdk.dev/docs/introduction
+    preferredApi: generateText / streamText / ToolLoopAgent
+deprecatedTraps:
+  - legacyTarget: Legacy OpenAIStream / StreamingTextResponse / experimental_StreamData (AI SDK v2/v3)
+    severity: critical
+    replacement: Use streamText(...).toUIMessageStreamResponse() and @ai-sdk/react useChat
+    reason: v2/v3 stream adapters were removed; AI SDK v5/v6 uses unified UIMessage streams and typed tool parts.
+    migrationUrl: https://ai-sdk.dev/docs/migration-guides
+  - legacyTarget: Standalone generateObject / streamObject when combining tools + structured output
+    severity: warning
+    replacement: "Use generateText / streamText with output: Output.object({ schema })"
+    reason: Unified Output spec in generateText/streamText supports multi-step tool loops alongside structured outputs.
+    migrationUrl: https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Unified providerOptions cacheControl pass-through
+    humanUrl: https://ai-sdk.dev/docs/advanced/caching
+    mdUrl: null
+  tool_calling:
+    status: supported
+    label: Zod/JSON Schema tool() + multi-step stopWhen loops
+    humanUrl: https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling
+    mdUrl: null
+  structured_outputs:
+    status: supported
+    label: Output.object / Output.array with Zod validation
+    humanUrl: https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data
+    mdUrl: null
+  agents_subagents:
+    status: supported
+    label: ToolLoopAgent class, prepareStep, & subagent tools
+    humanUrl: https://ai-sdk.dev/docs/agents/overview
+    mdUrl: null
+  compaction_context:
+    status: supported
+    label: pruneMessages / prepareStep context trimming middleware
+    humanUrl: https://ai-sdk.dev/docs/agents/loop-control
+    mdUrl: null
+  mcp:
+    status: supported
+    label: createMCPClient (@ai-sdk/mcp) for HTTP & stdio tools
+    humanUrl: https://ai-sdk.dev/docs/ai-sdk-core/mcp-tools
+    mdUrl: null
+  evals:
+    status: via_integration
+    label: OpenTelemetry telemetry spans + Evalite / Braintrust
+    humanUrl: https://ai-sdk.dev/docs/ai-sdk-core/telemetry
+    mdUrl: null
+highlights:
+  - title: Building Agents & Loop Control (AI SDK Core)
+    category: agents
+    humanUrl: https://ai-sdk.dev/docs/agents/overview
+    mdUrl: null
+    summary: Composable ToolLoopAgent patterns, stopWhen conditions, and step-level model/context overrides.
+  - title: Tools, Multi-Step Calls & MCP Client
+    category: architecture
+    humanUrl: https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling
+    mdUrl: null
+    summary: Type-safe Zod tools, dynamic MCP tool discovery, and streaming tool call states to UI components.

@@ -1,0 +1,13 @@
+{
+  "providerId": "deepseek",
+  "providerName": "DeepSeek",
+  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "llmsTxtStatus": "unreachable",
+  "llmsTxtUrls": [
+    "https://api-docs.deepseek.com/llms.txt"
+  ],
+  "llmsTxtError": "https://api-docs.deepseek.com/llms.txt: fetch failed",
+  "docCount": 0,
+  "docs": [],
+  "releases": []
+}

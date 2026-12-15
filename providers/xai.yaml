@@ -1,0 +1,87 @@
+id: xai
+name: xAI (Grok)
+category: model_lab
+order: 6
+tagline: Grok reasoning & multi-agent APIs, native web/X search tools, Remote MCP, and gRPC Python SDK.
+docsHomeUrl: https://docs.grok.com
+changelogUrl: https://docs.grok.com/release-notes
+llmsTxt:
+  url: https://docs.x.ai/llms.txt
+  expectedDomains:
+    - docs.x.ai
+    - docs.grok.com
+  rawMdPattern: Append .md to docs.grok.com/developers/* URLs
+docsMcpServer:
+  url: https://docs.grok.com/mcp
+  transport: Streamable HTTP
+  installHint: See https://docs.grok.com/developers/docs-mcp.md
+canonicalSdks:
+  - language: Python
+    packageName: xai-sdk
+    installCmd: pip install xai-sdk
+    repo: xai-org/xai-sdk-python
+    docsUrl: https://docs.grok.com/developers/sdk/python
+    preferredApi: Client() -> client.chat.create(...)
+  - language: TypeScript
+    packageName: "@ai-sdk/xai / openai"
+    installCmd: npm install @ai-sdk/xai ai
+    docsUrl: https://docs.grok.com/developers/sdk/typescript/structured-outputs
+    preferredApi: xai('grok-4') or OpenAI(baseURL="https://api.x.ai/v1")
+deprecatedTraps:
+  - legacyTarget: Legacy live_search parameter on Chat Completions
+    severity: warning
+    replacement: Use server-side Agentic Search Tools (web_search, x_search) & Remote MCP tools
+    reason: Server-side search and tool orchestration moved from deprecated search_parameters to unified tool definitions.
+    migrationUrl: https://docs.grok.com/developers/tools/function-calling.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Automatic prompt prefix caching + hit optimization
+    humanUrl: https://docs.grok.com/developers/advanced-api-usage/prompt-caching
+    mdUrl: https://docs.grok.com/developers/advanced-api-usage/prompt-caching.md
+  tool_calling:
+    status: supported
+    label: Function calling + native Web & X search tools
+    humanUrl: https://docs.grok.com/developers/tools/function-calling
+    mdUrl: https://docs.grok.com/developers/tools/function-calling.md
+  structured_outputs:
+    status: supported
+    label: Pydantic & Zod strict structured outputs
+    humanUrl: https://docs.grok.com/developers/model-capabilities/text/structured-outputs
+    mdUrl: https://docs.grok.com/developers/model-capabilities/text/structured-outputs.md
+  agents_subagents:
+    status: supported
+    label: Native multi-agent reasoning & Grok Build Agents
+    humanUrl: https://docs.grok.com/developers/model-capabilities/text/multi-agent
+    mdUrl: https://docs.grok.com/developers/model-capabilities/text/multi-agent.md
+  compaction_context:
+    status: supported
+    label: Long-context stateful responses & prefix reuse
+    humanUrl: https://docs.grok.com/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits
+    mdUrl: https://docs.grok.com/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits.md
+  mcp:
+    status: supported
+    label: Remote MCP server tools & xAI Docs MCP
+    humanUrl: https://docs.grok.com/developers/tools/remote-mcp
+    mdUrl: https://docs.grok.com/developers/tools/remote-mcp.md
+  evals:
+    status: via_integration
+    label: OpenAI-compatible eval suites & SDK tracing
+    humanUrl: https://docs.grok.com/developers/docs-mcp
+    mdUrl: https://docs.grok.com/developers/docs-mcp.md
+highlights:
+  - title: Multi-Agent Reasoning Guide
+    category: agents
+    humanUrl: https://docs.grok.com/developers/model-capabilities/text/multi-agent
+    mdUrl: https://docs.grok.com/developers/model-capabilities/text/multi-agent.md
+    summary: Coordinate multi-agent reasoning passes and tool invocations with Grok models.
+  - title: Remote MCP Tools in xAI API
+    category: architecture
+    humanUrl: https://docs.grok.com/developers/tools/remote-mcp
+    mdUrl: https://docs.grok.com/developers/tools/remote-mcp.md
+    summary: Attach remote Model Context Protocol servers directly to Grok API requests.
+  - title: Maximizing Prompt Cache Hits
+    category: architecture
+    humanUrl: https://docs.grok.com/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits
+    mdUrl: https://docs.grok.com/developers/advanced-api-usage/prompt-caching/maximizing-cache-hits.md
+    summary: Deterministic prompt prefix layout and routing strategies for production cache efficiency.

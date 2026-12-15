@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ai-docs-index — Official AI &amp; Agent Engineering Docs Directory, Diff Feed &amp; Skill</title>
+    <meta
+      name="description"
+      content="Zero-backend index of 3,300+ official llms.txt Markdown docs, cross-vendor capability jump matrix, SDK release velocity, deprecated-package traps, and installable Agent Skill across OpenAI, Anthropic, Gemini, MCP, Claude Code, Codex, and more."
+    />
+    <meta property="og:title" content="ai-docs-index — Official AI & Agent Engineering Docs Hub" />
+    <meta
+      property="og:description"
+      content="Live llms.txt index, cross-vendor capability jump matrix (1-click human & raw .md URLs), canonical SDK vs deprecated-trap cards, and portable Agent Skill."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="alternate" type="application/atom+xml" title="AI Docs Index Atom Feed" href="./feed.xml" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('ai-docs-index-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored ? stored === 'dark' : prefersDark !== false;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased selection:bg-emerald-500/25 selection:text-emerald-700 dark:selection:text-emerald-200">
+    <div id="app">
+      <div class="min-h-screen flex items-center justify-center p-6">
+        <div class="flex items-center gap-3 text-sm text-zinc-500 dark:text-zinc-400 font-mono">
+          <span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Loading ai-docs-index snapshot...</span>
+        </div>
+      </div>
+    </div>
+    <div id="toast-root" class="fixed bottom-4 right-4 z-50 pointer-events-none flex flex-col gap-2"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

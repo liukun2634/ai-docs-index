@@ -1,0 +1,87 @@
+id: claude-code
+name: Claude Code
+category: agent_harness
+order: 8
+tagline: Anthropic's agentic coding CLI, IDE & cloud harness with CLAUDE.md memory, Skills, subagents, hooks, and Agent SDK.
+docsHomeUrl: https://code.claude.com/docs/en/overview
+changelogUrl: https://github.com/anthropics/claude-code/releases
+llmsTxt:
+  url: https://code.claude.com/docs/llms.txt
+  expectedDomains:
+    - code.claude.com
+  rawMdPattern: Append .md to any code.claude.com/docs/en/* URL
+canonicalSdks:
+  - language: CLI
+    packageName: "@anthropic-ai/claude-code"
+    installCmd: npm install -g @anthropic-ai/claude-code
+    repo: anthropics/claude-code
+    docsUrl: https://code.claude.com/docs/en/overview
+    preferredApi: claude / claude -p "..." --output-format stream-json
+  - language: TypeScript
+    packageName: "@anthropic-ai/claude-agent-sdk"
+    installCmd: npm install @anthropic-ai/claude-agent-sdk
+    docsUrl: https://code.claude.com/docs/en/features-overview
+    preferredApi: "query({ prompt, options })"
+deprecatedTraps:
+  - legacyTarget: Stuffing every workflow into root CLAUDE.md instead of modular Skills
+    severity: warning
+    replacement: Move task-specific playbooks to .claude/skills/<name>/SKILL.md or .claude/agents/*.md
+    reason: Root CLAUDE.md loads into every turn; Skills load progressively on demand, saving context and cache budget.
+    migrationUrl: https://code.claude.com/docs/en/features-overview.md
+  - legacyTarget: Frequent mid-session model switching without awareness of prompt cache invalidation
+    severity: warning
+    replacement: Keep main loop on one model and delegate specialized tasks to subagents
+    reason: Switching models mid-conversation invalidates the prompt cache and triggers a full uncached prefill.
+    migrationUrl: https://code.claude.com/docs/en/prompt-caching.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Prefix-aware harness + cache hit diagnostics
+    humanUrl: https://code.claude.com/docs/en/prompt-caching
+    mdUrl: https://code.claude.com/docs/en/prompt-caching.md
+  tool_calling:
+    status: supported
+    label: Built-in bash/edit/grep + lifecycle hooks
+    humanUrl: https://code.claude.com/docs/en/features-overview
+    mdUrl: https://code.claude.com/docs/en/features-overview.md
+  structured_outputs:
+    status: supported
+    label: Headless CLI --json-schema & stream-json output
+    humanUrl: https://code.claude.com/docs/en/features-overview
+    mdUrl: https://code.claude.com/docs/en/features-overview.md
+  agents_subagents:
+    status: supported
+    label: Custom .claude/agents/*.md isolated subagents
+    humanUrl: https://code.claude.com/docs/en/sub-agents
+    mdUrl: https://code.claude.com/docs/en/sub-agents.md
+  compaction_context:
+    status: supported
+    label: Auto-compact window + /compact + CLAUDE.md memory
+    humanUrl: https://code.claude.com/docs/en/memory
+    mdUrl: https://code.claude.com/docs/en/memory.md
+  mcp:
+    status: supported
+    label: claude mcp add (HTTP, stdio, project .mcp.json)
+    humanUrl: https://code.claude.com/docs/en/features-overview
+    mdUrl: https://code.claude.com/docs/en/features-overview.md
+  evals:
+    status: via_integration
+    label: Non-interactive -p CI runs & deterministic hooks
+    humanUrl: https://code.claude.com/docs/en/claude-directory
+    mdUrl: https://code.claude.com/docs/en/claude-directory.md
+highlights:
+  - title: Extend Claude Code (CLAUDE.md vs Skills vs Subagents vs Hooks vs MCP)
+    category: architecture
+    humanUrl: https://code.claude.com/docs/en/features-overview
+    mdUrl: https://code.claude.com/docs/en/features-overview.md
+    summary: Architectural decision matrix for choosing instructions, skills, subagents, hooks, and MCP servers.
+  - title: How Claude Code Uses Prompt Caching & /compact
+    category: architecture
+    humanUrl: https://code.claude.com/docs/en/prompt-caching
+    mdUrl: https://code.claude.com/docs/en/prompt-caching.md
+    summary: Deep dive into harness prompt layout, model-switch cache misses, and compaction cost tradeoffs.
+  - title: Custom Subagents Architecture
+    category: agents
+    humanUrl: https://code.claude.com/docs/en/sub-agents
+    mdUrl: https://code.claude.com/docs/en/sub-agents.md
+    summary: Isolate noisy exploration and verification in dedicated context windows with scoped tool permissions.

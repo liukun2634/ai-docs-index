@@ -1,0 +1,93 @@
+id: anthropic
+name: Anthropic
+category: model_lab
+order: 2
+tagline: Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP.
+docsHomeUrl: https://platform.claude.com/docs/en/home
+changelogUrl: https://platform.claude.com/docs/en/release-notes/overview
+llmsTxt:
+  url: https://platform.claude.com/docs/llms.txt
+  expectedDomains:
+    - platform.claude.com
+  rawMdPattern: Append .md to any platform.claude.com/docs/en/* URL
+docsMcpServer:
+  url: https://platform.claude.com/docs/mcp
+  transport: Streamable HTTP
+  installHint: claude mcp add --transport http anthropic-docs https://platform.claude.com/docs/mcp
+sdkVersionsJsonUrl: https://platform.claude.com/docs/sdk-versions.json
+canonicalSdks:
+  - language: Python
+    packageName: anthropic
+    installCmd: pip install anthropic
+    repo: anthropics/anthropic-sdk-python
+    docsUrl: https://platform.claude.com/docs/en/api/client-sdks
+    preferredApi: client.messages.create(...)
+  - language: TypeScript
+    packageName: "@anthropic-ai/sdk"
+    installCmd: npm install @anthropic-ai/sdk
+    repo: anthropics/anthropic-sdk-typescript
+    docsUrl: https://platform.claude.com/docs/en/api/client-sdks
+    preferredApi: client.messages.create(...)
+deprecatedTraps:
+  - legacyTarget: docs.anthropic.com hardcoded scraper paths & Text Completions (/v1/complete)
+    severity: critical
+    replacement: Use platform.claude.com/docs/en/*.md and Messages API (/v1/messages)
+    reason: Docs moved to platform.claude.com with native .md mirrors and MCP search; /v1/complete is removed.
+    migrationUrl: https://platform.claude.com/docs/en/home.md
+  - legacyTarget: Manual thinking-block stripping during context truncation
+    severity: warning
+    replacement: Use native threshold/background compaction & preserve signed thinking blocks
+    reason: Modifying or dropping active thinking signatures invalidates multi-turn tool-use caches and blocks.
+    migrationUrl: https://platform.claude.com/docs/en/build-with-claude/compaction-thinking-blocks.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Explicit & automatic cache breakpoints (1h/5m TTL)
+    humanUrl: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+    mdUrl: https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md
+  tool_calling:
+    status: supported
+    label: Parallel tool use, Advisor tool, & cached schemas
+    humanUrl: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+    mdUrl: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview.md
+  structured_outputs:
+    status: supported
+    label: Strict schema-conformance structured outputs
+    humanUrl: https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+    mdUrl: https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md
+  agents_subagents:
+    status: supported
+    label: Claude Agent SDK & orchestrator-worker patterns
+    humanUrl: https://code.claude.com/docs/en/sub-agents
+    mdUrl: https://code.claude.com/docs/en/sub-agents.md
+  compaction_context:
+    status: supported
+    label: Threshold & background compaction + preserved thinking
+    humanUrl: https://platform.claude.com/docs/en/build-with-claude/compaction-threshold
+    mdUrl: https://platform.claude.com/docs/en/build-with-claude/compaction-threshold.md
+  mcp:
+    status: supported
+    label: MCP connector, MCP tunnels, & Docs MCP server
+    humanUrl: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview
+    mdUrl: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview.md
+  evals:
+    status: supported
+    label: Empirical rubric & guardrail evaluation guides
+    humanUrl: https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+    mdUrl: https://platform.claude.com/docs/en/test-and-evaluate/develop-tests.md
+highlights:
+  - title: Claude Developer Platform Home
+    category: quickstart
+    humanUrl: https://platform.claude.com/docs/en/home
+    mdUrl: https://platform.claude.com/docs/en/home.md
+    summary: Complete map of Claude models, Messages API, prompt engineering, and SDKs.
+  - title: Threshold & Background Context Compaction
+    category: architecture
+    humanUrl: https://platform.claude.com/docs/en/build-with-claude/compaction-background
+    mdUrl: https://platform.claude.com/docs/en/build-with-claude/compaction-background.md
+    summary: Keep long-horizon agent loops under token budgets while keeping thinking blocks valid.
+  - title: Tool Use with Prompt Caching
+    category: agents
+    humanUrl: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching
+    mdUrl: https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching.md
+    summary: Order system prompts, tool definitions, and conversation history for maximum cache hit rates.

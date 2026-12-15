@@ -1,0 +1,101 @@
+id: openai
+name: OpenAI
+category: model_lab
+order: 1
+tagline: Responses API, Agents SDK & API, server-side compaction, and native MCP connectors.
+docsHomeUrl: https://developers.openai.com/api/docs
+changelogUrl: https://developers.openai.com/api/docs/changelog
+llmsTxt:
+  url: https://developers.openai.com/llms.txt
+  extraUrls:
+    - https://developers.openai.com/api/docs/llms.txt
+  expectedDomains:
+    - developers.openai.com
+  rawMdPattern: Append .md to any developers.openai.com/api/docs/* URL
+canonicalSdks:
+  - language: Python
+    packageName: openai
+    installCmd: pip install openai
+    repo: openai/openai-python
+    docsUrl: https://developers.openai.com/api/docs/quickstart
+    preferredApi: client.responses.create(...)
+  - language: TypeScript
+    packageName: openai
+    installCmd: npm install openai
+    repo: openai/openai-node
+    docsUrl: https://developers.openai.com/api/docs/quickstart
+    preferredApi: client.responses.create(...)
+  - language: Python
+    packageName: openai-agents
+    installCmd: pip install openai-agents
+    repo: openai/openai-agents-python
+    docsUrl: https://developers.openai.com/api/docs/guides/agents
+    preferredApi: Agent / Runner.run(...)
+deprecatedTraps:
+  - legacyTarget: Assistants API (client.beta.threads / client.beta.assistants)
+    severity: critical
+    replacement: Migrate to Responses API (client.responses.create) or Agents API / SDK
+    reason: Assistants API is retired; Responses API unifies stateful turns, built-in tools, and compaction.
+    migrationUrl: https://developers.openai.com/api/docs/assistants/migration.md
+  - legacyTarget: openai.ChatCompletion.create / legacy functions parameter
+    severity: critical
+    replacement: 'Use OpenAI() v1+ client with responses.create and tools=[{type: "function", ...}]'
+    reason: Pre-v1 SDK syntax and top-level functions/function_call parameters are removed or superseded.
+    migrationUrl: https://developers.openai.com/api/docs/deprecations.md
+  - legacyTarget: Agent Builder visual nodes & hosted legacy Evals
+    severity: warning
+    replacement: Use OpenAI Agents SDK + Trace Grading (agent-evals.md)
+    reason: Agent Builder is retired in favor of code-first Agents SDK and trace grading workflows.
+    migrationUrl: https://developers.openai.com/api/docs/guides/agent-builder.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Auto prefix cache + cache diagnostics
+    humanUrl: https://developers.openai.com/api/docs/guides/prompt-caching
+    mdUrl: https://developers.openai.com/api/docs/guides/prompt-caching.md
+  tool_calling:
+    status: supported
+    label: Strict function schemas + built-in web/file tools
+    humanUrl: https://developers.openai.com/api/docs/guides/function-calling
+    mdUrl: https://developers.openai.com/api/docs/guides/function-calling.md
+  structured_outputs:
+    status: supported
+    label: Strict JSON Schema via text.format
+    humanUrl: https://developers.openai.com/api/docs/guides/structured-outputs
+    mdUrl: https://developers.openai.com/api/docs/guides/structured-outputs.md
+  agents_subagents:
+    status: supported
+    label: Agents API + Agents SDK handoffs
+    humanUrl: https://developers.openai.com/api/docs/guides/agents
+    mdUrl: https://developers.openai.com/api/docs/guides/agents.md
+  compaction_context:
+    status: supported
+    label: Server-side & standalone compaction
+    humanUrl: https://developers.openai.com/api/docs/guides/compaction
+    mdUrl: https://developers.openai.com/api/docs/guides/compaction.md
+  mcp:
+    status: supported
+    label: Remote MCP servers & Secure MCP Tunnel
+    humanUrl: https://developers.openai.com/api/docs/guides/tools-connectors-mcp
+    mdUrl: https://developers.openai.com/api/docs/guides/tools-connectors-mcp.md
+  evals:
+    status: supported
+    label: Trace grading & workflow evals
+    humanUrl: https://developers.openai.com/api/docs/guides/agent-evals
+    mdUrl: https://developers.openai.com/api/docs/guides/agent-evals.md
+highlights:
+  - title: OpenAI API Quickstart (Responses API)
+    category: quickstart
+    humanUrl: https://developers.openai.com/api/docs/quickstart
+    mdUrl: https://developers.openai.com/api/docs/quickstart.md
+    summary: Canonical entry point for text, reasoning, multimodal inputs, and stateful Responses API calls.
+  - title: Server-Side & Standalone Compaction
+    category: architecture
+    humanUrl: https://developers.openai.com/api/docs/guides/compaction
+    mdUrl: https://developers.openai.com/api/docs/guides/compaction.md
+    summary: Compress long-running multi-turn agent state without breaking tool call continuity.
+  - title: Assistants to Responses Migration Guide
+    category: agents
+    humanUrl: https://developers.openai.com/api/docs/assistants/migration
+    mdUrl: https://developers.openai.com/api/docs/assistants/migration.md
+    summary: Side-by-side mapping from retired Threads/Runs to Responses and Conversations.

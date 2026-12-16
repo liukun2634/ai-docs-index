@@ -106,7 +106,7 @@ function renderProviderSdkCard(provider: ProviderApiRecord): string {
     .join('');
 
   return `
-  <article class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/60 p-5 flex flex-col gap-4 shadow-xs">
+  <article class="rounded-2xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900/60 p-5 flex flex-col gap-4 shadow-2xs dark:shadow-none">
     <div class="flex flex-wrap items-start justify-between gap-2 border-b border-zinc-100 dark:border-zinc-800 pb-3.5">
       <div>
         <div class="flex flex-wrap items-center gap-2">
@@ -196,7 +196,7 @@ export function renderSdksAndSkillSection(
   );
 
   return `
-  <section id="sdks" class="mx-auto max-w-[1440px] px-4 sm:px-6 py-10 scroll-mt-16">
+  <section id="sdks" class="mx-auto max-w-[1440px] px-4 sm:px-6 py-10 scroll-mt-24 lg:scroll-mt-16">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
       <div>
         <div class="text-xs font-mono uppercase tracking-wider text-amber-600 dark:text-amber-400 font-semibold">
@@ -210,7 +210,7 @@ export function renderSdksAndSkillSection(
         </p>
       </div>
 
-      <div class="flex flex-wrap gap-1 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1">
+      <div class="flex flex-wrap gap-1 rounded-xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1 shadow-2xs dark:shadow-none">
         ${catTabs
           .map(
             (t) => `
@@ -236,9 +236,9 @@ export function renderSdksAndSkillSection(
   </section>
 
   <!-- Agent Skill & Open Registry Section -->
-  <section id="skill" class="border-t border-zinc-200/80 dark:border-zinc-800/80 bg-zinc-100/50 dark:bg-zinc-900/30 py-10 scroll-mt-16">
+  <section id="skill" class="border-t border-zinc-200/95 dark:border-zinc-800/80 bg-zinc-100/50 dark:bg-zinc-900/30 py-10 scroll-mt-24 lg:scroll-mt-16">
     <div class="mx-auto max-w-[1440px] px-4 sm:px-6">
-      <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 p-6 sm:p-8 shadow-xs">
+      <div class="rounded-2xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-950 p-6 sm:p-8 shadow-2xs dark:shadow-none">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div class="lg:col-span-7">
             <div class="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 font-mono text-[11px] text-emerald-700 dark:text-emerald-300 mb-3">

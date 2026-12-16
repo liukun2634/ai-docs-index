@@ -5,6 +5,7 @@ import {
   createInitialState,
   type FeedKindFilter,
   type FeedWindowFilter,
+  type MatrixCapabilityFilter,
   type MatrixCategoryFilter,
 } from './state';
 import { copyToClipboard } from './utils/clipboard';
@@ -80,13 +81,22 @@ function toggleTheme(): void {
   renderApp();
 }
 
-function openPalette(): void {
+function openPalette(initialQuery?: string): void {
+  if (typeof initialQuery === 'string') {
+    state.paletteQuery = initialQuery;
+  }
   state.paletteOpen = true;
   state.paletteSelectedIndex = 0;
   renderOverlaysOnly();
   const input = document.getElementById('palette-search-input') as HTMLInputElement | null;
-  input?.focus();
-  input?.select();
+  if (input) {
+    input.focus();
+    if (typeof initialQuery === 'string') {
+      input.setSelectionRange(input.value.length, input.value.length);
+    } else {
+      input.select();
+    }
+  }
 }
 
 function closePalette(): void {
@@ -135,6 +145,11 @@ function attachGlobalListeners(): void {
       case 'open-palette':
         openPalette();
         break;
+      case 'quick-search': {
+        const query = actionEl.getAttribute('data-query') ?? '';
+        openPalette(query);
+        break;
+      }
       case 'close-palette':
         closePalette();
         break;
@@ -158,6 +173,14 @@ function attachGlobalListeners(): void {
         const cat = actionEl.getAttribute('data-cat') as MatrixCategoryFilter | null;
         if (cat) {
           state.matrixCategory = cat;
+          renderApp();
+        }
+        break;
+      }
+      case 'set-matrix-cap': {
+        const cap = actionEl.getAttribute('data-cap') as MatrixCapabilityFilter | null;
+        if (cap) {
+          state.matrixCapability = cap;
           renderApp();
         }
         break;

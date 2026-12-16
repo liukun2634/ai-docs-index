@@ -39,7 +39,7 @@ function renderEventItem(ev: ChangeEvent, refMs: number): string {
   const badge = kindBadge(ev.kind);
 
   return `
-  <article class="rounded-xl border border-zinc-200/80 dark:border-zinc-800/90 bg-white dark:bg-zinc-900/60 hover:border-zinc-300 dark:hover:border-zinc-700 p-4 transition-colors flex flex-col justify-between gap-3">
+  <article class="rounded-xl border border-zinc-200/95 dark:border-zinc-800/90 bg-white dark:bg-zinc-900/60 hover:border-zinc-300 dark:hover:border-zinc-700 p-4 shadow-2xs dark:shadow-none transition-colors flex flex-col justify-between gap-3">
     <div>
       <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
         <div class="flex flex-wrap items-center gap-1.5">
@@ -146,7 +146,7 @@ export function renderChangesFeed(
   const visibleItems = filtered.slice(0, 18);
 
   return `
-  <section id="feed" class="border-t border-zinc-200/80 dark:border-zinc-800/80 bg-zinc-100/40 dark:bg-zinc-900/20 py-10 scroll-mt-16">
+  <section id="feed" class="border-t border-zinc-200/95 dark:border-zinc-800/80 bg-zinc-100/50 dark:bg-zinc-900/20 py-10 scroll-mt-24 lg:scroll-mt-16">
     <div class="mx-auto max-w-[1440px] px-4 sm:px-6">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-5">
         <div>
@@ -165,7 +165,7 @@ export function renderChangesFeed(
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
-          <div class="flex flex-wrap gap-1 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1">
+          <div class="flex flex-wrap gap-1 rounded-xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1 shadow-2xs dark:shadow-none">
             ${kindTabs
               .map(
                 (t) => `
@@ -184,7 +184,7 @@ export function renderChangesFeed(
               .join('')}
           </div>
 
-          <div class="inline-flex rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1 font-mono text-xs">
+          <div class="inline-flex rounded-xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 p-1 font-mono text-xs shadow-2xs dark:shadow-none">
             ${windowTabs
               .map(
                 (w) => `
@@ -206,7 +206,7 @@ export function renderChangesFeed(
           <select
             data-action="set-feed-provider"
             aria-label="Filter feed by provider"
-            class="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-200 cursor-pointer"
+            class="rounded-xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-700 dark:text-zinc-200 shadow-2xs dark:shadow-none cursor-pointer"
           >
             <option value="all" ${state.feedProvider === 'all' ? 'selected' : ''}>All Providers</option>
             ${api.providers

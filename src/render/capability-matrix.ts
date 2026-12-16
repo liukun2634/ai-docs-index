@@ -27,6 +27,38 @@ export function collectColumnMdUrls(
   return urls;
 }
 
+function escapeMdTableCell(text: string): string {
+  return text.replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim();
+}
+
+export function buildMatrixMarkdown(
+  filteredProviders: ProviderApiRecord[],
+  visibleColumns: CapabilityColumnMeta[],
+  repoUrl = 'https://github.com/liukun2634/ai-docs-index',
+): string {
+  const header = `| Ecosystem | ${visibleColumns.map((col) => escapeMdTableCell(col.shortLabel)).join(' | ')} |`;
+  const divider = `| --- | ${visibleColumns.map(() => '---').join(' | ')} |`;
+  const rows = filteredProviders.map((provider) => {
+    const providerCell = `[**${escapeMdTableCell(provider.name)}**](${provider.docsHomeUrl})`;
+    const capCells = visibleColumns.map((col) => {
+      const entry = provider.capabilities[col.key];
+      if (!entry) return '—';
+      const label = escapeMdTableCell(entry.label);
+      const targetUrl = entry.mdUrl || entry.humanUrl;
+      return targetUrl ? `[${label}](${targetUrl})` : label;
+    });
+    return `| ${providerCell} | ${capCells.join(' | ')} |`;
+  });
+
+  return [
+    header,
+    divider,
+    ...rows,
+    '',
+    `_Source: [ai-docs-index](${repoUrl}) — live official llms.txt & canonical SDK index_`,
+  ].join('\n');
+}
+
 function statusDotClass(status: CapabilityStatus): string {
   switch (status) {
     case 'supported':
@@ -294,6 +326,7 @@ export function renderCapabilityMatrix(api: ApiPayload, state: UiState): string 
   const focusedSingleMdUrls = focusedSingleCol
     ? collectColumnMdUrls(filteredProviders, focusedSingleCol.key)
     : [];
+  const matrixMarkdown = buildMatrixMarkdown(filteredProviders, visibleColumns, api.repoUrl);
 
   return `
   <section id="matrix" class="mx-auto max-w-[1440px] px-4 sm:px-6 py-9 scroll-mt-24 lg:scroll-mt-16">
@@ -341,6 +374,27 @@ export function renderCapabilityMatrix(api: ApiPayload, state: UiState): string 
         >
           <span class="h-2 w-2 rounded-full ${state.matrixMdOnly ? 'bg-emerald-500' : 'bg-zinc-400'}"></span>
           <span>Raw .md Mirrors Only</span>
+        </button>
+
+        <button
+          type="button"
+          data-action="share-view"
+          class="inline-flex items-center gap-1.5 rounded-xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-emerald-500/50 px-3 py-1.5 text-xs font-mono text-zinc-700 dark:text-zinc-200 shadow-2xs dark:shadow-none transition-colors cursor-pointer"
+          title="Copy deep-linked URL for the current filter view"
+        >
+          <svg class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 9.5a3.5 3.5 0 0 0 5 0l2-2a3.5 3.5 0 0 0-5-5l-1 1"/><path d="M9.5 6.5a3.5 3.5 0 0 0-5 0l-2 2a3.5 3.5 0 0 0 5 5l1-1"/></svg>
+          <span>Share View</span>
+        </button>
+
+        <button
+          type="button"
+          data-copy="${esc(matrixMarkdown)}"
+          data-copy-label="Copied Markdown table (${filteredProviders.length} ecosystems)"
+          class="inline-flex items-center gap-1.5 rounded-xl border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 hover:border-sky-500/50 px-3 py-1.5 text-xs font-mono text-zinc-700 dark:text-zinc-200 shadow-2xs dark:shadow-none transition-colors cursor-pointer"
+          title="Copy visible matrix as a GitHub-Flavored Markdown table for PRs, issues, or docs"
+        >
+          <svg class="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M6.5 6.5v7"/></svg>
+          <span>Copy Markdown</span>
         </button>
       </div>
     </div>

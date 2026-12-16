@@ -1,7 +1,12 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import YAML from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { createInitialState } from '../src/state';
+import {
+  applyQuerySearchToState,
+  createInitialState,
+  serializeStateToSearch,
+} from '../src/state';
 import { renderHeader } from '../src/render/header';
 import {
   computeCapabilityLinkStats,
@@ -9,11 +14,16 @@ import {
   renderHeroAndKpi,
 } from '../src/render/hero-kpi';
 import {
+  buildMatrixMarkdown,
   collectColumnMdUrls,
   renderCapabilityMatrix,
 } from '../src/render/capability-matrix';
 import { renderChangesFeed } from '../src/render/changes-feed';
-import { renderSdksAndSkillSection } from '../src/render/sdk-traps';
+import {
+  AGENTS_MD_SNIPPET,
+  buildTrapPrWarning,
+  renderSdksAndSkillSection,
+} from '../src/render/sdk-traps';
 import {
   buildSearchIndex,
   querySearchHits,
@@ -140,5 +150,99 @@ describe('Round 1 UI hierarchy, search cockpit, and capability matrix focus', ()
     expect(llmsTxt).toContain('Mistral AI');
     expect(llmsTxt).toContain('Cloudflare Agents');
     expect(llmsTxt).toContain('PydanticAI');
+  });
+
+  it('round-trips deep-link URL query parameters cleanly and falls back safely on unknown values', () => {
+    const defaultState = createInitialState('');
+    expect(serializeStateToSearch(defaultState)).toBe('');
+
+    const hydrated = createInitialState(
+      '?cat=model_lab&cap=compaction_context&md=1&drawer=openai&q=prompt+caching&feed=sdk_release',
+    );
+    expect(hydrated.matrixCategory).toBe('model_lab');
+    expect(hydrated.matrixCapability).toBe('compaction_context');
+    expect(hydrated.matrixMdOnly).toBe(true);
+    expect(hydrated.drawerProviderId).toBe('openai');
+    expect(hydrated.paletteQuery).toBe('prompt caching');
+    expect(hydrated.paletteOpen).toBe(true);
+    expect(hydrated.feedKind).toBe('sdk_release');
+
+    expect(serializeStateToSearch(hydrated)).toBe(
+      '?cat=model_lab&cap=compaction_context&md=1&drawer=openai&q=prompt+caching&feed=sdk_release',
+    );
+
+    // Closing the search palette drops `q` from serialized URL
+    hydrated.paletteOpen = false;
+    expect(serializeStateToSearch(hydrated)).toBe(
+      '?cat=model_lab&cap=compaction_context&md=1&drawer=openai&feed=sdk_release',
+    );
+
+    // Invalid params reset cleanly to defaults
+    applyQuerySearchToState(hydrated, '?cat=unknown&cap=invalid&md=0&feed=nope');
+    expect(serializeStateToSearch(hydrated)).toBe('');
+  });
+
+  it('generates GFM attribution tables, PR [!WARNING] notes, AGENTS.md snippet, and 1200x630 OG PNG', async () => {
+    const { api } = await loadSnapshots();
+    const state = createInitialState('?cat=model_lab&cap=mcp');
+
+    const modelLabs = api.providers.filter((p) => p.category === 'model_lab');
+    const mcpCols = api.capabilityColumns.filter((c) => c.key === 'mcp');
+    const mdTable = buildMatrixMarkdown(modelLabs, mcpCols, api.repoUrl);
+
+    expect(mdTable).toContain('| Ecosystem | MCP |');
+    expect(mdTable).toContain('[**OpenAI**](https://developers.openai.com/api/docs)');
+    expect(mdTable).toContain(
+      '_Source: [ai-docs-index](https://github.com/liukun2634/ai-docs-index) — live official llms.txt & canonical SDK index_',
+    );
+
+    const matrixHtml = renderCapabilityMatrix(api, state);
+    expect(matrixHtml).toContain('data-action="share-view"');
+    expect(matrixHtml).toContain('Share View');
+    expect(matrixHtml).toContain('Copy Markdown');
+
+    const gemini = api.providers.find((p) => p.id === 'google-gemini')!;
+    const prWarning = buildTrapPrWarning(gemini, gemini.deprecatedTraps[0], api.repoUrl);
+    expect(prWarning).toContain('> [!WARNING]');
+    expect(prWarning).toContain('**Deprecated SDK / API Trap (Google Gemini):**');
+    expect(prWarning).toContain('via [ai-docs-index](https://github.com/liukun2634/ai-docs-index)');
+
+    const sdkHtml = renderSdksAndSkillSection(api, state, '/ai-docs-index/');
+    expect(sdkHtml).toContain('Copy PR Note');
+    expect(sdkHtml).toContain('issues/new?template=add-provider.yml');
+    expect(sdkHtml).toContain('Official AI &amp; Agent Docs Guardrail (ai-docs-index)');
+    expect(AGENTS_MD_SNIPPET).toContain('https://liukun2634.github.io/ai-docs-index/llms.txt');
+
+    // Verify 1200x630 PNG header + OpenGraph tags + valid GitHub Issue Form YAML
+    const [pngBuf, svgRaw, indexHtml, addProviderYml, staleDocYml] = await Promise.all([
+      readFile(path.join(process.cwd(), 'public', 'og-card.png')),
+      readFile(path.join(process.cwd(), 'public', 'hero-banner.svg'), 'utf8'),
+      readFile(path.join(process.cwd(), 'index.html'), 'utf8'),
+      readFile(
+        path.join(process.cwd(), '.github', 'ISSUE_TEMPLATE', 'add-provider.yml'),
+        'utf8',
+      ),
+      readFile(
+        path.join(process.cwd(), '.github', 'ISSUE_TEMPLATE', 'report-stale-doc.yml'),
+        'utf8',
+      ),
+    ]);
+
+    // PNG signature: 89 50 4E 47 0D 0A 1A 0A, IHDR width @ offset 16, height @ offset 20
+    expect(pngBuf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))).toBe(true);
+    expect(pngBuf.readUInt32BE(16)).toBe(1200);
+    expect(pngBuf.readUInt32BE(20)).toBe(630);
+    expect(svgRaw).toContain('viewBox="0 0 1200 630"');
+
+    expect(indexHtml).toContain('property="og:image" content="https://liukun2634.github.io/ai-docs-index/og-card.png"');
+    expect(indexHtml).toContain('name="twitter:card" content="summary_large_image"');
+    expect(indexHtml).toContain('rel="canonical" href="https://liukun2634.github.io/ai-docs-index/"');
+
+    const parsedAddForm = YAML.parse(addProviderYml) as { name: string; body: unknown[] };
+    const parsedStaleForm = YAML.parse(staleDocYml) as { name: string; body: unknown[] };
+    expect(parsedAddForm.name).toBeTruthy();
+    expect(parsedAddForm.body.length).toBeGreaterThan(4);
+    expect(parsedStaleForm.name).toBeTruthy();
+    expect(parsedStaleForm.body.length).toBeGreaterThan(2);
   });
 });

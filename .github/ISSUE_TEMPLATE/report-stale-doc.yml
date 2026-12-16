@@ -1,0 +1,41 @@
+name: Report Stale Link or Newly Deprecated SDK
+description: Flag a broken .md mirror, redirected llms.txt domain, or newly retired SDK/API signature
+title: "[Stale Doc / Trap]: "
+labels: ["docs-maintenance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help keep **ai-docs-index** accurate for humans and coding agents! Report broken `.md` mirrors, moved `llms.txt` endpoints, or newly deprecated SDKs below.
+
+  - type: input
+    id: ecosystem
+    attributes:
+      label: Affected Ecosystem / Provider
+      placeholder: "e.g., OpenAI, Anthropic, Google Gemini, MCP, Vercel AI SDK"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_kind
+    attributes:
+      label: What changed upstream?
+      options:
+        - Broken or 404 official URL / .md mirror
+        - Official llms.txt or Docs MCP URL moved
+        - Canonical SDK package or preferred API method changed
+        - New deprecated SDK / hallucination trap should be added
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Current vs. Updated Official Reference
+      description: Share the stale URL/package and the verified official replacement link.
+      placeholder: |
+        - Stale URL / SDK: ...
+        - Official replacement URL / SDK: ...
+        - Upstream changelog or migration guide: ...
+    validations:
+      required: true

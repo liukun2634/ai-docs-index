@@ -19,6 +19,7 @@ import { fetchRepoReleases } from './lib/releases-parser';
 import { buildChangesPayload, diffProviderDocs, mergeHistoryEvents } from './lib/diff-engine';
 import { generateAtomFeed } from './lib/feed-generator';
 import { generateSelfLlmsTxt } from './lib/llms-generator';
+import { writeSocialAssets } from './lib/social-assets';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -361,6 +362,7 @@ async function main(): Promise<void> {
     ),
     writeFile(path.join(PUBLIC_DIR, 'feed.xml'), atomXml, 'utf8'),
     writeFile(path.join(PUBLIC_DIR, 'llms.txt'), selfLlmsTxt, 'utf8'),
+    writeSocialAssets(apiPayload, PUBLIC_DIR),
   ]);
 
   console.log(

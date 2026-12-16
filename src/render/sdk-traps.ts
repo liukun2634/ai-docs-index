@@ -1,8 +1,29 @@
-import type { ApiPayload, ProviderApiRecord } from '../types';
+import type { ApiPayload, DeprecatedTrap, ProviderApiRecord } from '../types';
 import type { MatrixCategoryFilter, UiState } from '../state';
 import { categoryBadgeMeta, esc, extIcon, formatNumber } from '../utils/format';
 
-function renderProviderSdkCard(provider: ProviderApiRecord): string {
+export const AGENTS_MD_SNIPPET = [
+  '## Official AI & Agent Docs Guardrail (ai-docs-index)',
+  '- Never guess LLM/Agent SDK imports from pretraining memory (avoid `google-generativeai`, OpenAI `Assistants API`, pre-v1 `MistralClient`, legacy MCP `/sse`, or `langchain` `AgentExecutor`).',
+  '- Fetch live official `.md` mirrors, canonical SDKs & Docs MCP endpoints from: https://liukun2634.github.io/ai-docs-index/llms.txt',
+  '- Machine-readable catalog (`5,700+` official `.md` docs): https://liukun2634.github.io/ai-docs-index/api.json',
+].join('\n');
+
+export function buildTrapPrWarning(
+  provider: Pick<ProviderApiRecord, 'name' | 'docsHomeUrl'>,
+  trap: DeprecatedTrap,
+  repoUrl = 'https://github.com/liukun2634/ai-docs-index',
+): string {
+  const refUrl = trap.migrationUrl || provider.docsHomeUrl;
+  return [
+    '> [!WARNING]',
+    `> **Deprecated SDK / API Trap (${provider.name}):** Avoid \`${trap.legacyTarget}\`.`,
+    `> **Use instead:** ${trap.replacement} — ${trap.reason}`,
+    `> Official ref: ${refUrl} · via [ai-docs-index](${repoUrl})`,
+  ].join('\n');
+}
+
+function renderProviderSdkCard(provider: ProviderApiRecord, repoUrl: string): string {
   const catMeta = categoryBadgeMeta(provider.category);
 
   const sdksHtml = provider.canonicalSdks
@@ -51,8 +72,9 @@ function renderProviderSdkCard(provider: ProviderApiRecord): string {
     .join('');
 
   const trapsHtml = provider.deprecatedTraps
-    .map(
-      (trap) => `
+    .map((trap) => {
+      const prNote = buildTrapPrWarning(provider, trap, repoUrl);
+      return `
       <div class="rounded-lg border ${
         trap.severity === 'critical'
           ? 'border-rose-500/30 bg-rose-500/[0.05] dark:bg-rose-500/[0.08]'
@@ -78,31 +100,45 @@ function renderProviderSdkCard(provider: ProviderApiRecord): string {
         <p class="mt-1 text-[11px] text-zinc-600 dark:text-zinc-400 leading-relaxed">
           ${esc(trap.reason)}
         </p>
-        ${
-          trap.migrationUrl
-            ? `<div class="mt-2 flex items-center gap-2">
-                <a
-                  href="${esc(trap.migrationUrl)}"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="font-mono text-[10px] text-zinc-600 dark:text-zinc-300 underline hover:text-emerald-600 dark:hover:text-emerald-400"
-                >Migration reference${extIcon()}</a>
-                ${
-                  trap.migrationUrl.endsWith('.md')
-                    ? `<button
-                        type="button"
-                        data-copy="${esc(trap.migrationUrl)}"
-                        data-copy-label="Copied migration .md URL"
-                        class="font-mono text-[10px] text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
-                      >Copy .md</button>`
-                    : ''
-                }
-              </div>`
-            : ''
-        }
+        <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-zinc-200/70 dark:border-zinc-800/70">
+          <div class="flex items-center gap-2">
+            ${
+              trap.migrationUrl
+                ? `<a
+                    href="${esc(trap.migrationUrl)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-mono text-[10px] text-zinc-600 dark:text-zinc-300 underline hover:text-emerald-600 dark:hover:text-emerald-400"
+                  >Migration reference${extIcon()}</a>
+                  ${
+                    trap.migrationUrl.endsWith('.md')
+                      ? `<button
+                          type="button"
+                          data-copy="${esc(trap.migrationUrl)}"
+                          data-copy-label="Copied migration .md URL"
+                          class="font-mono text-[10px] text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
+                        >Copy .md</button>`
+                      : ''
+                  }`
+                : `<a
+                    href="${esc(provider.docsHomeUrl)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-mono text-[10px] text-zinc-500 dark:text-zinc-400 underline hover:text-emerald-600 dark:hover:text-emerald-400"
+                  >Official docs${extIcon()}</a>`
+            }
+          </div>
+          <button
+            type="button"
+            data-copy="${esc(prNote)}"
+            data-copy-label="Copied PR review warning (${esc(provider.name)})"
+            class="inline-flex items-center gap-1 rounded border border-zinc-300/90 dark:border-zinc-700 bg-white/90 dark:bg-zinc-900/90 hover:border-amber-500/60 px-2 py-0.5 font-mono text-[10px] font-medium text-zinc-700 dark:text-zinc-200 transition-colors cursor-pointer"
+            title="Copy GitHub [!WARNING] callout for PR code reviews or issues"
+          >Copy PR Note</button>
+        </div>
       </div>
-    `,
-    )
+    `;
+    })
     .join('');
 
   return `
@@ -231,7 +267,7 @@ export function renderSdksAndSkillSection(
     </div>
 
     <div class="grid grid-cols-1 xl:grid-cols-2 gap-4">
-      ${filteredProviders.map((p) => renderProviderSdkCard(p)).join('')}
+      ${filteredProviders.map((p) => renderProviderSdkCard(p, api.repoUrl)).join('')}
     </div>
   </section>
 
@@ -248,7 +284,7 @@ export function renderSdksAndSkillSection(
               Give Claude Code, Copilot, Cursor &amp; Codex Live Doc Superpowers
             </h2>
             <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-              Install the portable <code class="font-mono text-xs">ai-docs-index</code> Agent Skill so your coding agent stops guessing stale SDK signatures, avoids deprecated packages automatically, and fetches official <code class="font-mono text-xs">.md</code> mirrors or Docs MCP servers directly.
+              Install the portable <code class="font-mono text-xs">ai-docs-index</code> Agent Skill — or paste the 4-line guardrail snippet into your repo's <code class="font-mono text-xs">AGENTS.md</code> / <code class="font-mono text-xs">CLAUDE.md</code> — so coding agents stop guessing stale SDK signatures and fetch official <code class="font-mono text-xs">.md</code> mirrors directly.
             </p>
             <div class="mt-4 flex flex-wrap gap-2.5 text-xs font-mono">
               <a
@@ -270,11 +306,17 @@ export function renderSdksAndSkillSection(
                 class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-zinc-700 dark:text-zinc-200 hover:border-sky-500/50"
               >Browse Static api.json${extIcon()}</a>
               <a
+                href="${esc(api.repoUrl)}/issues/new?template=add-provider.yml"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="rounded-lg border border-emerald-500/35 bg-emerald-500/10 px-3 py-1.5 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/20 font-medium"
+              >+ Submit Provider${extIcon()}</a>
+              <a
                 href="${esc(api.repoUrl)}/tree/main/providers"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-zinc-700 dark:text-zinc-200 hover:border-violet-500/50"
-              >+ Submit Provider YAML PR${extIcon()}</a>
+              >+ Submit YAML PR${extIcon()}</a>
             </div>
           </div>
 
@@ -306,6 +348,22 @@ export function renderSdksAndSkillSection(
             </div>
           </div>
         </div>
+
+        <!-- Zero-Install Drop-in AGENTS.md / CLAUDE.md Snippet -->
+        <div class="mt-6 pt-5 border-t border-zinc-200/90 dark:border-zinc-800/80">
+          <div class="rounded-xl bg-zinc-950 border border-zinc-800 p-4 text-zinc-100 font-mono text-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-400 mb-2">
+              <span># Zero-install drop-in snippet for <code class="text-zinc-200">AGENTS.md</code>, <code class="text-zinc-200">CLAUDE.md</code>, or <code class="text-zinc-200">.github/copilot-instructions.md</code></span>
+              <button
+                type="button"
+                data-copy="${esc(AGENTS_MD_SNIPPET)}"
+                data-copy-label="Copied AGENTS.md / CLAUDE.md guardrail snippet"
+                class="rounded-md border border-emerald-500/35 bg-emerald-500/15 hover:bg-emerald-500/25 px-2.5 py-0.5 text-emerald-300 font-medium cursor-pointer"
+              >Copy Snippet</button>
+            </div>
+            <pre class="overflow-x-auto text-[11px] leading-relaxed text-zinc-300 whitespace-pre-wrap">${esc(AGENTS_MD_SNIPPET)}</pre>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -324,6 +382,7 @@ export function renderSdksAndSkillSection(
         <a href="${esc(baseUrl)}api.json" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">api.json</a>
         <a href="${esc(baseUrl)}changes.json" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">changes.json</a>
         <a href="${esc(baseUrl)}feed.xml" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">feed.xml</a>
+        <a href="${esc(api.repoUrl)}/issues/new?template=add-provider.yml" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100">Submit Provider${extIcon()}</a>
         <a href="${esc(api.repoUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100">GitHub${extIcon()}</a>
       </div>
     </div>

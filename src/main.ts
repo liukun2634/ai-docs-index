@@ -2,7 +2,9 @@ import './styles.css';
 
 import type { ApiPayload, ChangesPayload } from './types';
 import {
+  applyQuerySearchToState,
   createInitialState,
+  syncUrlFromState,
   type FeedKindFilter,
   type FeedWindowFilter,
   type MatrixCapabilityFilter,
@@ -54,6 +56,7 @@ function renderApp(): void {
       ${renderCommandPalette(currentPaletteHits, state, apiData.stats.totalIndexedDocs)}
     </div>
   `;
+  syncUrlFromState(state);
 }
 
 function renderOverlaysOnly(): void {
@@ -68,6 +71,7 @@ function renderOverlaysOnly(): void {
     ${renderDocDrawer(apiData, state)}
     ${renderCommandPalette(currentPaletteHits, state, apiData.stats.totalIndexedDocs)}
   `;
+  syncUrlFromState(state);
 }
 
 function toggleTheme(): void {
@@ -189,6 +193,12 @@ function attachGlobalListeners(): void {
         state.matrixMdOnly = !state.matrixMdOnly;
         renderApp();
         break;
+      case 'share-view':
+        syncUrlFromState(state);
+        if (typeof window !== 'undefined') {
+          void copyToClipboard(window.location.href, 'Copied shareable view link');
+        }
+        break;
       case 'set-feed-kind': {
         const kind = actionEl.getAttribute('data-kind') as FeedKindFilter | null;
         if (kind) {
@@ -240,6 +250,7 @@ function attachGlobalListeners(): void {
     if (target.id === 'palette-search-input') {
       state.paletteQuery = target.value;
       state.paletteSelectedIndex = 0;
+      syncUrlFromState(state);
       currentPaletteHits = querySearchHits(searchIndex, state.paletteQuery);
       const container = document.getElementById('palette-results-container');
       if (container) {
@@ -326,6 +337,18 @@ function attachGlobalListeners(): void {
       }
     }
   });
+
+  window.addEventListener('popstate', () => {
+    applyQuerySearchToState(state, window.location.search);
+    if (
+      apiData &&
+      state.drawerProviderId &&
+      !apiData.providers.some((p) => p.id === state.drawerProviderId)
+    ) {
+      state.drawerProviderId = null;
+    }
+    renderApp();
+  });
 }
 
 async function bootstrap(): Promise<void> {
@@ -350,6 +373,13 @@ async function bootstrap(): Promise<void> {
     changesData = changesJson;
     searchIndex = buildSearchIndex(apiJson);
 
+    if (
+      state.drawerProviderId &&
+      !apiData.providers.some((p) => p.id === state.drawerProviderId)
+    ) {
+      state.drawerProviderId = null;
+    }
+
     // Rewrite displayed apiCurl dynamically if served from custom host/Pages path
     if (typeof window !== 'undefined' && window.location.origin.startsWith('http')) {
       const liveApiUrl = new URL(`${baseUrl}api.json`, window.location.origin).toString();
@@ -357,6 +387,14 @@ async function bootstrap(): Promise<void> {
     }
 
     renderApp();
+
+    if (state.paletteOpen) {
+      const input = document.getElementById('palette-search-input') as HTMLInputElement | null;
+      if (input) {
+        input.focus();
+        input.setSelectionRange(input.value.length, input.value.length);
+      }
+    }
   } catch (err) {
     const app = document.getElementById('app');
     if (app) {

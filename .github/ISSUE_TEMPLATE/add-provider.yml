@@ -1,0 +1,79 @@
+name: Submit an AI / Agent Ecosystem
+description: Add a model lab, coding agent harness, protocol, or framework to ai-docs-index
+title: "[Provider]: "
+labels: ["provider-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for expanding **ai-docs-index**! Fill out the official documentation details below — or open a 1-file YAML pull request directly in [`providers/`](https://github.com/liukun2634/ai-docs-index/tree/main/providers).
+
+  - type: input
+    id: ecosystem_name
+    attributes:
+      label: Ecosystem / Provider Name
+      description: Official display name of the lab, coding agent harness, protocol, or framework.
+      placeholder: "e.g., Cohere, CrewAI, LlamaIndex, Windsurf"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which ecosystem category fits best?
+      options:
+        - model_lab (Model Lab / Inference Provider)
+        - agent_harness (Coding Agent / CLI / IDE Harness)
+        - protocol (Open Agent / Tool Protocol)
+        - framework (Agent / LLM Engineering Framework)
+    validations:
+      required: true
+
+  - type: input
+    id: docs_home_url
+    attributes:
+      label: Official Documentation Home URL
+      description: Canonical developer documentation entrypoint (HTTPS).
+      placeholder: "https://docs.example.com"
+    validations:
+      required: true
+
+  - type: input
+    id: llms_txt_url
+    attributes:
+      label: Official llms.txt URL (if published)
+      description: Direct link to the provider's official llms.txt or raw .md index (leave blank if not yet published).
+      placeholder: "https://docs.example.com/llms.txt"
+    validations:
+      required: false
+
+  - type: input
+    id: docs_mcp_url
+    attributes:
+      label: Official Docs MCP Server URL (if available)
+      description: Streamable HTTP or SSE MCP server endpoint published by the vendor for live documentation lookup.
+      placeholder: "https://docs.example.com/mcp"
+    validations:
+      required: false
+
+  - type: textarea
+    id: canonical_sdks
+    attributes:
+      label: Canonical SDKs & Preferred Entrypoints
+      description: Official Python / TypeScript / Go / CLI packages, install commands, GitHub repos (for release tracking), and preferred API methods.
+      placeholder: |
+        - Python: `pip install example-ai` (repo: `example/example-python`, preferred: `client.responses.create(...)`)
+        - TypeScript: `npm install @example/ai` (repo: `example/example-ts`)
+    validations:
+      required: true
+
+  - type: textarea
+    id: deprecated_traps
+    attributes:
+      label: Deprecated Packages or LLM Hallucination Traps to Avoid
+      description: Which legacy packages, v0 imports, or retired endpoints do LLMs frequently hallucinate for this ecosystem?
+      placeholder: |
+        - Avoid `example-legacy-sdk` (deprecated in v2; migrate to `example-ai` unified client).
+    validations:
+      required: true

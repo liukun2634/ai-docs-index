@@ -7,6 +7,13 @@
 [![Deploy GitHub Pages](https://github.com/liukun2634/ai-docs-index/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/liukun2634/ai-docs-index/actions/workflows/deploy-pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
 [![Zero Backend](https://img.shields.io/badge/Architecture-Zero_Backend_Static-0ea5e9.svg)](#architecture)
+[![Submit a Provider](https://img.shields.io/badge/%2B_Submit_Provider-2_min_Issue_Form-8b5cf6.svg)](https://github.com/liukun2634/ai-docs-index/issues/new?template=add-provider.yml)
+
+<p align="center">
+  <a href="https://liukun2634.github.io/ai-docs-index/">
+    <img src="./public/hero-banner.svg" alt="ai-docs-index — Official AI & Agent Engineering Docs, Indexed for Humans & Coding Agents" width="100%" />
+  </a>
+</p>
 
 **Live Web Hub:** [`https://liukun2634.github.io/ai-docs-index/`](https://liukun2634.github.io/ai-docs-index/)  
 **Machine Endpoints:** [`llms.txt`](https://liukun2634.github.io/ai-docs-index/llms.txt) · [`api.json`](https://liukun2634.github.io/ai-docs-index/api.json) · [`changes.json`](https://liukun2634.github.io/ai-docs-index/changes.json) · [`feed.xml` (Atom/RSS)](https://liukun2634.github.io/ai-docs-index/feed.xml)
@@ -46,7 +53,18 @@ mkdir -p ~/.claude/skills/ai-docs-index && \
   -o ~/.claude/skills/ai-docs-index/SKILL.md
 ```
 
-### 2. Query `/llms.txt` or the Static JSON API from Terminal or Scripts
+### 2. Zero-Install Drop-in for `AGENTS.md` / `CLAUDE.md`
+
+Paste these 4 lines into any repository's `AGENTS.md`, `CLAUDE.md`, or `.github/copilot-instructions.md` — no CLI install required:
+
+```markdown
+## Official AI & Agent Docs Guardrail (ai-docs-index)
+- Never guess LLM/Agent SDK imports from pretraining memory (avoid `google-generativeai`, OpenAI `Assistants API`, pre-v1 `MistralClient`, legacy MCP `/sse`, or `langchain` `AgentExecutor`).
+- Fetch live official `.md` mirrors, canonical SDKs & Docs MCP endpoints from: https://liukun2634.github.io/ai-docs-index/llms.txt
+- Machine-readable catalog (`5,700+` official `.md` docs): https://liukun2634.github.io/ai-docs-index/api.json
+```
+
+### 3. Query `/llms.txt` or the Static JSON API from Terminal or Scripts
 
 ```bash
 # Read the dogfooded llms.txt directory directly
@@ -105,7 +123,10 @@ flowchart LR
 
 ## Contributing a Provider
 
-Adding or updating a provider requires **only a YAML pull request** in [`providers/`](./providers):
+[![Submit a Provider in 2 Minutes](https://img.shields.io/badge/Submit_a_Provider_in_2_Minutes-GitHub_Issue_Form-10b981?style=for-the-badge)](https://github.com/liukun2634/ai-docs-index/issues/new?template=add-provider.yml)
+[![Report Stale Doc or SDK Trap](https://img.shields.io/badge/Report_Stale_Doc_%2F_Trap-Maintenance-f59e0b?style=for-the-badge)](https://github.com/liukun2634/ai-docs-index/issues/new?template=report-stale-doc.yml)
+
+Adding or updating a provider requires **only a 1-file YAML pull request** in [`providers/`](./providers) (see [`CONTRIBUTING.md`](./CONTRIBUTING.md)):
 
 1. Copy an existing file such as [`providers/openai.yaml`](./providers/openai.yaml).
 2. Fill in `canonicalSdks`, `deprecatedTraps`, `llmsTxt` (optional), `docsMcpServer` (optional), and the 7 `capabilities` entries (`prompt_caching`, `tool_calling`, `structured_outputs`, `agents_subagents`, `compaction_context`, `mcp`, `evals`).
@@ -115,7 +136,7 @@ Adding or updating a provider requires **only a YAML pull request** in [`provide
 npm install
 npm run sync
 npm test
-npm run build
+npm run build:pages
 ```
 
 ---
@@ -123,12 +144,21 @@ npm run build
 ## Local Development
 
 ```bash
-npm install          # Install dependencies
-npm run sync         # Fetch live llms.txt indexes & GitHub SDK releases
-npm test             # Run Vitest unit & YAML schema validation suite
-npm run dev          # Start local Vite dev server
-npm run build:pages  # Type-check & build static bundle for /ai-docs-index/
+npm install              # Install dependencies
+npm run sync             # Fetch live llms.txt indexes, SDK releases & regenerate social cards
+npm run generate-assets  # Regenerate public/hero-banner.svg and public/og-card.png (1200x630)
+npm test                 # Run Vitest unit & YAML schema validation suite
+npm run dev              # Start local Vite dev server
+npm run build:pages      # Type-check & build static bundle for /ai-docs-index/
 ```
+
+---
+
+## Star & Share
+
+If `ai-docs-index` saves you or your coding agent from deprecated SDK rabbit holes:
+- **Star this repository** on [GitHub](https://github.com/liukun2634/ai-docs-index) so more engineers and agent builders can find it.
+- Use **Share View** or **Copy Markdown** on the [live capability matrix](https://liukun2634.github.io/ai-docs-index/#matrix) to embed verified official `.md` tables in RFCs, issues, and PR reviews.
 
 ## License
 

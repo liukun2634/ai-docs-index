@@ -1,7 +1,7 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "syncedAt": "2026-12-16T10:39:00.435Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
@@ -2935,15 +2935,26 @@
   ],
   "releases": [
     {
-      "id": "release:googleapis/python-genai:v3.9.0",
+      "id": "release:googleapis/js-genai:v3.10.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v3.10.0",
+      "title": "js-genai v3.10.0",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v3.10.0",
+      "publishedAt": "2026-12-15T20:20:24Z",
+      "summary": "## [3.10.0](https://github.com/googleapis/js-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * add MediaProcessing.AUTO enum value for video processing ([d8639c0](http..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.10.0",
       "providerId": "google-gemini",
       "providerName": "Google Gemini",
       "repo": "googleapis/python-genai",
-      "tag": "v3.9.0",
-      "title": "python-genai v3.9.0",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
-      "publishedAt": "2026-12-09T23:51:27Z",
-      "summary": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( 21d0dbd ) Expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ..."
+      "tag": "v3.10.0",
+      "title": "python-genai v3.10.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
+      "publishedAt": "2026-12-15T20:16:26Z",
+      "summary": "## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](..."
     },
     {
       "id": "release:googleapis/js-genai:v3.9.0",
@@ -2954,7 +2965,18 @@
       "title": "js-genai v3.9.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.9.0",
       "publishedAt": "2026-12-09T23:44:37Z",
-      "summary": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( ac0446e ) expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ..."
+      "summary": "## [3.9.0](https://github.com/googleapis/js-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([ac0446e](https://gi..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.9.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v3.9.0",
+      "title": "python-genai v3.9.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
+      "publishedAt": "2026-12-09T23:41:53Z",
+      "summary": "## [3.9.0](https://github.com/googleapis/python-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([21d0dbd](https:..."
     },
     {
       "id": "release:googleapis/python-genai:v3.8.0",
@@ -2964,8 +2986,8 @@
       "tag": "v3.8.0",
       "title": "python-genai v3.8.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
-      "publishedAt": "2026-12-08T02:57:27Z",
-      "summary": "3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 8b2a15a ) Add image config, metadata, and citation fields to Interactions API..."
+      "publishedAt": "2026-12-08T02:53:29Z",
+      "summary": "## [3.8.0](https://github.com/googleapis/python-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metad..."
     },
     {
       "id": "release:googleapis/js-genai:v3.8.0",
@@ -2976,7 +2998,7 @@
       "title": "js-genai v3.8.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.8.0",
       "publishedAt": "2026-12-08T02:52:22Z",
-      "summary": "3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 6637766 ) Add image config, metadata, and citation fields to Interactions API..."
+      "summary": "## [3.8.0](https://github.com/googleapis/js-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metadata`..."
     },
     {
       "id": "release:googleapis/js-genai:v3.7.0",
@@ -2987,7 +3009,7 @@
       "title": "js-genai v3.7.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.7.0",
       "publishedAt": "2026-12-03T00:07:20Z",
-      "summary": "3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 97f0e98 ) Add SystemInputStep to the Interactions API ( 1a4805f ) Add text_normalization to ..."
+      "summary": "## [3.7.0](https://github.com/googleapis/js-genai/compare/v3.6.1...v3.7.0) (2026-12-02) ### Features * Add `stream_function_call_arguments` to `GenerationConfig` ([97f0e98](http..."
     },
     {
       "id": "release:googleapis/python-genai:v3.7.0",
@@ -2997,8 +3019,8 @@
       "tag": "v3.7.0",
       "title": "python-genai v3.7.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
-      "publishedAt": "2026-12-02T23:46:48Z",
-      "summary": "3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 130b593 ) Add SystemInputStep to the Interactions API ( 26e7c22 ) Add text_normalization to ..."
+      "publishedAt": "2026-12-02T23:40:36Z",
+      "summary": "## [3.7.0](https://github.com/googleapis/python-genai/compare/v3.6.1...v3.7.0) (2026-12-02) ### Features * Add `stream_function_call_arguments` to `GenerationConfig` ([130b593](..."
     },
     {
       "id": "release:googleapis/js-genai:v3.6.1",
@@ -3009,7 +3031,7 @@
       "title": "js-genai v3.6.1",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.6.1",
       "publishedAt": "2026-11-18T21:52:37Z",
-      "summary": "3.6.1 (2026-11-18) Bug Fixes update sdk enum ( 634630d )"
+      "summary": "## [3.6.1](https://github.com/googleapis/js-genai/compare/v3.6.0...v3.6.1) (2026-11-18) ### Bug Fixes * update sdk enum ([634630d](https://github.com/googleapis/js-genai/commit/..."
     },
     {
       "id": "release:googleapis/python-genai:v3.6.1",
@@ -3019,30 +3041,8 @@
       "tag": "v3.6.1",
       "title": "python-genai v3.6.1",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.1",
-      "publishedAt": "2026-11-18T21:51:55Z",
-      "summary": "3.6.1 (2026-11-18) Bug Fixes Update sdk enum ( 4c4ab16 )"
-    },
-    {
-      "id": "release:googleapis/js-genai:v3.6.0",
-      "providerId": "google-gemini",
-      "providerName": "Google Gemini",
-      "repo": "googleapis/js-genai",
-      "tag": "v3.6.0",
-      "title": "js-genai v3.6.0",
-      "url": "https://github.com/googleapis/js-genai/releases/tag/v3.6.0",
-      "publishedAt": "2026-11-18T07:18:47Z",
-      "summary": "3.6.0 (2026-11-18) Features sdk: Add tool retrieval and function result schemas in public SDK ( 3fb59de )"
-    },
-    {
-      "id": "release:googleapis/python-genai:v3.6.0",
-      "providerId": "google-gemini",
-      "providerName": "Google Gemini",
-      "repo": "googleapis/python-genai",
-      "tag": "v3.6.0",
-      "title": "python-genai v3.6.0",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.0",
-      "publishedAt": "2026-11-18T07:12:53Z",
-      "summary": "3.6.0 (2026-11-18) Features sdk: Add tool retrieval and function result schemas in public SDK ( 34e62b1 ) Bug Fixes api_client: Retry google.auth TransportError when retries are..."
+      "publishedAt": "2026-11-18T21:48:51Z",
+      "summary": "## [3.6.1](https://github.com/googleapis/python-genai/compare/v3.6.0...v3.6.1) (2026-11-18) ### Bug Fixes * Update sdk enum ([4c4ab16](https://github.com/googleapis/python-genai..."
     }
   ]
 }

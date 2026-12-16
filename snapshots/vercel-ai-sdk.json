@@ -1,7 +1,7 @@
 {
   "providerId": "vercel-ai-sdk",
   "providerName": "Vercel AI SDK",
-  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "syncedAt": "2026-12-16T10:39:00.435Z",
   "llmsTxtStatus": "unreachable",
   "llmsTxtUrls": [
     "https://ai-sdk.dev/llms.txt"
@@ -11,59 +11,59 @@
   "docs": [],
   "releases": [
     {
-      "id": "release:vercel/ai:@ai-sdk/zai@3.0.69",
+      "id": "release:vercel/ai:ai@7.1.7",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/zai@3.0.69",
-      "title": "ai @ai-sdk/zai@3.0.69",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.69",
-      "publishedAt": "2026-12-12T03:01:32Z",
-      "summary": "Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92 @ai-sdk/openai-compatible@3.0.105"
+      "tag": "ai@7.1.7",
+      "title": "ai ai@7.1.7",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.7",
+      "publishedAt": "2026-12-15T23:27:31Z",
+      "summary": "### Patch Changes - Updated dependencies [0115278] - @ai-sdk/gateway@4.0.169"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/xai@5.0.62",
+      "id": "release:vercel/ai:ai@5.0.300",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/xai@5.0.62",
-      "title": "ai @ai-sdk/xai@5.0.62",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.62",
-      "publishedAt": "2026-12-12T03:01:29Z",
-      "summary": "Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92"
+      "tag": "ai@5.0.300",
+      "title": "ai ai@5.0.300",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.300",
+      "publishedAt": "2026-12-15T23:26:40Z",
+      "summary": "### Patch Changes - Updated dependencies [c3116d8] - @ai-sdk/gateway@2.0.191"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.209",
+      "id": "release:vercel/ai:ai@6.0.348",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow-harness@1.0.209",
-      "title": "ai @ai-sdk/workflow-harness@1.0.209",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.209",
-      "publishedAt": "2026-12-12T03:01:25Z",
-      "summary": "Patch Changes @ai-sdk/harness@1.0.209"
+      "tag": "ai@6.0.348",
+      "title": "ai ai@6.0.348",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.348",
+      "publishedAt": "2026-12-15T23:26:18Z",
+      "summary": "### Patch Changes - Updated dependencies [95151e5] - Updated dependencies [a121a74] - @ai-sdk/gateway@3.0.253"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.127",
+      "id": "release:vercel/ai:@ai-sdk/zai@3.0.70",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow@2.0.127",
-      "title": "ai @ai-sdk/workflow@2.0.127",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.127",
-      "publishedAt": "2026-12-12T03:01:22Z",
-      "summary": "Patch Changes d18fcc9 : refactor: replace remaining local record guards with shared isRecord Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependenci..."
+      "tag": "@ai-sdk/zai@3.0.70",
+      "title": "ai @ai-sdk/zai@3.0.70",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.70",
+      "publishedAt": "2026-12-15T18:51:44Z",
+      "summary": "### Patch Changes - fcf320a: Add model-aware typed `providerOptions` across all model types for Tier 3 providers. - Updated dependencies [0aa9b3f] - Updated dependencies [caf9e5..."
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@4.0.195",
+      "id": "release:vercel/ai:ai@7.1.6",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@4.0.195",
-      "title": "ai @ai-sdk/vue@4.0.195",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.195",
-      "publishedAt": "2026-12-12T03:01:19Z",
-      "summary": "Patch Changes Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependencies [ d18fcc9 ] Updated dependencies [ 8f41d40 ] Updated dependencies [ 2a7964a ..."
+      "tag": "ai@7.1.6",
+      "title": "ai ai@7.1.6",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.6",
+      "publishedAt": "2026-12-15T18:47:22Z",
+      "summary": "### Patch Changes - 0aa9b3f: Add model-aware `providerOptions` typing helpers (`WithProviderOptions`, `InferModelProviderOptions`, `ModelProviderOptionsInput`, `NarrowProviderOp..."
     }
   ]
 }

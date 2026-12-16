@@ -1,85 +1,85 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "syncedAt": "2026-12-16T10:39:00.435Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
   ],
-  "docCount": 238,
+  "docCount": 241,
   "docs": [
     {
-      "title": "German (227 pages)",
+      "title": "German (230 pages)",
       "url": "https://code.claude.com/docs/_llms/de.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen."
     },
     {
-      "title": "Spanish (227 pages)",
+      "title": "Spanish (230 pages)",
       "url": "https://code.claude.com/docs/_llms/es.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos."
     },
     {
-      "title": "French (227 pages)",
+      "title": "French (230 pages)",
       "url": "https://code.claude.com/docs/_llms/fr.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources."
     },
     {
-      "title": "Indonesian (227 pages)",
+      "title": "Indonesian (230 pages)",
       "url": "https://code.claude.com/docs/_llms/id.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya."
     },
     {
-      "title": "Italian (227 pages)",
+      "title": "Italian (230 pages)",
       "url": "https://code.claude.com/docs/_llms/it.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse."
     },
     {
-      "title": "Japanese (227 pages)",
+      "title": "Japanese (230 pages)",
       "url": "https://code.claude.com/docs/_llms/jp.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース."
     },
     {
-      "title": "Korean (227 pages)",
+      "title": "Korean (230 pages)",
       "url": "https://code.claude.com/docs/_llms/ko.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스."
     },
     {
-      "title": "Brazilian Portuguese (227 pages)",
+      "title": "Brazilian Portuguese (230 pages)",
       "url": "https://code.claude.com/docs/_llms/pt-br.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos."
     },
     {
-      "title": "Russian (227 pages)",
+      "title": "Russian (230 pages)",
       "url": "https://code.claude.com/docs/_llms/ru.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы."
     },
     {
-      "title": "Simplified Chinese (227 pages)",
+      "title": "Simplified Chinese (230 pages)",
       "url": "https://code.claude.com/docs/_llms/zh-cn.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源."
     },
     {
-      "title": "Traditional Chinese (227 pages)",
+      "title": "Traditional Chinese (230 pages)",
       "url": "https://code.claude.com/docs/_llms/zh-tw.txt",
       "mdUrl": null,
       "section": "Indexes",
@@ -756,6 +756,27 @@
       "mdUrl": "https://code.claude.com/docs/en/desktop-scheduled-tasks.md",
       "section": "Getting started › Overview",
       "description": "Set up scheduled tasks in Claude Code Desktop to run Claude automatically on a recurring basis for daily code reviews, dependency audits, or morning briefings."
+    },
+    {
+      "title": "Manage SSH sessions for your organization",
+      "url": "https://code.claude.com/docs/en/desktop-ssh-admin",
+      "mdUrl": "https://code.claude.com/docs/en/desktop-ssh-admin.md",
+      "section": "Getting started › Overview",
+      "description": "Restrict which hosts Claude Desktop connects to over SSH, give your team saved SSH connections, and review what Desktop installs and runs on a remote machine."
+    },
+    {
+      "title": "Troubleshoot SSH sessions in Claude Desktop",
+      "url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting",
+      "mdUrl": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md",
+      "section": "Getting started › Overview",
+      "description": "Fix SSH connections that fail and SSH sessions that stop in Claude Desktop. Find the message that Desktop shows, then follow the steps for it."
+    },
+    {
+      "title": "SSH sessions in Claude Desktop",
+      "url": "https://code.claude.com/docs/en/desktop-ssh",
+      "mdUrl": "https://code.claude.com/docs/en/desktop-ssh.md",
+      "section": "Getting started › Overview",
+      "description": "Run Claude Code on a remote machine over SSH from Claude Desktop, and leave a task running there."
     },
     {
       "title": "Claude Code Desktop in WSL",
@@ -1588,7 +1609,7 @@
       "url": "https://code.claude.com/docs/en/tools-reference",
       "mdUrl": "https://code.claude.com/docs/en/tools-reference.md",
       "section": "Reference › Reference",
-      "description": "Reference for the tools Claude Code can use, including permission requirements and per-tool behavior."
+      "description": "Reference for the tools Claude Code can use, including permission rule formats and per-tool behavior."
     },
     {
       "title": "Troubleshoot installation and login",
@@ -1677,6 +1698,17 @@
   ],
   "releases": [
     {
+      "id": "release:anthropics/claude-code:v2.1.348",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.348",
+      "title": "claude-code v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "publishedAt": "2026-12-15T20:07:02Z",
+      "summary": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to ..."
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.347",
       "providerId": "claude-code",
       "providerName": "Claude Code",
@@ -1685,7 +1717,7 @@
       "title": "claude-code v2.1.347",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "publishedAt": "2026-12-14T19:55:28Z",
-      "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an act..."
+      "summary": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.346",
@@ -1696,7 +1728,7 @@
       "title": "claude-code v2.1.346",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "publishedAt": "2026-12-11T19:54:56Z",
-      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude pl..."
+      "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to ..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.345",
@@ -1707,7 +1739,7 @@
       "title": "claude-code v2.1.345",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "publishedAt": "2026-12-10T22:04:55Z",
-      "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text..."
+      "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to s..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.341",
@@ -1718,18 +1750,7 @@
       "title": "claude-code v2.1.341",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "publishedAt": "2026-12-09T20:25:55Z",
-      "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting i..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.340",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.340",
-      "title": "claude-code v2.1.340",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "publishedAt": "2026-12-08T22:05:51Z",
-      "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use ..."
+      "summary": "## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions st..."
     }
   ]
 }

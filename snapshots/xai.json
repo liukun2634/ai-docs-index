@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "syncedAt": "2026-12-16T10:39:00.435Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 605,
+  "docCount": 607,
   "docs": [
     {
       "title": "API catalog",
@@ -70,6 +70,12 @@
       "url": "https://docs.grok.com/build/agents-window/account/teams/admin-api",
       "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/admin-api.md",
       "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Teams — Agentic settings",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/agentic-settings",
+      "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md",
+      "section": "Grok Build — Admin & plans"
     },
     {
       "title": "APIs — Admin API — AI Code Tracking API",
@@ -713,6 +719,12 @@
       "section": "Grok Build — Cloud and APIs"
     },
     {
+      "title": "Cloud Agents — Environment setup — Nested virtualization",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
       "title": "Security — Private connectivity",
       "url": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity",
       "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity.md",
@@ -866,6 +878,12 @@
       "title": "Enterprise — Controls by surface",
       "url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface",
       "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
+      "title": "Enterprise — Custom roles",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/custom-roles",
+      "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/custom-roles.md",
       "section": "Grok Build — Admin & plans"
     },
     {
@@ -1844,12 +1862,6 @@
       "title": "Origin — Browse",
       "url": "https://docs.grok.com/build/agents-window/origin/browse",
       "mdUrl": "https://docs.grok.com/build/agents-window/origin/browse.md",
-      "section": "Grok Build — Cloud and APIs"
-    },
-    {
-      "title": "Origin — CI optimizer",
-      "url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer",
-      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci-optimizer.md",
       "section": "Grok Build — Cloud and APIs"
     },
     {
@@ -3730,7 +3742,7 @@
       "title": "xai-sdk-python v1.21.0",
       "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.21.0",
       "publishedAt": "2026-10-23T19:47:17Z",
-      "summary": "What's Changed Update changelog by @Omar-V2 in #220 Add safety_identifier to chat.create by @rokujix in #221 Add guidelines to chat.create by @rokujix in #229 Allow protobuf 7 b..."
+      "summary": "## What's Changed * Update changelog by @Omar-V2 in https://github.com/xai-org/xai-sdk-python/pull/220 * Add safety_identifier to chat.create by @rokujix in https://github.com/x..."
     },
     {
       "id": "release:xai-org/xai-sdk-python:v1.20.0",
@@ -3741,7 +3753,7 @@
       "title": "xai-sdk-python v1.20.0",
       "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.20.0",
       "publishedAt": "2026-09-24T18:05:54Z",
-      "summary": "What's Changed Update changelog by @Omar-V2 in #199 Fetch the correct version from PyPI in the release workflow by @Omar-V2 in #200 Update changelog by @Omar-V2 in #201 Add last..."
+      "summary": "## What's Changed * Update changelog by @Omar-V2 in https://github.com/xai-org/xai-sdk-python/pull/199 * Fetch the correct version from PyPI in the release workflow by @Omar-V2 ..."
     },
     {
       "id": "release:xai-org/xai-sdk-python:v1.19.0",
@@ -3752,7 +3764,7 @@
       "title": "xai-sdk-python v1.19.0",
       "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.19.0",
       "publishedAt": "2026-08-18T18:02:24Z",
-      "summary": "What's Changed Update README examples to use grok-4.6 by @gyang-xai in #191 Set tool_call_id when replaying tool outputs via chat.append(response) by @Omar-V2 in #192 Add qualit..."
+      "summary": "## What's Changed * Update README examples to use grok-4.6 by @gyang-xai in https://github.com/xai-org/xai-sdk-python/pull/191 * Set `tool_call_id` when replaying tool outputs v..."
     },
     {
       "id": "release:xai-org/xai-sdk-python:v1.18.0",
@@ -3763,18 +3775,18 @@
       "title": "xai-sdk-python v1.18.0",
       "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.18.0",
       "publishedAt": "2026-08-13T01:27:00Z",
-      "summary": "What's Changed Accept xhigh reasoning_effort and add grok-4.6 to ChatModel by @gyang-xai in #189 chore: bump version to 1.18.0 by @gyang-xai in #190 Full Changelog : v1.17.1...v..."
+      "summary": "## What's Changed * Accept xhigh reasoning_effort and add grok-4.6 to ChatModel by @gyang-xai in https://github.com/xai-org/xai-sdk-python/pull/189 * chore: bump version to 1.18..."
     },
     {
-      "id": "release:xai-org/xai-sdk-python:v1.17.1",
+      "id": "release:xai-org/xai-sdk-python:v1.17.0",
       "providerId": "xai",
       "providerName": "xAI (Grok)",
       "repo": "xai-org/xai-sdk-python",
-      "tag": "v1.17.1",
-      "title": "xai-sdk-python v1.17.1",
-      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.17.1",
-      "publishedAt": "2026-07-14T17:02:47Z",
-      "summary": "Release version 1.17.1 of the xAI Python SDK"
+      "tag": "v1.17.0",
+      "title": "xai-sdk-python v1.17.0",
+      "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.17.0",
+      "publishedAt": "2026-06-12T03:44:39Z",
+      "summary": "## What's Changed * feat: add service_tier support for priority processing by @double-di in https://github.com/xai-org/xai-sdk-python/pull/163 * chore: bump version to 1.17.0 by..."
     }
   ]
 }

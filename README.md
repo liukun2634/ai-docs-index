@@ -9,7 +9,7 @@
 [![Zero Backend](https://img.shields.io/badge/Architecture-Zero_Backend_Static-0ea5e9.svg)](#architecture)
 
 **Live Web Hub:** [`https://liukun2634.github.io/ai-docs-index/`](https://liukun2634.github.io/ai-docs-index/)  
-**Machine Endpoints:** [`api.json`](https://liukun2634.github.io/ai-docs-index/api.json) · [`changes.json`](https://liukun2634.github.io/ai-docs-index/changes.json) · [`feed.xml` (Atom/RSS)](https://liukun2634.github.io/ai-docs-index/feed.xml)
+**Machine Endpoints:** [`llms.txt`](https://liukun2634.github.io/ai-docs-index/llms.txt) · [`api.json`](https://liukun2634.github.io/ai-docs-index/api.json) · [`changes.json`](https://liukun2634.github.io/ai-docs-index/changes.json) · [`feed.xml` (Atom/RSS)](https://liukun2634.github.io/ai-docs-index/feed.xml)
 
 ---
 
@@ -17,12 +17,13 @@
 
 AI labs and agent frameworks ship breaking API & SDK evolutions faster than model training cutoffs can keep up:
 
-1. **Coding agents hallucinate deprecated SDKs daily** — importing `google-generativeai` instead of `google-genai` (`client.interactions`), OpenAI's retired `Assistants API` instead of the `Responses API`, or `langchain`'s legacy `AgentExecutor` instead of `LangGraph`.
-2. **Official raw `.md` mirrors & `llms.txt` indexes are scattered across 12+ domains** — `developers.openai.com`, `platform.claude.com`, `aistudio.google.com`, `modelcontextprotocol.io`, `code.claude.com`, `learn.chatgpt.com`, `docs.grok.com`, and `docs.langchain.com`.
+1. **Coding agents hallucinate deprecated SDKs daily** — importing `google-generativeai` instead of `google-genai` (`client.interactions`), OpenAI's retired `Assistants API` instead of the `Responses API`, Mistral's removed `MistralClient`, PydanticAI's old `result_type`/`result.data`, or `langchain`'s legacy `AgentExecutor` instead of `LangGraph`.
+2. **Official raw `.md` mirrors & `llms.txt` indexes are scattered across 16+ domains** — `developers.openai.com`, `platform.claude.com`, `aistudio.google.com`, `docs.mistral.ai`, `modelcontextprotocol.io`, `code.claude.com`, `docs.github.com`, `code.visualstudio.com`, `ai-sdk.dev`, `pydantic.dev`, and `developers.cloudflare.com`.
 3. **Engineering changes happen silently** — server-side compaction guides, prompt cache diagnostics, and Docs MCP endpoints appear inside `llms.txt` weeks before blog posts.
 
 `ai-docs-index` solves all three in a **100% static, zero-backend repository**:
-- **3,300+ Official `.md` Pages Indexed:** Deterministically synced every 12 hours via GitHub Actions.
+- **5,700+ Official `.md` Pages Indexed Across 16 Ecosystems:** Deterministically synced every 12 hours via GitHub Actions with automatic GitHub Pages deployment.
+- **Dogfooded `/llms.txt` + Static `api.json`:** Feed `https://liukun2634.github.io/ai-docs-index/llms.txt` straight to any LLM or coding agent.
 - **Cross-Vendor Capability Jump Matrix:** 1-click jump to human docs *or* 1-click copy of the raw `.md` URL across `Prompt Caching`, `Tool Calling`, `Structured Outputs`, `Agents / Subagents`, `Compaction / Context`, `MCP`, and `Evals`.
 - **Canonical SDK vs. Deprecated-Trap Cards:** Instant reference for both humans and coding agents, enriched with live GitHub SDK release tags.
 - **Portable Agent Skill (`SKILL.md`):** Drop into Claude Code, GitHub Copilot, Cursor, or OpenAI Codex in one command.
@@ -45,35 +46,42 @@ mkdir -p ~/.claude/skills/ai-docs-index && \
   -o ~/.claude/skills/ai-docs-index/SKILL.md
 ```
 
-### 2. Query the Static JSON API from Terminal or Scripts
+### 2. Query `/llms.txt` or the Static JSON API from Terminal or Scripts
 
 ```bash
+# Read the dogfooded llms.txt directory directly
+curl -fsSL https://liukun2634.github.io/ai-docs-index/llms.txt
+
 # View index coverage & 7d/30d release velocity
 curl -fsSL https://liukun2634.github.io/ai-docs-index/api.json | jq '.stats'
 
-# Search all 3,300+ official .md URLs by topic (e.g., "compaction" or "prompt-caching")
+# Search all 5,700+ official .md URLs by topic (e.g., "compaction" or "prompt-caching")
 curl -fsSL https://liukun2634.github.io/ai-docs-index/api.json \
   | jq '[.providers[].docs[] | select(.title | test("compaction"; "i")) | {title, mdUrl}]'
 ```
 
 ---
 
-## Official `llms.txt`, Docs MCP & Canonical SDK Cheat Sheet
+## Official `llms.txt`, Docs MCP & Canonical SDK Cheat Sheet (16 Ecosystems)
 
 | Ecosystem | Official `llms.txt` | Official Docs MCP | Canonical SDKs | Avoid (Deprecated Traps) |
 |---|---|---|---|---|
 | **OpenAI** | [`developers.openai.com/llms.txt`](https://developers.openai.com/llms.txt) | — | `openai` (`Responses API`), `openai-agents` | `Assistants API`, `ChatCompletion.create` |
 | **Anthropic** | [`platform.claude.com/docs/llms.txt`](https://platform.claude.com/docs/llms.txt) | `https://platform.claude.com/docs/mcp` | `anthropic`, `@anthropic-ai/sdk` | `docs.anthropic.com` scrapers, `/v1/complete` |
 | **Google Gemini** | [`aistudio.google.com/llms.txt`](https://aistudio.google.com/llms.txt) | `https://gemini-api-docs-mcp.dev` | `google-genai`, `@google/genai` (`client.interactions`) | `google-generativeai`, `@google/generative-ai` |
-| **DeepSeek** | [`api-docs.deepseek.com`](https://api-docs.deepseek.com/) | — | `openai` / `anthropic` compatible endpoints | Echoing `reasoning_content` in `messages[]` |
-| **Qwen** | [`qwen.readthedocs.io`](https://qwen.readthedocs.io/en/latest/) | — | `openai` (DashScope), `qwen-agent` | Retaining `<think>` blocks in multi-turn history |
+| **DeepSeek** | Curated specs (`api-docs.deepseek.com`) | — | `openai` / `anthropic` compatible endpoints | Echoing `reasoning_content` in `messages[]` |
+| **Qwen** | Curated specs (`qwen.readthedocs.io`) | — | `openai` (DashScope), `qwen-agent` | Retaining `<think>` blocks in multi-turn history |
 | **xAI (Grok)** | [`docs.x.ai/llms.txt`](https://docs.x.ai/llms.txt) | `https://docs.grok.com/mcp` | `xai-sdk`, `@ai-sdk/xai` | Legacy `live_search` param |
+| **Mistral AI** | [`docs.mistral.ai/llms.txt`](https://docs.mistral.ai/llms.txt) | — | `mistralai`, `@mistralai/mistralai` | Pre-v1 `MistralClient`, `ChatMessage` |
 | **MCP** | [`modelcontextprotocol.io/llms.txt`](https://modelcontextprotocol.io/llms.txt) | — | `@modelcontextprotocol/sdk`, `mcp` (`FastMCP`) | Legacy 2024-11-05 `/sse` dual-endpoint transport |
 | **Claude Code** | [`code.claude.com/docs/llms.txt`](https://code.claude.com/docs/llms.txt) | — | `@anthropic-ai/claude-code`, `@anthropic-ai/claude-agent-sdk` | Monolithic `CLAUDE.md` instead of `SKILL.md` |
 | **OpenAI Codex** | [`developers.openai.com/codex/llms.txt`](https://developers.openai.com/codex/llms.txt) | — | `@openai/codex`, `@openai/codex-sdk` | Deprecated `custom-prompts.md` |
-| **Cursor** | [`docs.cursor.com`](https://docs.cursor.com) | — | `.cursor/rules/*.mdc` + `.cursor/mcp.json` | Monolithic root `.cursorrules` |
-| **Vercel AI SDK** | [`ai-sdk.dev`](https://ai-sdk.dev/docs/introduction) | — | `ai` (`generateText`, `streamText`, `ToolLoopAgent`) | Legacy `OpenAIStream`, `StreamingTextResponse` |
+| **GitHub Copilot** | [`docs.github.com/llms.txt`](https://docs.github.com/llms.txt) + [`code.visualstudio.com/llms.txt`](https://code.visualstudio.com/llms.txt) | — | `@github/copilot`, `github/github-mcp-server`, `.agent.md` | Retired App-based Copilot Extensions; skipping `copilot-setup-steps.yml` |
+| **Cursor** | Curated specs (`cursor.com/docs`) | — | `.cursor/rules/*.mdc` + `.cursor/mcp.json` | Monolithic root `.cursorrules` |
+| **Vercel AI SDK** | [`ai-sdk.dev/llms.txt`](https://ai-sdk.dev/llms.txt) | — | `ai` (`generateText`, `streamText`, `ToolLoopAgent`) | Legacy `OpenAIStream`, `StreamingTextResponse` |
 | **LangGraph** | [`langchain-ai.github.io/langgraph/llms.txt`](https://langchain-ai.github.io/langgraph/llms.txt) | — | `langgraph`, `@langchain/langgraph` | Legacy `langchain` `AgentExecutor` |
+| **PydanticAI** | [`ai.pydantic.dev/llms.txt`](https://ai.pydantic.dev/llms.txt) | — | `pydantic-ai`, `pydantic-evals` | Legacy `result_type=` & `result.data` (`output_type` / `result.output`) |
+| **Cloudflare Agents** | [`developers.cloudflare.com/agents/llms.txt`](https://developers.cloudflare.com/agents/llms.txt) | `https://docs.mcp.cloudflare.com/mcp` | `agents` (`Agent` Durable Object, `McpAgent`, Code Mode) | Ephemeral Worker globals instead of Durable Object `this.sql` |
 
 ---
 
@@ -83,11 +91,11 @@ No backend servers, no databases, and no paid API keys:
 
 ```mermaid
 flowchart LR
-  A[providers/*.yaml\nCurated Registry] --> C[scripts/sync.ts\n12h GitHub Action]
+  A[providers/*.yaml\n16 Curated Ecosystems] --> C[scripts/sync.ts\n12h GitHub Action]
   B[Live Official llms.txt\n+ GitHub Releases Atom] --> C
   C --> D[snapshots/*.json\nNormalized Git State]
   D --> C
-  C --> E[public/api.json\npublic/changes.json\npublic/feed.xml]
+  C --> E[public/llms.txt + api.json\nchanges.json + feed.xml]
   E --> F[Vite + Tailwind Static Hub\nGitHub Pages + Agent Skill]
 ```
 

@@ -1,0 +1,2843 @@
+{
+  "providerId": "pydantic-ai",
+  "providerName": "PydanticAI",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "llmsTxtStatus": "ok",
+  "llmsTxtUrls": [
+    "https://ai.pydantic.dev/llms.txt"
+  ],
+  "docCount": 405,
+  "docs": [
+    {
+      "title": "anthropic",
+      "url": "https://pydantic.dev/docs/ai/api/models/anthropic",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/anthropic/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "base",
+      "url": "https://pydantic.dev/docs/ai/api/models/base",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/base/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "batch",
+      "url": "https://pydantic.dev/docs/ai/api/models/batch",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/batch/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "bedrock_mantle",
+      "url": "https://pydantic.dev/docs/ai/api/models/bedrock_mantle",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/bedrock_mantle/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "bedrock",
+      "url": "https://pydantic.dev/docs/ai/api/models/bedrock",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/bedrock/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "cerebras",
+      "url": "https://pydantic.dev/docs/ai/api/models/cerebras",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/cerebras/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "cloudflare_decisions",
+      "url": "https://pydantic.dev/docs/ai/api/models/cloudflare_decisions",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/cloudflare_decisions/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "cloudflare",
+      "url": "https://pydantic.dev/docs/ai/api/models/cloudflare",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/cloudflare/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "cohere",
+      "url": "https://pydantic.dev/docs/ai/api/models/cohere",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/cohere/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "crusoe",
+      "url": "https://pydantic.dev/docs/ai/api/models/crusoe",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/crusoe/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "decision",
+      "url": "https://pydantic.dev/docs/ai/api/models/decision",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/decision/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "deepseek",
+      "url": "https://pydantic.dev/docs/ai/api/models/deepseek",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/deepseek/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "fallback",
+      "url": "https://pydantic.dev/docs/ai/api/models/fallback",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/fallback/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "function",
+      "url": "https://pydantic.dev/docs/ai/api/models/function",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/function/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "github_copilot",
+      "url": "https://pydantic.dev/docs/ai/api/models/github_copilot",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/github_copilot/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "google_decisions",
+      "url": "https://pydantic.dev/docs/ai/api/models/google_decisions",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/google_decisions/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "google",
+      "url": "https://pydantic.dev/docs/ai/api/models/google",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/google/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "groq",
+      "url": "https://pydantic.dev/docs/ai/api/models/groq",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/groq/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "huggingface",
+      "url": "https://pydantic.dev/docs/ai/api/models/huggingface",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/huggingface/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "instrumented",
+      "url": "https://pydantic.dev/docs/ai/api/models/instrumented",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/instrumented/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "mcp-sampling",
+      "url": "https://pydantic.dev/docs/ai/api/models/mcp-sampling",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/mcp-sampling/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "mistral",
+      "url": "https://pydantic.dev/docs/ai/api/models/mistral",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/mistral/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "ollama",
+      "url": "https://pydantic.dev/docs/ai/api/models/ollama",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/ollama/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "openai_codex",
+      "url": "https://pydantic.dev/docs/ai/api/models/openai_codex",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/openai_codex/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "openai_decisions",
+      "url": "https://pydantic.dev/docs/ai/api/models/openai_decisions",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/openai_decisions/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "openai",
+      "url": "https://pydantic.dev/docs/ai/api/models/openai",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/openai/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "openrouter_decisions",
+      "url": "https://pydantic.dev/docs/ai/api/models/openrouter_decisions",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/openrouter_decisions/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "openrouter",
+      "url": "https://pydantic.dev/docs/ai/api/models/openrouter",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/openrouter/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "snowflake",
+      "url": "https://pydantic.dev/docs/ai/api/models/snowflake",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/snowflake/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "system_one",
+      "url": "https://pydantic.dev/docs/ai/api/models/system_one",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/system_one/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "test",
+      "url": "https://pydantic.dev/docs/ai/api/models/test",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/test/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "typesafe",
+      "url": "https://pydantic.dev/docs/ai/api/models/typesafe",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/typesafe/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "wrapper",
+      "url": "https://pydantic.dev/docs/ai/api/models/wrapper",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/wrapper/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "xai",
+      "url": "https://pydantic.dev/docs/ai/api/models/xai",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/xai/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "zai",
+      "url": "https://pydantic.dev/docs/ai/api/models/zai",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/models/zai/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "pydantic_evals.dataset",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/dataset",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/dataset/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.evaluators",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/evaluators",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/evaluators/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.generation",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/generation",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/generation/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.lifecycle",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/lifecycle",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/lifecycle/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.online_capability",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/online_capability",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/online_capability/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.online",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/online",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/online/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.otel",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/otel",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/otel/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_evals.reporting",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_evals/reporting",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_evals/reporting/index.md",
+      "section": "API Reference › pydantic_evals"
+    },
+    {
+      "title": "pydantic_graph.basenode",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/basenode",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/basenode/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.decision",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/decision",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/decision/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.exceptions",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/exceptions",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/exceptions/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.graph_builder",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/graph_builder",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/graph_builder/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.join",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/join",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/join/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.node",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/node",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/node/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.step",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/step",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/step/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "pydantic_graph.util",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic_graph/util",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic_graph/util/index.md",
+      "section": "API Reference › pydantic_graph"
+    },
+    {
+      "title": "agent",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/agent",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/agent/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "capabilities",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/capabilities",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/capabilities/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "common_tools",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/common_tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/common_tools/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "computer_use",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/computer_use",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/computer_use/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "concurrency",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/concurrency",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/concurrency/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "conversation_store",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/conversation-store",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/conversation-store/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "conversation",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/conversation",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/conversation/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "direct",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/direct",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/direct/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "durable_exec",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/durable_exec",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/durable_exec/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "embeddings",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/embeddings",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/embeddings/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "exceptions",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/exceptions",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/exceptions/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "ext",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/ext",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/ext/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "external_events",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/external_events",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/external_events/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "format_prompt",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/format_prompt",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/format_prompt/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "framing",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/framing",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/framing/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "function_signature",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/function_signature",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/function_signature/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "images",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/images",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/images/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "in_flight",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/in_flight",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/in_flight/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "mcp",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/mcp",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/mcp/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "messages",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/messages",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/messages/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "native_tools",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/native_tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/native_tools/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "output",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/output",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/output/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "profiles",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/profiles",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/profiles/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "providers",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/providers",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/providers/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "realtime",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/realtime",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/realtime/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "result",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/result",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/result/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "retries",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/retries",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/retries/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "run",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/run",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/run/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "settings",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/settings",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/settings/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "template",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/template",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/template/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "tools",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/tools/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "toolsets",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/toolsets",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/toolsets/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "usage",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/usage",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/usage/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "workspaces",
+      "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/workspaces",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/workspaces/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "azure",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/azure",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/azure/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "codec",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/codec",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/codec/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "elevenlabs_agents",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/elevenlabs_agents",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/elevenlabs_agents/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "elevenlabs",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/elevenlabs",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/elevenlabs/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "google",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/google",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/google/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "lifecycle",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/lifecycle",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/lifecycle/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "live",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/openai_live",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/openai_live/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "openai",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/openai",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/openai/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "xai",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/xai",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/xai/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "ag_ui",
+      "url": "https://pydantic.dev/docs/ai/api/ui/ag_ui",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/ui/ag_ui/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "base",
+      "url": "https://pydantic.dev/docs/ai/api/ui/base",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/ui/base/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "vercel_ai",
+      "url": "https://pydantic.dev/docs/ai/api/ui/vercel_ai",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/ui/vercel_ai/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
+      "title": "Caching",
+      "url": "https://pydantic.dev/docs/ai/capabilities/caching",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/caching/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Prompt caching in Pydantic AI: why to add the Caching capability to your agents, how each provider caches, including instructions, what caching costs, what invalidates a cache, and how to check that it works."
+    },
+    {
+      "title": "Provider-Native Compaction",
+      "url": "https://pydantic.dev/docs/ai/capabilities/compaction",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/compaction/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Keep long Pydantic AI conversations within the context window using OpenAI or Anthropic native compaction, or trim and summarize message history on any model."
+    },
+    {
+      "title": "Building Custom Capabilities",
+      "url": "https://pydantic.dev/docs/ai/capabilities/custom",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/custom/index.md",
+      "section": "Capabilities",
+      "description": "Write your own Pydantic AI capability by subclassing AbstractCapability to bundle tools, instructions, settings and hooks, for guardrails or middleware."
+    },
+    {
+      "title": "Apache Airflow",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/airflow",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/airflow/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Run a Pydantic AI agent as a durable Apache Airflow task that resumes from its last completed model request or tool call instead of replaying the run."
+    },
+    {
+      "title": "Building a Backend",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/backends",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/backends/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Integrate a new durable execution engine with Pydantic AI using the stable backend builder, routing model requests, tool calls and events through your engine."
+    },
+    {
+      "title": "DBOS",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make Pydantic AI agents durable with DBOS, checkpointing model requests and MCP calls to Postgres or SQLite so a workflow resumes from its last completed step."
+    },
+    {
+      "title": "Hatchet",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/hatchet",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/hatchet/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make Pydantic AI agents durable with Hatchet, running model requests and tool calls as child tasks of a durable task whose event log replays them after a crash."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Add durable execution to Pydantic AI agents so runs survive crashes, restarts and API failures, using Temporal, DBOS, Prefect, Restate, Hatchet or another engine."
+    },
+    {
+      "title": "Prefect",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make Pydantic AI agents durable with Prefect, running model requests and tool calls as cached, retryable tasks in a flow you can deploy and run on a schedule."
+    },
+    {
+      "title": "Restate",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/restate",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/restate/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make Pydantic AI agents durable with Restate, journaling model calls and tool steps so a crashed agent replays and resumes, via the Restate SDK's RestateAgent."
+    },
+    {
+      "title": "Temporal",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make Pydantic AI agents durable with Temporal, running model requests and tool calls as activities so agents recover from crashes and resume long-running work."
+    },
+    {
+      "title": "File Understanding",
+      "url": "https://pydantic.dev/docs/ai/capabilities/file-understanding",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/file-understanding/index.md",
+      "section": "Capabilities › Tools & Native Abilities"
+    },
+    {
+      "title": "Handle Deferred Tool Calls",
+      "url": "https://pydantic.dev/docs/ai/capabilities/handle-deferred-tool-calls",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/handle-deferred-tool-calls/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Resolve deferred tool calls inside a Pydantic AI run with HandleDeferredToolCalls: approve, deny or answer them from a handler, or hand a resume token to a person and wait in process or suspended and recorded by a dur..."
+    },
+    {
+      "title": "Image Generation Capability",
+      "url": "https://pydantic.dev/docs/ai/capabilities/image-generation",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/image-generation/index.md",
+      "section": "Capabilities › Tools & Native Abilities",
+      "description": "Let a Pydantic AI agent generate images when it decides to, via the provider's native image tool or a fallback image model or image-capable subagent."
+    },
+    {
+      "title": "Include Tool Return Schemas",
+      "url": "https://pydantic.dev/docs/ai/capabilities/include-tool-return-schemas",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/include-tool-return-schemas/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Send tool return type schemas to the model with the Pydantic AI IncludeToolReturnSchemas capability, natively where supported or in the tool description."
+    },
+    {
+      "title": "Instrumentation",
+      "url": "https://pydantic.dev/docs/ai/capabilities/instrumentation",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/instrumentation/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Trace Pydantic AI agent runs, model requests and tool calls with OpenTelemetry using the Instrumentation capability, following the GenAI semantic conventions."
+    },
+    {
+      "title": "MCP Capability",
+      "url": "https://pydantic.dev/docs/ai/capabilities/mcp",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/mcp/index.md",
+      "section": "Capabilities › Tools & Native Abilities",
+      "description": "Connect a Pydantic AI agent to local or remote MCP servers with the MCP capability, calling tools from your own process or via provider-native MCP."
+    },
+    {
+      "title": "Model Fallback",
+      "url": "https://pydantic.dev/docs/ai/capabilities/model-fallback",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/model-fallback/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Fall back to other models when a Pydantic AI model request fails or its response is rejected, with the ModelFallback capability."
+    },
+    {
+      "title": "Model Instructions",
+      "url": "https://pydantic.dev/docs/ai/capabilities/model-instructions",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/model-instructions/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Send each model the instructions it needs, matched by model name or computed from the run context, with the Pydantic AI ModelInstructions capability."
+    },
+    {
+      "title": "On-Demand Capabilities",
+      "url": "https://pydantic.dev/docs/ai/capabilities/on-demand",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/on-demand/index.md",
+      "section": "Capabilities",
+      "description": "On-demand capabilities, also called deferred capabilities, load like Agent Skills: the model sees a one-line catalog entry and pulls in instructions and tools only when needed, so you can hide or gate tools until a sk..."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/capabilities/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/overview/index.md",
+      "section": "Capabilities",
+      "description": "Bundle tools, instructions, model settings and hooks into reusable Pydantic AI capabilities, and browse the built-in capabilities you can add to any agent."
+    },
+    {
+      "title": "Prefix Tools",
+      "url": "https://pydantic.dev/docs/ai/capabilities/prefix-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/prefix-tools/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Namespace a capability's tool names with the Pydantic AI PrefixTools capability to avoid conflicts when composing capabilities with overlapping tool names."
+    },
+    {
+      "title": "Prepare Tools",
+      "url": "https://pydantic.dev/docs/ai/capabilities/prepare-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/prepare-tools/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Hide, filter or modify the tools the model sees on each step of a Pydantic AI run with the PrepareTools and PrepareOutputTools capabilities."
+    },
+    {
+      "title": "Process Event Stream",
+      "url": "https://pydantic.dev/docs/ai/capabilities/process-event-stream",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/process-event-stream/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Forward a Pydantic AI agent's model streaming and tool execution events to your own handler with the ProcessEventStream capability, even from agent.run()."
+    },
+    {
+      "title": "Process History",
+      "url": "https://pydantic.dev/docs/ai/capabilities/process-history",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/process-history/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Trim, redact or summarize the message history before each model request in a Pydantic AI run by wrapping a history processor in the ProcessHistory capability."
+    },
+    {
+      "title": "Raise Content Filter Error",
+      "url": "https://pydantic.dev/docs/ai/capabilities/raise-content-filter-error",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/raise-content-filter-error/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Treat any model response stopped by a provider content filter as a ContentFilterError in Pydantic AI, even when partial or refusal text comes back."
+    },
+    {
+      "title": "Reinject System Prompt",
+      "url": "https://pydantic.dev/docs/ai/capabilities/reinject-system-prompt",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/reinject-system-prompt/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Make sure a Pydantic AI agent's system prompt is always sent, even when message history from a UI or database has dropped it, with ReinjectSystemPrompt."
+    },
+    {
+      "title": "Resolve Model ID",
+      "url": "https://pydantic.dev/docs/ai/capabilities/resolve-model-id",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/resolve-model-id/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Map custom model names to Pydantic AI models with ResolveModelId, using run dependencies for per-user API keys, per-tenant providers or model registries."
+    },
+    {
+      "title": "Retry On Model Errors",
+      "url": "https://pydantic.dev/docs/ai/capabilities/retry-on-model-errors",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/retry-on-model-errors/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Retry the same model when a Pydantic AI model request fails with a transient error, with the RetryOnModelErrors capability."
+    },
+    {
+      "title": "Select Model",
+      "url": "https://pydantic.dev/docs/ai/capabilities/select-model",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/select-model/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Route each Pydantic AI run or step to a different model, chosen from dependencies, message history or usage, with the SelectModel capability."
+    },
+    {
+      "title": "Set Tool Metadata",
+      "url": "https://pydantic.dev/docs/ai/capabilities/set-tool-metadata",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/set-tool-metadata/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Tag selected tools with metadata key-value pairs using the Pydantic AI SetToolMetadata capability, for other capabilities or custom logic to inspect."
+    },
+    {
+      "title": "Thinking",
+      "url": "https://pydantic.dev/docs/ai/capabilities/thinking",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/thinking/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Enable thinking and reasoning effort in Pydantic AI with the Thinking capability, or use native settings for OpenAI, Anthropic, Google, Bedrock and more."
+    },
+    {
+      "title": "Third-Party Capabilities",
+      "url": "https://pydantic.dev/docs/ai/capabilities/third-party",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/third-party/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Find community capability packages for Pydantic AI, covering Agent Skills, SQL analytics and RAG."
+    },
+    {
+      "title": "Thread Executor",
+      "url": "https://pydantic.dev/docs/ai/capabilities/thread-executor",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/thread-executor/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Run sync tools and callbacks on your own thread pool with the Pydantic AI UseThreadExecutor capability, so long-running servers do not accumulate threads."
+    },
+    {
+      "title": "Tool Search",
+      "url": "https://pydantic.dev/docs/ai/capabilities/tool-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/tool-search/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Let the model discover deferred tools on demand with the Pydantic AI ToolSearch capability, so agents with many tools only pay tokens for the ones they use."
+    },
+    {
+      "title": "Web Fetch",
+      "url": "https://pydantic.dev/docs/ai/capabilities/web-fetch",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/web-fetch/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Let a Pydantic AI agent fetch the contents of URLs with the WebFetch capability, using the provider's native web fetch tool or a local fallback on other models."
+    },
+    {
+      "title": "Web Search",
+      "url": "https://pydantic.dev/docs/ai/capabilities/web-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/web-search/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent web search with the WebSearch capability, using the provider's native search when available and a local fallback such as DuckDuckGo."
+    },
+    {
+      "title": "X Search",
+      "url": "https://pydantic.dev/docs/ai/capabilities/x-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/x-search/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Let a Pydantic AI agent search X (Twitter) posts with the XSearch capability, natively on xAI models or delegated to an xAI subagent from other models."
+    },
+    {
+      "title": "Migrate to Pydantic AI",
+      "url": "https://pydantic.dev/docs/ai/comparisons/migrate-from-other-frameworks",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/migrate-from-other-frameworks/index.md",
+      "section": "Comparisons",
+      "description": "Migrate an agent app from LangChain, LangGraph, the OpenAI Agents SDK, Google ADK, Mastra and other frameworks to Pydantic AI with bundled coding agent skills."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/comparisons/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/overview/index.md",
+      "section": "Comparisons",
+      "description": "Pydantic AI compared with LangChain, LangGraph, CrewAI, Claude Agent SDK, OpenAI Agents SDK, Google ADK, Microsoft Agent Framework, Strands Agents, OpenHands Software Agent SDK, Vercel AI SDK, Mastra, Agno, LiveKit, P..."
+    },
+    {
+      "title": "vs Agno",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-agno",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-agno/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Claude Agent SDK",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-claude-agent-sdk",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-claude-agent-sdk/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs CrewAI",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-crewai",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-crewai/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Google ADK",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-google-adk",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-google-adk/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs LangChain & LangGraph",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-langchain-langgraph",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-langchain-langgraph/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs LiveKit Agents",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-livekit",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-livekit/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Mastra",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-mastra",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-mastra/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Microsoft Agent Framework",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-microsoft-agent-framework",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-microsoft-agent-framework/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs OpenAI Agents SDK",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-openai-agents-sdk",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-openai-agents-sdk/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs OpenHands Software Agent SDK",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-openhands",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-openhands/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Pi",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-pi",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-pi/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Pipecat",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-pipecat",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-pipecat/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Strands Agents",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-strands",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-strands/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "vs Vercel AI SDK",
+      "url": "https://pydantic.dev/docs/ai/comparisons/vs-vercel-ai-sdk",
+      "mdUrl": "https://pydantic.dev/docs/ai/comparisons/vs-vercel-ai-sdk/index.md",
+      "section": "Comparisons"
+    },
+    {
+      "title": "Agent Specs",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/agent-spec",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/agent-spec/index.md",
+      "section": "Core Concepts",
+      "description": "Define Pydantic AI agents declaratively in YAML or JSON (model, instructions, capabilities) and load them with one line, without agent construction code."
+    },
+    {
+      "title": "Agents",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/agent",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/agent/index.md",
+      "section": "Core Concepts",
+      "description": "Create and run Pydantic AI agents: run, run_sync, streaming and step-by-step iteration, plus instructions, model settings, usage limits and cancellation."
+    },
+    {
+      "title": "Batch Processing",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/batch",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/batch/index.md",
+      "section": "Core Concepts",
+      "description": "Send agent runs and model requests through provider batch APIs, at about half the price, with Pydantic AI's BatchModelRequests capability and model_request_batch."
+    },
+    {
+      "title": "Citations",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/citations",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/citations/index.md",
+      "section": "Core Concepts"
+    },
+    {
+      "title": "Dependencies",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/dependencies",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/dependencies/index.md",
+      "section": "Core Concepts",
+      "description": "Pass data and services to a Pydantic AI agent's instructions, tools and output validators with type-safe dependency injection, and override them in tests."
+    },
+    {
+      "title": "Direct Model Requests",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/direct",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/direct/index.md",
+      "section": "Core Concepts",
+      "description": "Make low-level requests to any LLM with the Pydantic AI direct API when you only need input and output schema translation, not the full Agent machinery."
+    },
+    {
+      "title": "Hooks",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/hooks",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/hooks/index.md",
+      "section": "Core Concepts",
+      "description": "Add lifecycle hooks to a Pydantic AI agent to log, modify, retry or skip model requests, tool calls, output and stream events, without subclassing."
+    },
+    {
+      "title": "Multimodal Input",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/input",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/input/index.md",
+      "section": "Core Concepts",
+      "description": "Send images, audio, video, PDFs and other documents to a Pydantic AI agent by URL, as binary content, or as files uploaded to a provider's Files API."
+    },
+    {
+      "title": "Messages and Chat History",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/message-history",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/message-history/index.md",
+      "section": "Core Concepts",
+      "description": "Continue multi-turn conversations with Pydantic AI message history: reuse and store messages as JSON, inject messages mid-run, and trim or summarize history."
+    },
+    {
+      "title": "Output",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/output",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/output/index.md",
+      "section": "Core Concepts",
+      "description": "Get structured output from Pydantic AI agents as validated Pydantic models or text, with tool, native or prompted output modes, validators and streaming."
+    },
+    {
+      "title": "Persistence",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/persistence",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/persistence/index.md",
+      "section": "Production",
+      "description": "Choose how to persist Pydantic AI conversations: store a `Conversation` in your database, use the Harness for persistence and memory, or use durable execution."
+    },
+    {
+      "title": "Retries",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/retries",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/retries/index.md",
+      "section": "Core Concepts",
+      "description": "Configure retries in Pydantic AI: HTTP transport retries for rate limits and 5xx errors, provider SDK retries, tool and output retries, how they multiply, and how to choose one retry owner."
+    },
+    {
+      "title": "Timeouts",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/timeouts",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/timeouts/index.md",
+      "section": "Core Concepts",
+      "description": "Set timeouts in Pydantic AI for model requests, tool calls, hooks, MCP servers and realtime sessions, bound a whole run, and end a run early from inside a tool."
+    },
+    {
+      "title": "Custom Workspaces",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/workspace-custom",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/workspace-custom/index.md",
+      "section": "Core Concepts"
+    },
+    {
+      "title": "Workspaces",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/workspace",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/workspace/index.md",
+      "section": "Core Concepts"
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/evals/evals",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evals/index.md",
+      "section": "Pydantic Evals SDK",
+      "description": "Pydantic Evals is a code-first Python framework for evaluating LLM apps and agents: score outputs and tool-call trajectories on datasets or live traffic."
+    },
+    {
+      "title": "Agentic Evaluators",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/agentic",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/agentic/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Evaluate AI agent tool calls with Pydantic Evals: check the agent called the right tools, in the right order, with the right arguments and within budget."
+    },
+    {
+      "title": "Built-in Evaluators",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/built-in",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/built-in/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Reference for the evaluators built into Pydantic Evals: exact match, contains, type checks, max duration, LLM judge, G-Eval, span checks and confusion matrices."
+    },
+    {
+      "title": "Custom Evaluators",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/custom",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/custom/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Write custom Pydantic Evals evaluators for domain-specific logic, external integrations or specialized metrics by subclassing Evaluator and defining evaluate."
+    },
+    {
+      "title": "Third-Party Integrations",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/framework-integrations",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/framework-integrations/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Use scoring libraries such as Ragas and DeepEval inside Pydantic Evals by wrapping their metrics as evaluators, without a hard dependency on any framework."
+    },
+    {
+      "title": "LLM Judge",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/llm-judge",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/llm-judge/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Use an LLM as a judge in Pydantic Evals: grade outputs against a rubric with LLMJudge, get pass/fail or scores, pick the judge model and write good rubrics."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/overview/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Choose the right Pydantic Evals evaluators for your task, from fast deterministic checks to LLM judges and span-based evaluation, and combine them in a dataset."
+    },
+    {
+      "title": "Report Evaluators",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/report-evaluators",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/report-evaluators/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Compute experiment-wide metrics with Pydantic Evals report evaluators: confusion matrices, precision-recall and ROC curves with AUC, accuracy and custom tables."
+    },
+    {
+      "title": "Span-Based",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/span-based",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/span-based/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Evaluate how an AI system behaved, not only what it returned, by querying the OpenTelemetry spans from a run with span-based evaluators in Pydantic Evals."
+    },
+    {
+      "title": "Standard Quality Metrics",
+      "url": "https://pydantic.dev/docs/ai/evals/evaluators/standard-quality-metrics",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/evaluators/standard-quality-metrics/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Score LLM outputs with G-Eval in Pydantic Evals, plus LLM judge rubrics for RAG faithfulness, answer relevance, context precision and recall, and translation."
+    },
+    {
+      "title": "Simple Validation",
+      "url": "https://pydantic.dev/docs/ai/evals/examples/simple-validation",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/examples/simple-validation/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "A worked Pydantic Evals example: test a title-case function with deterministic evaluators, save the dataset to YAML, and run the evaluation from pytest in CI."
+    },
+    {
+      "title": "Core Concepts",
+      "url": "https://pydantic.dev/docs/ai/evals/getting-started/core-concepts",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/getting-started/core-concepts/index.md",
+      "section": "Pydantic Evals SDK › Getting Started",
+      "description": "Learn the core concepts of Pydantic Evals, including datasets, cases, experiments, evaluators and evaluation reports, and how they work together."
+    },
+    {
+      "title": "Quick Start",
+      "url": "https://pydantic.dev/docs/ai/evals/getting-started/quick-start",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/getting-started/quick-start/index.md",
+      "section": "Pydantic Evals SDK › Getting Started",
+      "description": "Install Pydantic Evals and run your first eval in Python: define test cases and evaluators, add an LLM judge or latency check, and print the evaluation report."
+    },
+    {
+      "title": "Concurrency & Performance",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/concurrency",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/concurrency/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Control how many Pydantic Evals cases run in parallel with max_concurrency, to balance evaluation throughput against provider rate limits and resource use."
+    },
+    {
+      "title": "Dataset Management",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/dataset-management",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/dataset-management/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Build Pydantic Evals datasets in Python or YAML and JSON files, add cases as you find bugs, and generate synthetic test cases from a typed schema with an LLM."
+    },
+    {
+      "title": "Dataset Serialization",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/dataset-serialization",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/dataset-serialization/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Save and load Pydantic Evals datasets as YAML or JSON files, load custom evaluators with custom_evaluator_types, and get IDE autocomplete from a JSON Schema."
+    },
+    {
+      "title": "Case Lifecycle Hooks",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/lifecycle",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/lifecycle/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Control per-case setup, context preparation and teardown in a Pydantic Evals run with CaseLifecycle hooks, such as creating a database for each case."
+    },
+    {
+      "title": "Logfire Integration",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/logfire-integration",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/logfire-integration/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Send Pydantic Evals experiments to Pydantic Logfire to view results, inspect each case and its full trace, and compare evaluation runs over time."
+    },
+    {
+      "title": "Metrics & Attributes",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/metrics-attributes",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/metrics-attributes/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Track tokens, cost, API calls and custom metrics per case in Pydantic Evals, check them in evaluators, and tag experiments with model and prompt metadata."
+    },
+    {
+      "title": "Multi-Run Evaluation",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/multi-run",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/multi-run/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Run each Pydantic Evals case several times with the repeat parameter to measure the variability of a non-deterministic LLM system and average scores per case."
+    },
+    {
+      "title": "Retry Strategies",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/retry-strategies",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/retry-strategies/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Retry rate-limited or timed-out tasks and LLM judge evaluators in Pydantic Evals, with Tenacity stop conditions and exponential backoff passed to evaluate()."
+    },
+    {
+      "title": "Online Evaluation",
+      "url": "https://pydantic.dev/docs/ai/evals/online-evaluation",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/online-evaluation/index.md",
+      "section": "Pydantic Evals SDK › Evaluators",
+      "description": "Evaluate Pydantic AI agents and functions in production with Pydantic Evals: score every call or a sample in the background and emit OpenTelemetry events."
+    },
+    {
+      "title": "UI Examples",
+      "url": "https://pydantic.dev/docs/ai/examples/ag-ui",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/ag-ui/index.md",
+      "section": "Examples › Complex Workflows",
+      "description": "Run Pydantic AI agents in the AG-UI Dojo example app to see the AG-UI protocol in action, with tools, shared state and human-in-the-loop interactions."
+    },
+    {
+      "title": "Flight Booking",
+      "url": "https://pydantic.dev/docs/ai/examples/complex-workflows/flight-booking",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/complex-workflows/flight-booking/index.md",
+      "section": "Examples › Complex Workflows",
+      "description": "A multi-agent Pydantic AI example: a flight search agent delegates extraction to a second agent, then hands off to a third that parses the user's seat choice."
+    },
+    {
+      "title": "Medical Agent Delegation",
+      "url": "https://pydantic.dev/docs/ai/examples/complex-workflows/medical-agent-delegation",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/complex-workflows/medical-agent-delegation/index.md",
+      "section": "Examples › Complex Workflows",
+      "description": "A multi-agent Pydantic AI example where a medical triage agent delegates to specialist agents through tools and combines their structured reports."
+    },
+    {
+      "title": "Bank Support",
+      "url": "https://pydantic.dev/docs/ai/examples/conversational-agents/bank-support",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/conversational-agents/bank-support/index.md",
+      "section": "Examples › Conversational Agents",
+      "description": "A small but complete Pydantic AI example of a support agent for a bank, using dynamic instructions, structured output and tools."
+    },
+    {
+      "title": "Chat App with FastAPI",
+      "url": "https://pydantic.dev/docs/ai/examples/conversational-agents/chat-app",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/conversational-agents/chat-app/index.md",
+      "section": "Examples › Conversational Agents",
+      "description": "Build a simple chat app with FastAPI and Pydantic AI that stores chat history between requests, serializes messages, and streams responses to the browser."
+    },
+    {
+      "title": "Data Analyst",
+      "url": "https://pydantic.dev/docs/ai/examples/data-analytics/data-analyst",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/data-analytics/data-analyst/index.md",
+      "section": "Examples › Data & Analytics",
+      "description": "A Pydantic AI data analyst agent example that loads a Hugging Face dataset into pandas and queries it with DuckDB SQL, sharing DataFrames between tools in deps."
+    },
+    {
+      "title": "RAG",
+      "url": "https://pydantic.dev/docs/ai/examples/data-analytics/rag",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/data-analytics/rag/index.md",
+      "section": "Examples › Data & Analytics",
+      "description": "A Pydantic AI RAG example that answers questions about documentation using vector search with pgvector and OpenAI embeddings, exposed to the agent as a tool."
+    },
+    {
+      "title": "SQL Generation",
+      "url": "https://pydantic.dev/docs/ai/examples/data-analytics/sql-gen",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/data-analytics/sql-gen/index.md",
+      "section": "Examples › Data & Analytics",
+      "description": "A Pydantic AI text-to-SQL example that turns user requests into PostgreSQL queries, with an output validator that checks each query using EXPLAIN."
+    },
+    {
+      "title": "TwelveLabs Video Agent",
+      "url": "https://pydantic.dev/docs/ai/examples/data-analytics/twelvelabs-video-agent",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/data-analytics/twelvelabs-video-agent/index.md",
+      "section": "Examples › Data & Analytics",
+      "description": "A Pydantic AI example of a video analyst agent that answers questions about a video by calling TwelveLabs Pegasus, a video understanding model, as a tool."
+    },
+    {
+      "title": "Pydantic Model",
+      "url": "https://pydantic.dev/docs/ai/examples/getting-started/pydantic-model",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/getting-started/pydantic-model/index.md",
+      "section": "Examples › Getting Started",
+      "description": "A simple Pydantic AI example that constructs a validated Pydantic model from free-form text input, using structured output with any supported model."
+    },
+    {
+      "title": "Weather Agent",
+      "url": "https://pydantic.dev/docs/ai/examples/getting-started/weather-agent",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/getting-started/weather-agent/index.md",
+      "section": "Examples › Getting Started",
+      "description": "A Pydantic AI tool calling example: a weather agent chains geocoding and weather API tools to answer a question, plus a Gradio chat UI for it."
+    },
+    {
+      "title": "Camera Agent",
+      "url": "https://pydantic.dev/docs/ai/examples/realtime/realtime-camera",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/realtime/realtime-camera/index.md",
+      "section": "Examples › Realtime",
+      "description": "A Pydantic AI realtime camera example that streams mic audio and webcam frames to Gemini Live or OpenAI Realtime, with web search and spoken, captioned answers."
+    },
+    {
+      "title": "Agent Handoff",
+      "url": "https://pydantic.dev/docs/ai/examples/realtime/realtime-handoff",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/realtime/realtime-handoff/index.md",
+      "section": "Examples › Realtime",
+      "description": "A Pydantic AI example where a realtime voice model runs a support call, then hands its message history to a regular agent for structured output."
+    },
+    {
+      "title": "Text to Audio",
+      "url": "https://pydantic.dev/docs/ai/examples/realtime/realtime-text-to-audio",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/realtime/realtime-text-to-audio/index.md",
+      "section": "Examples › Realtime",
+      "description": "The smallest Pydantic AI realtime example: send text to OpenAI's gpt-realtime model, stream the spoken reply and save it as a WAV file, no microphone needed."
+    },
+    {
+      "title": "Twilio Phone Calls",
+      "url": "https://pydantic.dev/docs/ai/examples/realtime/realtime-twilio",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/realtime/realtime-twilio/index.md",
+      "section": "Examples › Realtime",
+      "description": "A Pydantic AI phone agent example: Twilio Media Streams bridged to a realtime voice session, with barge-in that knows what the caller heard."
+    },
+    {
+      "title": "Voice Assistant",
+      "url": "https://pydantic.dev/docs/ai/examples/realtime/realtime-voice",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/realtime/realtime-voice/index.md",
+      "section": "Examples › Realtime",
+      "description": "A Pydantic AI voice assistant example that streams your microphone to OpenAI's gpt-realtime model, calls tools mid-conversation and supports barge-in."
+    },
+    {
+      "title": "Browser WebRTC",
+      "url": "https://pydantic.dev/docs/ai/examples/realtime/realtime-webrtc",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/realtime/realtime-webrtc/index.md",
+      "section": "Examples › Realtime",
+      "description": "A Pydantic AI browser voice agent example: audio goes to OpenAI or Azure Realtime over WebRTC while a server sideband runs tools and keeps the API key private."
+    },
+    {
+      "title": "Setup",
+      "url": "https://pydantic.dev/docs/ai/examples/setup",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/setup/index.md",
+      "section": "Examples",
+      "description": "Install and run the Pydantic AI examples, from setting model provider environment variables to running each example script with uv or pip."
+    },
+    {
+      "title": "Business Applications",
+      "url": "https://pydantic.dev/docs/ai/examples/slack-lead-qualifier",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/slack-lead-qualifier/index.md",
+      "section": "Examples › Complex Workflows",
+      "description": "Build and deploy a Pydantic AI agent on Modal that researches new Slack community members, qualifies them as leads, and posts daily summaries to Slack."
+    },
+    {
+      "title": "Cancel and Resume",
+      "url": "https://pydantic.dev/docs/ai/examples/streaming/cancellation",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/streaming/cancellation/index.md",
+      "section": "Examples › Streaming",
+      "description": "A Pydantic AI example that cancels a streaming agent run from an interactive terminal and resumes the conversation with the history preserved before cancellation."
+    },
+    {
+      "title": "Stream Markdown",
+      "url": "https://pydantic.dev/docs/ai/examples/streaming/stream-markdown",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/streaming/stream-markdown/index.md",
+      "section": "Examples › Streaming",
+      "description": "A Pydantic AI example that streams Markdown from an agent and highlights it in the terminal with the rich library, running with OpenAI and Gemini models."
+    },
+    {
+      "title": "Stream Whales",
+      "url": "https://pydantic.dev/docs/ai/examples/streaming/stream-whales",
+      "mdUrl": "https://pydantic.dev/docs/ai/examples/streaming/stream-whales/index.md",
+      "section": "Examples › Streaming",
+      "description": "A Pydantic AI example that streams structured output about whales, validating the data as it arrives and displaying it as a live table with rich."
+    },
+    {
+      "title": "Decisions",
+      "url": "https://pydantic.dev/docs/ai/graph/builder/decisions",
+      "mdUrl": "https://pydantic.dev/docs/ai/graph/builder/decisions/index.md",
+      "section": "Pydantic Graph SDK › Graph Builder",
+      "description": "Add conditional branching to a pydantic-graph workflow with decision nodes, routing data on its type or value to the next step in the graph builder API."
+    },
+    {
+      "title": "Getting Started",
+      "url": "https://pydantic.dev/docs/ai/graph/builder",
+      "mdUrl": "https://pydantic.dev/docs/ai/graph/builder/index.md",
+      "section": "Pydantic Graph SDK › Graph Builder",
+      "description": "Build typed workflow graphs with the pydantic-graph GraphBuilder API: async steps, conditional branching, parallel fan-out, joins and Mermaid diagrams."
+    },
+    {
+      "title": "Joins & Reducers",
+      "url": "https://pydantic.dev/docs/ai/graph/builder/joins",
+      "mdUrl": "https://pydantic.dev/docs/ai/graph/builder/joins/index.md",
+      "section": "Pydantic Graph SDK › Graph Builder",
+      "description": "Synchronize and aggregate results from parallel paths in a pydantic-graph workflow with join nodes and reducers that combine many inputs into one output."
+    },
+    {
+      "title": "Parallel Execution",
+      "url": "https://pydantic.dev/docs/ai/graph/builder/parallel",
+      "mdUrl": "https://pydantic.dev/docs/ai/graph/builder/parallel/index.md",
+      "section": "Pydantic Graph SDK › Graph Builder",
+      "description": "Run steps in parallel in a pydantic-graph workflow by broadcasting one value to several steps or mapping over a collection, using the graph builder API."
+    },
+    {
+      "title": "Steps",
+      "url": "https://pydantic.dev/docs/ai/graph/builder/steps",
+      "mdUrl": "https://pydantic.dev/docs/ai/graph/builder/steps/index.md",
+      "section": "Pydantic Graph SDK › Graph Builder",
+      "description": "Define steps in a pydantic-graph workflow: async functions that read state, dependencies and inputs from StepContext, plus streaming steps that yield values."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/graph/graph",
+      "mdUrl": "https://pydantic.dev/docs/ai/graph/graph/index.md",
+      "section": "Pydantic Graph SDK",
+      "description": "Model complex workflows as typed graphs and state machines with pydantic-graph, an async graph library for Python where nodes and edges come from type hints."
+    },
+    {
+      "title": "Build Your Own Coding Agent",
+      "url": "https://pydantic.dev/docs/ai/guides/build-your-own-coding-agent",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/build-your-own-coding-agent/index.md",
+      "section": "Harness SDK",
+      "description": "Build your own coding agent in Python with Pydantic AI: start from Coder in a few lines, take it apart into file, shell, planning and sub-agent capabilities, and run it in your terminal, your editor, a web UI, or CI."
+    },
+    {
+      "title": "Embeddings",
+      "url": "https://pydantic.dev/docs/ai/guides/embeddings",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/embeddings/index.md",
+      "section": "Models & Providers",
+      "description": "Generate text embeddings with Pydantic AI using OpenAI, Google, Cohere, VoyageAI, Bedrock or local Sentence Transformers, for semantic search and RAG."
+    },
+    {
+      "title": "Extensibility",
+      "url": "https://pydantic.dev/docs/ai/guides/extensibility",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/extensibility/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Extend Pydantic AI with capabilities, custom toolsets, models and agents, publish your own capability packages, and find third-party packages built on them."
+    },
+    {
+      "title": "Image Generation",
+      "url": "https://pydantic.dev/docs/ai/guides/image-generation",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/image-generation/index.md",
+      "section": "Models & Providers",
+      "description": "Generate and edit images from Python with the Pydantic AI ImageGenerator API, using OpenAI, Google, xAI and Cloudflare Workers AI."
+    },
+    {
+      "title": "Multi-Agent Patterns",
+      "url": "https://pydantic.dev/docs/ai/guides/multi-agent-applications",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/multi-agent-applications/index.md",
+      "section": "Core Concepts",
+      "description": "Build multi-agent systems with Pydantic AI: delegate to sub-agents through tools, hand off between agents in your code, or orchestrate them with graphs."
+    },
+    {
+      "title": "Testing",
+      "url": "https://pydantic.dev/docs/ai/guides/testing",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/testing/index.md",
+      "section": "Production",
+      "description": "Unit test Pydantic AI agents with pytest by swapping in TestModel or FunctionModel via Agent.override, for fast, deterministic tests with no real LLM calls."
+    },
+    {
+      "title": "Web Chat UI",
+      "url": "https://pydantic.dev/docs/ai/guides/web",
+      "mdUrl": "https://pydantic.dev/docs/ai/guides/web/index.md",
+      "section": "Interfaces",
+      "description": "Chat with your Pydantic AI agents in a browser using the built-in web chat UI, launched from the clai CLI or served from your own Python application."
+    },
+    {
+      "title": "Absurd",
+      "url": "https://pydantic.dev/docs/ai/harness/absurd",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/absurd/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make a Pydantic AI agent run durable on Absurd, a Postgres-based durable-execution engine -- model requests, MCP calls, and function tool calls are checkpointed into steps so a crashed worker resumes mid-run."
+    },
+    {
+      "title": "ACP",
+      "url": "https://pydantic.dev/docs/ai/harness/acp",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/acp/index.md",
+      "section": "Interfaces › UI Event Streams",
+      "description": "Run a Pydantic AI agent inside Zed and other editors over the Agent Client Protocol (ACP), with streamed text, diff views, tool approval, and sessions."
+    },
+    {
+      "title": "Adaptive Reasoning",
+      "url": "https://pydantic.dev/docs/ai/harness/adaptive-reasoning",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/adaptive-reasoning/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Set a Pydantic AI agent's thinking effort per model request: high when a turn starts or a tool call fails, lower on steps that only continue after successful tool results."
+    },
+    {
+      "title": "Advisor",
+      "url": "https://pydantic.dev/docs/ai/harness/advisor",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/advisor/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Let a Pydantic AI agent consult a second, often stronger model mid-run, via the provider-native advisor tool on Anthropic or OpenRouter, or a local fallback."
+    },
+    {
+      "title": "Announce Current Time",
+      "url": "https://pydantic.dev/docs/ai/harness/announce-current-time",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/announce-current-time/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Tell a Pydantic AI agent today's date, or the current hour, in a time zone you pick, without breaking the prompt cache."
+    },
+    {
+      "title": "Announce Working Directory",
+      "url": "https://pydantic.dev/docs/ai/harness/announce-working-directory",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/announce-working-directory/index.md",
+      "section": "Capabilities › Files & Shell",
+      "description": "Tell a Pydantic AI agent its workspace's working directory, once, for your own tools as well as FileSystem and Shell."
+    },
+    {
+      "title": "Approval Reviewer",
+      "url": "https://pydantic.dev/docs/ai/harness/approval-reviewer",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/approval-reviewer/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Let a second model approve the low-risk tool calls that need approval, and leave the rest to a person."
+    },
+    {
+      "title": "Artifact Scanning",
+      "url": "https://pydantic.dev/docs/ai/harness/artifact-scanning",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/artifact-scanning/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Scan a Pydantic AI agent's memory files and skills for prompt injection, credential exfiltration, and hidden content before they are stored or loaded."
+    },
+    {
+      "title": "Ask User",
+      "url": "https://pydantic.dev/docs/ai/harness/ask-user",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/ask-user/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Let a Pydantic AI agent ask the user clarifying multiple-choice questions mid-run and wait for answers, from a terminal, web UI, or test answerer you supply."
+    },
+    {
+      "title": "AWS Lambda",
+      "url": "https://pydantic.dev/docs/ai/harness/aws-lambda",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/aws-lambda/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make a Pydantic AI agent durable on AWS Lambda durable functions: checkpoint model requests and tool calls so retried or timed-out invocations resume."
+    },
+    {
+      "title": "Azure Durable Task",
+      "url": "https://pydantic.dev/docs/ai/harness/azure-durable-task",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/azure-durable-task/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Make a Pydantic AI agent durable with Azure Durable Task Scheduler: model requests and tool calls run as activities, so an orchestration resumes after a worker restart."
+    },
+    {
+      "title": "Background Tools",
+      "url": "https://pydantic.dev/docs/ai/harness/background-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/background-tools/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Run slow Pydantic AI tools in the background so the agent keeps working, then deliver each tool's result to the model as a follow-up message when it finishes."
+    },
+    {
+      "title": "Bedrock AgentCore Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/bedrock-agentcore-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/bedrock-agentcore-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in an Amazon Bedrock AgentCore Code Interpreter session instead of on your machine."
+    },
+    {
+      "title": "boxd Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/boxd-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/boxd-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in an isolated boxd cloud machine instead of on your machine."
+    },
+    {
+      "title": "BoxLite Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/boxlite-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/boxlite-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in a BoxLite micro-VM on your own machine, isolated from your files and processes."
+    },
+    {
+      "title": "Browser Use",
+      "url": "https://pydantic.dev/docs/ai/harness/browser-use",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/browser-use/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Hand open-ended web tasks from a Pydantic AI agent to a browser-use agent that drives a real Chromium browser and returns text or validated JSON results."
+    },
+    {
+      "title": "Bubblewrapped Workspace",
+      "url": "https://pydantic.dev/docs/ai/harness/bubblewrap-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/bubblewrap-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands in a Linux bubblewrap wrapper on the host they run on, over SSH or locally."
+    },
+    {
+      "title": "Runtime Capability Creation",
+      "url": "https://pydantic.dev/docs/ai/harness/capability-creation",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/capability-creation/index.md",
+      "section": "Capabilities › Self-Extension",
+      "description": "Let a Pydantic AI agent write its own capabilities (tools, hooks, instructions) as Python during a run, validate them, and load them on the next run."
+    },
+    {
+      "title": "CDP Browser",
+      "url": "https://pydantic.dev/docs/ai/harness/cdp-browser",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/cdp-browser/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent a Chrome tab it drives with raw Chrome DevTools Protocol commands, best paired with Code Mode for scraping and page automation."
+    },
+    {
+      "title": "Code Mode",
+      "url": "https://pydantic.dev/docs/ai/harness/code-mode",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/code-mode/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Let a Pydantic AI agent call its tools from one sandboxed Python script (programmatic tool calling) instead of one model round-trip per tool call."
+    },
+    {
+      "title": "Coder",
+      "url": "https://pydantic.dev/docs/ai/harness/coder",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/coder/index.md",
+      "section": "Harness SDK",
+      "description": "Build a coding agent with Pydantic AI Harness: Coder gives any model read, write, edit, grep, and shell tools, delegation to a fresh run of itself, plus repo instructions and context management."
+    },
+    {
+      "title": "Compaction Strategies",
+      "url": "https://pydantic.dev/docs/ai/harness/compaction",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/compaction/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Keep a long Pydantic AI agent run within the context window on any model: clear old tool results, trim, or summarize history, with tiered escalation."
+    },
+    {
+      "title": "Computer Use",
+      "url": "https://pydantic.dev/docs/ai/harness/computer-use",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/computer-use/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Let a Pydantic AI agent see and control a desktop with the ComputerUse capability: screenshots, mouse and keyboard on the display of its workspace."
+    },
+    {
+      "title": "Conversation Search",
+      "url": "https://pydantic.dev/docs/ai/harness/conversation-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/conversation-search/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Let a Pydantic AI agent search its past conversation history, including messages compaction removed from context, with BM25 over Step Persistence snapshots."
+    },
+    {
+      "title": "Conversation Stores",
+      "url": "https://pydantic.dev/docs/ai/harness/conversation-store",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/conversation-store/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Save Pydantic AI conversations between runs in SQLite, PostgreSQL or MongoDB, with each message stored once and conflicting saves caught."
+    },
+    {
+      "title": "Convert Files",
+      "url": "https://pydantic.dev/docs/ai/harness/convert-files",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/convert-files/index.md",
+      "section": "Capabilities › Tools & Native Abilities",
+      "description": "Convert images in a format the model rejects, such as HEIC, AVIF, or BMP, into JPEG or PNG before each request."
+    },
+    {
+      "title": "Day AI",
+      "url": "https://pydantic.dev/docs/ai/harness/day-ai",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/day-ai/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Connect a Pydantic AI agent to Day AI's hosted MCP server to search and update CRM records and meeting context."
+    },
+    {
+      "title": "Daytona Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/daytona-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/daytona-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in an isolated Daytona cloud sandbox instead of on your machine."
+    },
+    {
+      "title": "Deny Unanswered",
+      "url": "https://pydantic.dev/docs/ai/harness/deny-unanswered",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/deny-unanswered/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Deny approval-required calls and unanswered AskUser questions with readable results, so an unattended run finishes instead of pausing on deferred calls."
+    },
+    {
+      "title": "Detect Loops",
+      "url": "https://pydantic.dev/docs/ai/harness/detect-loops",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/detect-loops/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Stop a Pydantic AI agent that repeats the same tool calls or responses, or repeats itself within a streaming response, without making progress: nudge it to change approach, raise an error, or call your own handler."
+    },
+    {
+      "title": "Docker Container",
+      "url": "https://pydantic.dev/docs/ai/harness/docker-container",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/docker-container/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in a local Docker or Podman container, created on first use."
+    },
+    {
+      "title": "Dynamic Output",
+      "url": "https://pydantic.dev/docs/ai/harness/dynamic-output",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/dynamic-output/index.md",
+      "section": "Capabilities › Self-Extension",
+      "description": "Let a Pydantic AI agent author, persist, and immediately activate its own Pydantic output model at runtime."
+    },
+    {
+      "title": "Dynamic Workflow",
+      "url": "https://pydantic.dev/docs/ai/harness/dynamic-workflow",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/dynamic-workflow/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Let a Pydantic AI orchestrator agent coordinate subagents by writing one sandboxed Python script: fan out in parallel, chain, vote, and retry in one tool call."
+    },
+    {
+      "title": "E2B Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/e2b-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/e2b-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in an isolated E2B cloud sandbox instead of on your machine."
+    },
+    {
+      "title": "Exa Search",
+      "url": "https://pydantic.dev/docs/ai/harness/exa-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/exa-search/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent Exa web search: relevant excerpts per result, full-page reads, opt-in deep search with cited answers, and Exa Agent research runs."
+    },
+    {
+      "title": "Examples",
+      "url": "https://pydantic.dev/docs/ai/harness/examples",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/examples/index.md",
+      "section": "Harness SDK",
+      "description": "Example Pydantic AI Harness agents to read and copy: a coding agent built on `Coder` and a web research agent built from the blocks that make up `Researcher`."
+    },
+    {
+      "title": "FileSystem",
+      "url": "https://pydantic.dev/docs/ai/harness/filesystem",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/filesystem/index.md",
+      "section": "Capabilities › Files & Shell",
+      "description": "Give a Pydantic AI agent tools to read, write, edit, list, and search files in the run's workspace, bounded by one directory with allow, deny, and read-only glob patterns."
+    },
+    {
+      "title": "Firecrawl Search",
+      "url": "https://pydantic.dev/docs/ai/harness/firecrawl-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/firecrawl-search/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent web research tools backed by the Firecrawl API -- search with query-relevant highlights or full-page markdown, and page scraping, with no extra to install."
+    },
+    {
+      "title": "GitHub Agentic Workflows",
+      "url": "https://pydantic.dev/docs/ai/harness/gh-aw",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/gh-aw/index.md",
+      "section": "Interfaces › UI Event Streams",
+      "description": "Run your own Pydantic AI agent in GitHub Agentic Workflows (gh-aw): headless in GitHub Actions on issues, pull requests, or a schedule, with MCP tools."
+    },
+    {
+      "title": "GitHub",
+      "url": "https://pydantic.dev/docs/ai/harness/github",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/github/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent GitHub tools through GitHub's hosted MCP server: read and change repositories, issues, and pull requests with per-user tokens."
+    },
+    {
+      "title": "Goal",
+      "url": "https://pydantic.dev/docs/ai/harness/goal",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/goal/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Keep an unattended Pydantic AI agent working until a caller-defined completion check accepts its final answer."
+    },
+    {
+      "title": "Google Workspace",
+      "url": "https://pydantic.dev/docs/ai/harness/google-workspace",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/google-workspace/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat, and People tools through Google's hosted MCP servers, with per-user OAuth tokens."
+    },
+    {
+      "title": "Grain",
+      "url": "https://pydantic.dev/docs/ai/harness/grain",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/grain/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Connect a Pydantic AI agent to Grain's hosted MCP server to search and read meetings, transcripts, and notes, and to create clips and tag meetings."
+    },
+    {
+      "title": "Guardrails",
+      "url": "https://pydantic.dev/docs/ai/harness/guardrails",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/guardrails/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Add input, output, and tool call guardrails to a Pydantic AI agent: block, redact, retry, or require approval, with built-in secret and PII detectors."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/harness",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/index.md",
+      "section": "Harness SDK",
+      "description": "Pydantic AI Harness is the official capability SDK and harness for Pydantic AI: a coding agent, file and shell tools, memory, subagents, and context management."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/harness/integrations",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/integrations/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Pydantic AI Harness capabilities that connect an agent to third-party services: GitHub, Linear, Slack, Notion, Google Workspace, PostHog, Logfire and more."
+    },
+    {
+      "title": "IPython Code Mode",
+      "url": "https://pydantic.dev/docs/ai/harness/ipython-code-mode",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/ipython-code-mode/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Let a local Pydantic AI agent run Python and call its tools from a persistent IPython kernel, with full CPython and any installed package."
+    },
+    {
+      "title": "Keenable Search",
+      "url": "https://pydantic.dev/docs/ai/harness/keenable-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/keenable-search/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent web research tools backed by the Keenable search API: excerpted search and full-page retrieval, keyless by default and with no extra to install."
+    },
+    {
+      "title": "Kubernetes Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/kubernetes-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/kubernetes-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in a Kubernetes sandbox pod from a kubernetes-sigs/agent-sandbox warm pool."
+    },
+    {
+      "title": "Label Cross Model History",
+      "url": "https://pydantic.dev/docs/ai/harness/label-cross-model-history",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/label-cross-model-history/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Tell a Pydantic AI agent's model when earlier assistant turns in its history came from another model, with an appended instruction that leaves earlier messages and the cached prompt prefix unchanged."
+    },
+    {
+      "title": "Linear",
+      "url": "https://pydantic.dev/docs/ai/harness/linear",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/linear/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent Linear tools through Linear's hosted MCP server: read and update issues, projects, and comments, with per-user tokens or OAuth."
+    },
+    {
+      "title": "LocalStack",
+      "url": "https://pydantic.dev/docs/ai/harness/localstack",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/localstack/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent access to an emulated AWS environment through the AWS CLI, with an optional Docker-managed LocalStack container lifecycle."
+    },
+    {
+      "title": "Logfire MCP",
+      "url": "https://pydantic.dev/docs/ai/harness/logfire-mcp",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/logfire-mcp/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent Logfire tools through the hosted Logfire MCP server: query traces and telemetry and manage projects, with per-user API keys."
+    },
+    {
+      "title": "Macroscope",
+      "url": "https://pydantic.dev/docs/ai/harness/macroscope",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/macroscope/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Run a local Macroscope code review from a Pydantic AI agent and get structured findings it can verify and fix with its own file and shell tools."
+    },
+    {
+      "title": "Managed Prompt",
+      "url": "https://pydantic.dev/docs/ai/harness/managed-prompt",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/managed-prompt/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Back a Pydantic AI agent's instructions with a Logfire-managed prompt so you can version, label, and roll it out without redeploying."
+    },
+    {
+      "title": "Media Stores",
+      "url": "https://pydantic.dev/docs/ai/harness/media",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/media/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Store large images, audio, and text from Pydantic AI message history in content-addressed disk, SQLite, S3, MongoDB, or PostgreSQL stores to keep run snapshots small."
+    },
+    {
+      "title": "Memory",
+      "url": "https://pydantic.dev/docs/ai/harness/memory",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/memory/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Give a Pydantic AI agent long-term memory across runs: a Markdown notebook it writes and searches, per-user namespaces, and file, SQLite, or Postgres stores."
+    },
+    {
+      "title": "Modal Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/modal-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/modal-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in an isolated Modal cloud sandbox instead of on your machine."
+    },
+    {
+      "title": "Model Router",
+      "url": "https://pydantic.dev/docs/ai/harness/model-router",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/model-router/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Choose an agent's model from a named menu using another Pydantic AI model."
+    },
+    {
+      "title": "Notion",
+      "url": "https://pydantic.dev/docs/ai/harness/notion",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/notion/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent Notion tools through Notion's hosted MCP server: search and edit pages in a workspace, with per-user OAuth access tokens."
+    },
+    {
+      "title": "OpenSandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/opensandbox-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/opensandbox-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in a sandbox on your own OpenSandbox server, on Docker or Kubernetes."
+    },
+    {
+      "title": "Ordinal",
+      "url": "https://pydantic.dev/docs/ai/harness/ordinal",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/ordinal/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Connect a Pydantic AI agent to Ordinal's hosted MCP server to draft, schedule, and analyze social posts."
+    },
+    {
+      "title": "Peers",
+      "url": "https://pydantic.dev/docs/ai/harness/peers",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/peers/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Let an agent discover and message other agent sessions without controlling their runs."
+    },
+    {
+      "title": "Permissions",
+      "url": "https://pydantic.dev/docs/ai/harness/permissions",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/permissions/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Ask a person before the agent writes files or runs commands, by permission mode and rules."
+    },
+    {
+      "title": "pgtask",
+      "url": "https://pydantic.dev/docs/ai/harness/pgtask",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/pgtask/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Let a Pydantic AI agent run pick up where it left off after a crash, using pgtask, a task queue that keeps its state in Postgres."
+    },
+    {
+      "title": "Pixeltable",
+      "url": "https://pydantic.dev/docs/ai/harness/pixeltable",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/pixeltable/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Give a Pydantic AI agent read-only, allowlisted tools over existing Pixeltable tables and embedding indexes, and keep Harness Memory in a Pixeltable table."
+    },
+    {
+      "title": "Plan Mode",
+      "url": "https://pydantic.dev/docs/ai/harness/plan-mode",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/plan-mode/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Explore and plan with read-only tools and bundled Planning until a person approves the plan, then continue implementing in the same run."
+    },
+    {
+      "title": "Planning",
+      "url": "https://pydantic.dev/docs/ai/harness/planning",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/planning/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Give a Pydantic AI agent a todo list it plans and updates itself, with subtasks, dependencies, SQLite, Postgres, or Redis storage, and a cache-safe reminder."
+    },
+    {
+      "title": "Playwright Browser",
+      "url": "https://pydantic.dev/docs/ai/harness/playwright",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/playwright/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent a real Chromium browser through Playwright to navigate, click, type, read, run JavaScript, and screenshot dynamic or logged-in pages."
+    },
+    {
+      "title": "PostHog",
+      "url": "https://pydantic.dev/docs/ai/harness/posthog",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/posthog/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Connect a Pydantic AI agent to PostHog's hosted MCP server to query product analytics and manage feature flags, experiments, and dashboards."
+    },
+    {
+      "title": "Prompt Injection Defender",
+      "url": "https://pydantic.dev/docs/ai/harness/prompt-injection-defender",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/prompt-injection-defender/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Scan a Pydantic AI agent's tool results (emails, tickets, web pages) for indirect prompt injection with StackOne Defender, and optionally block risky ones."
+    },
+    {
+      "title": "Pydantic AI Docs",
+      "url": "https://pydantic.dev/docs/ai/harness/pydantic-ai-docs",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/pydantic-ai-docs/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Give an agent a tool that locates and returns Pydantic AI documentation on demand instead of preloading it into the system prompt."
+    },
+    {
+      "title": "Pylon",
+      "url": "https://pydantic.dev/docs/ai/harness/pylon",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/pylon/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Connect a Pydantic AI agent to Pylon's hosted MCP server to work with support issues, accounts, and contacts."
+    },
+    {
+      "title": "Refine Output",
+      "url": "https://pydantic.dev/docs/ai/harness/refine-output",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/refine-output/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Have a Pydantic AI agent review and revise its answer before the run ends, for a set number of rounds."
+    },
+    {
+      "title": "Render Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/render-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/render-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in an isolated Render sandbox instead of on your machine."
+    },
+    {
+      "title": "Render Workflows",
+      "url": "https://pydantic.dev/docs/ai/harness/render-workflows",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/render-workflows/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Run agents in the background with separate retry, timeout, and compute settings for model requests and tools."
+    },
+    {
+      "title": "Repair Tool Arguments",
+      "url": "https://pydantic.dev/docs/ai/harness/repair-tool-arguments",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/repair-tool-arguments/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Fix malformed JSON tool call arguments from the model, such as trailing commas, single quotes, or truncated JSON, before Pydantic AI validates them."
+    },
+    {
+      "title": "Repo Context",
+      "url": "https://pydantic.dev/docs/ai/harness/repo-context",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/repo-context/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Load a repo's AGENTS.md and CLAUDE.md instruction files into a Pydantic AI agent and inventory its skills, subagents, and hooks under .claude or .agents."
+    },
+    {
+      "title": "Report Remaining Budget",
+      "url": "https://pydantic.dev/docs/ai/harness/report-remaining-budget",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/report-remaining-budget/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Tell a Pydantic AI agent's model, on every request, how many requests, tool calls, tokens and dollars its usage limits and spend budgets have left."
+    },
+    {
+      "title": "Report Stale Files",
+      "url": "https://pydantic.dev/docs/ai/harness/report-stale-files",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/report-stale-files/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Tell a Pydantic AI agent when a workspace file it read or wrote has since changed or been deleted, before it reasons from or edits an out-of-date copy."
+    },
+    {
+      "title": "Report Tool Errors",
+      "url": "https://pydantic.dev/docs/ai/harness/report-tool-errors",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/report-tool-errors/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Send an exception a Pydantic AI tool raises back to the model as a failed tool result, so the run continues instead of ending."
+    },
+    {
+      "title": "Require Verification",
+      "url": "https://pydantic.dev/docs/ai/harness/require-verification",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/require-verification/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Send a Pydantic AI coding agent back to run its tests, lint, type checks, or build when it tries to finish after editing code without a passing check."
+    },
+    {
+      "title": "Researcher",
+      "url": "https://pydantic.dev/docs/ai/harness/researcher",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/researcher/index.md",
+      "section": "Harness SDK",
+      "description": "Build a web research agent with Pydantic AI Harness: Researcher combines web search, page fetching, and a research subagent to answer with cited sources."
+    },
+    {
+      "title": "Shell",
+      "url": "https://pydantic.dev/docs/ai/harness/shell",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/shell/index.md",
+      "section": "Capabilities › Files & Shell",
+      "description": "Give a Pydantic AI agent shell command execution with allow/deny controls, environment scrubbing, and managed background processes."
+    },
+    {
+      "title": "Skills",
+      "url": "https://pydantic.dev/docs/ai/harness/skills",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/skills/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Load Agent Skills (SKILL.md files) from the run's workspace into a Pydantic AI agent on demand: the model sees each skill's name and description and loads its instructions when needed."
+    },
+    {
+      "title": "Slack",
+      "url": "https://pydantic.dev/docs/ai/harness/slack",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/slack/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Give a Pydantic AI agent Slack tools through Slack's hosted MCP server: read and send messages, browse channels, and edit canvases as a Slack user."
+    },
+    {
+      "title": "Smart Search",
+      "url": "https://pydantic.dev/docs/ai/harness/smart-search",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/smart-search/index.md",
+      "section": "Capabilities › Files & Shell",
+      "description": "Give a Pydantic AI agent code search by behavior: describe it in plain English and get ranked source excerpts, judged by any model, such as a decision model over the System One API or TypeSafe's Jev."
+    },
+    {
+      "title": "Smol Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/smol-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/smol-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in a smolvm microVM on your own machine, isolated from your files and processes."
+    },
+    {
+      "title": "Spend Limits",
+      "url": "https://pydantic.dev/docs/ai/harness/spend",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/spend/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Set daily, monthly, or per-tenant USD and token budgets for a Pydantic AI agent, track LLM cost per response, and stop requests once a budget is spent."
+    },
+    {
+      "title": "Sprites Sandbox",
+      "url": "https://pydantic.dev/docs/ai/harness/sprites-sandbox",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/sprites-sandbox/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits in a persistent Fly.io Sprite instead of on your machine."
+    },
+    {
+      "title": "SSH Workspace",
+      "url": "https://pydantic.dev/docs/ai/harness/ssh-workspace",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/ssh-workspace/index.md",
+      "section": "Capabilities › Workspaces",
+      "description": "Run a Pydantic AI agent's commands and file edits on another machine over SSH, with your own ssh client and configuration."
+    },
+    {
+      "title": "StackOne",
+      "url": "https://pydantic.dev/docs/ai/harness/stackone",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/stackone/index.md",
+      "section": "Capabilities › Integrations",
+      "description": "Connect a Pydantic AI agent to a user's linked business apps, such as BambooHR, Salesforce, Workday, or Zendesk, and run their actions through StackOne."
+    },
+    {
+      "title": "Step Persistence",
+      "url": "https://pydantic.dev/docs/ai/harness/step-persistence",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/step-persistence/index.md",
+      "section": "Capabilities › Execution Runtime",
+      "description": "Save Pydantic AI agent run snapshots to memory, files, SQLite, MongoDB, or PostgreSQL so you can resume or fork a run after a crash, with a ledger of tool side effects."
+    },
+    {
+      "title": "Subagents",
+      "url": "https://pydantic.dev/docs/ai/harness/subagents",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/subagents/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Let a Pydantic AI agent delegate tasks to named subagents through one delegate_task tool, with per-subagent budgets, model choice, and Markdown agent files."
+    },
+    {
+      "title": "System Reminders",
+      "url": "https://pydantic.dev/docs/ai/harness/system-reminders",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/system-reminders/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Re-inject reminders into a long Pydantic AI agent run on a cadence or condition to counter instruction fade, without breaking the prompt cache."
+    },
+    {
+      "title": "Timers",
+      "url": "https://pydantic.dev/docs/ai/harness/timers",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/timers/index.md",
+      "section": "Capabilities › Reasoning, Planning & Delegation",
+      "description": "Let an agent schedule deferred wake-up timers for one-shot and recurring check-ins."
+    },
+    {
+      "title": "Tool Bridge",
+      "url": "https://pydantic.dev/docs/ai/harness/tool-bridge",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/tool-bridge/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Keep a Pydantic AI agent's tool list fixed with three dispatcher tools, so the prompt cache holds however many tools sit behind them and however they change mid-run."
+    },
+    {
+      "title": "Tool Budgets",
+      "url": "https://pydantic.dev/docs/ai/harness/tool-budgets",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/tool-budgets/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Cap how many times a Pydantic AI agent can call each tool, or any tool, in a run, and refuse exact repeats, with a tool result the model can act on instead of an exception."
+    },
+    {
+      "title": "Tool Call Judge",
+      "url": "https://pydantic.dev/docs/ai/harness/tool-call-judge",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/tool-call-judge/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Ask a second model whether a tool call may run, and block it before the tool function executes."
+    },
+    {
+      "title": "Tool Output Limits",
+      "url": "https://pydantic.dev/docs/ai/harness/tool-output-limits",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/tool-output-limits/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Keep large tool outputs from filling a Pydantic AI agent's context window: truncate them, spill them to a file the model can page through, or summarize them."
+    },
+    {
+      "title": "Trajectory Judge",
+      "url": "https://pydantic.dev/docs/ai/harness/trajectory-judge",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/trajectory-judge/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "Use an LLM judge to review a live Pydantic AI agent run every N model requests and steer it back on course mid-run when it drifts from the task."
+    },
+    {
+      "title": "Warn On Cache Busts",
+      "url": "https://pydantic.dev/docs/ai/harness/warn-on-cache-busts",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/warn-on-cache-busts/index.md",
+      "section": "Capabilities › Context Management",
+      "description": "Catch prompt cache busts in Pydantic AI: warn when the cached prefix read back collapses between model requests or turns, unless the provider's cache retention window explains it."
+    },
+    {
+      "title": "Work Log",
+      "url": "https://pydantic.dev/docs/ai/harness/work-log",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/work-log/index.md",
+      "section": "Capabilities › Knowledge & Memory",
+      "description": "Keep a log of every tool call a Pydantic AI agent makes, with its full result, that the model can search and read back after compaction clears it from context."
+    },
+    {
+      "title": "Wrap Up At Limits",
+      "url": "https://pydantic.dev/docs/ai/harness/wrap-up-at-limits",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/wrap-up-at-limits/index.md",
+      "section": "Capabilities › Control & Safety",
+      "description": "End a Pydantic AI agent run with a final answer, instead of `UsageLimitExceeded`, when a usage limit or timeout would stop it."
+    },
+    {
+      "title": "You.com",
+      "url": "https://pydantic.dev/docs/ai/harness/youdotcom",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/youdotcom/index.md",
+      "section": "Capabilities › Web & Research",
+      "description": "Give a Pydantic AI agent You.com web search, page reads, cited answers, and multi-step deep research, including a finance research mode, via the You.com APIs."
+    },
+    {
+      "title": "Legacy CLI",
+      "url": "https://pydantic.dev/docs/ai/integrations/cli",
+      "mdUrl": "https://pydantic.dev/docs/ai/integrations/cli/index.md",
+      "section": "Pax TUI",
+      "description": "Chat with LLMs from your terminal using clai, Pydantic AI's legacy command line interface."
+    },
+    {
+      "title": "Observability",
+      "url": "https://pydantic.dev/docs/ai/integrations/logfire",
+      "mdUrl": "https://pydantic.dev/docs/ai/integrations/logfire/index.md",
+      "section": "Production",
+      "description": "Debug and monitor Pydantic AI agents with Pydantic Logfire or any OpenTelemetry backend, tracing the model requests, tool calls and token usage of every run."
+    },
+    {
+      "title": "AG-UI",
+      "url": "https://pydantic.dev/docs/ai/integrations/ui/ag-ui",
+      "mdUrl": "https://pydantic.dev/docs/ai/integrations/ui/ag-ui/index.md",
+      "section": "Interfaces › UI Event Streams",
+      "description": "Serve Pydantic AI agents to CopilotKit and other AG-UI frontends, with streamed events, frontend tools, shared state, tool approval interrupts and Slack bots."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/integrations/ui/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/integrations/ui/overview/index.md",
+      "section": "Interfaces › UI Event Streams",
+      "description": "Connect a Pydantic AI agent to a chat frontend with UI event stream protocols such as AG-UI and the Vercel AI SDK, served from Starlette or FastAPI."
+    },
+    {
+      "title": "Vercel AI",
+      "url": "https://pydantic.dev/docs/ai/integrations/ui/vercel-ai",
+      "mdUrl": "https://pydantic.dev/docs/ai/integrations/ui/vercel-ai/index.md",
+      "section": "Interfaces › UI Event Streams",
+      "description": "Stream Pydantic AI agent runs to frontends built with Vercel AI SDK UI hooks like useChat, using the Vercel AI Data Stream Protocol adapter."
+    },
+    {
+      "title": "Client",
+      "url": "https://pydantic.dev/docs/ai/mcp/client",
+      "mdUrl": "https://pydantic.dev/docs/ai/mcp/client/index.md",
+      "section": "MCP",
+      "description": "Connect Pydantic AI agents to MCP servers over Streamable HTTP, SSE or stdio, load them from config, and use sampling, elicitation, resources and auth."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/mcp/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/mcp/overview/index.md",
+      "section": "MCP",
+      "description": "Use the Model Context Protocol with Pydantic AI: connect agents to MCP servers as a client, use provider-native MCP tools, or run agents inside an MCP server."
+    },
+    {
+      "title": "Server",
+      "url": "https://pydantic.dev/docs/ai/mcp/server",
+      "mdUrl": "https://pydantic.dev/docs/ai/mcp/server/index.md",
+      "section": "MCP",
+      "description": "Use Pydantic AI agents inside the tools of your own MCP server, and route their LLM calls back through the connected client with MCP sampling."
+    },
+    {
+      "title": "Anthropic",
+      "url": "https://pydantic.dev/docs/ai/models/anthropic",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/anthropic/index.md",
+      "section": "Models & Providers",
+      "description": "Use Anthropic Claude models with Pydantic AI, with prompt caching, task budgets and compaction, directly or via Bedrock, Vertex AI or Microsoft Foundry."
+    },
+    {
+      "title": "Microsoft Azure / Foundry",
+      "url": "https://pydantic.dev/docs/ai/models/azure",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/azure/index.md",
+      "section": "Models & Providers",
+      "description": "Use Azure OpenAI and Microsoft Foundry model deployments with Pydantic AI through the Chat Completions or Responses API, or Claude via the Anthropic SDK."
+    },
+    {
+      "title": "AWS Bedrock",
+      "url": "https://pydantic.dev/docs/ai/models/bedrock",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/bedrock/index.md",
+      "section": "Models & Providers",
+      "description": "Use Amazon Bedrock models like Claude, Nova and GPT-OSS with Pydantic AI via the Converse or Mantle API, with guardrails, prompt caching and inference profiles."
+    },
+    {
+      "title": "Cerebras",
+      "url": "https://pydantic.dev/docs/ai/models/cerebras",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/cerebras/index.md",
+      "section": "Models & Providers",
+      "description": "Use models hosted on Cerebras with Pydantic AI: install the cerebras optional group, set your API key, and configure the Cerebras provider for your agents."
+    },
+    {
+      "title": "Cloudflare Workers AI",
+      "url": "https://pydantic.dev/docs/ai/models/cloudflare",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/cloudflare/index.md",
+      "section": "Models & Providers",
+      "description": "Use native Cloudflare Workers AI chat, decision, embedding and image models with shared account configuration."
+    },
+    {
+      "title": "Cohere",
+      "url": "https://pydantic.dev/docs/ai/models/cohere",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/cohere/index.md",
+      "section": "Models & Providers",
+      "description": "Use Cohere models with Pydantic AI: install the cohere optional group, set your API key, configure the provider and SDK retries, and pass Cohere model settings."
+    },
+    {
+      "title": "Other Compatible APIs",
+      "url": "https://pydantic.dev/docs/ai/models/compatible-apis",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/compatible-apis/index.md",
+      "section": "Models & Providers",
+      "description": "Use OpenAI-compatible inference platforms and gateways such as Fireworks AI, Together AI, Vercel AI Gateway, LiteLLM and vLLM with Pydantic AI, or connect to any custom endpoint."
+    },
+    {
+      "title": "Crusoe",
+      "url": "https://pydantic.dev/docs/ai/models/crusoe",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/crusoe/index.md",
+      "section": "Models & Providers",
+      "description": "Use open-weight models from Crusoe Serverless Inference with Pydantic AI, with lab-prefixed model names and native structured output across the whole catalog."
+    },
+    {
+      "title": "Decision Models",
+      "url": "https://pydantic.dev/docs/ai/models/decision",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/decision/index.md",
+      "section": "Models & Providers",
+      "description": "Use a decision model with Pydantic AI for classification, routing and yes-or-no judgements: typed answers with a confidence, cheaper and faster than an LLM."
+    },
+    {
+      "title": "DeepSeek",
+      "url": "https://pydantic.dev/docs/ai/models/deepseek",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/deepseek/index.md",
+      "section": "Models & Providers",
+      "description": "Use DeepSeek V4 models with Pydantic AI through the Chat Completions or Responses API, with thinking, structured output and the deepseek: prefix."
+    },
+    {
+      "title": "GitHub Copilot",
+      "url": "https://pydantic.dev/docs/ai/models/github-copilot",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/github-copilot/index.md",
+      "section": "Models & Providers",
+      "description": "Use Claude, Gemini, GPT and Kimi models from your GitHub Copilot subscription with Pydantic AI, with device login, plan-dependent model IDs and thinking."
+    },
+    {
+      "title": "Google Cloud",
+      "url": "https://pydantic.dev/docs/ai/models/google-cloud",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/google-cloud/index.md",
+      "section": "Models & Providers",
+      "description": "Use Gemini, Model Garden models and Claude on Google Cloud (Vertex AI) with Pydantic AI: application default credentials, service accounts, API keys and regions."
+    },
+    {
+      "title": "Google",
+      "url": "https://pydantic.dev/docs/ai/models/google",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/google/index.md",
+      "section": "Models & Providers",
+      "description": "Use Google Gemini models with Pydantic AI through the Gemini API or Vertex AI, with video and file input, image generation, thinking, safety settings and the Decisions API."
+    },
+    {
+      "title": "Groq",
+      "url": "https://pydantic.dev/docs/ai/models/groq",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/groq/index.md",
+      "section": "Models & Providers",
+      "description": "Use models hosted on Groq with Pydantic AI: install the groq optional group, set your API key, configure the provider, and tune the SDK's retry behavior."
+    },
+    {
+      "title": "Hugging Face",
+      "url": "https://pydantic.dev/docs/ai/models/huggingface",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/huggingface/index.md",
+      "section": "Models & Providers",
+      "description": "Use open source models like Qwen and DeepSeek through Hugging Face Inference Providers with Pydantic AI, choosing the provider and the organization billed."
+    },
+    {
+      "title": "Meta",
+      "url": "https://pydantic.dev/docs/ai/models/meta",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/meta/index.md",
+      "section": "Models & Providers",
+      "description": "Use Meta's Muse models with Pydantic AI through MetaProvider and the OpenAI-compatible Responses API, with the meta: prefix."
+    },
+    {
+      "title": "Mistral",
+      "url": "https://pydantic.dev/docs/ai/models/mistral",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/mistral/index.md",
+      "section": "Models & Providers",
+      "description": "Use Mistral models with Pydantic AI: install the mistral optional group, set your API key, and configure the Mistral provider for your agents."
+    },
+    {
+      "title": "Moonshot AI / Kimi",
+      "url": "https://pydantic.dev/docs/ai/models/moonshotai",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/moonshotai/index.md",
+      "section": "Models & Providers",
+      "description": "Use Moonshot AI's Kimi models with Pydantic AI through MoonshotAIProvider and the OpenAI-compatible Chat Completions API, with the moonshotai: prefix."
+    },
+    {
+      "title": "Ollama",
+      "url": "https://pydantic.dev/docs/ai/models/ollama",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/ollama/index.md",
+      "section": "Models & Providers",
+      "description": "Run local models or Ollama Cloud with Pydantic AI through Ollama's OpenAI-compatible API, with native structured output on self-hosted Ollama servers."
+    },
+    {
+      "title": "OpenAI ChatGPT sign-in",
+      "url": "https://pydantic.dev/docs/ai/models/openai-chatgpt",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/openai-chatgpt/index.md",
+      "section": "Models & Providers",
+      "description": "Let the users of your open-source or local app run it on their own ChatGPT plan instead of an API key, through OpenAI's Sign in with ChatGPT."
+    },
+    {
+      "title": "OpenAI Codex",
+      "url": "https://pydantic.dev/docs/ai/models/openai-codex",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/openai-codex/index.md",
+      "section": "Models & Providers",
+      "description": "Use your ChatGPT or Codex subscription with Pydantic AI instead of a pay-per-token API key, logging in through the same OAuth flow as the Codex CLI."
+    },
+    {
+      "title": "OpenAI",
+      "url": "https://pydantic.dev/docs/ai/models/openai",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/openai/index.md",
+      "section": "Models & Providers",
+      "description": "Use OpenAI GPT models with Pydantic AI via the Responses, Chat Completions or Decisions API, with native tools, background mode, conversations and compaction."
+    },
+    {
+      "title": "OpenRouter",
+      "url": "https://pydantic.dev/docs/ai/models/openrouter",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/openrouter/index.md",
+      "section": "Models & Providers",
+      "description": "Use models from many labs through OpenRouter with Pydantic AI, with app attribution, OpenRouter model settings, tool choice, prompt caching and web search."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/models/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/overview/index.md",
+      "section": "Models & Providers",
+      "description": "Pydantic AI is model-agnostic: switch between OpenAI, Anthropic, Gemini, Amazon Bedrock, Google Vertex AI, Azure OpenAI and local models by changing one string. Find each provider's setup guide, model selection and fa..."
+    },
+    {
+      "title": "Snowflake Cortex",
+      "url": "https://pydantic.dev/docs/ai/models/snowflake",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/snowflake/index.md",
+      "section": "Models & Providers",
+      "description": "Use Claude, GPT, Llama, Mistral and other models through Snowflake Cortex with Pydantic AI, so your data stays inside your Snowflake account's perimeter."
+    },
+    {
+      "title": "System One API",
+      "url": "https://pydantic.dev/docs/ai/models/system-one",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/system-one/index.md",
+      "section": "Models & Providers",
+      "description": "Run Pydantic AI agents on any decision model behind the /v1/systemone API, such as Contrastive Language Models (CLM), Laya, and the decision models Ollama runs locally."
+    },
+    {
+      "title": "TypeSafe (Jev)",
+      "url": "https://pydantic.dev/docs/ai/models/typesafe",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/typesafe/index.md",
+      "section": "Models & Providers",
+      "description": "Run Pydantic AI agents on Jev from TypeSafe, a classifier that answers typed questions with confidence scores, for routing, guards and judging conversations."
+    },
+    {
+      "title": "xAI",
+      "url": "https://pydantic.dev/docs/ai/models/xai",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/xai/index.md",
+      "section": "Models & Providers",
+      "description": "Use xAI Grok models with Pydantic AI: configure the provider and use image generation, X search, file attachments, reasoning effort and multi-agent models."
+    },
+    {
+      "title": "Z.AI",
+      "url": "https://pydantic.dev/docs/ai/models/zai",
+      "mdUrl": "https://pydantic.dev/docs/ai/models/zai/index.md",
+      "section": "Models & Providers",
+      "description": "Use Z.AI (Zhipu AI) GLM models with Pydantic AI: install the zai optional group, set your API key, and enable thinking mode with preserved thinking."
+    },
+    {
+      "title": "Built with Pydantic AI",
+      "url": "https://pydantic.dev/docs/ai/overview/built-with",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/built-with/index.md",
+      "section": "~Overview",
+      "description": "Open source applications, developer tools, domain agents, data integrations, libraries and research projects built with Pydantic AI, Pydantic AI Harness and Pydantic Evals, plus case studies of organizations using the..."
+    },
+    {
+      "title": "Coding Agent Skills",
+      "url": "https://pydantic.dev/docs/ai/overview/coding-agent-skills",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/coding-agent-skills/index.md",
+      "section": "~Overview",
+      "description": "Install the Pydantic AI skill so coding agents like Claude Code and Codex get current framework knowledge when they build Pydantic AI applications for you."
+    },
+    {
+      "title": "Enterprise Support",
+      "url": "https://pydantic.dev/docs/ai/overview/enterprise-support",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/enterprise-support/index.md",
+      "section": "~Overview",
+      "description": "Pydantic AI is open source, with commercial enterprise support from Pydantic: an SLA and 24/7 priority help from Pydantic AI engineers on production incidents, architecture, upgrades and security."
+    },
+    {
+      "title": "Pydantic AI Gateway",
+      "url": "https://pydantic.dev/docs/ai/overview/gateway",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/gateway/index.md",
+      "section": "Models & Providers",
+      "description": "Pydantic AI Gateway: one API key for OpenAI, Anthropic, Google, Groq and Bedrock models, with spending limits, failover, load balancing and observability."
+    },
+    {
+      "title": "Getting Help",
+      "url": "https://pydantic.dev/docs/ai/overview/help",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/help/index.md",
+      "section": "~Overview",
+      "description": "Where to get help with Pydantic AI, from getting started to advanced usage: ask the community in the Pydantic Slack or open an issue on GitHub."
+    },
+    {
+      "title": "Pydantic AI",
+      "url": "https://pydantic.dev/docs/ai/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/index.md",
+      "section": "~Overview",
+      "description": "How Python does AI: agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
+    },
+    {
+      "title": "Installation",
+      "url": "https://pydantic.dev/docs/ai/overview/install",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/install/index.md",
+      "section": "~Overview",
+      "description": "Install Pydantic AI with pip or uv on Python 3.11+, or install pydantic-ai-slim with only the optional extras for the model providers and integrations you use."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/overview/interfaces",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/interfaces/index.md",
+      "section": "Interfaces",
+      "description": "Run the same Pydantic AI agent headless, in a terminal, behind a web UI or your own frontend, in an editor, over voice, or as a server for other agents."
+    },
+    {
+      "title": "V1 → V2 Migration Map",
+      "url": "https://pydantic.dev/docs/ai/overview/migration",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/migration/index.md",
+      "section": "Project",
+      "description": "Migrate Pydantic AI V1 code to V2: a lookup table of renamed and removed APIs, packaging changes and default behavior changes, alongside the full Upgrade Guide."
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://pydantic.dev/docs/ai/overview/troubleshooting",
+      "mdUrl": "https://pydantic.dev/docs/ai/overview/troubleshooting/index.md",
+      "section": "~Overview",
+      "description": "Debug Pydantic AI agent runs and fix common errors involving event loops, API keys, upgrades, model profiles, provider requests, retries, message history, and durable execution."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/pax",
+      "mdUrl": "https://pydantic.dev/docs/ai/pax/index.md",
+      "section": "Pax TUI",
+      "description": "Pax is a coding agent TUI built on the Pydantic AI Harness SDK's Coder, and a terminal interface for any Pydantic AI agent."
+    },
+    {
+      "title": "Enterprise",
+      "url": "https://pydantic.dev/docs/ai/production/enterprise",
+      "mdUrl": "https://pydantic.dev/docs/ai/production/enterprise/index.md",
+      "section": "Production",
+      "description": "Adopt Pydantic AI in an enterprise: agents run in your own process with no usage telemetry, on self-hosted models or Azure OpenAI, Amazon Bedrock and Google Vertex AI, durable on AWS Lambda and Azure Durable Task, wit..."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/production",
+      "mdUrl": "https://pydantic.dev/docs/ai/production/index.md",
+      "section": "Production",
+      "description": "Take a Pydantic AI agent to production: crash recovery, human approval, conversation state, cost limits, provider failover, API keys, tracing, evals, prompt rollouts, testing, frontends and deployment."
+    },
+    {
+      "title": "Network Requests",
+      "url": "https://pydantic.dev/docs/ai/production/network-requests",
+      "mdUrl": "https://pydantic.dev/docs/ai/production/network-requests/index.md",
+      "section": "Production"
+    },
+    {
+      "title": "Upgrade Guide",
+      "url": "https://pydantic.dev/docs/ai/project/changelog",
+      "mdUrl": "https://pydantic.dev/docs/ai/project/changelog/index.md",
+      "section": "Project",
+      "description": "Pydantic AI upgrade guide and changelog: the breaking changes in each release, how to install V2, and the recommended path to migrate your code from V1."
+    },
+    {
+      "title": "Contributing",
+      "url": "https://pydantic.dev/docs/ai/project/contributing",
+      "mdUrl": "https://pydantic.dev/docs/ai/project/contributing/index.md",
+      "section": "Project",
+      "description": "How to contribute to Pydantic AI: agree an approach before opening a PR, what to expect in review, dev setup and tests, and rules for adding model providers."
+    },
+    {
+      "title": "Version Policy",
+      "url": "https://pydantic.dev/docs/ai/project/version-policy",
+      "mdUrl": "https://pydantic.dev/docs/ai/project/version-policy/index.md",
+      "section": "Project",
+      "description": "Pydantic AI's version policy: no intentional breaking changes in minor releases, how deprecations work, and when the next major version can ship after V2."
+    },
+    {
+      "title": "Audio, Images, and Transcripts",
+      "url": "https://pydantic.dev/docs/ai/realtime/audio",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/audio/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Stream PCM microphone audio, text and images into a Pydantic AI realtime session, play back the spoken reply, and show live captions and input transcription."
+    },
+    {
+      "title": "Azure",
+      "url": "https://pydantic.dev/docs/ai/realtime/azure",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/azure/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Run Pydantic AI realtime voice agents on Azure OpenAI or Azure AI Voice Live with AzureRealtimeModel: deployment names, transcription, Entra ID auth and WebRTC."
+    },
+    {
+      "title": "Capabilities and Hooks",
+      "url": "https://pydantic.dev/docs/ai/realtime/capabilities",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/capabilities/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "See which Pydantic AI capabilities and hooks run in a realtime voice session, which do not, and how tools and hooks reach the live session through RunContext."
+    },
+    {
+      "title": "Deployment",
+      "url": "https://pydantic.dev/docs/ai/realtime/deployment",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/deployment/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Deploy a Pydantic AI realtime voice agent: connect browsers and phone calls via WebRTC, a WebSocket relay or a Twilio bridge, and host the long-lived sessions on your server."
+    },
+    {
+      "title": "ElevenLabs",
+      "url": "https://pydantic.dev/docs/ai/realtime/elevenlabs",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/elevenlabs/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Connect a Pydantic AI agent to ElevenLabs: Eleven Realtime speech-to-speech models with ElevenLabsRealtimeModel, or a hosted ElevenLabs agent with ElevenLabsAgentsRealtimeModel."
+    },
+    {
+      "title": "Events",
+      "url": "https://pydantic.dev/docs/ai/realtime/events",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/events/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Handle the Pydantic AI realtime session event stream: content parts, tool activity, turn boundaries, reconnects and recoverable errors, as typed events."
+    },
+    {
+      "title": "Google Gemini",
+      "url": "https://pydantic.dev/docs/ai/realtime/gemini",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/gemini/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Connect a Pydantic AI agent to Gemini Live on the Gemini API or Vertex AI with GoogleRealtimeModel: native audio, live video, Google Search and settings."
+    },
+    {
+      "title": "History and Handoff",
+      "url": "https://pydantic.dev/docs/ai/realtime/history",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/history/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Start Pydantic AI voice sessions from earlier text or voice history, continue them later, or hand the conversation to a text model for summaries and extraction."
+    },
+    {
+      "title": "Connection Lifecycle",
+      "url": "https://pydantic.dev/docs/ai/realtime/lifecycle",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/lifecycle/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Manage a Pydantic AI realtime session's connection: reconnect after drops and session limits, hang up on idle timeouts, and handle realtime errors."
+    },
+    {
+      "title": "Usage and Observability",
+      "url": "https://pydantic.dev/docs/ai/realtime/observability",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/observability/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Track usage and cost of Pydantic AI realtime voice sessions, cap them with usage limits, and trace them with OpenTelemetry and Pydantic Logfire."
+    },
+    {
+      "title": "OpenAI",
+      "url": "https://pydantic.dev/docs/ai/realtime/openai",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/openai/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Use OpenAI's GPT-Live and gpt-realtime voice models with Pydantic AI through OpenAILiveModel and OpenAIRealtimeModel: setup, model routing, delegation, voices, VAD settings, reasoning and browser WebRTC."
+    },
+    {
+      "title": "Overview",
+      "url": "https://pydantic.dev/docs/ai/realtime/overview",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/overview/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, Eleven Realtime and ElevenLabs Agents, with your tools."
+    },
+    {
+      "title": "Tools",
+      "url": "https://pydantic.dev/docs/ai/realtime/tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/tools/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Give Pydantic AI realtime voice agents tools that run on your backend, with argument validation, retries, concurrent execution and recorded tool-call messages."
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://pydantic.dev/docs/ai/realtime/troubleshooting",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/troubleshooting/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Fix common Pydantic AI realtime voice problems: no audio, a model that never replies or answers twice, echo cutoffs, stalled tools, lost reconnects."
+    },
+    {
+      "title": "Turns and Interruptions",
+      "url": "https://pydantic.dev/docs/ai/realtime/turns",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/turns/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Control turn-taking in Pydantic AI realtime voice agents: voice activity detection (VAD), barge-in when the user talks over the model, and push-to-talk."
+    },
+    {
+      "title": "xAI",
+      "url": "https://pydantic.dev/docs/ai/realtime/xai",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/xai/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Connect a Pydantic AI agent to xAI Grok Voice with XaiRealtimeModel: setup, grok-voice model names, voices, turn detection, reasoning and reconnects."
+    },
+    {
+      "title": "Common Tools",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/common-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/common-tools/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Add ready-made tools to a Pydantic AI agent, such as DuckDuckGo and Tavily web search and web fetch, implemented in Pydantic AI and runnable with any model."
+    },
+    {
+      "title": "Deferred Tools",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/deferred-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/deferred-tools/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Add human-in-the-loop tool approval to Pydantic AI agents, or hand tool calls to a frontend or background worker, and resume the run with the results."
+    },
+    {
+      "title": "Native Tools",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/native-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/native-tools/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Use provider-executed native tools (formerly builtin tools) in Pydantic AI: web search, code execution, web fetch, image generation, file search, MCP and more."
+    },
+    {
+      "title": "Third-Party Tools",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/third-party-tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/third-party-tools/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Use tools from third-party libraries such as LangChain and from MCP servers in your Pydantic AI agents, as toolsets or as capabilities."
+    },
+    {
+      "title": "Advanced Tool Features",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/tools-advanced",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/tools-advanced/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Advanced Pydantic AI function tools: return images and files, custom schemas, strict mode, dynamic tools, tool choice, retries, parallel calls and tool search."
+    },
+    {
+      "title": "Function Tools",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/tools",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/tools/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Give a Pydantic AI agent function tools for LLM tool calling with @agent.tool, validating arguments from type hints and using docstrings as descriptions."
+    },
+    {
+      "title": "Toolsets",
+      "url": "https://pydantic.dev/docs/ai/tools-toolsets/toolsets",
+      "mdUrl": "https://pydantic.dev/docs/ai/tools-toolsets/toolsets/index.md",
+      "section": "Tools & Toolsets",
+      "description": "Group tools into reusable Pydantic AI toolsets that you can register in one go, swap at runtime or in tests, and compose to filter, rename or wrap tool calls."
+    }
+  ],
+  "releases": [
+    {
+      "id": "release:pydantic/pydantic-ai:clai2-bleeding",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "clai2-bleeding",
+      "title": "pydantic-ai CLAI2 bleeding",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+      "publishedAt": "2026-12-16T15:10:13Z",
+      "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.81.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.81.0",
+      "title": "pydantic-ai v2.81.0 (2026-12-11)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0",
+      "publishedAt": "2026-12-11T18:51:02Z",
+      "summary": "What's Changed 🚀 Features Report tool exceptions to the model in Pax's stock agent with ReportToolErrors , and let harness ReportToolErrors pass WorkspaceUnavailableError throu..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v1.107.12",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v1.107.12",
+      "title": "pydantic-ai v1.107.12 (2026-12-08)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12",
+      "publishedAt": "2026-12-09T04:05:24Z",
+      "summary": "Security GHSA-hhg5-78fg-8wp7 ( CVE-2026-148247 , medium): a client-submitted file URL that names a file in the model provider's storage, such as a Gemini Files API or Cloud Stor..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.80.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.80.0",
+      "title": "pydantic-ai v2.80.0 (2026-12-08)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+      "publishedAt": "2026-12-09T04:05:19Z",
+      "summary": "Security GHSA-7rc6-jpf2-2wcw (CVE-2026-148141, high): a page that PlaywrightBrowser or CDPBrowser opens could make the browser reach loopback, private-network and link-local add..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.79.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.79.0",
+      "title": "pydantic-ai v2.79.0 (2026-12-04)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
+      "publishedAt": "2026-12-04T21:37:44Z",
+      "summary": "What's Changed 🚀 Features Add FileSystem(max_media_bytes=) to set the largest image, PDF or video read_file returns as the file itself by @DouweM in #15475 Add ConvertFiles , a..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.78.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.78.0",
+      "title": "pydantic-ai v2.78.0 (2026-12-02)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
+      "publishedAt": "2026-12-02T16:07:21Z",
+      "summary": "What's Changed ⚠️ Compatibility Notes Attach a workspace a capability function supplies before for_run , so for_run can read ctx.workspace by @DouweM in #10528 A for_run now see..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.77.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.77.0",
+      "title": "pydantic-ai v2.77.0 (2026-11-27)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+      "publishedAt": "2026-11-27T23:32:31Z",
+      "summary": "What's Changed ⚠️ Compatibility Notes Add SQLite, Postgres and MongoDB backends for ConversationStore , and rename the Pax session store to SqliteSessionStore by @DouweM in #104..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.76.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.76.0",
+      "title": "pydantic-ai v2.76.0 (2026-11-26)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.76.0",
+      "publishedAt": "2026-11-26T23:49:06Z",
+      "summary": "What's Changed ⚠️ Compatibility Notes Reveal tools mid-session in realtime sessions on models that take tool updates, via RealtimeModelProfile.supports_tool_updates and UpdateTo..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.75.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.75.0",
+      "title": "pydantic-ai v2.75.0 (2026-11-25)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.75.0",
+      "publishedAt": "2026-11-25T18:21:00Z",
+      "summary": "What's Changed ⚠️ Compatibility Notes Keep workspace files below 'operator' authority out of the instructions in RepoContext , Skills and Memory , and add lowest_authority_under..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.74.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.74.0",
+      "title": "pydantic-ai v2.74.0 (2026-11-24)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0",
+      "publishedAt": "2026-11-25T00:43:56Z",
+      "summary": "What's Changed 🛡️ Security GHSA-wm3r-gc4c-q7qg (medium, CVE-2026-136639): Pydantic AI Harness's PlaywrightBrowser private-address block did not refuse IPv6 site-local addresses..."
+    }
+  ]
+}

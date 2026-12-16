@@ -1,6 +1,6 @@
 import type { ApiPayload, ProviderApiRecord } from '../types';
 import type { MatrixCategoryFilter, UiState } from '../state';
-import { categoryBadgeMeta, esc, formatNumber } from '../utils/format';
+import { categoryBadgeMeta, esc, extIcon, formatNumber } from '../utils/format';
 
 function renderProviderSdkCard(provider: ProviderApiRecord): string {
   const catMeta = categoryBadgeMeta(provider.category);
@@ -19,7 +19,7 @@ function renderProviderSdkCard(provider: ProviderApiRecord): string {
               target="_blank"
               rel="noopener noreferrer"
               class="font-mono text-xs font-semibold text-zinc-900 dark:text-zinc-100 hover:text-emerald-600 dark:hover:text-emerald-400"
-            >${esc(sdk.packageName)} ↗</a>
+            >${esc(sdk.packageName)}${extIcon()}</a>
           </div>
           ${
             sdk.latestVersion
@@ -86,7 +86,7 @@ function renderProviderSdkCard(provider: ProviderApiRecord): string {
                   target="_blank"
                   rel="noopener noreferrer"
                   class="font-mono text-[10px] text-zinc-600 dark:text-zinc-300 underline hover:text-emerald-600 dark:hover:text-emerald-400"
-                >Migration reference ↗</a>
+                >Migration reference${extIcon()}</a>
                 ${
                   trap.migrationUrl.endsWith('.md')
                     ? `<button
@@ -126,7 +126,7 @@ function renderProviderSdkCard(provider: ProviderApiRecord): string {
                 target="_blank"
                 rel="noopener noreferrer"
                 class="rounded-lg border border-zinc-200 dark:border-zinc-700 px-2.5 py-1 font-mono text-[11px] text-zinc-700 dark:text-zinc-300 hover:border-emerald-500/50 transition-colors"
-              >llms.txt ↗</a>`
+              >llms.txt${extIcon()}</a>`
             : ''
         }
         ${
@@ -256,19 +256,25 @@ export function renderSdksAndSkillSection(
                 target="_blank"
                 rel="noopener noreferrer"
                 class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-zinc-700 dark:text-zinc-200 hover:border-emerald-500/50"
-              >View Raw SKILL.md ↗</a>
+              >View Raw SKILL.md${extIcon()}</a>
+              <a
+                href="${esc(baseUrl)}llms.txt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-zinc-700 dark:text-zinc-200 hover:border-emerald-500/50"
+              >Browse /llms.txt${extIcon()}</a>
               <a
                 href="${esc(baseUrl)}api.json"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-zinc-700 dark:text-zinc-200 hover:border-sky-500/50"
-              >Browse Static api.json ↗</a>
+              >Browse Static api.json${extIcon()}</a>
               <a
                 href="${esc(api.repoUrl)}/tree/main/providers"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-zinc-700 dark:text-zinc-200 hover:border-violet-500/50"
-              >+ Submit Provider YAML PR ↗</a>
+              >+ Submit Provider YAML PR${extIcon()}</a>
             </div>
           </div>
 
@@ -313,11 +319,12 @@ export function renderSdksAndSkillSection(
         <span>·</span>
         <span>Zero Backend · Pure Static GitHub Pages</span>
       </div>
-      <div class="flex items-center gap-4 font-mono">
+      <div class="flex flex-wrap items-center gap-4 font-mono">
+        <a href="${esc(baseUrl)}llms.txt" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">llms.txt</a>
         <a href="${esc(baseUrl)}api.json" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">api.json</a>
         <a href="${esc(baseUrl)}changes.json" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">changes.json</a>
         <a href="${esc(baseUrl)}feed.xml" target="_blank" rel="noopener" class="hover:text-zinc-900 dark:hover:text-zinc-100">feed.xml</a>
-        <a href="${esc(api.repoUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100">GitHub ↗</a>
+        <a href="${esc(api.repoUrl)}" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100">GitHub${extIcon()}</a>
       </div>
     </div>
   </footer>

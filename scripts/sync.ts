@@ -18,6 +18,7 @@ import { parseLlmsTxt, validateExpectedDomain } from './lib/llms-parser';
 import { fetchRepoReleases } from './lib/releases-parser';
 import { buildChangesPayload, diffProviderDocs, mergeHistoryEvents } from './lib/diff-engine';
 import { generateAtomFeed } from './lib/feed-generator';
+import { generateSelfLlmsTxt } from './lib/llms-generator';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -127,7 +128,7 @@ async function fetchProviderLlmsDocs(
           'User-Agent': 'ai-docs-index/1.0 (+https://github.com/liukun2634/ai-docs-index)',
           Accept: 'text/plain, text/markdown, */*',
         },
-        signal: AbortSignal.timeout(14000),
+        signal: AbortSignal.timeout(35000),
       });
 
       if (!res.ok) {
@@ -230,7 +231,7 @@ async function main(): Promise<void> {
       const [llmsResult, sdkVersions, repoReleaseLists] = await Promise.all([
         fetchProviderLlmsDocs(reg, prevSnapshot),
         fetchSdkVersionsMap(reg.sdkVersionsJsonUrl),
-        Promise.all(uniqueRepos.map((repo) => fetchRepoReleases(reg.id, reg.name, repo, 5))),
+        Promise.all(uniqueRepos.map((repo) => fetchRepoReleases(reg.id, reg.name, repo, 15))),
       ]);
 
       let releases: SdkReleaseItem[] = repoReleaseLists
@@ -279,7 +280,11 @@ async function main(): Promise<void> {
     const snap = snapshotsMap.get(reg.id)!;
     const enrichedSdks = reg.canonicalSdks.map((sdk) => {
       const latestForRepo = sdk.repo
-        ? snap.releases.find((r) => r.repo === sdk.repo)
+        ? snap.releases.find(
+            (r) =>
+              r.repo === sdk.repo &&
+              (!sdk.releaseTagPrefix || r.tag.startsWith(sdk.releaseTagPrefix)),
+          )
         : undefined;
       const langKey = sdk.language.toLowerCase();
       const versionFromJson = snap.sdkVersions?.[langKey];
@@ -345,6 +350,7 @@ async function main(): Promise<void> {
   };
 
   const atomXml = generateAtomFeed(changesPayload.events, SITE_URL, syncedAt);
+  const selfLlmsTxt = generateSelfLlmsTxt(apiPayload);
 
   await Promise.all([
     writeFile(path.join(PUBLIC_DIR, 'api.json'), `${JSON.stringify(apiPayload, null, 2)}\n`, 'utf8'),
@@ -354,6 +360,7 @@ async function main(): Promise<void> {
       'utf8',
     ),
     writeFile(path.join(PUBLIC_DIR, 'feed.xml'), atomXml, 'utf8'),
+    writeFile(path.join(PUBLIC_DIR, 'llms.txt'), selfLlmsTxt, 'utf8'),
   ]);
 
   console.log(

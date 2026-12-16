@@ -5,10 +5,6 @@ order: 4
 tagline: OpenAI- and Anthropic-compatible reasoning & chat APIs with automatic disk-backed KV prefix caching.
 docsHomeUrl: https://api-docs.deepseek.com/
 changelogUrl: https://api-docs.deepseek.com/news/news250120
-llmsTxt:
-  url: https://api-docs.deepseek.com/llms.txt
-  expectedDomains:
-    - api-docs.deepseek.com
 canonicalSdks:
   - language: Python
     packageName: openai (base_url=https://api.deepseek.com)

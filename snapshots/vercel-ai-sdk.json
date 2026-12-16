@@ -1,47 +1,3345 @@
 {
   "providerId": "vercel-ai-sdk",
   "providerName": "Vercel AI SDK",
-  "syncedAt": "2026-12-16T10:39:00.435Z",
-  "llmsTxtStatus": "unreachable",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai-sdk.dev/llms.txt"
   ],
-  "llmsTxtError": "https://ai-sdk.dev/llms.txt: The operation was aborted due to timeout",
-  "docCount": 0,
-  "docs": [],
+  "docCount": 468,
+  "docs": [
+    {
+      "title": "Guides",
+      "url": "https://ai-sdk.dev/cookbook/guides",
+      "mdUrl": null,
+      "section": "cookbook",
+      "description": "Learn how to build AI applications with the AI SDK"
+    },
+    {
+      "title": "Build a Custom Memory Tool",
+      "url": "https://ai-sdk.dev/cookbook/guides/custom-memory-tool",
+      "mdUrl": null,
+      "section": "cookbook",
+      "description": "Build an agent that persists memories using a filesystem-backed memory tool."
+    },
+    {
+      "title": "Advanced",
+      "url": "https://ai-sdk.dev/docs/advanced",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced.md",
+      "section": "docs",
+      "description": "Learn how to use advanced functionality within the AI SDK and RSC API."
+    },
+    {
+      "title": "Backpressure",
+      "url": "https://ai-sdk.dev/docs/advanced/backpressure",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/backpressure.md",
+      "section": "advanced",
+      "description": "How to handle backpressure and cancellation when working with the AI SDK"
+    },
+    {
+      "title": "Caching",
+      "url": "https://ai-sdk.dev/docs/advanced/caching",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/caching.md",
+      "section": "advanced",
+      "description": "How to handle caching when working with the AI SDK"
+    },
+    {
+      "title": "Language Models as Routers",
+      "url": "https://ai-sdk.dev/docs/advanced/model-as-router",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/model-as-router.md",
+      "section": "advanced",
+      "description": "Generative User Interfaces and Language Models as Routers"
+    },
+    {
+      "title": "Multiple Streamables",
+      "url": "https://ai-sdk.dev/docs/advanced/multiple-streamables",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/multiple-streamables.md",
+      "section": "advanced",
+      "description": "Learn to handle multiple streamables in your application."
+    },
+    {
+      "title": "Multistep Interfaces",
+      "url": "https://ai-sdk.dev/docs/advanced/multistep-interfaces",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/multistep-interfaces.md",
+      "section": "advanced",
+      "description": "Concepts behind building multistep interfaces"
+    },
+    {
+      "title": "Prompt Engineering",
+      "url": "https://ai-sdk.dev/docs/advanced/prompt-engineering",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/prompt-engineering.md",
+      "section": "advanced",
+      "description": "Learn how to engineer prompts for LLMs with the AI SDK"
+    },
+    {
+      "title": "Rate Limiting",
+      "url": "https://ai-sdk.dev/docs/advanced/rate-limiting",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/rate-limiting.md",
+      "section": "advanced",
+      "description": "Learn how to rate limit your application."
+    },
+    {
+      "title": "Rendering UI with Language Models",
+      "url": "https://ai-sdk.dev/docs/advanced/rendering-ui-with-language-models",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/rendering-ui-with-language-models.md",
+      "section": "advanced",
+      "description": "Rendering UI with Language Models"
+    },
+    {
+      "title": "Secure URL Fetching",
+      "url": "https://ai-sdk.dev/docs/advanced/secure-url-fetching",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/secure-url-fetching.md",
+      "section": "advanced",
+      "description": "Protect server-side requests to URLs supplied by users, models, tools, and external services."
+    },
+    {
+      "title": "Sequential Generations",
+      "url": "https://ai-sdk.dev/docs/advanced/sequential-generations",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/sequential-generations.md",
+      "section": "advanced",
+      "description": "Learn how to implement sequential generations (\"chains\") with the AI SDK"
+    },
+    {
+      "title": "Stopping Streams",
+      "url": "https://ai-sdk.dev/docs/advanced/stopping-streams",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/stopping-streams.md",
+      "section": "advanced",
+      "description": "Learn how to cancel streams with the AI SDK"
+    },
+    {
+      "title": "Vercel Deployment Guide",
+      "url": "https://ai-sdk.dev/docs/advanced/vercel-deployment-guide",
+      "mdUrl": "https://ai-sdk.dev/docs/advanced/vercel-deployment-guide.md",
+      "section": "advanced",
+      "description": "Learn how to deploy an AI application to production on Vercel"
+    },
+    {
+      "title": "Building Agents",
+      "url": "https://ai-sdk.dev/docs/agents/building-agents",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/building-agents.md",
+      "section": "agents",
+      "description": "Complete guide to creating agents with the ToolLoopAgent."
+    },
+    {
+      "title": "Chat Platforms",
+      "url": "https://ai-sdk.dev/docs/agents/chat-platforms",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/chat-platforms.md",
+      "section": "agents",
+      "description": "Run AI SDK agents in Slack, Microsoft Teams, Discord, and other chat platforms with Chat SDK."
+    },
+    {
+      "title": "Configuring Call Options",
+      "url": "https://ai-sdk.dev/docs/agents/configuring-call-options",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/configuring-call-options.md",
+      "section": "agents",
+      "description": "Pass type-safe runtime inputs to dynamically configure agent behavior."
+    },
+    {
+      "title": "Durability",
+      "url": "https://ai-sdk.dev/docs/agents/durability",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/durability.md",
+      "section": "agents",
+      "description": "Preserve agent progress across failures, long waits, and disconnected clients."
+    },
+    {
+      "title": "eve",
+      "url": "https://ai-sdk.dev/docs/agents/eve",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/eve.md",
+      "section": "agents",
+      "description": "Build production AI agents with eve, an open-source agent framework for durable, long-running work that is built on the AI SDK."
+    },
+    {
+      "title": "Loop Control",
+      "url": "https://ai-sdk.dev/docs/agents/loop-control",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/loop-control.md",
+      "section": "agents",
+      "description": "Control agent execution with built-in loop management using stopWhen and prepareStep"
+    },
+    {
+      "title": "Memory",
+      "url": "https://ai-sdk.dev/docs/agents/memory",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/memory.md",
+      "section": "agents",
+      "description": "Add persistent memory to your agent using provider-defined tools, memory providers, or a custom tool."
+    },
+    {
+      "title": "Overview",
+      "url": "https://ai-sdk.dev/docs/agents/overview",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/overview.md",
+      "section": "agents",
+      "description": "Learn how to build agents with the AI SDK."
+    },
+    {
+      "title": "Policy-Based Tool Approvals",
+      "url": "https://ai-sdk.dev/docs/agents/policy-tool-approvals",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/policy-tool-approvals.md",
+      "section": "agents",
+      "description": "Author tool authorization rules as code with @ai-sdk/policy-opa and Open Policy Agent."
+    },
+    {
+      "title": "Subagents",
+      "url": "https://ai-sdk.dev/docs/agents/subagents",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/subagents.md",
+      "section": "agents",
+      "description": "Delegate context-heavy tasks to specialized subagents while keeping the main agent focused."
+    },
+    {
+      "title": "Terminal UI",
+      "url": "https://ai-sdk.dev/docs/agents/terminal-ui",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/terminal-ui.md",
+      "section": "agents",
+      "description": "Run AI SDK agents in an interactive terminal UI."
+    },
+    {
+      "title": "Tool Approvals",
+      "url": "https://ai-sdk.dev/docs/agents/tool-approvals",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/tool-approvals.md",
+      "section": "agents",
+      "description": "Add manual and automatic approval flows to ToolLoopAgent tools."
+    },
+    {
+      "title": "WorkflowAgent",
+      "url": "https://ai-sdk.dev/docs/agents/workflow-agent",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/workflow-agent.md",
+      "section": "agents",
+      "description": "Build durable, resumable agents with the WorkflowAgent from @ai-sdk/workflow."
+    },
+    {
+      "title": "Workflow Patterns",
+      "url": "https://ai-sdk.dev/docs/agents/workflows",
+      "mdUrl": "https://ai-sdk.dev/docs/agents/workflows.md",
+      "section": "agents",
+      "description": "Learn workflow patterns for building reliable agents with the AI SDK."
+    },
+    {
+      "title": "Batch",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/batch",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/batch.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to process asynchronous batches with the AI SDK."
+    },
+    {
+      "title": "Code Mode",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/code-mode",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/code-mode.md",
+      "section": "ai-sdk-core",
+      "description": "Let models orchestrate AI SDK tools with sandboxed JavaScript and TypeScript."
+    },
+    {
+      "title": "Compaction",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/compaction",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/compaction.md",
+      "section": "ai-sdk-core",
+      "description": "Composable message helpers for compacting long-running model conversations in AI SDK Core, ToolLoopAgent, or custom agent loops."
+    },
+    {
+      "title": "Decisions",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/decisions",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/decisions.md",
+      "section": "ai-sdk-core",
+      "description": "Decide answers to Choice, Score, and Boolean questions against shared state."
+    },
+    {
+      "title": "DevTools",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/devtools",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/devtools.md",
+      "section": "ai-sdk-core",
+      "description": "Debug and inspect AI SDK applications with DevTools"
+    },
+    {
+      "title": "Embeddings",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/embeddings",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/embeddings.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to embed values with the AI SDK."
+    },
+    {
+      "title": "Error Handling",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/error-handling",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/error-handling.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to handle errors in the AI SDK Core"
+    },
+    {
+      "title": "Extractions",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/extractions",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/extractions.md",
+      "section": "ai-sdk-core",
+      "description": "Extract typed field values from shared state."
+    },
+    {
+      "title": "File Uploads",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/file-uploads",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/file-uploads.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to upload files and use provider references with the AI SDK."
+    },
+    {
+      "title": "Lifecycle Callbacks",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/lifecycle-callbacks",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/lifecycle-callbacks.md",
+      "section": "ai-sdk-core",
+      "description": "Observe AI SDK lifecycle events in generateText, streamText, embed, embedMany, rerank, experimental_decide, and experimental_extract calls"
+    },
+    {
+      "title": "MCP Apps",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/mcp-apps",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/mcp-apps.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to connect to MCP Apps and render interactive tool UIs with the AI SDK."
+    },
+    {
+      "title": "MCP Events",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/mcp-events",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/mcp-events.md",
+      "section": "ai-sdk-core",
+      "description": "Understand the MCP webhook events contract and the AI SDK APIs for subscribing, verifying, and receiving events."
+    },
+    {
+      "title": "Language Model Middleware",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/middleware.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to use middleware to enhance the behavior of language models"
+    },
+    {
+      "title": "Overview",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/overview",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/overview.md",
+      "section": "ai-sdk-core",
+      "description": "An overview of AI SDK Core."
+    },
+    {
+      "title": "Prompt Engineering",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/prompt-engineering",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/prompt-engineering.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to develop prompts with AI SDK Core."
+    },
+    {
+      "title": "Provider & Model Management",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/provider-management",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/provider-management.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to work with multiple providers and models"
+    },
+    {
+      "title": "Realtime",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/realtime",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/realtime.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to build realtime voice conversations with the AI SDK."
+    },
+    {
+      "title": "Reasoning",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/reasoning",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/reasoning.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to control reasoning across providers with the top-level reasoning parameter."
+    },
+    {
+      "title": "Reranking",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/reranking",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/reranking.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to rerank documents with the AI SDK."
+    },
+    {
+      "title": "Runtime and Tool Context",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/runtime-and-tool-context",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/runtime-and-tool-context.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how runtime context, tool context, and telemetry context filtering work together."
+    },
+    {
+      "title": "Settings",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/settings",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/settings.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to configure the AI SDK."
+    },
+    {
+      "title": "Skill Uploads",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/skill-uploads",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/skill-uploads.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to upload skills and use provider references with the AI SDK."
+    },
+    {
+      "title": "Telemetry",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/telemetry",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/telemetry.md",
+      "section": "ai-sdk-core",
+      "description": "Using OpenTelemetry with AI SDK Core"
+    },
+    {
+      "title": "Testing",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/testing",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/testing.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to use AI SDK Core mock providers for testing."
+    },
+    {
+      "title": "Tool Search",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/tool-search",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/tool-search.md",
+      "section": "ai-sdk-core",
+      "description": "Let models discover tools on demand, with direct calling or cache-preserving code mode."
+    },
+    {
+      "title": "Tool Calling",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling.md",
+      "section": "ai-sdk-core",
+      "description": "Learn about tool calling and multi-step calls (using stopWhen) with AI SDK Core."
+    },
+    {
+      "title": "Tools",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/tools",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/tools.md",
+      "section": "ai-sdk-core",
+      "description": "Use first-party AI SDK tools to add capabilities to agents and applications."
+    },
+    {
+      "title": "Translation",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/translation",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/translation.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to translate speech with the AI SDK."
+    },
+    {
+      "title": "Video Generation",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-core/video-generation",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-core/video-generation.md",
+      "section": "ai-sdk-core",
+      "description": "Learn how to generate videos with the AI SDK."
+    },
+    {
+      "title": "Harness Adapters",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-adapters",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-adapters.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Learn about the available AI SDK harness adapters."
+    },
+    {
+      "title": "HarnessAgent",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-agent",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/harness-agent.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Create and run AI SDK HarnessAgent sessions."
+    },
+    {
+      "title": "Migrating from V1 to V2",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/migrating-from-v1-to-v2",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/migrating-from-v1-to-v2.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Upgrade HarnessAgent applications from V1 APIs to durable V2 APIs."
+    },
+    {
+      "title": "Overview",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/overview",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/overview.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Learn what AI SDK harnesses are and how they fit into the AI SDK."
+    },
+    {
+      "title": "Skills",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/skills",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/skills.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Use skills with AI SDK harnesses."
+    },
+    {
+      "title": "Terminal UI",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/terminal-ui",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/terminal-ui.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Use @ai-sdk/tui with HarnessAgent."
+    },
+    {
+      "title": "Tools",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/tools",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/tools.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Use tools, MCP servers, and approval policies with AI SDK harnesses."
+    },
+    {
+      "title": "UI",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/ui",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/ui.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Use durable AI SDK harnesses with useChat in Next.js."
+    },
+    {
+      "title": "Workflow Utilities",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-harnesses/workflow-utilities",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-harnesses/workflow-utilities.md",
+      "section": "ai-sdk-harnesses",
+      "description": "Run HarnessAgent turns as durable Workflow DevKit workflows."
+    },
+    {
+      "title": "Handling Authentication",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/authentication",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/authentication.md",
+      "section": "ai-sdk-rsc",
+      "description": "Learn how to authenticate with the AI SDK."
+    },
+    {
+      "title": "Error Handling",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/error-handling",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/error-handling.md",
+      "section": "ai-sdk-rsc",
+      "description": "Learn how to handle errors with the AI SDK."
+    },
+    {
+      "title": "Managing Generative UI State",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/generative-ui-state",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/generative-ui-state.md",
+      "section": "ai-sdk-rsc",
+      "description": "Overview of the AI and UI states"
+    },
+    {
+      "title": "Handling Loading State",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/loading-state",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/loading-state.md",
+      "section": "ai-sdk-rsc",
+      "description": "Overview of handling loading state with AI SDK RSC"
+    },
+    {
+      "title": "Migrating from RSC to UI",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/migrating-to-ui",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/migrating-to-ui.md",
+      "section": "ai-sdk-rsc",
+      "description": "Learn how to migrate from AI SDK RSC to AI SDK UI."
+    },
+    {
+      "title": "Multistep Interfaces",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/multistep-interfaces",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/multistep-interfaces.md",
+      "section": "ai-sdk-rsc",
+      "description": "Overview of Building Multistep Interfaces with AI SDK RSC"
+    },
+    {
+      "title": "Overview",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/overview",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/overview.md",
+      "section": "ai-sdk-rsc",
+      "description": "An overview of AI SDK RSC."
+    },
+    {
+      "title": "Saving and Restoring States",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/saving-and-restoring-states",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/saving-and-restoring-states.md",
+      "section": "ai-sdk-rsc",
+      "description": "Saving and restoring AI and UI states with onGetUIState and onSetAIState"
+    },
+    {
+      "title": "Streaming React Components",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/streaming-react-components",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/streaming-react-components.md",
+      "section": "ai-sdk-rsc",
+      "description": "Overview of streaming RSCs"
+    },
+    {
+      "title": "Streaming Values",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-rsc/streaming-values",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-rsc/streaming-values.md",
+      "section": "ai-sdk-rsc",
+      "description": "Overview of streaming RSCs"
+    },
+    {
+      "title": "Chatbot Message Persistence",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-message-persistence",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-message-persistence.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to store and load chat messages in a chatbot."
+    },
+    {
+      "title": "Chatbot Resume Streams",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-resume-streams",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-resume-streams.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to resume chatbot streams after client disconnects."
+    },
+    {
+      "title": "Chatbot Tool Usage",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-tool-usage",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-tool-usage.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to use tools with the useChat hook."
+    },
+    {
+      "title": "Chatbot",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to use the useChat hook."
+    },
+    {
+      "title": "Completion",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/completion",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/completion.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to use the useCompletion hook."
+    },
+    {
+      "title": "Error Handling",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/error-handling",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/error-handling.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to handle errors in the AI SDK UI"
+    },
+    {
+      "title": "Generative User Interfaces",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/generative-user-interfaces",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/generative-user-interfaces.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to build Generative UI with AI SDK UI."
+    },
+    {
+      "title": "Message Metadata",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/message-metadata",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/message-metadata.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to attach and use metadata with messages in AI SDK UI"
+    },
+    {
+      "title": "Object Generation",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/object-generation",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/object-generation.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to use the useObject hook."
+    },
+    {
+      "title": "Overview",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/overview",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/overview.md",
+      "section": "ai-sdk-ui",
+      "description": "An overview of AI SDK UI."
+    },
+    {
+      "title": "Reading UIMessage Streams",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/reading-ui-message-streams",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/reading-ui-message-streams.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to read UIMessage streams."
+    },
+    {
+      "title": "Stream Protocols",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/stream-protocol",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/stream-protocol.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn more about the supported stream protocols in the AI SDK."
+    },
+    {
+      "title": "Streaming Custom Data",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/streaming-data",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/streaming-data.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to stream custom data from the server to the client."
+    },
+    {
+      "title": "Transport",
+      "url": "https://ai-sdk.dev/docs/ai-sdk-ui/transport",
+      "mdUrl": "https://ai-sdk.dev/docs/ai-sdk-ui/transport.md",
+      "section": "ai-sdk-ui",
+      "description": "Learn how to use custom transports with useChat."
+    },
+    {
+      "title": "Overview",
+      "url": "https://ai-sdk.dev/docs/foundations/overview",
+      "mdUrl": "https://ai-sdk.dev/docs/foundations/overview.md",
+      "section": "foundations",
+      "description": "An overview of foundational concepts critical to understanding the AI SDK"
+    },
+    {
+      "title": "Prompts",
+      "url": "https://ai-sdk.dev/docs/foundations/prompts",
+      "mdUrl": "https://ai-sdk.dev/docs/foundations/prompts.md",
+      "section": "foundations",
+      "description": "Learn about the Prompt structure used in the AI SDK."
+    },
+    {
+      "title": "Provider Options",
+      "url": "https://ai-sdk.dev/docs/foundations/provider-options",
+      "mdUrl": "https://ai-sdk.dev/docs/foundations/provider-options.md",
+      "section": "foundations",
+      "description": "Learn how to use provider-specific options to control reasoning, caching, and other advanced features."
+    },
+    {
+      "title": "Providers and Models",
+      "url": "https://ai-sdk.dev/docs/foundations/providers-and-models",
+      "mdUrl": "https://ai-sdk.dev/docs/foundations/providers-and-models.md",
+      "section": "foundations",
+      "description": "Learn about the providers and models available in the AI SDK."
+    },
+    {
+      "title": "Streaming",
+      "url": "https://ai-sdk.dev/docs/foundations/streaming",
+      "mdUrl": "https://ai-sdk.dev/docs/foundations/streaming.md",
+      "section": "foundations",
+      "description": "Why use streaming for AI applications?"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ai-sdk.dev/docs/foundations/tools",
+      "mdUrl": "https://ai-sdk.dev/docs/foundations/tools.md",
+      "section": "foundations",
+      "description": "Learn about tools with the AI SDK."
+    },
+    {
+      "title": "Getting Started",
+      "url": "https://ai-sdk.dev/docs/getting-started",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started.md",
+      "section": "docs",
+      "description": "Welcome to the AI SDK documentation!"
+    },
+    {
+      "title": "Angular",
+      "url": "https://ai-sdk.dev/docs/getting-started/angular",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/angular.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and Angular."
+    },
+    {
+      "title": "Choosing a Provider",
+      "url": "https://ai-sdk.dev/docs/getting-started/choosing-a-provider",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/choosing-a-provider.md",
+      "section": "getting-started",
+      "description": "Learn how to configure and authenticate with AI providers in the AI SDK."
+    },
+    {
+      "title": "Coding Agents",
+      "url": "https://ai-sdk.dev/docs/getting-started/coding-agents",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/coding-agents.md",
+      "section": "getting-started",
+      "description": "Learn how to set up the AI SDK for use with coding agents, including installing skills, accessing bundled docs, and using DevTools."
+    },
+    {
+      "title": "Expo",
+      "url": "https://ai-sdk.dev/docs/getting-started/expo",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/expo.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and Expo."
+    },
+    {
+      "title": "Navigating the Library",
+      "url": "https://ai-sdk.dev/docs/getting-started/navigating-the-library",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/navigating-the-library.md",
+      "section": "getting-started",
+      "description": "Learn how to navigate the AI SDK."
+    },
+    {
+      "title": "Next.js App Router",
+      "url": "https://ai-sdk.dev/docs/getting-started/nextjs-app-router",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/nextjs-app-router.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and Next.js App Router."
+    },
+    {
+      "title": "Next.js Pages Router",
+      "url": "https://ai-sdk.dev/docs/getting-started/nextjs-pages-router",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/nextjs-pages-router.md",
+      "section": "getting-started",
+      "description": "Add an agent with a streaming chat interface to an existing Next.js Pages Router application."
+    },
+    {
+      "title": "Node.js",
+      "url": "https://ai-sdk.dev/docs/getting-started/nodejs",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/nodejs.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and Node.js."
+    },
+    {
+      "title": "Vue.js (Nuxt)",
+      "url": "https://ai-sdk.dev/docs/getting-started/nuxt",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/nuxt.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and Vue.js (Nuxt)."
+    },
+    {
+      "title": "Svelte",
+      "url": "https://ai-sdk.dev/docs/getting-started/svelte",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/svelte.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and Svelte."
+    },
+    {
+      "title": "TanStack Start",
+      "url": "https://ai-sdk.dev/docs/getting-started/tanstack-start",
+      "mdUrl": "https://ai-sdk.dev/docs/getting-started/tanstack-start.md",
+      "section": "getting-started",
+      "description": "Learn how to build your first agent with the AI SDK and TanStack Start."
+    },
+    {
+      "title": "AI SDK by Vercel",
+      "url": "https://ai-sdk.dev/docs/introduction",
+      "mdUrl": "https://ai-sdk.dev/docs/introduction.md",
+      "section": "docs",
+      "description": "The AI SDK is the TypeScript toolkit for building AI applications and agents with React, Next.js, Vue, Svelte, Node.js, and more."
+    },
+    {
+      "title": "Migration Guides",
+      "url": "https://ai-sdk.dev/docs/migration-guides",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides.md",
+      "section": "docs",
+      "description": "Learn how to upgrade between Vercel AI versions."
+    },
+    {
+      "title": "Migrate AI SDK 3.0 to 3.1",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-1",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-1.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 3.0 to 3.1."
+    },
+    {
+      "title": "Migrate AI SDK 3.1 to 3.2",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-2",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-2.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 3.1 to 3.2."
+    },
+    {
+      "title": "Migrate AI SDK 3.2 to 3.3",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-3",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-3.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 3.2 to 3.3."
+    },
+    {
+      "title": "Migrate AI SDK 3.3 to 3.4",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-4",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-3-4.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 3.3 to 3.4."
+    },
+    {
+      "title": "Migrate AI SDK 3.4 to 4.0",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-4-0",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-4-0.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 3.4 to 4.0."
+    },
+    {
+      "title": "Migrate AI SDK 4.0 to 4.1",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-4-1",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-4-1.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 4.0 to 4.1."
+    },
+    {
+      "title": "Migrate AI SDK 4.1 to 4.2",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-4-2",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-4-2.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 4.1 to 4.2."
+    },
+    {
+      "title": "Migrate Your Data to AI SDK 5.0",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0-data",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0-data.md",
+      "section": "migration-guides",
+      "description": "Learn how to migrate your persisted messages and chat data from AI SDK 4.x to 5.0."
+    },
+    {
+      "title": "Migrate AI SDK 4.x to 5.0",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 4.x to 5.0."
+    },
+    {
+      "title": "Migrate AI SDK 5.x to 6.0",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-6-0",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-6-0.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 5.x to 6.0."
+    },
+    {
+      "title": "Migrate AI SDK 6.x to 7.0",
+      "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-7-0",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/migration-guide-7-0.md",
+      "section": "migration-guides",
+      "description": "Learn how to upgrade AI SDK 6.x to 7.0."
+    },
+    {
+      "title": "Versioning",
+      "url": "https://ai-sdk.dev/docs/migration-guides/versioning",
+      "mdUrl": "https://ai-sdk.dev/docs/migration-guides/versioning.md",
+      "section": "migration-guides",
+      "description": "Understand how the AI SDK approaches versioning."
+    },
+    {
+      "title": "Reference",
+      "url": "https://ai-sdk.dev/docs/reference",
+      "mdUrl": "https://ai-sdk.dev/docs/reference.md",
+      "section": "docs",
+      "description": "Reference documentation for the AI SDK"
+    },
+    {
+      "title": "AI SDK Core",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core.md",
+      "section": "reference",
+      "description": "Reference documentation for the AI SDK Core"
+    },
+    {
+      "title": "addToolInputExamplesMiddleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/add-tool-input-examples-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/add-tool-input-examples-middleware.md",
+      "section": "reference",
+      "description": "Middleware that appends tool input examples to tool descriptions."
+    },
+    {
+      "title": "Agent (Interface)",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/agent",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/agent.md",
+      "section": "reference",
+      "description": "API Reference for the Agent interface."
+    },
+    {
+      "title": "experimental_cancelBatch",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/cancel-batch",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/cancel-batch.md",
+      "section": "reference",
+      "description": "API Reference for experimental_cancelBatch."
+    },
+    {
+      "title": "cosineSimilarity",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/cosine-similarity",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/cosine-similarity.md",
+      "section": "reference",
+      "description": "Calculate the cosine similarity between two vectors (API Reference)"
+    },
+    {
+      "title": "createAgentUIStreamResponse",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-agent-ui-stream-response",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-agent-ui-stream-response.md",
+      "section": "reference",
+      "description": "API Reference for the createAgentUIStreamResponse utility."
+    },
+    {
+      "title": "createAgentUIStream",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-agent-ui-stream",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-agent-ui-stream.md",
+      "section": "reference",
+      "description": "API Reference for the createAgentUIStream utility."
+    },
+    {
+      "title": "createIdGenerator",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-id-generator",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-id-generator.md",
+      "section": "reference",
+      "description": "Create a customizable unique identifier generator (API Reference)"
+    },
+    {
+      "title": "createMCPClient",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-mcp-client",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-mcp-client.md",
+      "section": "reference",
+      "description": "Create a client for connecting to MCP servers"
+    },
+    {
+      "title": "createMCPTools",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-mcp-tools",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/create-mcp-tools.md",
+      "section": "reference",
+      "description": "Convert MCP tool definitions into AI SDK tools without a connection."
+    },
+    {
+      "title": "customProvider",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/custom-provider",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/custom-provider.md",
+      "section": "reference",
+      "description": "Custom provider that uses models from a different provider (API Reference)"
+    },
+    {
+      "title": "experimental_decide",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/decide",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/decide.md",
+      "section": "reference",
+      "description": "Decide answers to typed questions against shared state with a decision model."
+    },
+    {
+      "title": "DefaultGeneratedFile",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/default-generated-file",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/default-generated-file.md",
+      "section": "reference",
+      "description": "API Reference for DefaultGeneratedFile."
+    },
+    {
+      "title": "defaultInstructionsMiddleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/default-instructions-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/default-instructions-middleware.md",
+      "section": "reference",
+      "description": "Middleware that applies default instructions to language model calls"
+    },
+    {
+      "title": "defaultSettingsMiddleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/default-settings-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/default-settings-middleware.md",
+      "section": "reference",
+      "description": "Middleware that applies default settings for language models"
+    },
+    {
+      "title": "dynamicTool",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/dynamic-tool",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/dynamic-tool.md",
+      "section": "reference",
+      "description": "Helper function for creating dynamic tools with unknown types"
+    },
+    {
+      "title": "embedMany",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/embed-many",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/embed-many.md",
+      "section": "reference",
+      "description": "API Reference for embedMany."
+    },
+    {
+      "title": "embed",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/embed",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/embed.md",
+      "section": "reference",
+      "description": "API Reference for embed."
+    },
+    {
+      "title": "extractJsonMiddleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/extract-json-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/extract-json-middleware.md",
+      "section": "reference",
+      "description": "Middleware that extracts JSON from text content by stripping markdown code fences"
+    },
+    {
+      "title": "extractReasoningMiddleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/extract-reasoning-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/extract-reasoning-middleware.md",
+      "section": "reference",
+      "description": "Middleware that extracts reasoning sections from generated text using configurable delimiters"
+    },
+    {
+      "title": "experimental_extract",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/extract",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/extract.md",
+      "section": "reference",
+      "description": "Extract typed field values from shared state with an extraction model."
+    },
+    {
+      "title": "filterActiveTools",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/filter-active-tools",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/filter-active-tools.md",
+      "section": "reference",
+      "description": "Filter a tool set to the currently active tools (API Reference)"
+    },
+    {
+      "title": "generateId",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-id",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-id.md",
+      "section": "reference",
+      "description": "Generate a unique identifier (API Reference)"
+    },
+    {
+      "title": "generateImage",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-image",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-image.md",
+      "section": "reference",
+      "description": "API Reference for generateImage."
+    },
+    {
+      "title": "generateSpeech",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-speech",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-speech.md",
+      "section": "reference",
+      "description": "API Reference for generateSpeech."
+    },
+    {
+      "title": "generateText",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-text",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-text.md",
+      "section": "reference",
+      "description": "API Reference for generateText."
+    },
+    {
+      "title": "experimental_generateVideo",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-video",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-video.md",
+      "section": "reference",
+      "description": "API Reference for experimental_generateVideo."
+    },
+    {
+      "title": "experimental_getBatchResults",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/get-batch-results",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/get-batch-results.md",
+      "section": "reference",
+      "description": "API Reference for experimental_getBatchResults."
+    },
+    {
+      "title": "experimental_getBatchStatus",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/get-batch-status",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/get-batch-status.md",
+      "section": "reference",
+      "description": "API Reference for experimental_getBatchStatus."
+    },
+    {
+      "title": "experimental_getRealtimeToolDefinitions",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/get-realtime-tool-definitions",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/get-realtime-tool-definitions.md",
+      "section": "reference",
+      "description": "API reference for experimental_getRealtimeToolDefinitions."
+    },
+    {
+      "title": "hasToolCall",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/has-tool-call",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/has-tool-call.md",
+      "section": "reference",
+      "description": "API Reference for hasToolCall."
+    },
+    {
+      "title": "isStepCount",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/is-step-count",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/is-step-count.md",
+      "section": "reference",
+      "description": "API Reference for isStepCount."
+    },
+    {
+      "title": "jsonSchema",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/json-schema",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/json-schema.md",
+      "section": "reference",
+      "description": "Helper function for creating JSON schemas"
+    },
+    {
+      "title": "LanguageModelV4Middleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/language-model-v2-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/language-model-v2-middleware.md",
+      "section": "reference",
+      "description": "Middleware for enhancing language model behavior (API Reference)"
+    },
+    {
+      "title": "experimental_listBatches",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/list-batches",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/list-batches.md",
+      "section": "reference",
+      "description": "API Reference for experimental_listBatches."
+    },
+    {
+      "title": "isLoopFinished",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/loop-finished",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/loop-finished.md",
+      "section": "reference",
+      "description": "API Reference for isLoopFinished."
+    },
+    {
+      "title": "MCP Apps",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/mcp-apps",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/mcp-apps.md",
+      "section": "reference",
+      "description": "API reference for MCP Apps helpers in @ai-sdk/mcp."
+    },
+    {
+      "title": "MCP Events",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/mcp-events",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/mcp-events.md",
+      "section": "reference",
+      "description": "Reference for experimental MCP event methods, the webhook handler, and subscription and storage types."
+    },
+    {
+      "title": "StdioMCPTransport",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/mcp-stdio-transport",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/mcp-stdio-transport.md",
+      "section": "reference",
+      "description": "Create a transport for Model Context Protocol (MCP) clients to communicate with MCP servers using standard input and output streams"
+    },
+    {
+      "title": "ModelMessage",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/model-message",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/model-message.md",
+      "section": "reference",
+      "description": "Message types for AI SDK Core (API Reference)"
+    },
+    {
+      "title": "Output",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/output",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/output.md",
+      "section": "reference",
+      "description": "API Reference for Output."
+    },
+    {
+      "title": "pipeAgentUIStreamToResponse",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/pipe-agent-ui-stream-to-response",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/pipe-agent-ui-stream-to-response.md",
+      "section": "reference",
+      "description": "API Reference for the pipeAgentUIStreamToResponse utility."
+    },
+    {
+      "title": "createProviderRegistry",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/provider-registry",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/provider-registry.md",
+      "section": "reference",
+      "description": "Registry for managing multiple providers and models (API Reference)"
+    },
+    {
+      "title": "rerank",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/rerank",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/rerank.md",
+      "section": "reference",
+      "description": "API Reference for rerank."
+    },
+    {
+      "title": "safeValidateUIMessages",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/safe-validate-ui-messages",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/safe-validate-ui-messages.md",
+      "section": "reference",
+      "description": "API Reference for safeValidateUIMessages"
+    },
+    {
+      "title": "Experimental_SandboxSession",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/sandbox",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/sandbox.md",
+      "section": "reference",
+      "description": "API Reference for the Experimental_SandboxSession interface."
+    },
+    {
+      "title": "simulateReadableStream",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/simulate-readable-stream",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/simulate-readable-stream.md",
+      "section": "reference",
+      "description": "Create a ReadableStream that emits values with configurable delays"
+    },
+    {
+      "title": "simulateStreamingMiddleware",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/simulate-streaming-middleware",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/simulate-streaming-middleware.md",
+      "section": "reference",
+      "description": "Middleware that simulates streaming for non-streaming language models"
+    },
+    {
+      "title": "smoothStream",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/smooth-stream",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/smooth-stream.md",
+      "section": "reference",
+      "description": "Stream transformer for smoothing text and reasoning output"
+    },
+    {
+      "title": "experimental_startBatch",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/start-batch",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/start-batch.md",
+      "section": "reference",
+      "description": "API Reference for experimental_startBatch."
+    },
+    {
+      "title": "streamSpeechTranslation",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-speech-translation",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-speech-translation.md",
+      "section": "reference",
+      "description": "API Reference for streamSpeechTranslation."
+    },
+    {
+      "title": "experimental_streamSpeech",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-speech",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-speech.md",
+      "section": "reference",
+      "description": "API Reference for experimental_streamSpeech."
+    },
+    {
+      "title": "experimental_streamTextLowMemory",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-text-low-memory",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-text-low-memory.md",
+      "section": "reference",
+      "description": "Stream with the streamText execution engine without a replay buffer or unused final results."
+    },
+    {
+      "title": "streamText",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-text",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-text.md",
+      "section": "reference",
+      "description": "API Reference for streamText."
+    },
+    {
+      "title": "streamTranscription",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-transcription",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/stream-transcription.md",
+      "section": "reference",
+      "description": "API Reference for streamTranscription."
+    },
+    {
+      "title": "ToolLoopAgent",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/tool-loop-agent",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/tool-loop-agent.md",
+      "section": "reference",
+      "description": "API Reference for the ToolLoopAgent class."
+    },
+    {
+      "title": "toolSearch",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/tool-search",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/tool-search.md",
+      "section": "reference",
+      "description": "Search deferred tools and load their definitions on demand for direct calling or code mode."
+    },
+    {
+      "title": "tool",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/tool",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/tool.md",
+      "section": "reference",
+      "description": "Helper function for tool type inference"
+    },
+    {
+      "title": "transcribe",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/transcribe",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/transcribe.md",
+      "section": "reference",
+      "description": "API Reference for transcribe."
+    },
+    {
+      "title": "UIMessage",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/ui-message",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/ui-message.md",
+      "section": "reference",
+      "description": "API Reference for UIMessage"
+    },
+    {
+      "title": "uploadFile",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/upload-file",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/upload-file.md",
+      "section": "reference",
+      "description": "API Reference for uploadFile."
+    },
+    {
+      "title": "uploadSkill",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/upload-skill",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/upload-skill.md",
+      "section": "reference",
+      "description": "API Reference for uploadSkill."
+    },
+    {
+      "title": "valibotSchema",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/valibot-schema",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/valibot-schema.md",
+      "section": "reference",
+      "description": "Helper function for creating Valibot schemas"
+    },
+    {
+      "title": "validateUIMessages",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/validate-ui-messages",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/validate-ui-messages.md",
+      "section": "reference",
+      "description": "API Reference for validateUIMessages"
+    },
+    {
+      "title": "wrapImageModel",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/wrap-image-model",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/wrap-image-model.md",
+      "section": "reference",
+      "description": "Function for wrapping an image model with middleware (API Reference)"
+    },
+    {
+      "title": "wrapLanguageModel",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/wrap-language-model",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/wrap-language-model.md",
+      "section": "reference",
+      "description": "Function for wrapping a language model with middleware (API Reference)"
+    },
+    {
+      "title": "zodSchema",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/zod-schema",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/zod-schema.md",
+      "section": "reference",
+      "description": "Helper function for creating Zod schemas"
+    },
+    {
+      "title": "AI SDK Errors",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors.md",
+      "section": "reference",
+      "description": "Reference for AI SDK error classes and typed error handling."
+    },
+    {
+      "title": "AI_APICallError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-api-call-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-api-call-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_APICallError"
+    },
+    {
+      "title": "AI_DecisionRefusalError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-decision-refusal-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-decision-refusal-error.md",
+      "section": "reference",
+      "description": "Identify decision questions that a model declined to answer."
+    },
+    {
+      "title": "AI_DecisionUnsupportedQuestionTypeError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-decision-unsupported-question-type-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-decision-unsupported-question-type-error.md",
+      "section": "reference",
+      "description": "Identify a decision question type that a model does not support."
+    },
+    {
+      "title": "AI_DownloadError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-download-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-download-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_DownloadError"
+    },
+    {
+      "title": "AI_EmptyResponseBodyError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-empty-response-body-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-empty-response-body-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_EmptyResponseBodyError"
+    },
+    {
+      "title": "AI_ExtractionRefusalError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-extraction-refusal-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-extraction-refusal-error.md",
+      "section": "reference",
+      "description": "Identify extraction fields that a model declined to extract."
+    },
+    {
+      "title": "AI_ExtractionUnsupportedFieldTypeError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-extraction-unsupported-field-type-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-extraction-unsupported-field-type-error.md",
+      "section": "reference",
+      "description": "Identify an extraction field type that a model does not support."
+    },
+    {
+      "title": "AI_InvalidArgumentError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-argument-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-argument-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidArgumentError"
+    },
+    {
+      "title": "AI_InvalidDataContentError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-data-content-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-data-content-error.md",
+      "section": "reference",
+      "description": "How to fix AI_InvalidDataContentError"
+    },
+    {
+      "title": "AI_InvalidMessageRoleError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-message-role-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-message-role-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidMessageRoleError"
+    },
+    {
+      "title": "AI_InvalidPromptError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-prompt-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-prompt-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidPromptError"
+    },
+    {
+      "title": "AI_InvalidResponseDataError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-response-data-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-response-data-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidResponseDataError"
+    },
+    {
+      "title": "AI_InvalidToolApprovalError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-tool-approval-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-tool-approval-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidToolApprovalError"
+    },
+    {
+      "title": "AI_InvalidToolApprovalSignatureError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-tool-approval-signature-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-tool-approval-signature-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidToolApprovalSignatureError"
+    },
+    {
+      "title": "AI_InvalidToolInputError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-tool-input-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-invalid-tool-input-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_InvalidToolInputError"
+    },
+    {
+      "title": "AI_JSONParseError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-json-parse-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-json-parse-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_JSONParseError"
+    },
+    {
+      "title": "AI_LoadAPIKeyError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-load-api-key-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-load-api-key-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_LoadAPIKeyError"
+    },
+    {
+      "title": "AI_LoadSettingError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-load-setting-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-load-setting-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_LoadSettingError"
+    },
+    {
+      "title": "AI_MessageConversionError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-message-conversion-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-message-conversion-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_MessageConversionError"
+    },
+    {
+      "title": "AI_NoContentGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-content-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-content-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoContentGeneratedError"
+    },
+    {
+      "title": "AI_NoImageGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-image-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-image-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoImageGeneratedError"
+    },
+    {
+      "title": "AI_NoObjectGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-object-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-object-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoObjectGeneratedError"
+    },
+    {
+      "title": "AI_NoOutputGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-output-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-output-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoOutputGeneratedError"
+    },
+    {
+      "title": "AI_NoSpeechGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-speech-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-speech-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoSpeechGeneratedError"
+    },
+    {
+      "title": "AI_NoSuchModelError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-model-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-model-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoSuchModelError"
+    },
+    {
+      "title": "AI_NoSuchProviderError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-provider-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-provider-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoSuchProviderError"
+    },
+    {
+      "title": "AI_NoSuchProviderReferenceError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-provider-reference-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-provider-reference-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoSuchProviderReferenceError"
+    },
+    {
+      "title": "AI_NoSuchToolError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-tool-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-such-tool-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoSuchToolError"
+    },
+    {
+      "title": "AI_NoTranscriptGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-transcript-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-transcript-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoTranscriptGeneratedError"
+    },
+    {
+      "title": "AI_NoTranslationGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-translation-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-translation-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoTranslationGeneratedError"
+    },
+    {
+      "title": "AI_NoVideoGeneratedError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-video-generated-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-no-video-generated-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_NoVideoGeneratedError"
+    },
+    {
+      "title": "AI_RetryError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-retry-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-retry-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_RetryError"
+    },
+    {
+      "title": "AI_StreamProviderError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-stream-provider-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-stream-provider-error.md",
+      "section": "reference",
+      "description": "Learn how to handle AI_StreamProviderError"
+    },
+    {
+      "title": "AI_TooManyEmbeddingValuesForCallError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-too-many-embedding-values-for-call-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-too-many-embedding-values-for-call-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_TooManyEmbeddingValuesForCallError"
+    },
+    {
+      "title": "AI_ToolCallNotFoundForApprovalError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-tool-call-not-found-for-approval-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-tool-call-not-found-for-approval-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_ToolCallNotFoundForApprovalError"
+    },
+    {
+      "title": "ToolCallRepairError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-tool-call-repair-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-tool-call-repair-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI SDK ToolCallRepairError"
+    },
+    {
+      "title": "ToolChoiceViolationError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-tool-choice-violation-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-tool-choice-violation-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI SDK ToolChoiceViolationError"
+    },
+    {
+      "title": "AI_TypeValidationError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-type-validation-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-type-validation-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_TypeValidationError"
+    },
+    {
+      "title": "AI_UIMessageStreamError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-ui-message-stream-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-ui-message-stream-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_UIMessageStreamError"
+    },
+    {
+      "title": "AI_UnsupportedFunctionalityError",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-unsupported-functionality-error",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-errors/ai-unsupported-functionality-error.md",
+      "section": "reference",
+      "description": "Learn how to fix AI_UnsupportedFunctionalityError"
+    },
+    {
+      "title": "AI SDK RSC",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc.md",
+      "section": "reference",
+      "description": "Reference documentation for the AI SDK RSC"
+    },
+    {
+      "title": "createAI",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/create-ai",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/create-ai.md",
+      "section": "reference",
+      "description": "Reference for the createAI function from the AI SDK RSC"
+    },
+    {
+      "title": "createStreamableUI",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/create-streamable-ui",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/create-streamable-ui.md",
+      "section": "reference",
+      "description": "Reference for the createStreamableUI function from the AI SDK RSC"
+    },
+    {
+      "title": "createStreamableValue",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/create-streamable-value",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/create-streamable-value.md",
+      "section": "reference",
+      "description": "Reference for the createStreamableValue function from the AI SDK RSC"
+    },
+    {
+      "title": "getAIState",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/get-ai-state",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/get-ai-state.md",
+      "section": "reference",
+      "description": "Reference for the getAIState function from the AI SDK RSC"
+    },
+    {
+      "title": "getMutableAIState",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/get-mutable-ai-state",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/get-mutable-ai-state.md",
+      "section": "reference",
+      "description": "Reference for the getMutableAIState function from the AI SDK RSC"
+    },
+    {
+      "title": "readStreamableValue",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/read-streamable-value",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/read-streamable-value.md",
+      "section": "reference",
+      "description": "Reference for the readStreamableValue function from the AI SDK RSC"
+    },
+    {
+      "title": "render (Removed)",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/render",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/render.md",
+      "section": "reference",
+      "description": "Reference for the render function from the AI SDK RSC"
+    },
+    {
+      "title": "streamUI",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/stream-ui",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/stream-ui.md",
+      "section": "reference",
+      "description": "Reference for the streamUI function from the AI SDK RSC"
+    },
+    {
+      "title": "useActions",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-actions",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-actions.md",
+      "section": "reference",
+      "description": "Reference for the useActions function from the AI SDK RSC"
+    },
+    {
+      "title": "useAIState",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-ai-state",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-ai-state.md",
+      "section": "reference",
+      "description": "Reference for the useAIState function from the AI SDK RSC"
+    },
+    {
+      "title": "useStreamableValue",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-streamable-value",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-streamable-value.md",
+      "section": "reference",
+      "description": "Reference for the useStreamableValue function from the AI SDK RSC"
+    },
+    {
+      "title": "useUIState",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-ui-state",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-rsc/use-ui-state.md",
+      "section": "reference",
+      "description": "Reference for the useUIState function from the AI SDK RSC"
+    },
+    {
+      "title": "AI SDK TUI",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-tui",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-tui.md",
+      "section": "reference",
+      "description": "Reference documentation for @ai-sdk/tui"
+    },
+    {
+      "title": "runAgentTUI",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-tui/run-agent-tui",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-tui/run-agent-tui.md",
+      "section": "reference",
+      "description": "API Reference for the runAgentTUI function."
+    },
+    {
+      "title": "AI SDK UI",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui.md",
+      "section": "reference",
+      "description": "Reference documentation for the AI SDK UI"
+    },
+    {
+      "title": "convertToModelMessages",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/convert-to-model-messages",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/convert-to-model-messages.md",
+      "section": "reference",
+      "description": "Convert useChat messages to ModelMessages for AI functions (API Reference)"
+    },
+    {
+      "title": "createUIMessageStreamResponse",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/create-ui-message-stream-response",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/create-ui-message-stream-response.md",
+      "section": "reference",
+      "description": "API Reference for createUIMessageStreamResponse."
+    },
+    {
+      "title": "createUIMessageStream",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/create-ui-message-stream",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/create-ui-message-stream.md",
+      "section": "reference",
+      "description": "API Reference for createUIMessageStream."
+    },
+    {
+      "title": "DirectChatTransport",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/direct-chat-transport",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/direct-chat-transport.md",
+      "section": "reference",
+      "description": "API Reference for the DirectChatTransport class."
+    },
+    {
+      "title": "InferUITool",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/infer-ui-tool",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/infer-ui-tool.md",
+      "section": "reference",
+      "description": "API Reference for InferUITool."
+    },
+    {
+      "title": "InferUITools",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/infer-ui-tools",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/infer-ui-tools.md",
+      "section": "reference",
+      "description": "API Reference for InferUITools."
+    },
+    {
+      "title": "MCPAppRenderer",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/mcp-app-renderer",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/mcp-app-renderer.md",
+      "section": "reference",
+      "description": "API reference for rendering MCP Apps with @ai-sdk/react."
+    },
+    {
+      "title": "pipeUIMessageStreamToResponse",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/pipe-ui-message-stream-to-response",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/pipe-ui-message-stream-to-response.md",
+      "section": "reference",
+      "description": "Learn to use pipeUIMessageStreamToResponse helper function to pipe streaming data to a ServerResponse object."
+    },
+    {
+      "title": "pruneMessages",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/prune-messages",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/prune-messages.md",
+      "section": "reference",
+      "description": "API Reference for pruneMessages."
+    },
+    {
+      "title": "readUIMessageStream",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/read-ui-message-stream",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/read-ui-message-stream.md",
+      "section": "reference",
+      "description": "API Reference for readUIMessageStream."
+    },
+    {
+      "title": "useChat",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-chat",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-chat.md",
+      "section": "reference",
+      "description": "API reference for the useChat hook."
+    },
+    {
+      "title": "useCompletion",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-completion",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-completion.md",
+      "section": "reference",
+      "description": "API reference for the useCompletion hook."
+    },
+    {
+      "title": "useObject",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-object",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-object.md",
+      "section": "reference",
+      "description": "API reference for the useObject hook."
+    },
+    {
+      "title": "experimental_useRealtime",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-realtime",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/use-realtime.md",
+      "section": "reference",
+      "description": "API reference for the experimental_useRealtime hook."
+    },
+    {
+      "title": "WebSocketChatTransport",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/websocket-chat-transport",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-ui/websocket-chat-transport.md",
+      "section": "reference",
+      "description": "API Reference for the WebSocketChatTransport class."
+    },
+    {
+      "title": "AI SDK Workflow",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow.md",
+      "section": "reference",
+      "description": "Reference documentation for @ai-sdk/workflow"
+    },
+    {
+      "title": "generateVideo",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow/generate-video",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow/generate-video.md",
+      "section": "reference",
+      "description": "API Reference for durable video generation in workflows."
+    },
+    {
+      "title": "WorkflowAgent",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow/workflow-agent",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow/workflow-agent.md",
+      "section": "reference",
+      "description": "API Reference for the WorkflowAgent class."
+    },
+    {
+      "title": "WorkflowChatTransport",
+      "url": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow/workflow-chat-transport",
+      "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-workflow/workflow-chat-transport.md",
+      "section": "reference",
+      "description": "API Reference for the WorkflowChatTransport class."
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://ai-sdk.dev/docs/troubleshooting",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting.md",
+      "section": "docs",
+      "description": "Troubleshooting information for common issues encountered with the AI SDK."
+    },
+    {
+      "title": "Abort and resumable streams",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/abort-breaks-resumable-streams",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/abort-breaks-resumable-streams.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting abort and stop behavior with resumable streams"
+    },
+    {
+      "title": "Azure OpenAI Slow to Stream",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/azure-stream-slow",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/azure-stream-slow.md",
+      "section": "troubleshooting",
+      "description": "Learn to troubleshoot Azure OpenAI slow to stream issues."
+    },
+    {
+      "title": "Server Action Plain Objects Error",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/client-stream-error",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/client-stream-error.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to using AI SDK Core functions with Server Actions."
+    },
+    {
+      "title": "High memory usage when processing many images",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/high-memory-usage-with-images",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/high-memory-usage-with-images.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting high memory usage when using generateText or streamText with many images"
+    },
+    {
+      "title": "Jest: cannot find module '@ai-sdk/rsc'",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/jest-cannot-find-module-ai-rsc",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/jest-cannot-find-module-ai-rsc.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting AI SDK errors related to the Jest: cannot find module '@ai-sdk/rsc' error"
+    },
+    {
+      "title": "Missing Tool Results Error",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/missing-tool-results-error",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/missing-tool-results-error.md",
+      "section": "troubleshooting",
+      "description": "How to fix the \"Tool results are missing for tool calls\" error when using the AI SDK."
+    },
+    {
+      "title": "Model is not assignable to type \"LanguageModelV1\"",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/model-is-not-assignable-to-type",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/model-is-not-assignable-to-type.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to incompatible models."
+    },
+    {
+      "title": "Object generation failed with OpenAI",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/no-object-generated-content-filter",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/no-object-generated-content-filter.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting NoObjectGeneratedError with finish-reason content-filter caused by incompatible Zod schema types when using OpenAI structured outputs"
+    },
+    {
+      "title": "Type Error with onToolCall",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/ontoolcall-type-narrowing",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/ontoolcall-type-narrowing.md",
+      "section": "troubleshooting",
+      "description": "How to handle TypeScript type errors when using the onToolCall callback"
+    },
+    {
+      "title": "Prompt Cache Misses With Stored Messages",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/prompt-cache-misses-with-stored-messages",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/prompt-cache-misses-with-stored-messages.md",
+      "section": "troubleshooting",
+      "description": "How to fix prompt cache misses that appear when the conversation history is loaded from a database that does not keep the key order of JSON objects."
+    },
+    {
+      "title": "React error \"Maximum update depth exceeded\"",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/react-maximum-update-depth-exceeded",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/react-maximum-update-depth-exceeded.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to the \"Maximum update depth exceeded\" error."
+    },
+    {
+      "title": "Repeated assistant messages in useChat",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/repeated-assistant-messages",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/repeated-assistant-messages.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting duplicate assistant messages when using useChat with streamText"
+    },
+    {
+      "title": "Server Actions in Client Components",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/server-actions-in-client-components",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/server-actions-in-client-components.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to server actions in client components."
+    },
+    {
+      "title": "useChat/useCompletion stream output contains 0:... instead of text",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/strange-stream-output",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/strange-stream-output.md",
+      "section": "troubleshooting",
+      "description": "How to fix strange stream output in the UI"
+    },
+    {
+      "title": "onEnd not called when stream is aborted",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/stream-abort-handling",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/stream-abort-handling.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting onEnd callback not executing when streams are aborted with toUIMessageStream"
+    },
+    {
+      "title": "streamText fails silently",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/stream-text-not-working",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/stream-text-not-working.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to the streamText function not working."
+    },
+    {
+      "title": "Streamable UI Errors",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/streamable-ui-errors",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/streamable-ui-errors.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to streamable UI."
+    },
+    {
+      "title": "Streaming Not Working When Deployed",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/streaming-not-working-when-deployed",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/streaming-not-working-when-deployed.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting streaming issues in deployed apps."
+    },
+    {
+      "title": "Streaming Not Working When Proxied",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/streaming-not-working-when-proxied",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/streaming-not-working-when-proxied.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting streaming issues in proxied apps."
+    },
+    {
+      "title": "Streaming Status Shows But No Text Appears",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/streaming-status-delay",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/streaming-status-delay.md",
+      "section": "troubleshooting",
+      "description": "Why useChat shows \"streaming\" status without any visible content"
+    },
+    {
+      "title": "Getting Timeouts When Deploying on Vercel",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/timeout-on-vercel",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/timeout-on-vercel.md",
+      "section": "troubleshooting",
+      "description": "Learn how to fix timeouts and cut off responses when deploying to Vercel."
+    },
+    {
+      "title": "Tool calling with structured outputs",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/tool-calling-with-structured-outputs",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/tool-calling-with-structured-outputs.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting tool calling when combined with structured output generation"
+    },
+    {
+      "title": "Tool Invocation Missing Result Error",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/tool-invocation-missing-result",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/tool-invocation-missing-result.md",
+      "section": "troubleshooting",
+      "description": "How to fix the \"ToolInvocation must have a result\" error when using tools without execute functions"
+    },
+    {
+      "title": "TypeScript error \"Cannot find namespace 'JSX'\"",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/typescript-cannot-find-namespace-jsx",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/typescript-cannot-find-namespace-jsx.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to TypeScript and JSX."
+    },
+    {
+      "title": "TypeScript performance issues with Zod and AI SDK 5",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/typescript-performance-zod",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/typescript-performance-zod.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting TypeScript server crashes and slow performance when using Zod with AI SDK 5"
+    },
+    {
+      "title": "Unclosed Streams",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/unclosed-streams",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/unclosed-streams.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to unclosed streams."
+    },
+    {
+      "title": "Unsupported model version error",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/unsupported-model-version",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/unsupported-model-version.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting the AI_UnsupportedModelVersionError when migrating to AI SDK 5"
+    },
+    {
+      "title": "useChat \"An error occurred\"",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/use-chat-an-error-occurred",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/use-chat-an-error-occurred.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to the \"An error occurred\" error in useChat."
+    },
+    {
+      "title": "Custom headers, body, and credentials not working with useChat",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/use-chat-custom-request-options",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/use-chat-custom-request-options.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to custom request configuration in useChat hook"
+    },
+    {
+      "title": "useChat Failed to Parse Stream",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/use-chat-failed-to-parse-stream",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/use-chat-failed-to-parse-stream.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to the Use Chat Failed to Parse Stream error."
+    },
+    {
+      "title": "Stale body values with useChat",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/use-chat-stale-body-data",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/use-chat-stale-body-data.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting stale values when passing information via the body parameter of useChat"
+    },
+    {
+      "title": "useChat No Response",
+      "url": "https://ai-sdk.dev/docs/troubleshooting/use-chat-tools-no-response",
+      "mdUrl": "https://ai-sdk.dev/docs/troubleshooting/use-chat-tools-no-response.md",
+      "section": "troubleshooting",
+      "description": "Troubleshooting errors related to the Use Chat Failed to Parse Stream error."
+    },
+    {
+      "title": "Adapters",
+      "url": "https://ai-sdk.dev/providers/adapters",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use AI SDK Adapters."
+    },
+    {
+      "title": "Azure Durable Task",
+      "url": "https://ai-sdk.dev/providers/adapters/azure-durable-task",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Add durable execution, approvals, and resumable streaming to AI SDK agents with ai-sdk-azure-durable-task."
+    },
+    {
+      "title": "LangChain",
+      "url": "https://ai-sdk.dev/providers/adapters/langchain",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use LangChain with the AI SDK."
+    },
+    {
+      "title": "LlamaIndex",
+      "url": "https://ai-sdk.dev/providers/adapters/llamaindex",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use LlamaIndex with the AI SDK."
+    },
+    {
+      "title": "AI SDK Harnesses",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use AI SDK harness adapters."
+    },
+    {
+      "title": "Agent Client Protocol",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/acp",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Agent Client Protocol implementations through the AI SDK harness adapter."
+    },
+    {
+      "title": "AI SDK",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/ai-sdk",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Build your own durable harness from a ToolLoopAgent with @ai-sdk/harness-ai-sdk."
+    },
+    {
+      "title": "Claude Code",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/claude-code",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Claude Code harness adapter."
+    },
+    {
+      "title": "Cline",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/cline",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Cline harness adapter."
+    },
+    {
+      "title": "Codex",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/codex",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Codex harness adapter."
+    },
+    {
+      "title": "Cursor",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/cursor",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Cursor harness adapter."
+    },
+    {
+      "title": "Deep Agents",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/deepagents",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Deep Agents harness adapter."
+    },
+    {
+      "title": "fx",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/fx",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the fx harness adapter."
+    },
+    {
+      "title": "GitHub Copilot",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/github-copilot",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the GitHub Copilot harness adapter."
+    },
+    {
+      "title": "Grok Build",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/grok-build",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Grok Build harness adapter."
+    },
+    {
+      "title": "OpenCode",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/opencode",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the OpenCode harness adapter."
+    },
+    {
+      "title": "Pi",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-harnesses/pi",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Pi harness adapter."
+    },
+    {
+      "title": "AI SDK Providers",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use AI SDK providers."
+    },
+    {
+      "title": "AI Gateway",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/ai-gateway",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the AI Gateway provider with the AI SDK."
+    },
+    {
+      "title": "Alibaba",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/alibaba",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Alibaba with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Amazon Bedrock",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/amazon-bedrock",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Amazon Bedrock with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Claude Platform on AWS",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic-aws",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Claude Platform on AWS with AI Gateway and the direct provider."
+    },
+    {
+      "title": "AssemblyAI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the AssemblyAI provider and check AI Gateway availability."
+    },
+    {
+      "title": "Azure OpenAI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/azure",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Azure OpenAI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Baseten",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/baseten",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Baseten with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Black Forest Labs",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/black-forest-labs",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Black Forest Labs with AI Gateway and the direct provider."
+    },
+    {
+      "title": "ByteDance",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/bytedance",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use ByteDance with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Cartesia",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cartesia",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the Cartesia provider and check AI Gateway availability."
+    },
+    {
+      "title": "Cerebras",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cerebras",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Cerebras with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Cohere",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cohere",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Cohere with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Deepgram",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepgram",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the Deepgram provider and check AI Gateway availability."
+    },
+    {
+      "title": "DeepInfra",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepinfra",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use DeepInfra with AI Gateway and the direct provider."
+    },
+    {
+      "title": "DeepSeek",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepseek",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use DeepSeek with AI Gateway and the direct provider."
+    },
+    {
+      "title": "ElevenLabs",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the ElevenLabs provider and check AI Gateway availability."
+    },
+    {
+      "title": "Fal",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/fal",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Fal with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Fireworks",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/fireworks",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Fireworks with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Fish Audio",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/fish-audio",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Fish Audio with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Gladia",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/gladia",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the Gladia provider and check AI Gateway availability."
+    },
+    {
+      "title": "GMI Cloud",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/gmicloud",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use GMI Cloud with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Google Vertex AI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/google-vertex",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Google Vertex AI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Groq",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/groq",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Groq with AI Gateway and the direct provider."
+    },
+    {
+      "title": "HeyGen",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/heygen",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use HeyGen with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Hugging Face",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/huggingface",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Hugging Face with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Hume",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/hume",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the Hume provider and check AI Gateway availability."
+    },
+    {
+      "title": "Inworld",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/inworld",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Inworld's text-to-speech and speech-to-text APIs with the AI SDK."
+    },
+    {
+      "title": "Kling AI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/klingai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Kling AI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Liquid",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/liquid",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Liquid decision models with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Luma",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/luma",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the Luma provider and check AI Gateway availability."
+    },
+    {
+      "title": "Meta",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/meta",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use Meta Muse models with the AI SDK through the Meta Model API."
+    },
+    {
+      "title": "MiniMax",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/minimax",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use MiniMax with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Mistral AI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/mistral",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Mistral AI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Moonshot AI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/moonshotai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Moonshot AI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Open Responses",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/open-responses",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Open Responses with AI Gateway and the direct provider."
+    },
+    {
+      "title": "OpenAI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use OpenAI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Parallel",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/parallel",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Parallel Decisions with the AI SDK."
+    },
+    {
+      "title": "Perplexity",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/perplexity",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Perplexity with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Prodia",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/prodia",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Prodia with AI Gateway and the direct provider."
+    },
+    {
+      "title": "QuiverAI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/quiverai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use QuiverAI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Replicate",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/replicate",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Replicate with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Rev.ai",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/revai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to set up the Rev.ai provider and check AI Gateway availability."
+    },
+    {
+      "title": "ScaleDown",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/scaledown",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use ScaleDown's Decisions and Extract APIs with the AI SDK."
+    },
+    {
+      "title": "SubQ",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/subquadratic",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use SubQ's Chat Completions and Decisions APIs with the AI SDK."
+    },
+    {
+      "title": "Tencent Cloud",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/tencent",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Tencent Cloud TokenHub and VOD models with the AI SDK."
+    },
+    {
+      "title": "Together.ai",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/togetherai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Together.ai with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Topaz Labs",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/topaz",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Topaz Labs with AI Gateway and the direct provider."
+    },
+    {
+      "title": "TypeSafe",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/typesafe-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use TypeSafe with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Voyage AI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/voyage",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Voyage AI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "xAI Grok",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/xai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use xAI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Z.AI",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/zai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Z.AI with AI Gateway and the direct provider."
+    },
+    {
+      "title": "Community Providers",
+      "url": "https://ai-sdk.dev/providers/community-providers",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Language Model Specification."
+    },
+    {
+      "title": "A2A",
+      "url": "https://ai-sdk.dev/providers/community-providers/a2a",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "A2A Protocol Provider for the AI SDK"
+    },
+    {
+      "title": "ACP (Agent Client Protocol)",
+      "url": "https://ai-sdk.dev/providers/community-providers/acp",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "ACP Provider for the AI SDK"
+    },
+    {
+      "title": "Aihubmix",
+      "url": "https://ai-sdk.dev/providers/community-providers/aihubmix",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Aihubmix with the AI SDK."
+    },
+    {
+      "title": "AI/ML API",
+      "url": "https://ai-sdk.dev/providers/community-providers/aimlapi",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the AI/ML API provider."
+    },
+    {
+      "title": "Anthropic Vertex",
+      "url": "https://ai-sdk.dev/providers/community-providers/anthropic-vertex-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Anthropic Vertex provider for the AI SDK."
+    },
+    {
+      "title": "Apertis",
+      "url": "https://ai-sdk.dev/providers/community-providers/apertis",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Apertis AI Provider for the AI SDK"
+    },
+    {
+      "title": "Automatic1111",
+      "url": "https://ai-sdk.dev/providers/community-providers/automatic1111",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Automatic1111 Provider for the AI SDK"
+    },
+    {
+      "title": "Azure AI",
+      "url": "https://ai-sdk.dev/providers/community-providers/azure-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the @quail-ai/azure-ai-provider for the AI SDK."
+    },
+    {
+      "title": "Browser AI",
+      "url": "https://ai-sdk.dev/providers/community-providers/browser-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use browser AI model providers for the AI SDK."
+    },
+    {
+      "title": "Cencori",
+      "url": "https://ai-sdk.dev/providers/community-providers/cencori",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Cencori Provider for the AI SDK"
+    },
+    {
+      "title": "Claude Code",
+      "url": "https://ai-sdk.dev/providers/community-providers/claude-code",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Claude Code provider to access Claude models through the Claude Agent SDK."
+    },
+    {
+      "title": "Cloudflare AI Gateway",
+      "url": "https://ai-sdk.dev/providers/community-providers/cloudflare-ai-gateway",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Cloudflare AI Gateway provider for the AI SDK."
+    },
+    {
+      "title": "Cloudflare Workers AI",
+      "url": "https://ai-sdk.dev/providers/community-providers/cloudflare-workers-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Cloudflare Workers AI provider for the AI SDK."
+    },
+    {
+      "title": "Codex CLI (App Server)",
+      "url": "https://ai-sdk.dev/providers/community-providers/codex-app-server",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Codex CLI App Server provider for mid-execution message injection and persistent threads."
+    },
+    {
+      "title": "Codex CLI",
+      "url": "https://ai-sdk.dev/providers/community-providers/codex-cli",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Codex CLI provider to access OpenAI GPT-5 models through the Codex CLI."
+    },
+    {
+      "title": "Crosshatch",
+      "url": "https://ai-sdk.dev/providers/community-providers/crosshatch",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Crosshatch provider for the AI SDK."
+    },
+    {
+      "title": "Crusoe",
+      "url": "https://ai-sdk.dev/providers/community-providers/crusoe",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Crusoe provider for the AI SDK."
+    },
+    {
+      "title": "Writing a Custom Provider",
+      "url": "https://ai-sdk.dev/providers/community-providers/custom-providers",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to write a custom provider for the AI SDK"
+    },
+    {
+      "title": "Dify",
+      "url": "https://ai-sdk.dev/providers/community-providers/dify",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Dify provider for the AI SDK."
+    },
+    {
+      "title": "Firemoon",
+      "url": "https://ai-sdk.dev/providers/community-providers/firemoon",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Firemoon provider for the AI SDK."
+    },
+    {
+      "title": "Flowise",
+      "url": "https://ai-sdk.dev/providers/community-providers/flowise",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Flowise provider for the AI SDK."
+    },
+    {
+      "title": "FriendliAI",
+      "url": "https://ai-sdk.dev/providers/community-providers/friendliai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the FriendliAI Provider for the AI SDK."
+    },
+    {
+      "title": "Gemini CLI",
+      "url": "https://ai-sdk.dev/providers/community-providers/gemini-cli",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Gemini CLI provider to access Google's Gemini models."
+    },
+    {
+      "title": "Helicone",
+      "url": "https://ai-sdk.dev/providers/community-providers/helicone",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Helicone Provider for the AI SDK"
+    },
+    {
+      "title": "Hindsight",
+      "url": "https://ai-sdk.dev/providers/community-providers/hindsight",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Hindsight persistent memory with the AI SDK."
+    },
+    {
+      "title": "Inflection AI",
+      "url": "https://ai-sdk.dev/providers/community-providers/inflection-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the unofficial Inflection AI provider for the AI SDK."
+    },
+    {
+      "title": "Interfaze",
+      "url": "https://ai-sdk.dev/providers/community-providers/interfaze",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Interfaze Provider for the AI SDK"
+    },
+    {
+      "title": "Jina AI",
+      "url": "https://ai-sdk.dev/providers/community-providers/jina-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Jina AI provider."
+    },
+    {
+      "title": "LangDB",
+      "url": "https://ai-sdk.dev/providers/community-providers/langdb",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use LangDB with the AI SDK"
+    },
+    {
+      "title": "Letta",
+      "url": "https://ai-sdk.dev/providers/community-providers/letta",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Letta provider with the AI SDK."
+    },
+    {
+      "title": "llama.cpp",
+      "url": "https://ai-sdk.dev/providers/community-providers/llama-cpp",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the llama.cpp provider."
+    },
+    {
+      "title": "LlamaGate",
+      "url": "https://ai-sdk.dev/providers/community-providers/llamagate",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "LlamaGate Provider for the AI SDK"
+    },
+    {
+      "title": "MCP Sampling AI Provider",
+      "url": "https://ai-sdk.dev/providers/community-providers/mcp-sampling",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the MCP Sampling AI Provider."
+    },
+    {
+      "title": "Mem0",
+      "url": "https://ai-sdk.dev/providers/community-providers/mem0",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Mem0 AI SDK provider for the AI SDK."
+    },
+    {
+      "title": "MiniMax",
+      "url": "https://ai-sdk.dev/providers/community-providers/minimax",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use MiniMax provider with the AI SDK."
+    },
+    {
+      "title": "Mixedbread",
+      "url": "https://ai-sdk.dev/providers/community-providers/mixedbread",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Mixedbread provider."
+    },
+    {
+      "title": "Neon AI Gateway",
+      "url": "https://ai-sdk.dev/providers/community-providers/neon-ai-gateway",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Neon AI Gateway provider for the AI SDK."
+    },
+    {
+      "title": "Nia",
+      "url": "https://ai-sdk.dev/providers/community-providers/nia",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Nia with the AI SDK."
+    },
+    {
+      "title": "Ollama",
+      "url": "https://ai-sdk.dev/providers/community-providers/ollama",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Ollama provider."
+    },
+    {
+      "title": "OLLM",
+      "url": "https://ai-sdk.dev/providers/community-providers/ollm",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "OLLM Provider for the AI SDK"
+    },
+    {
+      "title": "OpenCode",
+      "url": "https://ai-sdk.dev/providers/community-providers/opencode-sdk",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the OpenCode provider to access multiple AI models through a unified interface."
+    },
+    {
+      "title": "OpenRouter",
+      "url": "https://ai-sdk.dev/providers/community-providers/openrouter",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "OpenRouter Provider for the AI SDK"
+    },
+    {
+      "title": "Portkey",
+      "url": "https://ai-sdk.dev/providers/community-providers/portkey",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Portkey provider for the AI SDK."
+    },
+    {
+      "title": "QVAC",
+      "url": "https://ai-sdk.dev/providers/community-providers/qvac",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the QVAC provider."
+    },
+    {
+      "title": "Qwen",
+      "url": "https://ai-sdk.dev/providers/community-providers/qwen",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Qwen provider."
+    },
+    {
+      "title": "React Native Apple",
+      "url": "https://ai-sdk.dev/providers/community-providers/react-native-apple",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Apple provider for on-device AI."
+    },
+    {
+      "title": "Redis Agent Memory",
+      "url": "https://ai-sdk.dev/providers/community-providers/redis-agent-memory",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Redis Agent Memory with the AI SDK."
+    },
+    {
+      "title": "Requesty",
+      "url": "https://ai-sdk.dev/providers/community-providers/requesty",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Requesty Provider for the AI SDK"
+    },
+    {
+      "title": "Runpod",
+      "url": "https://ai-sdk.dev/providers/community-providers/runpod",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Runpod Provider for the AI SDK"
+    },
+    {
+      "title": "SambaNova",
+      "url": "https://ai-sdk.dev/providers/community-providers/sambanova",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the SambaNova provider for the AI SDK."
+    },
+    {
+      "title": "SAP AI Core",
+      "url": "https://ai-sdk.dev/providers/community-providers/sap-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the SAP AI Core provider for the AI SDK."
+    },
+    {
+      "title": "Sarvam",
+      "url": "https://ai-sdk.dev/providers/community-providers/sarvam",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Sarvam AI provider for the AI SDK."
+    },
+    {
+      "title": "Soniox",
+      "url": "https://ai-sdk.dev/providers/community-providers/soniox",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Soniox provider for the AI SDK."
+    },
+    {
+      "title": "Spark",
+      "url": "https://ai-sdk.dev/providers/community-providers/spark",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Spark provider for the AI SDK."
+    },
+    {
+      "title": "Supermemory",
+      "url": "https://ai-sdk.dev/providers/community-providers/supermemory",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Supermemory AI SDK provider for the Vercel AI SDK."
+    },
+    {
+      "title": "Telnyx",
+      "url": "https://ai-sdk.dev/providers/community-providers/telnyx",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Telnyx provider for AI SDK 7"
+    },
+    {
+      "title": "Upstash AgentKit",
+      "url": "https://ai-sdk.dev/providers/community-providers/upstash-agentkit",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use Upstash AgentKit with the AI SDK for agent memory, RAG, chat history, rate limiting, and tool caching on Upstash Redis."
+    },
+    {
+      "title": "vectorstores",
+      "url": "https://ai-sdk.dev/providers/community-providers/vectorstores",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use vector databases with the AI SDK."
+    },
+    {
+      "title": "Voyage AI",
+      "url": "https://ai-sdk.dev/providers/community-providers/voyage-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Voyage AI provider."
+    },
+    {
+      "title": "ZeroEntropy",
+      "url": "https://ai-sdk.dev/providers/community-providers/zeroentropy",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the ZeroEntropy community provider."
+    },
+    {
+      "title": "ZeroGPU",
+      "url": "https://ai-sdk.dev/providers/community-providers/zerogpu",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the ZeroGPU provider for the AI SDK."
+    },
+    {
+      "title": "Zhipu AI (Z.AI)",
+      "url": "https://ai-sdk.dev/providers/community-providers/zhipu",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Learn how to use the Zhipu (Z.AI) provider."
+    },
+    {
+      "title": "Observability Integrations",
+      "url": "https://ai-sdk.dev/providers/observability",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "AI SDK Integration for monitoring and tracing LLM applications"
+    },
+    {
+      "title": "Agnost AI",
+      "url": "https://ai-sdk.dev/providers/observability/agnost",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor AI SDK conversations in production with Agnost AI"
+    },
+    {
+      "title": "Arize AX",
+      "url": "https://ai-sdk.dev/providers/observability/arize-ax",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Trace, monitor, and evaluate LLM applications with Arize AX"
+    },
+    {
+      "title": "Axiom",
+      "url": "https://ai-sdk.dev/providers/observability/axiom",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Measure, observe, and improve your AI SDK application with Axiom"
+    },
+    {
+      "title": "Braintrust",
+      "url": "https://ai-sdk.dev/providers/observability/braintrust",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitoring and tracing LLM applications with Braintrust"
+    },
+    {
+      "title": "Confident AI",
+      "url": "https://ai-sdk.dev/providers/observability/confident-ai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Trace and monitor your AI SDK applications with Confident AI"
+    },
+    {
+      "title": "Datadog Agent Observability",
+      "url": "https://ai-sdk.dev/providers/observability/datadog",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Trace and monitor AI SDK applications with Datadog Agent Observability"
+    },
+    {
+      "title": "Helicone",
+      "url": "https://ai-sdk.dev/providers/observability/helicone",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor and optimize your AI SDK applications with minimal configuration using Helicone"
+    },
+    {
+      "title": "Laminar",
+      "url": "https://ai-sdk.dev/providers/observability/laminar",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor your AI SDK applications with Laminar"
+    },
+    {
+      "title": "Langfuse",
+      "url": "https://ai-sdk.dev/providers/observability/langfuse",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor, evaluate and debug your AI SDK application with Langfuse"
+    },
+    {
+      "title": "LangSmith",
+      "url": "https://ai-sdk.dev/providers/observability/langsmith",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor and evaluate your AI SDK application with LangSmith"
+    },
+    {
+      "title": "LangWatch",
+      "url": "https://ai-sdk.dev/providers/observability/langwatch",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Track, monitor, guardrail and evaluate your AI SDK applications with LangWatch."
+    },
+    {
+      "title": "Latitude",
+      "url": "https://ai-sdk.dev/providers/observability/latitude",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor and debug your AI SDK application with Latitude"
+    },
+    {
+      "title": "Maxim",
+      "url": "https://ai-sdk.dev/providers/observability/maxim",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Evaluate & Observe LLM applications with Maxim"
+    },
+    {
+      "title": "MLflow",
+      "url": "https://ai-sdk.dev/providers/observability/mlflow",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Track, visualize, and debug Vercel AI SDK traces with MLflow Tracing"
+    },
+    {
+      "title": "Patronus",
+      "url": "https://ai-sdk.dev/providers/observability/patronus",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Configure the Patronus integration with the AI SDK."
+    },
+    {
+      "title": "PostHog",
+      "url": "https://ai-sdk.dev/providers/observability/posthog",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor and analyze LLM usage with PostHog"
+    },
+    {
+      "title": "Raindrop",
+      "url": "https://ai-sdk.dev/providers/observability/raindrop",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor AI SDK calls and agent traces with Raindrop"
+    },
+    {
+      "title": "Respan",
+      "url": "https://ai-sdk.dev/providers/observability/respan",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Trace and monitor your AI SDK application with Respan"
+    },
+    {
+      "title": "Scorecard",
+      "url": "https://ai-sdk.dev/providers/observability/scorecard",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitoring and evaluating LLM applications with Scorecard"
+    },
+    {
+      "title": "Sentry",
+      "url": "https://ai-sdk.dev/providers/observability/sentry",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor AI SDK calls and agent traces with Sentry"
+    },
+    {
+      "title": "SigNoz",
+      "url": "https://ai-sdk.dev/providers/observability/signoz",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor, observe and debug your AI SDK application with SigNoz"
+    },
+    {
+      "title": "Traceloop",
+      "url": "https://ai-sdk.dev/providers/observability/traceloop",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitoring and evaluating LLM applications with Traceloop"
+    },
+    {
+      "title": "Weave",
+      "url": "https://ai-sdk.dev/providers/observability/weave",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Monitor and evaluate LLM applications with Weave."
+    },
+    {
+      "title": "OpenAI Compatible Providers",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use OpenAI compatible providers with the AI SDK."
+    },
+    {
+      "title": "Cheaper Inference",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/cheaper-inference",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use the Cheaper Inference OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "Clarifai",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/clarifai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use Clarifai OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "Writing a Custom Provider",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/custom-providers",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Create a custom provider package for an OpenAI-compatible provider leveraging the AI SDK OpenAI Compatible package."
+    },
+    {
+      "title": "Heroku",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/heroku",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use a Heroku OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "LM Studio",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/lmstudio",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use the LM Studio OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "Meta (Muse)",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/meta",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use Meta Muse models with the AI SDK through the Responses and Chat Completions APIs."
+    },
+    {
+      "title": "ModelRush",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/modelrush",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use the ModelRush OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "NEAR AI Cloud",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/nearai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use the NEAR AI Cloud OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "NVIDIA NIM",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/nim",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use NVIDIA NIM OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "Synthorai",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/synthorai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use the Synthorai OpenAI compatible API with the AI SDK."
+    },
+    {
+      "title": "TopxAI",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers/topxai",
+      "mdUrl": null,
+      "section": "providers",
+      "description": "Use the TopxAI OpenAI compatible API with the AI SDK."
+    }
+  ],
   "releases": [
     {
-      "id": "release:vercel/ai:ai@7.1.7",
+      "id": "release:vercel/ai:@ai-sdk/xai@5.0.64",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@7.1.7",
-      "title": "ai ai@7.1.7",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.7",
-      "publishedAt": "2026-12-15T23:27:31Z",
-      "summary": "### Patch Changes - Updated dependencies [0115278] - @ai-sdk/gateway@4.0.169"
+      "tag": "@ai-sdk/xai@5.0.64",
+      "title": "ai @ai-sdk/xai@5.0.64",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.64",
+      "publishedAt": "2026-12-15T23:33:47Z",
+      "summary": "Patch Changes 3dfe5a9 : remove retired grok model ids and add grok-imagine-video-1.5-lite"
     },
     {
-      "id": "release:vercel/ai:ai@5.0.300",
+      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.211",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@5.0.300",
-      "title": "ai ai@5.0.300",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.300",
-      "publishedAt": "2026-12-15T23:26:40Z",
-      "summary": "### Patch Changes - Updated dependencies [c3116d8] - @ai-sdk/gateway@2.0.191"
+      "tag": "@ai-sdk/workflow-harness@1.0.211",
+      "title": "ai @ai-sdk/workflow-harness@1.0.211",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.211",
+      "publishedAt": "2026-12-15T23:33:46Z",
+      "summary": "Patch Changes @ai-sdk/harness@1.0.211"
     },
     {
-      "id": "release:vercel/ai:ai@6.0.348",
+      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.129",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@6.0.348",
-      "title": "ai ai@6.0.348",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.348",
-      "publishedAt": "2026-12-15T23:26:18Z",
-      "summary": "### Patch Changes - Updated dependencies [95151e5] - Updated dependencies [a121a74] - @ai-sdk/gateway@3.0.253"
+      "tag": "@ai-sdk/workflow@2.0.129",
+      "title": "ai @ai-sdk/workflow@2.0.129",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.129",
+      "publishedAt": "2026-12-15T23:33:44Z",
+      "summary": "Patch Changes 64516bc : feat(workflow): accept a step function that creates the model, so models wrapped with wrapLanguageModel() work with WorkflowAgent 70df099 : fix(workflow)..."
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/vue@4.0.197",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/vue@4.0.197",
+      "title": "ai @ai-sdk/vue@4.0.197",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.197",
+      "publishedAt": "2026-12-15T23:33:43Z",
+      "summary": "Patch Changes ai@7.1.7"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/vue@3.0.348",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/vue@3.0.348",
+      "title": "ai @ai-sdk/vue@3.0.348",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%403.0.348",
+      "publishedAt": "2026-12-15T23:31:18Z",
+      "summary": "Patch Changes ai@6.0.348"
     },
     {
       "id": "release:vercel/ai:@ai-sdk/zai@3.0.70",
@@ -50,20 +3348,53 @@
       "repo": "vercel/ai",
       "tag": "@ai-sdk/zai@3.0.70",
       "title": "ai @ai-sdk/zai@3.0.70",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.70",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.70",
       "publishedAt": "2026-12-15T18:51:44Z",
-      "summary": "### Patch Changes - fcf320a: Add model-aware typed `providerOptions` across all model types for Tier 3 providers. - Updated dependencies [0aa9b3f] - Updated dependencies [caf9e5..."
+      "summary": "Patch Changes fcf320a : Add model-aware typed providerOptions across all model types for Tier 3 providers. Updated dependencies [ 0aa9b3f ] Updated dependencies [ caf9e56 ] @ai-..."
     },
     {
-      "id": "release:vercel/ai:ai@7.1.6",
+      "id": "release:vercel/ai:@ai-sdk/xai@5.0.63",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@7.1.6",
-      "title": "ai ai@7.1.6",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.6",
-      "publishedAt": "2026-12-15T18:47:22Z",
-      "summary": "### Patch Changes - 0aa9b3f: Add model-aware `providerOptions` typing helpers (`WithProviderOptions`, `InferModelProviderOptions`, `ModelProviderOptionsInput`, `NarrowProviderOp..."
+      "tag": "@ai-sdk/xai@5.0.63",
+      "title": "ai @ai-sdk/xai@5.0.63",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.63",
+      "publishedAt": "2026-12-15T18:51:40Z",
+      "summary": "Patch Changes 7827ef1 : Add model-aware typed providerOptions across all model types for Tier 1 providers (OpenAI, Anthropic, Google, xAI). Updated dependencies [ 0aa9b3f ] @ai-..."
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.210",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/workflow-harness@1.0.210",
+      "title": "ai @ai-sdk/workflow-harness@1.0.210",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.210",
+      "publishedAt": "2026-12-15T18:51:37Z",
+      "summary": "Patch Changes Updated dependencies [ 8e609bb ] @ai-sdk/harness@1.0.210"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.128",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/workflow@2.0.128",
+      "title": "ai @ai-sdk/workflow@2.0.128",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.128",
+      "publishedAt": "2026-12-15T18:51:34Z",
+      "summary": "Patch Changes Updated dependencies [ 0aa9b3f ] Updated dependencies [ f91a433 ] ai@7.1.6 @ai-sdk/provider@4.0.41 @ai-sdk/provider-utils@5.0.93"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/vue@4.0.196",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/vue@4.0.196",
+      "title": "ai @ai-sdk/vue@4.0.196",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.196",
+      "publishedAt": "2026-12-15T18:51:32Z",
+      "summary": "Patch Changes Updated dependencies [ 0aa9b3f ] Updated dependencies [ f91a433 ] ai@7.1.6 @ai-sdk/provider-utils@5.0.93"
     }
   ]
 }

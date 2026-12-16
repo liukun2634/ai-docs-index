@@ -16,12 +16,14 @@ canonicalSdks:
     packageName: langgraph
     installCmd: pip install -U langgraph
     repo: langchain-ai/langgraph
+    releaseTagPrefix: "1."
     docsUrl: https://docs.langchain.com/oss/python/langgraph/quickstart
     preferredApi: StateGraph / @entrypoint + @task Functional API
   - language: TypeScript
     packageName: "@langchain/langgraph"
     installCmd: npm install @langchain/langgraph @langchain/core
     repo: langchain-ai/langgraphjs
+    releaseTagPrefix: "@langchain/langgraph@"
     docsUrl: https://docs.langchain.com/oss/python/langgraph/overview
     preferredApi: new StateGraph(StateAnnotation)
 deprecatedTraps:

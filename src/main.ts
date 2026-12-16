@@ -51,7 +51,7 @@ function renderApp(): void {
     </div>
     <div id="overlay-root">
       ${renderDocDrawer(apiData, state)}
-      ${renderCommandPalette(currentPaletteHits, state)}
+      ${renderCommandPalette(currentPaletteHits, state, apiData.stats.totalIndexedDocs)}
     </div>
   `;
 }
@@ -66,7 +66,7 @@ function renderOverlaysOnly(): void {
 
   overlayRoot.innerHTML = `
     ${renderDocDrawer(apiData, state)}
-    ${renderCommandPalette(currentPaletteHits, state)}
+    ${renderCommandPalette(currentPaletteHits, state, apiData.stats.totalIndexedDocs)}
   `;
 }
 

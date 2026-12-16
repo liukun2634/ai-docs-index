@@ -19,6 +19,35 @@ export function deriveHumanAndMdUrls(resolvedHref: string): { url: string; mdUrl
     const host = parsed.hostname.toLowerCase();
     const pathLower = parsed.pathname.toLowerCase();
 
+    if (host === 'docs.mistral.ai') {
+      const mistralMatch = parsed.pathname.match(/^\/llms\/(.+)\/llms\.txt$/);
+      if (mistralMatch) {
+        return {
+          url: `https://docs.mistral.ai/${mistralMatch[1]}`,
+          mdUrl: parsed.toString(),
+        };
+      }
+    }
+
+    if (host === 'docs.github.com' && parsed.pathname.startsWith('/en/')) {
+      return {
+        url: parsed.toString(),
+        mdUrl: `https://docs.github.com/api/article/body?pathname=${encodeURIComponent(parsed.pathname)}`,
+      };
+    }
+
+    if (
+      host === 'ai-sdk.dev' &&
+      parsed.pathname.startsWith('/docs/') &&
+      !pathLower.endsWith('.md') &&
+      !pathLower.endsWith('.mdx')
+    ) {
+      return {
+        url: parsed.toString(),
+        mdUrl: `${parsed.origin}${parsed.pathname}.md`,
+      };
+    }
+
     if (pathLower.endsWith('/llms.txt') || pathLower.endsWith('/llms-full.txt')) {
       return { url: parsed.toString(), mdUrl: parsed.toString() };
     }
@@ -46,6 +75,30 @@ export function deriveHumanAndMdUrls(resolvedHref: string): { url: string; mdUrl
   }
 }
 
+function stripWrappingQuotes(value: string): string {
+  const trimmed = value.trim();
+  if (
+    (trimmed.startsWith('"') && trimmed.endsWith('"')) ||
+    (trimmed.startsWith("'") && trimmed.endsWith("'"))
+  ) {
+    return trimmed.slice(1, -1).replace(/\\"/g, '"').trim();
+  }
+  return trimmed;
+}
+
+export function deriveSectionFromUrl(resolvedUrl: string): string {
+  try {
+    const segments = new URL(resolvedUrl).pathname.split('/').filter(Boolean);
+    if (segments.length === 0) return 'General';
+    if (segments[0] === 'docs' && segments.length >= 3) {
+      return segments[1];
+    }
+    return segments[0];
+  } catch {
+    return 'General';
+  }
+}
+
 export function parseLlmsTxt(rawText: string, baseUrl: string): IndexedDoc[] {
   const lines = rawText.replace(/\r\n/g, '\n').split('\n');
   const seenKeys = new Map<string, IndexedDoc>();
@@ -53,17 +106,78 @@ export function parseLlmsTxt(rawText: string, baseUrl: string): IndexedDoc[] {
   let h2 = '';
   let h3 = '';
   let inCodeFence = false;
+  let inBundledDocBody = false;
 
   const linkLineRegex =
     /^\s*(?:[-*+]|\d+\.)\s+\[([^\]]+)\]\(([^)\s]+)(?:\s+"[^"]*")?\)(?:\s*(?::|—|–|-)\s*(.+))?\s*$/;
+  const frontmatterKvRegex = /^([A-Za-z0-9_-]+):\s*(.*)$/;
 
-  for (const rawLine of lines) {
+  for (let i = 0; i < lines.length; i++) {
+    const rawLine = lines[i];
     const trimmed = rawLine.trim();
     if (trimmed.startsWith('```')) {
       inCodeFence = !inCodeFence;
       continue;
     }
-    if (inCodeFence || !trimmed) continue;
+    if (inCodeFence) continue;
+
+    // Support concatenated YAML frontmatter doc bundles (e.g., https://ai-sdk.dev/llms.txt)
+    if (trimmed === '---') {
+      let closingIdx = -1;
+      const fields: Record<string, string> = {};
+      let validFrontmatter = true;
+
+      for (let j = i + 1; j < Math.min(lines.length, i + 16); j++) {
+        const innerTrimmed = lines[j].trim();
+        if (innerTrimmed === '---') {
+          closingIdx = j;
+          break;
+        }
+        if (!innerTrimmed) continue;
+        const kvMatch = innerTrimmed.match(frontmatterKvRegex);
+        if (!kvMatch) {
+          validFrontmatter = false;
+          break;
+        }
+        fields[kvMatch[1].toLowerCase()] = stripWrappingQuotes(kvMatch[2]);
+      }
+
+      if (closingIdx > i + 1 && validFrontmatter && fields.title && fields.url) {
+        i = closingIdx;
+        inBundledDocBody = true;
+
+        if (!fields.url.startsWith('#') && !fields.url.startsWith('mailto:')) {
+          try {
+            const resolvedHref = new URL(fields.url, baseUrl).toString();
+            const protocol = new URL(resolvedHref).protocol;
+            if (protocol === 'http:' || protocol === 'https:') {
+              const { url, mdUrl } = deriveHumanAndMdUrls(resolvedHref);
+              const dedupeKey = mdUrl ?? url;
+              if (!seenKeys.has(dedupeKey)) {
+                const entry: IndexedDoc = {
+                  title: fields.title,
+                  url,
+                  mdUrl,
+                  section: deriveSectionFromUrl(url),
+                };
+                if (fields.description) {
+                  entry.description =
+                    fields.description.length > 220
+                      ? `${fields.description.slice(0, 217)}...`
+                      : fields.description;
+                }
+                seenKeys.set(dedupeKey, entry);
+              }
+            }
+          } catch {
+            // Ignore malformed frontmatter URLs
+          }
+        }
+        continue;
+      }
+    }
+
+    if (!trimmed || inBundledDocBody) continue;
 
     if (trimmed.startsWith('## ')) {
       h2 = trimmed.slice(3).trim();

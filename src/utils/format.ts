@@ -35,6 +35,10 @@ export function formatNumber(n: number): string {
   return n.toLocaleString('en-US');
 }
 
+export function extIcon(extraClasses = 'ml-0.5 -mt-0.5'): string {
+  return `<svg class="inline-block w-3 h-3 ${extraClasses} opacity-70 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>`;
+}
+
 export function categoryBadgeMeta(category: ProviderCategory): { label: string; classes: string } {
   switch (category) {
     case 'model_lab':

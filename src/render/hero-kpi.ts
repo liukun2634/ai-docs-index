@@ -145,7 +145,7 @@ export function renderHeroAndKpi(
                   <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
                 </svg>
                 <span class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 group-hover:text-zinc-800 dark:group-hover:text-zinc-200 truncate transition-colors">
-                  Search 3,300+ official .md docs, SDKs, or deprecated traps...
+                  Search ${esc(formatNumber(api.stats.totalIndexedDocs))} official .md docs, SDKs, or deprecated traps...
                 </span>
               </span>
               <span class="hidden sm:inline-flex items-center gap-1 shrink-0">

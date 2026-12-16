@@ -1,6 +1,6 @@
 ---
 name: ai-docs-index
-description: Look up live official AI & Agent engineering documentation (.md mirrors, llms.txt indexes, Docs MCP servers), canonical SDK packages, and deprecated API traps to avoid across OpenAI, Anthropic, Google Gemini, DeepSeek, Qwen, xAI, MCP, Claude Code, OpenAI Codex, Cursor, Vercel AI SDK, and LangGraph. Invoke whenever writing, reviewing, or migrating LLM API, SDK, MCP, or agent code.
+description: Look up live official AI & Agent engineering documentation (.md mirrors, llms.txt indexes, Docs MCP servers), canonical SDK packages, and deprecated API traps to avoid across 16 ecosystems (OpenAI, Anthropic, Google Gemini, DeepSeek, Qwen, xAI, Mistral AI, MCP, Claude Code, OpenAI Codex, GitHub Copilot, Cursor, Vercel AI SDK, LangGraph, PydanticAI, and Cloudflare Agents). Invoke whenever writing, reviewing, or migrating LLM API, SDK, MCP, or agent code.
 ---
 
 # AI Docs Index — Official Docs & Anti-Hallucination Skill
@@ -14,12 +14,16 @@ Before writing or reviewing code that calls an AI model API, Agent SDK, or Model
 | **Google Gemini** | `google-generativeai` (Python), `@google/generative-ai` (JS), defaulting new agent loops to legacy `generateContent` | `google-genai` (Python) or `@google/genai` (TS) with **Interactions API** (`client.interactions.create(...)`) |
 | **OpenAI** | `Assistants API` (`client.beta.threads`), `openai.ChatCompletion.create`, legacy `functions` param, retired Agent Builder | `openai` SDK **Responses API** (`client.responses.create(...)`) or `openai-agents` SDK + server-side compaction |
 | **Anthropic** | `docs.anthropic.com` dead URLs, `/v1/complete`, stripping signed `thinking` blocks manually | `anthropic` / `@anthropic-ai/sdk` **Messages API** (`client.messages.create`), native threshold/background compaction, `platform.claude.com/docs/en/*.md` |
+| **Mistral AI** | Pre-v1 `from mistralai.client import MistralClient` / `ChatMessage` | `mistralai >= 1.0` (`from mistralai import Mistral` -> `client.chat.complete(...)`) or `@mistralai/mistralai` |
 | **MCP** | Legacy 2024-11-05 dual-endpoint HTTP+SSE (`/sse` + `/messages`) for new servers | **Streamable HTTP** (`StreamableHTTPServerTransport`) or `stdio` (`@modelcontextprotocol/sdk` / `mcp` FastMCP) + OAuth 2.1 |
 | **Vercel AI SDK** | `OpenAIStream`, `StreamingTextResponse`, `experimental_StreamData` | `ai` (`generateText`, `streamText(...).toUIMessageStreamResponse()`, `Output.object({ schema })`, `ToolLoopAgent`) |
 | **LangGraph** | Legacy `langchain` `AgentExecutor` / `initialize_agent` chains | `langgraph` / `@langchain/langgraph` (`StateGraph` or `@entrypoint` Functional API + Checkpointers) |
+| **PydanticAI** | Legacy `Agent(..., result_type=...)` and `result.data` | `pydantic-ai` (`Agent(..., output_type=...)` and `result.output`) + `pydantic-evals` |
+| **Cloudflare Agents** | Module-global state in ephemeral stateless Worker isolates | `agents` SDK `Agent` Durable Objects (`this.setState`, `this.sql`) + `McpAgent` + Code Mode |
 | **DeepSeek** | Echoing `reasoning_content` back into `messages[]` on subsequent turns | Strip `reasoning_content` from prior assistant turns; use `https://api.deepseek.com` or `/anthropic` compatibility |
 | **Claude Code** | Packing every task playbook into monolithic root `CLAUDE.md` | Modular `.claude/skills/<name>/SKILL.md` and isolated `.claude/agents/*.md` subagents |
 | **OpenAI Codex** | Deprecated `custom-prompts.md` | Portable `SKILL.md` skills + `AGENTS.md` + `config.toml` sandbox rules |
+| **GitHub Copilot** | Retired GitHub App-based Copilot Extensions; skipping `copilot-setup-steps.yml` | MCP servers + `.github/agents/*.agent.md` + `.github/skills/*/SKILL.md` + `.github/workflows/copilot-setup-steps.yml` |
 | **Cursor** | Monolithic root `.cursorrules` | Path-scoped `.cursor/rules/*.mdc` rules or `AGENTS.md` + `.cursor/mcp.json` |
 
 ---
@@ -73,22 +77,32 @@ Fetch raw Markdown pages directly (faster, 10x fewer tokens than HTML scraping):
   - OAuth 2.1 Auth: `https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization.md`
   - Client Best Practices: `https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices.md`
 
-### xAI (Grok), OpenAI Codex & LangGraph
+### xAI (Grok), Mistral AI, OpenAI Codex & GitHub Copilot
 - **xAI Index:** `https://docs.x.ai/llms.txt` (`https://docs.grok.com/llms.txt`) · Docs MCP: `https://docs.grok.com/mcp`
+- **Mistral AI Index:** `https://docs.mistral.ai/llms.txt` (raw Markdown pages at `https://docs.mistral.ai/llms/<path>/llms.txt`, e.g. `https://docs.mistral.ai/llms/studio/agents/llms.txt`)
 - **Codex Index:** `https://developers.openai.com/codex/llms.txt` (`AGENTS.md`: `https://learn.chatgpt.com/docs/agent-configuration/agents-md.md`, Subagents: `https://learn.chatgpt.com/docs/agent-configuration/subagents.md`)
+- **GitHub Copilot Indexes:** `https://docs.github.com/llms.txt` + `https://code.visualstudio.com/llms.txt` (VS Code Subagents: `https://code.visualstudio.com/docs/agents/run/subagents.md`, Context Engineering: `https://code.visualstudio.com/docs/agents/guides/context-engineering-guide.md`)
+
+### Vercel AI SDK, LangGraph, PydanticAI & Cloudflare Agents
+- **Vercel AI SDK Index:** `https://ai-sdk.dev/llms.txt` (Agents: `https://ai-sdk.dev/docs/agents/overview.md`, Tools: `https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling.md`, MCP: `https://ai-sdk.dev/docs/ai-sdk-core/mcp-tools.md`)
 - **LangGraph Index:** `https://langchain-ai.github.io/langgraph/llms.txt` (Workflows & Agents: `https://docs.langchain.com/oss/python/langgraph/workflows-agents.md`, Subgraphs: `https://docs.langchain.com/oss/python/langgraph/use-subgraphs.md`)
+- **PydanticAI Index:** `https://ai.pydantic.dev/llms.txt` (Output: `https://pydantic.dev/docs/ai/core-concepts/output/index.md`, Compaction: `https://pydantic.dev/docs/ai/capabilities/compaction/index.md`, Evals: `https://pydantic.dev/docs/ai/evals/evals/index.md`)
+- **Cloudflare Agents Index:** `https://developers.cloudflare.com/agents/llms.txt` · Docs MCP: `https://docs.mcp.cloudflare.com/mcp` (Code Mode: `https://developers.cloudflare.com/agents/tools/codemode/index.md`, State: `https://developers.cloudflare.com/agents/runtime/capabilities/state/index.md`)
 
 ---
 
-## 3. Querying the Live `ai-docs-index` JSON Feed
+## 3. Querying the Live `ai-docs-index` `/llms.txt` & Static JSON Feeds
 
-When searching for a specific topic, latest SDK version tag, or newly published doc across all 12 providers, query the static JSON endpoints directly:
+When searching for a specific topic, latest SDK version tag, or newly published doc across all 16 providers, fetch `/llms.txt` or query the static JSON endpoints directly:
 
 ```bash
+# Fetch the full self-hosted llms.txt directory
+curl -fsSL https://liukun2634.github.io/ai-docs-index/llms.txt
+
 # Inspect summary stats & latest SDK versions per provider
 curl -fsSL https://liukun2634.github.io/ai-docs-index/api.json | jq '.providers[] | {id, latestSdks: [.canonicalSdks[] | {pkg: .packageName, ver: .latestVersion}]}'
 
-# Search all 3,300+ indexed official .md URLs by keyword (e.g. "compaction")
+# Search all 5,700+ indexed official .md URLs by keyword (e.g. "compaction")
 curl -fsSL https://liukun2634.github.io/ai-docs-index/api.json | jq '[.providers[].docs[] | select((.title + " " + (.description // "")) | test("compaction"; "i")) | {title, mdUrl, url}][:10]'
 
 # Check recent 7d/30d doc diffs & SDK releases

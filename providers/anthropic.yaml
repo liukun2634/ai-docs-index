@@ -26,6 +26,7 @@ canonicalSdks:
     packageName: "@anthropic-ai/sdk"
     installCmd: npm install @anthropic-ai/sdk
     repo: anthropics/anthropic-sdk-typescript
+    releaseTagPrefix: "sdk-v"
     docsUrl: https://platform.claude.com/docs/en/api/client-sdks
     preferredApi: client.messages.create(...)
 deprecatedTraps:

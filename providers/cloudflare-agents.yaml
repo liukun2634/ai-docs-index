@@ -1,0 +1,77 @@
+id: cloudflare-agents
+name: Cloudflare Agents
+category: framework
+order: 14
+tagline: Stateful edge agent SDK on Durable Objects with built-in SQLite state, hibernating WebSockets, McpAgent, and Code Mode.
+docsHomeUrl: https://developers.cloudflare.com/agents/
+changelogUrl: https://github.com/cloudflare/agents/releases
+llmsTxt:
+  url: https://developers.cloudflare.com/agents/llms.txt
+  expectedDomains:
+    - developers.cloudflare.com
+  rawMdPattern: Append /index.md to any developers.cloudflare.com/agents/* URL
+docsMcpServer:
+  url: https://docs.mcp.cloudflare.com/mcp
+  transport: Streamable HTTP
+  installHint: claude mcp add --transport http cloudflare-docs https://docs.mcp.cloudflare.com/mcp
+canonicalSdks:
+  - language: TypeScript
+    packageName: agents
+    installCmd: npm install agents
+    repo: cloudflare/agents
+    releaseTagPrefix: "agents@"
+    docsUrl: https://developers.cloudflare.com/agents/
+    preferredApi: Agent Durable Object class + McpAgent + Code Mode
+deprecatedTraps:
+  - legacyTarget: Storing multi-turn agent memory in module-global variables inside ephemeral Worker isolates
+    severity: critical
+    replacement: Persist state on `Agent` Durable Objects via `this.setState(...)` and embedded `this.sql` SQLite storage
+    reason: Stateless Worker isolates can be evicted between turns at any time; Durable Objects guarantee single-threaded, durable per-agent state.
+    migrationUrl: https://developers.cloudflare.com/agents/runtime/capabilities/state/index.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: AI Gateway caching + stable context block assembly
+    humanUrl: https://developers.cloudflare.com/agents/concepts/context
+    mdUrl: https://developers.cloudflare.com/agents/concepts/context/index.md
+  tool_calling:
+    status: supported
+    label: Code Mode (TypeScript tool synthesis) + standard tool schemas
+    humanUrl: https://developers.cloudflare.com/agents/tools/codemode
+    mdUrl: https://developers.cloudflare.com/agents/tools/codemode/index.md
+  structured_outputs:
+    status: supported
+    label: Typed Agent<Env, State> synchronization & Zod schemas
+    humanUrl: https://developers.cloudflare.com/agents/runtime/capabilities/state
+    mdUrl: https://developers.cloudflare.com/agents/runtime/capabilities/state/index.md
+  agents_subagents:
+    status: supported
+    label: Durable Object Agent instances, Workflows, & multi-agent RPC
+    humanUrl: https://developers.cloudflare.com/agents/concepts/agentic-patterns
+    mdUrl: https://developers.cloudflare.com/agents/concepts/agentic-patterns/index.md
+  compaction_context:
+    status: supported
+    label: Session manager with SQLite-backed compaction & search
+    humanUrl: https://developers.cloudflare.com/agents/concepts/sessions
+    mdUrl: https://developers.cloudflare.com/agents/concepts/sessions/index.md
+  mcp:
+    status: supported
+    label: McpAgent remote MCP server + OAuth & MCP client manager
+    humanUrl: https://developers.cloudflare.com/agents/model-context-protocol
+    mdUrl: https://developers.cloudflare.com/agents/model-context-protocol/index.md
+  evals:
+    status: via_integration
+    label: Vitest Workers harness (@cloudflare/vitest-pool-workers)
+    humanUrl: https://developers.cloudflare.com/agents/getting-started/testing-your-agent
+    mdUrl: https://developers.cloudflare.com/agents/getting-started/testing-your-agent/index.md
+highlights:
+  - title: Code Mode — LLMs Writing TypeScript Instead of Raw Tool JSON
+    category: architecture
+    humanUrl: https://developers.cloudflare.com/agents/tools/codemode
+    mdUrl: https://developers.cloudflare.com/agents/tools/codemode/index.md
+    summary: Compile MCP & SDK tool definitions into typed TypeScript APIs executed inside isolated V8 sandboxes.
+  - title: Building Remote Streamable HTTP MCP Servers with McpAgent
+    category: agents
+    humanUrl: https://developers.cloudflare.com/agents/model-context-protocol/mcp-agent-api
+    mdUrl: https://developers.cloudflare.com/agents/model-context-protocol/mcp-agent-api/index.md
+    summary: Deploy stateful, OAuth-protected remote MCP servers backed by Durable Objects on Cloudflare's edge.

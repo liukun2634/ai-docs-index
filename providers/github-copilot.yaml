@@ -1,0 +1,96 @@
+id: github-copilot
+name: GitHub Copilot
+category: agent_harness
+order: 9.5
+tagline: GitHub & VS Code agentic coding harness with Copilot CLI, cloud coding agent, custom .agent.md subagents, Skills, and MCP.
+docsHomeUrl: https://docs.github.com/en/copilot
+changelogUrl: https://github.blog/changelog/label/copilot/
+llmsTxt:
+  url: https://docs.github.com/llms.txt
+  extraUrls:
+    - https://code.visualstudio.com/llms.txt
+  expectedDomains:
+    - docs.github.com
+    - code.visualstudio.com
+    - github.com
+  rawMdPattern: Append .md to code.visualstudio.com/docs/* or query docs.github.com/api/article/body?pathname=...
+canonicalSdks:
+  - language: CLI
+    packageName: "@github/copilot"
+    installCmd: npm install -g @github/copilot
+    docsUrl: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview
+    preferredApi: copilot -p "..." --allow-all-tools
+  - language: Go
+    packageName: github/github-mcp-server
+    installCmd: docker run -i --rm ghcr.io/github/github-mcp-server
+    repo: github/github-mcp-server
+    docsUrl: https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp
+    preferredApi: Remote https://api.githubcopilot.com/mcp/ or local stdio container
+  - language: Multi
+    packageName: .github/copilot-instructions.md + .github/agents/*.agent.md + .github/skills/*/SKILL.md
+    installCmd: Commit .github/copilot-instructions.md, .github/agents/, and .github/skills/
+    docsUrl: https://code.visualstudio.com/docs/agents/customization/overview
+    preferredApi: Scoped .instructions.md + .agent.md subagents + portable SKILL.md
+deprecatedTraps:
+  - legacyTarget: Legacy GitHub App-based Copilot Extensions (retired platform)
+    severity: critical
+    replacement: Build MCP servers (.vscode/mcp.json / GitHub MCP Registry) and custom .github/agents/*.agent.md agents
+    reason: GitHub App-based Copilot Extensions were retired in favor of open MCP tool servers and repository-defined custom agents.
+    migrationUrl: https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp
+  - legacyTarget: Installing Copilot cloud coding agent dependencies only in standard CI workflows
+    severity: warning
+    replacement: Define prebuild/runtime dependencies in .github/workflows/copilot-setup-steps.yml (job named copilot-setup-steps)
+    reason: Copilot cloud coding agent provisions its sandbox strictly from copilot-setup-steps.yml before network firewall rules apply.
+    migrationUrl: https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/customize-the-agent-environment
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Automatic prompt prefix caching & context budget optimization
+    humanUrl: https://code.visualstudio.com/docs/agents/guides/optimize-usage
+    mdUrl: https://code.visualstudio.com/docs/agents/guides/optimize-usage.md
+  tool_calling:
+    status: supported
+    label: Built-in edit/terminal/search tools, approvals, & hooks
+    humanUrl: https://code.visualstudio.com/docs/agents/run/tools
+    mdUrl: https://code.visualstudio.com/docs/agents/run/tools.md
+  structured_outputs:
+    status: via_integration
+    label: Typed MCP tool schemas & programmatic Copilot CLI runs
+    humanUrl: https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview
+    mdUrl: https://docs.github.com/api/article/body?pathname=%2Fen%2Fcopilot%2Fhow-tos%2Fcopilot-cli%2Fuse-copilot-cli%2Foverview
+  agents_subagents:
+    status: supported
+    label: Custom .agent.md subagents, background CLI, & cloud agent
+    humanUrl: https://code.visualstudio.com/docs/agents/run/subagents
+    mdUrl: https://code.visualstudio.com/docs/agents/run/subagents.md
+  compaction_context:
+    status: supported
+    label: Auto context compaction, Copilot Memory, & .instructions.md
+    humanUrl: https://code.visualstudio.com/docs/agents/guides/context-engineering-guide
+    mdUrl: https://code.visualstudio.com/docs/agents/guides/context-engineering-guide.md
+  mcp:
+    status: supported
+    label: Native MCP client (stdio/HTTP + OAuth) & GitHub MCP Server
+    humanUrl: https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp
+    mdUrl: https://docs.github.com/api/article/body?pathname=%2Fen%2Fcopilot%2Fhow-tos%2Fprovide-context%2Fuse-mcp-in-your-ide%2Fextend-copilot-chat-with-mcp
+  evals:
+    status: via_integration
+    label: Agent test-verification loops, hooks, & CI review gates
+    humanUrl: https://code.visualstudio.com/docs/agents/guides/test-code-with-ai
+    mdUrl: https://code.visualstudio.com/docs/agents/guides/test-code-with-ai.md
+highlights:
+  - title: Context Engineering & Customization Architecture in VS Code Agents
+    category: architecture
+    humanUrl: https://code.visualstudio.com/docs/agents/guides/context-engineering-guide
+    mdUrl: https://code.visualstudio.com/docs/agents/guides/context-engineering-guide.md
+    summary: How instructions, portable Agent Skills, custom subagents, and prompt caching work together across IDE and CLI.
+  - title: Isolated Subagents & Parallel Delegation
+    category: agents
+    humanUrl: https://code.visualstudio.com/docs/agents/run/subagents
+    mdUrl: https://code.visualstudio.com/docs/agents/run/subagents.md
+    summary: Delegate research and multi-file verification to context-isolated subagents with scoped tool access.
+  - title: Extending GitHub Copilot with MCP Servers
+    category: agents
+    humanUrl: https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp
+    mdUrl: https://docs.github.com/api/article/body?pathname=%2Fen%2Fcopilot%2Fhow-tos%2Fprovide-context%2Fuse-mcp-in-your-ide%2Fextend-copilot-chat-with-mcp
+    summary: Wire local stdio and remote Streamable HTTP MCP servers across VS Code, Copilot CLI, and cloud coding agent.

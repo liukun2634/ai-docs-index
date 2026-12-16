@@ -1,6 +1,6 @@
 import type { ApiPayload, ChangeEvent, ChangeKind, ChangesPayload } from '../types';
 import type { FeedKindFilter, FeedWindowFilter, UiState } from '../state';
-import { esc, formatRelativeDate, formatShortDate } from '../utils/format';
+import { esc, extIcon, formatRelativeDate, formatShortDate } from '../utils/format';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -68,7 +68,7 @@ function renderEventItem(ev: ChangeEvent, refMs: number): string {
 
       <h3 class="font-semibold text-sm text-zinc-900 dark:text-zinc-100 leading-snug">
         <a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">
-          ${esc(ev.title)} ↗
+          ${esc(ev.title)}${extIcon()}
         </a>
       </h3>
 
@@ -96,8 +96,8 @@ function renderEventItem(ev: ChangeEvent, refMs: number): string {
           href="${esc(ev.url)}"
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-md border border-zinc-200 dark:border-zinc-700 px-2 py-0.5 text-[11px] font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
-        >Open ↗</a>
+          class="inline-flex items-center rounded-md border border-zinc-200 dark:border-zinc-700 px-2 py-0.5 text-[11px] font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
+        >Open${extIcon('ml-0.5')}</a>
       </div>
     </div>
   </article>

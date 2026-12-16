@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-16T10:39:00.435Z",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -2068,7 +2068,7 @@
       "title": "openai-python v3.71.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
       "publishedAt": "2026-12-16T06:52:09Z",
-      "summary": "## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#4431](https://github..."
+      "summary": "3.71.0 (2026-12-16) Features api: manage organization webhook endpoints ( #4431 ) ( 4084de6 ) Bug Fixes api: correct model choices in request documentation ( #4428 ) ( d0aebdd )..."
     },
     {
       "id": "release:openai/openai-node:v7.76.0",
@@ -2079,7 +2079,7 @@
       "title": "openai-node v7.76.0",
       "url": "https://github.com/openai/openai-node/releases/tag/v7.76.0",
       "publishedAt": "2026-12-16T06:50:40Z",
-      "summary": "## [7.76.0](https://github.com/openai/openai-node/compare/v7.75.0...v7.76.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#3304](https://github.c..."
+      "summary": "7.76.0 (2026-12-16) Features api: manage organization webhook endpoints ( #3304 ) ( ead9626 ) Chores api: clarify when a transcription update disables turn detection ( #3303 ) (..."
     },
     {
       "id": "release:openai/openai-node:v7.75.0",
@@ -2090,7 +2090,7 @@
       "title": "openai-node v7.75.0",
       "url": "https://github.com/openai/openai-node/releases/tag/v7.75.0",
       "publishedAt": "2026-12-16T01:54:13Z",
-      "summary": "## [7.75.0](https://github.com/openai/openai-node/compare/v7.74.1...v7.75.0) (2026-12-16) ### Features * **api:** add gpt-6.3-astra-law to Responses models ([#3283](https://gith..."
+      "summary": "7.75.0 (2026-12-16) Features api: add gpt-6.3-astra-law to Responses models ( #3283 ) ( 6f6e6ba ) api: filter agent sessions by fleet ( #3293 ) ( 1b805cf ) api: support agent bu..."
     },
     {
       "id": "release:openai/openai-python:v3.70.0",
@@ -2101,7 +2101,7 @@
       "title": "openai-python v3.70.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
       "publishedAt": "2026-12-16T01:52:35Z",
-      "summary": "## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16) ### Features * **api:** add agent session budget warning event ([#4427](https://githu..."
+      "summary": "3.70.0 (2026-12-16) Features api: add agent session budget warning event ( #4427 ) ( 9007279 ) api: add gpt-6.3-astra-law to Responses models ( #4417 ) ( 2119cf4 ) api: filter a..."
     },
     {
       "id": "release:openai/openai-python:v3.69.1",
@@ -2112,7 +2112,7 @@
       "title": "openai-python v3.69.1",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
       "publishedAt": "2026-12-14T22:08:00Z",
-      "summary": "## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#4413](htt..."
+      "summary": "3.69.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #4413 ) ( a9fe185 ) Chores api: use native constants for additional fixed schema values ( #4..."
     },
     {
       "id": "release:openai/openai-node:v7.74.1",
@@ -2123,7 +2123,7 @@
       "title": "openai-node v7.74.1",
       "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
       "publishedAt": "2026-12-14T22:07:57Z",
-      "summary": "## [7.74.1](https://github.com/openai/openai-node/compare/v7.74.0...v7.74.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#3281](https..."
+      "summary": "7.74.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #3281 ) ( a9566cd ) Chores api: use native constants for additional fixed schema values ( #3..."
     },
     {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.7",
@@ -2133,8 +2133,8 @@
       "tag": "v1.0.0-alpha.7",
       "title": "openai-agents-python OpenAI Agents SDK v1.0.0-alpha.7",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
-      "publishedAt": "2026-12-14T18:53:29Z",
-      "summary": "## OpenAI Agents SDK for Python v1.0.0-alpha.7 Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments a..."
+      "publishedAt": "2026-12-14T18:56:50Z",
+      "summary": "OpenAI Agents SDK for Python v1.0.0-alpha.7 Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arri..."
     },
     {
       "id": "release:openai/openai-python:v3.69.0",
@@ -2145,7 +2145,7 @@
       "title": "openai-python v3.69.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
       "publishedAt": "2026-12-14T15:30:50Z",
-      "summary": "## [3.69.0](https://github.com/openai/openai-python/compare/v3.68.0...v3.69.0) (2026-12-12) ### Features * expose retry waits and call summaries in Python ([#4404](https://githu..."
+      "summary": "3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )"
     },
     {
       "id": "release:openai/openai-node:v7.74.0",
@@ -2156,7 +2156,7 @@
       "title": "openai-node v7.74.0",
       "url": "https://github.com/openai/openai-node/releases/tag/v7.74.0",
       "publishedAt": "2026-12-12T04:27:41Z",
-      "summary": "## [7.74.0](https://github.com/openai/openai-node/compare/v7.73.0...v7.74.0) (2026-12-12) ### Features * **api:** flag mixed query parameters and request options ([#3270](https:..."
+      "summary": "7.74.0 (2026-12-12) Features api: flag mixed query parameters and request options ( #3270 ) ( befe4b3 ) api: support agent session expiration ( #3271 ) ( e341595 ) expose retry ..."
     },
     {
       "id": "release:openai/openai-python:v3.68.0",
@@ -2167,7 +2167,18 @@
       "title": "openai-python v3.68.0",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
       "publishedAt": "2026-12-12T04:27:21Z",
-      "summary": "## [3.68.0](https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0) (2026-12-12) ### Features * **api:** support agent session expiration ([#4401](https://github.com/..."
+      "summary": "3.68.0 (2026-12-12) Features api: support agent session expiration ( #4401 ) ( 2be3787 )"
+    },
+    {
+      "id": "release:openai/openai-python:v3.67.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.67.0",
+      "title": "openai-python v3.67.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "publishedAt": "2026-12-11T19:46:27Z",
+      "summary": "3.67.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( ecdc740 ) api: add hosted and client-side video reads ( ecdc740 ) api: add organization a..."
     },
     {
       "id": "release:openai/openai-node:v7.73.0",
@@ -2178,7 +2189,18 @@
       "title": "openai-node v7.73.0",
       "url": "https://github.com/openai/openai-node/releases/tag/v7.73.0",
       "publishedAt": "2026-12-11T19:44:19Z",
-      "summary": "## [7.73.0](https://github.com/openai/openai-node/compare/v7.72.0...v7.73.0) (2026-12-11) ### Features * **api:** add GPT-6.3 Astra to Responses and Chat Completions ([cd99538](..."
+      "summary": "7.73.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( cd99538 ) api: add hosted and client-side video reads ( cd99538 ) api: add organization a..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.72.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.72.0",
+      "title": "openai-node v7.72.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.72.0",
+      "publishedAt": "2026-12-09T22:20:14Z",
+      "summary": "7.72.0 (2026-12-09) Features api: add moderation options to image edits ( #3249 ) ( 0834439 ) api: add subagent token usage ( #3239 ) ( e84f0bd ) api: expose image model IDs in ..."
     },
     {
       "id": "release:openai/openai-agents-python:v0.27.0",
@@ -2188,8 +2210,8 @@
       "tag": "v0.27.0",
       "title": "openai-agents-python v0.27.0",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
-      "publishedAt": "2026-12-09T18:22:19Z",
-      "summary": "## [0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09) ### Features * **realtime:** include the call ID in tool start and end events ..."
+      "publishedAt": "2026-12-09T18:30:20Z",
+      "summary": "0.27.0 (2026-12-09) Features realtime: include the call ID in tool start and end events ( #6450 ) ( 383b222 ) tracing: let processors opt in to function tool call IDs ( #6526 ) ..."
     },
     {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.6",
@@ -2203,6 +2225,17 @@
       "summary": "Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQ..."
     },
     {
+      "id": "release:openai/openai-python:v3.66.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.66.0",
+      "title": "openai-python v3.66.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+      "publishedAt": "2026-12-07T20:09:43Z",
+      "summary": "3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access progr..."
+    },
+    {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.5",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2211,7 +2244,51 @@
       "title": "openai-agents-python OpenAI Agents SDK v1.0.0-alpha.5",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
       "publishedAt": "2026-12-07T19:05:24Z",
-      "summary": "# OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env=\"all\"` on `Sandbox` when y..."
+      "summary": "OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you creat..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.71.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.71.0",
+      "title": "openai-node v7.71.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.71.0",
+      "publishedAt": "2026-12-05T04:19:34Z",
+      "summary": "7.71.0 (2026-12-05) Features api: group Completions usage and costs by completion window ( #3243 ) ( 03107ed ) Bug Fixes examples: stage offline Node media before verification (..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.65.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.65.0",
+      "title": "openai-python v3.65.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "publishedAt": "2026-12-05T04:19:10Z",
+      "summary": "3.65.0 (2026-12-05) Features api: group Completions usage and costs by completion window ( #4376 ) ( 0a8da2d )"
+    },
+    {
+      "id": "release:openai/openai-node:v7.70.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.70.0",
+      "title": "openai-node v7.70.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.70.0",
+      "publishedAt": "2026-12-05T02:59:42Z",
+      "summary": "7.70.0 (2026-12-05) ⚠ BREAKING CHANGES api: On external storage list, retrieve, and validate results, TypeScript callers must check provider.type !== 'custom_endpoint' before re..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.64.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.64.0",
+      "title": "openai-python v3.64.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "publishedAt": "2026-12-05T02:59:33Z",
+      "summary": "3.64.0 (2026-12-05) ⚠ BREAKING CHANGES api: Type checkers can flag direct provider.region access even for bucket-only callers. At runtime, reading it on a custom endpoint raises..."
     },
     {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.4",
@@ -2222,7 +2299,95 @@
       "title": "openai-agents-python OpenAI Agents SDK v1.0.0-alpha.4",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
       "publishedAt": "2026-12-04T03:46:21Z",
-      "summary": "# OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place...."
+      "summary": "OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to Agent . When you omit instructions, the default prompt stays in place. Se..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.69.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.69.0",
+      "title": "openai-node v7.69.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.69.0",
+      "publishedAt": "2026-12-03T05:40:45Z",
+      "summary": "7.69.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #3227 ) ( 11ee148 ) Chores api: clarify blocking agent context compaction ( #3223 ) ( 19bb89..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.63.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.63.0",
+      "title": "openai-python v3.63.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
+      "publishedAt": "2026-12-03T05:40:40Z",
+      "summary": "3.63.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #4366 ) ( 83f5849 ) Chores api: clarify blocking agent context compaction ( #4361 ) ( f0ec4f..."
+    },
+    {
+      "id": "release:openai/openai-agents-python:v1.0.0-alpha.3",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v1.0.0-alpha.3",
+      "title": "openai-agents-python OpenAI Agents SDK v1.0.0-alpha.3",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+      "publishedAt": "2026-12-02T08:37:55Z",
+      "summary": "OpenAI Agents SDK v1.0.0-alpha.3 Build agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your applicati..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.68.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.68.0",
+      "title": "openai-node v7.68.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.68.0",
+      "publishedAt": "2026-12-02T02:35:13Z",
+      "summary": "7.68.0 (2026-12-02) Features api: allow disabling noise reduction in Realtime sessions ( #3222 ) ( b2fa002 ) Bug Fixes responses: accept URL citations in streamed function argum..."
+    },
+    {
+      "id": "release:openai/openai-agents-python:v0.26.2",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.26.2",
+      "title": "openai-agents-python v0.26.2",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+      "publishedAt": "2026-12-01T18:47:42Z",
+      "summary": "Special thanks Thanks to Luca Franco for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. Original report · Python f..."
+    },
+    {
+      "id": "release:openai/openai-agents-python:v0.26.1",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.26.1",
+      "title": "openai-agents-python v0.26.1",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+      "publishedAt": "2026-11-30T18:58:53Z",
+      "summary": "0.26.1 (2026-11-30) Bug Fixes deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio ( #6196 ) ( cd68216 ) deps: update httpx2 requirement from >..."
+    },
+    {
+      "id": "release:openai/openai-agents-python:v0.26.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.26.0",
+      "title": "openai-agents-python v0.26.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
+      "publishedAt": "2026-11-24T03:22:54Z",
+      "summary": "0.26.0 (2026-11-24) Features Upgrade the GPT-Live demo to 1.1 ( 6c4e4a2 ) Bug Fixes allow SDK 0.25 in the external provider example ( #6068 ) ( 9b17858 ) apply the Docker remova..."
+    },
+    {
+      "id": "release:openai/openai-agents-python:v1.0.0-alpha.2",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v1.0.0-alpha.2",
+      "title": "openai-agents-python Agents SDK v1.0.0-alpha.2",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
+      "publishedAt": "2026-11-23T20:11:07Z",
+      "summary": "Agents SDK v1.0.0-alpha.2 Highlights Resume conversations and pending approvals across workers with Responses or Codex. Recover supported native Codex command and edit approvals..."
     }
   ]
 }

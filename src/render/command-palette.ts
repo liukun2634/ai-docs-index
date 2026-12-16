@@ -1,6 +1,6 @@
 import type { ApiPayload } from '../types';
 import type { UiState } from '../state';
-import { esc } from '../utils/format';
+import { esc, extIcon, formatNumber } from '../utils/format';
 
 export interface SearchHit {
   kind: 'Capability' | 'SDK' | 'Avoid Trap' | 'Doc (.md)';
@@ -151,7 +151,7 @@ export function renderPaletteResults(hits: SearchHit[], selectedIndex: number): 
             <span class="font-mono text-[11px] text-zinc-500 dark:text-zinc-400">${esc(hit.providerName)}</span>
           </div>
           <div class="mt-0.5 text-xs font-semibold text-zinc-900 dark:text-zinc-100 truncate">
-            ${esc(hit.title)} ↗
+            ${esc(hit.title)}${extIcon()}
           </div>
           <div class="text-[11px] text-zinc-500 dark:text-zinc-400 truncate">
             ${esc(hit.subtitle)}
@@ -173,8 +173,14 @@ export function renderPaletteResults(hits: SearchHit[], selectedIndex: number): 
     .join('');
 }
 
-export function renderCommandPalette(hits: SearchHit[], state: UiState): string {
+export function renderCommandPalette(
+  hits: SearchHit[],
+  state: UiState,
+  totalIndexedDocs?: number,
+): string {
   if (!state.paletteOpen) return '';
+  const docsCountLabel =
+    typeof totalIndexedDocs === 'number' ? formatNumber(totalIndexedDocs) : '5,000+';
 
   return `
   <div class="fixed inset-0 z-50 flex items-start justify-center pt-12 sm:pt-20 px-4">
@@ -188,7 +194,7 @@ export function renderCommandPalette(hits: SearchHit[], state: UiState): string 
           id="palette-search-input"
           type="search"
           value="${esc(state.paletteQuery)}"
-          placeholder="Search 3,300+ official .md docs, capabilities, SDKs, or deprecated traps..."
+          placeholder="Search ${esc(docsCountLabel)} official .md docs, capabilities, SDKs, or deprecated traps..."
           class="flex-1 bg-transparent text-sm text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 focus:outline-none"
           autocomplete="off"
         />

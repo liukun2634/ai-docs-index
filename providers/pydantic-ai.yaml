@@ -1,0 +1,81 @@
+id: pydantic-ai
+name: PydanticAI
+category: framework
+order: 13
+tagline: Type-safe Python agent framework by the Pydantic team with model-agnostic tools, dependency injection, MCP, and Pydantic Evals.
+docsHomeUrl: https://ai.pydantic.dev/
+changelogUrl: https://github.com/pydantic/pydantic-ai/releases
+llmsTxt:
+  url: https://ai.pydantic.dev/llms.txt
+  expectedDomains:
+    - ai.pydantic.dev
+    - pydantic.dev
+  rawMdPattern: Append /index.md to any pydantic.dev/docs/ai/* URL
+canonicalSdks:
+  - language: Python
+    packageName: pydantic-ai
+    installCmd: uv add pydantic-ai
+    repo: pydantic/pydantic-ai
+    releaseTagPrefix: "v"
+    docsUrl: https://pydantic.dev/docs/ai
+    preferredApi: "Agent('provider:model', deps_type=..., output_type=...)"
+  - language: Python
+    packageName: pydantic-evals
+    installCmd: uv add pydantic-evals
+    repo: pydantic/pydantic-ai
+    releaseTagPrefix: "v"
+    docsUrl: https://pydantic.dev/docs/ai/evals/evals
+    preferredApi: Dataset(cases=[...]).evaluate_sync(task_fn)
+deprecatedTraps:
+  - legacyTarget: Legacy `Agent(..., result_type=...)` constructor argument and `result.data` attribute
+    severity: critical
+    replacement: Use `Agent(..., output_type=...)` and read validated outputs from `result.output`
+    reason: PydanticAI renamed `result_type` -> `output_type` and `result.data` -> `result.output` prior to v1.0; old names raise TypeError/AttributeError.
+    migrationUrl: https://pydantic.dev/docs/ai/core-concepts/output/index.md
+capabilities:
+  prompt_caching:
+    status: supported
+    label: CachePoint markers & provider prompt cache settings
+    humanUrl: https://pydantic.dev/docs/ai/capabilities/caching
+    mdUrl: https://pydantic.dev/docs/ai/capabilities/caching/index.md
+  tool_calling:
+    status: supported
+    label: "@agent.tool with RunContext[Deps] & reusable Toolsets"
+    humanUrl: https://pydantic.dev/docs/ai/tools-toolsets/tools
+    mdUrl: https://pydantic.dev/docs/ai/tools-toolsets/tools/index.md
+  structured_outputs:
+    status: supported
+    label: Native/Tool/Prompted output_type Pydantic validation & retries
+    humanUrl: https://pydantic.dev/docs/ai/core-concepts/output
+    mdUrl: https://pydantic.dev/docs/ai/core-concepts/output/index.md
+  agents_subagents:
+    status: supported
+    label: Agent delegation via tools, handoffs, & pydantic-graph
+    humanUrl: https://pydantic.dev/docs/ai/guides/multi-agent-applications
+    mdUrl: https://pydantic.dev/docs/ai/guides/multi-agent-applications/index.md
+  compaction_context:
+    status: supported
+    label: Built-in Compaction capability & history_processors hooks
+    humanUrl: https://pydantic.dev/docs/ai/capabilities/compaction
+    mdUrl: https://pydantic.dev/docs/ai/capabilities/compaction/index.md
+  mcp:
+    status: supported
+    label: MCPServerStreamableHTTP & MCPServerStdio toolsets
+    humanUrl: https://pydantic.dev/docs/ai/mcp/client
+    mdUrl: https://pydantic.dev/docs/ai/mcp/client/index.md
+  evals:
+    status: supported
+    label: Code-first pydantic-evals Datasets, Evaluators, & OTEL spans
+    humanUrl: https://pydantic.dev/docs/ai/evals/evals
+    mdUrl: https://pydantic.dev/docs/ai/evals/evals/index.md
+highlights:
+  - title: Multi-Agent Delegation, Handoffs & Graph Workflows
+    category: agents
+    humanUrl: https://pydantic.dev/docs/ai/guides/multi-agent-applications
+    mdUrl: https://pydantic.dev/docs/ai/guides/multi-agent-applications/index.md
+    summary: Four levels of agent composition from lightweight tool delegation to typed finite-state pydantic-graph machines.
+  - title: Context Compaction & History Processors
+    category: architecture
+    humanUrl: https://pydantic.dev/docs/ai/capabilities/compaction
+    mdUrl: https://pydantic.dev/docs/ai/capabilities/compaction/index.md
+    summary: Token-threshold history summarization and deterministic message pruning without losing type-safe RunContext dependencies.

@@ -7,7 +7,7 @@ import type {
   ProviderApiRecord,
 } from '../types';
 import type { MatrixCapabilityFilter, MatrixCategoryFilter, UiState } from '../state';
-import { categoryBadgeMeta, esc, formatNumber } from '../utils/format';
+import { categoryBadgeMeta, esc, extIcon, formatNumber } from '../utils/format';
 
 export function collectColumnMdUrls(
   providers: ProviderApiRecord[],
@@ -54,11 +54,11 @@ function renderCellActions(entry: CapabilityEntry, providerName: string, capLabe
         href="${esc(entry.humanUrl)}"
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-1 rounded-md border border-zinc-200/95 dark:border-zinc-700/80 bg-zinc-50 dark:bg-zinc-800/80 hover:border-zinc-400 dark:hover:border-zinc-600 px-2 py-0.5 text-[11px] font-medium text-zinc-700 dark:text-zinc-200 transition-colors"
+        class="inline-flex items-center gap-0.5 rounded-md border border-zinc-200/95 dark:border-zinc-700/80 bg-zinc-50 dark:bg-zinc-800/80 hover:border-zinc-400 dark:hover:border-zinc-600 px-2 py-0.5 text-[11px] font-medium text-zinc-700 dark:text-zinc-200 transition-colors"
         title="Open official ${esc(providerName)} ${esc(capLabel)} docs"
       >
         <span>Doc</span>
-        <span class="text-[10px] opacity-70">↗</span>
+        ${extIcon('ml-0.5')}
       </a>
       <button
         type="button"
@@ -110,7 +110,7 @@ function renderDesktopRow(
           target="_blank"
           rel="noopener noreferrer"
           class="font-semibold text-sm text-zinc-900 dark:text-zinc-100 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
-        >${esc(provider.name)} ↗</a>
+        >${esc(provider.name)}${extIcon()}</a>
       </div>
       <div class="mt-1.5 flex flex-wrap items-center gap-1.5">
         <span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-mono ${catMeta.classes}">
@@ -138,7 +138,7 @@ function renderDesktopRow(
                 class="inline-flex items-center gap-1 text-[11px] font-mono text-emerald-700 dark:text-emerald-400 hover:underline cursor-pointer"
               >Browse ${esc(formatNumber(provider.indexedDocCount))} .md docs →</button>`
             : provider.llmsTxt
-              ? `<a href="${esc(provider.llmsTxt.url)}" target="_blank" rel="noopener" class="text-[11px] font-mono text-zinc-500 dark:text-zinc-400 hover:underline">llms.txt ↗</a>`
+              ? `<a href="${esc(provider.llmsTxt.url)}" target="_blank" rel="noopener" class="text-[11px] font-mono text-zinc-500 dark:text-zinc-400 hover:underline">llms.txt${extIcon()}</a>`
               : `<button
                   type="button"
                   data-action="open-drawer"
@@ -180,7 +180,7 @@ function renderMobileCard(
     <div class="flex items-start justify-between gap-2 mb-3">
       <div>
         <a href="${esc(provider.docsHomeUrl)}" target="_blank" rel="noopener" class="font-semibold text-base text-zinc-950 dark:text-zinc-50">
-          ${esc(provider.name)} ↗
+          ${esc(provider.name)}${extIcon()}
         </a>
         <div class="mt-1 flex flex-wrap items-center gap-1.5">
           <span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-mono ${catMeta.classes}">

@@ -1,0 +1,1159 @@
+{
+  "providerId": "cloudflare-agents",
+  "providerName": "Cloudflare Agents",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "llmsTxtStatus": "ok",
+  "llmsTxtUrls": [
+    "https://developers.cloudflare.com/agents/llms.txt"
+  ],
+  "docCount": 148,
+  "docs": [
+    {
+      "title": "Agents as tools",
+      "url": "https://developers.cloudflare.com/agents/agent-class/agent-tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/agent-tools/index.md",
+      "section": "Agent class",
+      "description": "Run Think and AIChatAgent sub-agents as retained, streaming tools from a parent agent."
+    },
+    {
+      "title": "Callable methods",
+      "url": "https://developers.cloudflare.com/agents/agent-class/callable-methods",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/callable-methods/index.md",
+      "section": "Agent class",
+      "description": "Expose Agent methods to browsers and other clients with the @callable() decorator, including typed stubs and streaming responses."
+    },
+    {
+      "title": "Chat SDK",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat-sdk",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat-sdk/index.md",
+      "section": "Agent class",
+      "description": "Integrate Chat SDK with Agents, including durable state for subscriptions, locks, queues, and message history."
+    },
+    {
+      "title": "Autonomous responses",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/autonomous-responses",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/autonomous-responses/index.md",
+      "section": "Agent class",
+      "description": "Send server-initiated messages and trigger LLM responses from Cloudflare Agents without user action."
+    },
+    {
+      "title": "Chat agents",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/chat-agents",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/chat-agents/index.md",
+      "section": "Agent class",
+      "description": "Build AI chat interfaces with AIChatAgent and useAgentChat, including message persistence, streaming, and tool support."
+    },
+    {
+      "title": "Client SDK",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/client-sdk",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/client-sdk/index.md",
+      "section": "Agent class",
+      "description": "Connect to Cloudflare Agents from browsers or server runtimes using useAgent, AgentClient, and agentFetch."
+    },
+    {
+      "title": "Email",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/email",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/email/index.md",
+      "section": "Agent class",
+      "description": "Connect agents to email so they can send outbound messages, process inbound mail, and handle follow-up replies."
+    },
+    {
+      "title": "Slack",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/slack",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/slack/index.md",
+      "section": "Agent class",
+      "description": "Connect agents to Slack workspaces so they can respond to direct messages, mentions, and threaded conversations."
+    },
+    {
+      "title": "Voice",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/voice",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/voice/index.md",
+      "section": "Agent class",
+      "description": "Build real-time voice agents with speech-to-text, text-to-speech, and conversation persistence over WebSocket."
+    },
+    {
+      "title": "Webhooks",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/webhooks",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/webhooks/index.md",
+      "section": "Agent class",
+      "description": "Receive and route webhook events from external services to dedicated Cloudflare Agent instances."
+    },
+    {
+      "title": "Push notifications",
+      "url": "https://developers.cloudflare.com/agents/agent-class/communication-channels/webhooks/push-notifications",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/communication-channels/webhooks/push-notifications/index.md",
+      "section": "Agent class",
+      "description": "Send browser push notifications from a Cloudflare Agent, even when the user has closed the tab."
+    },
+    {
+      "title": "Durable execution with fibers",
+      "url": "https://developers.cloudflare.com/agents/agent-class/durable-execution",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/durable-execution/index.md",
+      "section": "Agent class",
+      "description": "Run work that survives Durable Object eviction with runFiber(), startFiber(), keepAlive(), and crash recovery."
+    },
+    {
+      "title": "Agent class",
+      "url": "https://developers.cloudflare.com/agents/agent-class",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/index.md",
+      "section": "Agent class",
+      "description": "Reference for the Agent base class, its hooks, SQL storage, and error handling in the Agents SDK."
+    },
+    {
+      "title": "Agent class internals",
+      "url": "https://developers.cloudflare.com/agents/agent-class/internals",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/internals/index.md",
+      "section": "Agent class",
+      "description": "Explore how the Agent class extends Durable Objects to provide state, WebSockets, scheduling, and RPC."
+    },
+    {
+      "title": "Protocol messages",
+      "url": "https://developers.cloudflare.com/agents/agent-class/protocol-messages",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/protocol-messages/index.md",
+      "section": "Agent class",
+      "description": "Turn off the identity, state, and MCP protocol frames an Agent sends to WebSocket clients, for binary or minimal clients."
+    },
+    {
+      "title": "Queue tasks",
+      "url": "https://developers.cloudflare.com/agents/agent-class/queue-tasks",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/queue-tasks/index.md",
+      "section": "Agent class",
+      "description": "Add background tasks to a built-in FIFO queue for asynchronous processing within Cloudflare Agents."
+    },
+    {
+      "title": "Readonly connections",
+      "url": "https://developers.cloudflare.com/agents/agent-class/readonly-connections",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/readonly-connections/index.md",
+      "section": "Agent class",
+      "description": "Restrict WebSocket clients to view-only access so they receive Agent state without changing it."
+    },
+    {
+      "title": "Retries",
+      "url": "https://developers.cloudflare.com/agents/agent-class/retries",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/retries/index.md",
+      "section": "Agent class",
+      "description": "Retry failed operations with exponential backoff and jitter using the built-in retry system in the Agents SDK."
+    },
+    {
+      "title": "Routing",
+      "url": "https://developers.cloudflare.com/agents/agent-class/routing",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/routing/index.md",
+      "section": "Agent class",
+      "description": "Route requests to an Agent with routeAgentRequest(), call it from a Worker with getAgentByName(), and pass props to onStart()."
+    },
+    {
+      "title": "Run Workflows",
+      "url": "https://developers.cloudflare.com/agents/agent-class/run-workflows",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/run-workflows/index.md",
+      "section": "Agent class",
+      "description": "Integrate Cloudflare Workflows with Agents for durable, multi-step background processing and failure recovery."
+    },
+    {
+      "title": "Schedule tasks",
+      "url": "https://developers.cloudflare.com/agents/agent-class/schedule-tasks",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/schedule-tasks/index.md",
+      "section": "Agent class",
+      "description": "Schedule delayed, dated, cron, and interval callbacks on an Agent with this.schedule(), and keep an Agent alive during long work."
+    },
+    {
+      "title": "Store and sync state",
+      "url": "https://developers.cloudflare.com/agents/agent-class/state",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/state/index.md",
+      "section": "Agent class",
+      "description": "Persist Agent state with initialState and setState(), validate client changes, react to updates, and sync state to useAgent clients."
+    },
+    {
+      "title": "Sub-agents",
+      "url": "https://developers.cloudflare.com/agents/agent-class/sub-agents",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/sub-agents/index.md",
+      "section": "Agent class",
+      "description": "Spawn child agents with isolated storage and typed RPC using subAgent(), abortSubAgent(), and deleteSubAgent()."
+    },
+    {
+      "title": "WebSockets",
+      "url": "https://developers.cloudflare.com/agents/agent-class/websockets",
+      "mdUrl": "https://developers.cloudflare.com/agents/agent-class/websockets/index.md",
+      "section": "Agent class",
+      "description": "Accept WebSocket connections on an Agent with onConnect() and onMessage(), broadcast to clients, tag connections, and control hibernation."
+    },
+    {
+      "title": "Agent Skills",
+      "url": "https://developers.cloudflare.com/agents/concepts/agent-skills",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/agent-skills/index.md",
+      "section": "Concepts",
+      "description": "What Agent Skills are, how agents load them through progressive disclosure, what the open SKILL.md format specifies, and what you can build with them."
+    },
+    {
+      "title": "Human-in-the-loop patterns",
+      "url": "https://developers.cloudflare.com/agents/concepts/agentic-patterns/human-in-the-loop",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/agentic-patterns/human-in-the-loop/index.md",
+      "section": "Concepts",
+      "description": "Implement human-in-the-loop functionality using Workflow approvals, durable Code Mode approvals, and MCP elicitation."
+    },
+    {
+      "title": "Agentic patterns",
+      "url": "https://developers.cloudflare.com/agents/concepts/agentic-patterns",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/agentic-patterns/index.md",
+      "section": "Concepts",
+      "description": "Implement common AI agent patterns like prompt chaining, routing, parallelization, and orchestrator-workers on Cloudflare."
+    },
+    {
+      "title": "Long-running agents",
+      "url": "https://developers.cloudflare.com/agents/concepts/agentic-patterns/long-running-agents",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/agentic-patterns/long-running-agents/index.md",
+      "section": "Concepts",
+      "description": "Build agents that persist for days, weeks, or months — surviving restarts, waking on demand, and managing work that spans far longer than any single request."
+    },
+    {
+      "title": "Calling LLMs",
+      "url": "https://developers.cloudflare.com/agents/concepts/calling-llms",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/calling-llms/index.md",
+      "section": "Concepts",
+      "description": "Call large language models from within a stateful Cloudflare Agent with persistent context and autonomous scheduling."
+    },
+    {
+      "title": "Context",
+      "url": "https://developers.cloudflare.com/agents/concepts/context",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/context/index.md",
+      "section": "Concepts",
+      "description": "Context is everything a model is told on a request besides the conversation. This page covers the kinds of context, when each reaches the model, and how to keep the provider's prompt cache warm."
+    },
+    {
+      "title": "Harness",
+      "url": "https://developers.cloudflare.com/agents/concepts/harness",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/harness/index.md",
+      "section": "Concepts",
+      "description": "A harness is the agent loop around a model. Learn what a harness does, how its brain and hands split across Cloudflare, and which harness to start with."
+    },
+    {
+      "title": "Sessions",
+      "url": "https://developers.cloudflare.com/agents/concepts/sessions",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/sessions/index.md",
+      "section": "Concepts",
+      "description": "A session is an agent's transcript. This page explains how a session is stored, why its format depends on your harness, and how it becomes a model request."
+    },
+    {
+      "title": "Tools",
+      "url": "https://developers.cloudflare.com/agents/concepts/tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/tools/index.md",
+      "section": "Concepts",
+      "description": "Understand how tools are exposed to models, where tools execute, and how MCP connects external tools to Cloudflare Agents."
+    },
+    {
+      "title": "What are agents?",
+      "url": "https://developers.cloudflare.com/agents/concepts/what-are-agents",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/what-are-agents/index.md",
+      "section": "Concepts",
+      "description": "Understand what Agents are, how they differ from workflows and co-pilots, and when to use them."
+    },
+    {
+      "title": "Using Agents with Workflows",
+      "url": "https://developers.cloudflare.com/agents/concepts/workflows",
+      "mdUrl": "https://developers.cloudflare.com/agents/concepts/workflows/index.md",
+      "section": "Concepts",
+      "description": "Integrate Cloudflare Workflows with Agents for durable, multi-step background processing with automatic retries."
+    },
+    {
+      "title": "Browser agent",
+      "url": "https://developers.cloudflare.com/agents/examples/browser-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/examples/browser-agent/index.md",
+      "section": "Examples",
+      "description": "Build an agent that uses Browser Run tools to inspect pages, capture screenshots, scrape rendered content, and debug frontend issues."
+    },
+    {
+      "title": "Chat agent",
+      "url": "https://developers.cloudflare.com/agents/examples/chat-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/examples/chat-agent/index.md",
+      "section": "Examples",
+      "description": "Build a streaming AI chat agent with tools using Workers AI — no API keys required."
+    },
+    {
+      "title": "Build an Interactive ChatGPT App",
+      "url": "https://developers.cloudflare.com/agents/examples/chatgpt-app",
+      "mdUrl": "https://developers.cloudflare.com/agents/examples/chatgpt-app/index.md",
+      "section": "Examples",
+      "description": "Build and deploy an interactive ChatGPT App on Cloudflare Workers with real-time multiplayer state using MCP."
+    },
+    {
+      "title": "Email agent",
+      "url": "https://developers.cloudflare.com/agents/examples/email-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/examples/email-agent/index.md",
+      "section": "Examples",
+      "description": "Build an agent that sends, receives, routes, and replies to email using Cloudflare Email Service and the Agents SDK."
+    },
+    {
+      "title": "Slack agent",
+      "url": "https://developers.cloudflare.com/agents/examples/slack-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/examples/slack-agent/index.md",
+      "section": "Examples",
+      "description": "Build and deploy an AI-powered Slack bot on Cloudflare Workers using the Agents SDK."
+    },
+    {
+      "title": "Voice agent",
+      "url": "https://developers.cloudflare.com/agents/examples/voice-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/examples/voice-agent/index.md",
+      "section": "Examples",
+      "description": "Build a real-time voice agent with speech-to-text, LLM processing, and text-to-speech on Cloudflare Workers."
+    },
+    {
+      "title": "Add to an existing project",
+      "url": "https://developers.cloudflare.com/agents/getting-started/add-to-existing-project",
+      "mdUrl": "https://developers.cloudflare.com/agents/getting-started/add-to-existing-project/index.md",
+      "section": "Getting started",
+      "description": "Add the Agents SDK Lifecycle to a Durable Object in an existing Cloudflare Workers project, then add capabilities such as state, WebSockets, and scheduling."
+    },
+    {
+      "title": "Getting started",
+      "url": "https://developers.cloudflare.com/agents/getting-started",
+      "mdUrl": "https://developers.cloudflare.com/agents/getting-started/index.md",
+      "section": "Getting started",
+      "description": "Start building Agents on Cloudflare. Run the Pi harness in a Durable Object, learn the Agents SDK Lifecycle, or add an agent to a project you already have."
+    },
+    {
+      "title": "Learn the runtime",
+      "url": "https://developers.cloudflare.com/agents/getting-started/learn-the-runtime",
+      "mdUrl": "https://developers.cloudflare.com/agents/getting-started/learn-the-runtime/index.md",
+      "section": "Getting started",
+      "description": "Learn the runtime under every agent. Build a counter on a Durable Object with the Agents SDK Lifecycle, add durable state and WebSockets, then connect a client that stays in sync."
+    },
+    {
+      "title": "Build your first Durable Agent",
+      "url": "https://developers.cloudflare.com/agents/getting-started/quick-start",
+      "mdUrl": "https://developers.cloudflare.com/agents/getting-started/quick-start/index.md",
+      "section": "Getting started",
+      "description": "Build your first agent on Cloudflare. Run the Pi harness in a Durable Object with the Lifecycle, give it a Cloudflare Computer workspace, connect to it over WebSockets, and deploy it."
+    },
+    {
+      "title": "Testing your Agents",
+      "url": "https://developers.cloudflare.com/agents/getting-started/testing-your-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/getting-started/testing-your-agent/index.md",
+      "section": "Getting started",
+      "description": "Write and run tests for Cloudflare Agents using Vitest and the Workers test pool."
+    },
+    {
+      "title": "Build your own harness",
+      "url": "https://developers.cloudflare.com/agents/harnesses/build-your-own",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/build-your-own/index.md",
+      "section": "Harnesses",
+      "description": "Write your own agent loop as a Lifecycle capability, using the experimental Sessions, Streams, and Tasks capabilities or HarnessStore."
+    },
+    {
+      "title": "Claude Code",
+      "url": "https://developers.cloudflare.com/agents/harnesses/claude-code",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/claude-code/index.md",
+      "section": "Harnesses",
+      "description": "Run Claude Code on Cloudflare. The CLI runs in a Container, with its own plugins, mods, and settings, and a Durable Object keeps its sessions and credentials."
+    },
+    {
+      "title": "Codex",
+      "url": "https://developers.cloudflare.com/agents/harnesses/codex",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/codex/index.md",
+      "section": "Harnesses",
+      "description": "Run OpenAI Codex on Cloudflare. The CLI runs in a Container, with its own tools and configuration, and a Durable Object keeps its sessions and credentials."
+    },
+    {
+      "title": "Exo",
+      "url": "https://developers.cloudflare.com/agents/harnesses/exo",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/exo/index.md",
+      "section": "Harnesses",
+      "description": "Explore Exo's Cloudflare adapter, with Rust and WebAssembly orchestration, per-thread Durable Objects, and Linux sandboxes."
+    },
+    {
+      "title": "Harnesses",
+      "url": "https://developers.cloudflare.com/agents/harnesses",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/index.md",
+      "section": "Harnesses",
+      "description": "Compare agent harnesses on Cloudflare by execution environment, recovery behavior, and persistent workspace integration."
+    },
+    {
+      "title": "Nanocode",
+      "url": "https://developers.cloudflare.com/agents/harnesses/nanocode",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/nanocode/index.md",
+      "section": "Harnesses",
+      "description": "Run Nanocode on Cloudflare Workers with its own Durable Object host, and connect optional Agents SDK capabilities."
+    },
+    {
+      "title": "OpenCode",
+      "url": "https://developers.cloudflare.com/agents/harnesses/opencode",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/opencode/index.md",
+      "section": "Harnesses",
+      "description": "Run OpenCode 2 in a plain Durable Object with the Agents SDK, Workers AI and AI Gateway models, bundled plugins, and durable sessions."
+    },
+    {
+      "title": "Extensions",
+      "url": "https://developers.cloudflare.com/agents/harnesses/pi/extensions",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/pi/extensions/index.md",
+      "section": "Harnesses",
+      "description": "Add tools, system prompt sections, and skills to a PiHarness with Pi Durable extensions."
+    },
+    {
+      "title": "Pi",
+      "url": "https://developers.cloudflare.com/agents/harnesses/pi",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/pi/index.md",
+      "section": "Harnesses",
+      "description": "Run the Pi Durable harness on Cloudflare with the Agents SDK. PiHarness keeps your agent's work durable inside a Durable Object, even if it is interrupted mid-turn."
+    },
+    {
+      "title": "Self-modifying",
+      "url": "https://developers.cloudflare.com/agents/harnesses/self-modifying",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/self-modifying/index.md",
+      "section": "Harnesses",
+      "description": "Explore an experimental harness that edits TypeScript in a durable Workspace and runs activated revisions in Dynamic Workers."
+    },
+    {
+      "title": "Actions",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/actions",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/actions/index.md",
+      "section": "Harnesses",
+      "description": "Server-side Think tools with idempotency, human approvals, authorization, and reply attachments."
+    },
+    {
+      "title": "Channels",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/channels",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/channels/index.md",
+      "section": "Harnesses",
+      "description": "Apply per-channel policy, select a channel on a turn, and deliver out-of-band notices across web, messenger, voice, and custom surfaces."
+    },
+    {
+      "title": "Client tools",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/client-tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/client-tools/index.md",
+      "section": "Harnesses",
+      "description": "Browser-side tools, approval flows, auto-continuation, message concurrency, and multi-tab broadcast for Think agents."
+    },
+    {
+      "title": "Configuration",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/configuration",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/configuration/index.md",
+      "section": "Harnesses",
+      "description": "Configuration overrides, dynamic runtime configuration, and package exports for the Think chat agent framework."
+    },
+    {
+      "title": "Context",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/context",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/context/index.md",
+      "section": "Harnesses",
+      "description": "Build a Think agent's system prompt from context blocks, give the model memory it can write and knowledge it can search, and keep the prompt cache warm."
+    },
+    {
+      "title": "Getting started",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/getting-started",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/getting-started/index.md",
+      "section": "Harnesses",
+      "description": "Build a Think chat agent with persistent memory, built-in file tools, custom tools, and streaming, step by step."
+    },
+    {
+      "title": "Think",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/index.md",
+      "section": "Harnesses",
+      "description": "Opinionated chat agent framework with built-in tools, persistent memory, lifecycle hooks, streaming, messengers, scheduled tasks, Workflows, and sub-agent RPC."
+    },
+    {
+      "title": "Lifecycle hooks",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/lifecycle-hooks",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/lifecycle-hooks/index.md",
+      "section": "Harnesses",
+      "description": "Hooks at each stage of a Think chat turn — beforeTurn, beforeStep, beforeToolCall, afterToolCall, onStepEnd, onChunk, onChatResponse, and onChatError."
+    },
+    {
+      "title": "Messengers",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/messengers",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/messengers/index.md",
+      "section": "Harnesses",
+      "description": "Receive and reply to Chat SDK messenger webhooks directly from a Think agent, including Telegram setup, routing, conversation targets, and recovery."
+    },
+    {
+      "title": "Programmatic submissions",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/programmatic-submissions",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/programmatic-submissions/index.md",
+      "section": "Harnesses",
+      "description": "Durably accept a Think turn with submitMessages() for webhooks and RPC callers, with idempotent retry, status inspection, and cancellation."
+    },
+    {
+      "title": "Durable recovery",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/recovery",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/recovery/index.md",
+      "section": "Harnesses",
+      "description": "Bounded chat recovery, the stream-stall watchdog, repairing interrupted tool calls, and stability detection for Think agents."
+    },
+    {
+      "title": "Scheduled tasks",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/scheduled-tasks",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/scheduled-tasks/index.md",
+      "section": "Harnesses",
+      "description": "Declare recurring, timezone-aware Think turns and deterministic handlers with getScheduledTasks() and a typed scheduling DSL."
+    },
+    {
+      "title": "Sessions",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/sessions",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/sessions/index.md",
+      "section": "Harnesses",
+      "description": "How a Think agent stores its conversation, compacts it, evicts aged media, and keeps the provider's prompt cache warm."
+    },
+    {
+      "title": "Sub-agent RPC and programmatic turns",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/sub-agents",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/sub-agents/index.md",
+      "section": "Harnesses",
+      "description": "Stream Think turns through a child agent with chat(), and trigger turns programmatically with saveMessages(), continueLastTurn(), and abort."
+    },
+    {
+      "title": "Tools",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/tools/index.md",
+      "section": "Harnesses",
+      "description": "Connect a workspace, and use built-in workspace tools, custom tools, approvals, MCP tools, the fetch tool, code execution, and extensions in Think agents."
+    },
+    {
+      "title": "Workflows",
+      "url": "https://developers.cloudflare.com/agents/harnesses/think/workflows",
+      "mdUrl": "https://developers.cloudflare.com/agents/harnesses/think/workflows/index.md",
+      "section": "Harnesses",
+      "description": "Run a durable model-driven reasoning step inside a Cloudflare Workflow with ThinkWorkflow and step.prompt(), including structured output and timeouts."
+    },
+    {
+      "title": "Build Agents on Cloudflare",
+      "url": "https://developers.cloudflare.com/agents",
+      "mdUrl": "https://developers.cloudflare.com/agents/index.md",
+      "section": "Overview",
+      "description": "Build and host AI agents on Cloudflare. Run an agent harness in a Durable Object, add capabilities such as state, WebSockets, and scheduling with the Agents SDK Lifecycle, and give the agent tools."
+    },
+    {
+      "title": "McpAgent (deprecated)",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/apis/agent-api",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/apis/agent-api/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Reference the deprecated, feature-frozen McpAgent class while migrating existing stateful MCP servers to stateless handlers."
+    },
+    {
+      "title": "MCP Client",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/apis/client-api",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/apis/client-api/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Connect Agents to external MCP servers to use their tools, resources, and prompts over the Model Context Protocol."
+    },
+    {
+      "title": "MCP Server",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/apis/handler-api",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/apis/handler-api/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Create stateless MCP servers on Cloudflare Workers with createMcpHandler from the Agents SDK."
+    },
+    {
+      "title": "Cloudflare Community MCP Server",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/community-mcp-server",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/community-mcp-server/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Learn how to use the Cloudflare Community MCP server to search topics, read posts, and filter content."
+    },
+    {
+      "title": "Cloudflare's own MCP servers",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Connect to Cloudflare's managed remote MCP servers to read configurations, manage services, and automate actions across your account."
+    },
+    {
+      "title": "Build a Code Mode MCP server",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Expose an MCP server or a large OpenAPI service to any MCP client through sandboxed, model-written code."
+    },
+    {
+      "title": "Connect to an MCP server",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/connect-mcp-client",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/connect-mcp-client/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Create a Cloudflare Agent that connects to an external MCP server and uses its tools."
+    },
+    {
+      "title": "Migrate to MCP SDK v2",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/migrate-to-mcp-sdk-v2",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/migrate-to-mcp-sdk-v2/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Migrate Agents SDK MCP servers and clients to the split MCP TypeScript SDK v2 packages while retaining legacy compatibility."
+    },
+    {
+      "title": "Handle OAuth with MCP servers",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/oauth-mcp-client",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/oauth-mcp-client/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Implement OAuth authentication flows in Cloudflare Agents to connect to protected MCP servers."
+    },
+    {
+      "title": "Build a Remote MCP server",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Deploy a remote MCP server on Cloudflare with optional authentication using Streamable HTTP transport."
+    },
+    {
+      "title": "Securing MCP servers",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/securing-mcp-server",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/securing-mcp-server/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Secure your MCP servers with OAuth 2.1, token validation, and scope-based access control on Cloudflare."
+    },
+    {
+      "title": "Test a Remote MCP Server",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/guides/test-remote-mcp-server",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/guides/test-remote-mcp-server/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Test your remote MCP server using the MCP Inspector and compatible MCP clients."
+    },
+    {
+      "title": "Model Context Protocol (MCP)",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Build and deploy remote MCP servers on Cloudflare to connect AI agents with external tools and services."
+    },
+    {
+      "title": "Authorization",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Protect an MCP server with OAuth 2.1 using an authorization server and a resource server built with Workers OAuth Provider."
+    },
+    {
+      "title": "MCP governance",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/governance",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/governance/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Control which MCP servers your organization uses and enforce access policies with Cloudflare Access."
+    },
+    {
+      "title": "Tools",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/tools/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Define, register, and manage MCP tools that expose server-side functions for AI agents to call."
+    },
+    {
+      "title": "Transport",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/transport",
+      "mdUrl": "https://developers.cloudflare.com/agents/model-context-protocol/protocol/transport/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Configure Streamable HTTP transport for remote MCP servers built with the Agents SDK."
+    },
+    {
+      "title": "AI SDK",
+      "url": "https://developers.cloudflare.com/agents/models/ai-sdk",
+      "mdUrl": "https://developers.cloudflare.com/agents/models/ai-sdk/index.md",
+      "section": "Models",
+      "description": "Use createAI from agents/models/ai-sdk to call Workers AI models, AI Gateway catalog models, dynamic routes, and vendor AI SDK models through the AI binding or an account id and API token."
+    },
+    {
+      "title": "Models",
+      "url": "https://developers.cloudflare.com/agents/models",
+      "mdUrl": "https://developers.cloudflare.com/agents/models/index.md",
+      "section": "Models",
+      "description": "Call Workers AI, AI Gateway catalog models, dynamic routes, and vendor models from the AI SDK or Pi AI with one createAI provider over the AI binding or an account id and API token."
+    },
+    {
+      "title": "Pi AI",
+      "url": "https://developers.cloudflare.com/agents/models/pi-ai",
+      "mdUrl": "https://developers.cloudflare.com/agents/models/pi-ai/index.md",
+      "section": "Models",
+      "description": "Use createAI from agents/models/pi-ai to run Workers AI models, AI Gateway catalog models, dynamic routes, and Pi AI model objects through the AI binding or an account id and API token with Pi AI, Pi Durable, and the ..."
+    },
+    {
+      "title": "Limits",
+      "url": "https://developers.cloudflare.com/agents/platform/limits",
+      "mdUrl": "https://developers.cloudflare.com/agents/platform/limits/index.md",
+      "section": "Platform",
+      "description": "Understand the concurrency, storage, and compute time limits that apply to Cloudflare Agents."
+    },
+    {
+      "title": "Build a capability",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/build-a-capability",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/build-a-capability/index.md",
+      "section": "Runtime",
+      "description": "Write your own reusable Lifecycle capability with LifecycleCapability, including storage, durable jobs, request handling, events, and user callbacks."
+    },
+    {
+      "title": "Capabilities",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/index.md",
+      "section": "Runtime",
+      "description": "Add features to a Durable Object one capability at a time with lifecycle.use(). Capabilities accept WebSocket clients, sync state, schedule work, connect to MCP servers, and store streams and conversations."
+    },
+    {
+      "title": "MCPClientManager",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/mcp-client-manager",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/mcp-client-manager/index.md",
+      "section": "Runtime",
+      "description": "Connect a Durable Object to MCP servers with the MCPClientManager capability, including OAuth, elicitation, reconnection after restarts, and AI SDK tools."
+    },
+    {
+      "title": "Scheduler",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/scheduler",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/scheduler/index.md",
+      "section": "Runtime",
+      "description": "Run callbacks on a Durable Object after a delay, at a date, from a cron expression, or on an interval with the Scheduler capability."
+    },
+    {
+      "title": "Sessions",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/sessions",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/sessions/index.md",
+      "section": "Runtime",
+      "description": "Store durable conversation history in a Durable Object with the Sessions capability. Messages form a tree with branches, compaction, full-text search, streamed reads, and a change feed."
+    },
+    {
+      "title": "State",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/state",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/state/index.md",
+      "section": "Runtime",
+      "description": "Store one validated value in a Durable Object with the State capability, and sync it to useAgent clients in real time with WebSockets."
+    },
+    {
+      "title": "Streams",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/streams",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/streams/index.md",
+      "section": "Runtime",
+      "description": "Store incremental output, such as model tokens, in a durable chunk log with the Streams capability. Readers replay from a cursor, then follow live appends, and SSE resume works without client code."
+    },
+    {
+      "title": "WebSockets",
+      "url": "https://developers.cloudflare.com/agents/runtime/capabilities/websockets",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/capabilities/websockets/index.md",
+      "section": "Runtime",
+      "description": "Accept hibernating WebSocket connections on a Durable Object, serve methods to useAgent clients, and tag, broadcast to, and restrict connections with the WebSockets capability."
+    },
+    {
+      "title": "Runtime",
+      "url": "https://developers.cloudflare.com/agents/runtime",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/index.md",
+      "section": "Runtime",
+      "description": "The Agents SDK runtime is a Durable Object with the Lifecycle installed, a Worker that routes requests to it, and the capabilities you attach to it."
+    },
+    {
+      "title": "Lifecycle API",
+      "url": "https://developers.cloudflare.com/agents/runtime/lifecycle/api-reference",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/lifecycle/api-reference/index.md",
+      "section": "Runtime",
+      "description": "Reference for every export of agents/lifecycle, including the Lifecycle class, host hooks, capability hooks, Lifecycle services, job types, and context types."
+    },
+    {
+      "title": "getCurrentAgent()",
+      "url": "https://developers.cloudflare.com/agents/runtime/lifecycle/get-current-agent",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/lifecycle/get-current-agent/index.md",
+      "section": "Runtime",
+      "description": "Read the current Durable Object, request, and WebSocket connection from shared code with getCurrentAgent() from agents/lifecycle."
+    },
+    {
+      "title": "Lifecycle",
+      "url": "https://developers.cloudflare.com/agents/runtime/lifecycle",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/lifecycle/index.md",
+      "section": "Runtime",
+      "description": "Install the Lifecycle from agents/lifecycle on a Durable Object to get startup, request dispatch, a durable job queue that owns the alarm, object names, and teardown."
+    },
+    {
+      "title": "Jobs and alarms",
+      "url": "https://developers.cloudflare.com/agents/runtime/lifecycle/job-queue",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/lifecycle/job-queue/index.md",
+      "section": "Runtime",
+      "description": "Push durable jobs onto the Lifecycle job queue, handle them with onJob(), and control retries, rescheduling, long-running work, and memory-limit protection."
+    },
+    {
+      "title": "Diagnostics channels",
+      "url": "https://developers.cloudflare.com/agents/runtime/observability/diagnostics-channels",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/observability/diagnostics-channels/index.md",
+      "section": "Runtime",
+      "description": "Subscribe to structured events from the Lifecycle, its capabilities, and the Agent class, including RPC calls, schedules, jobs, and MCP connections."
+    },
+    {
+      "title": "Tracing",
+      "url": "https://developers.cloudflare.com/agents/runtime/observability/tracing",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/observability/tracing/index.md",
+      "section": "Runtime",
+      "description": "Trace model calls, tool runs, and approvals with Workers traces."
+    },
+    {
+      "title": "Authentication",
+      "url": "https://developers.cloudflare.com/agents/runtime/routing/authentication",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/routing/authentication/index.md",
+      "section": "Runtime",
+      "description": "Check who is calling in your Worker before routeAgentRequest() forwards an HTTP request or WebSocket upgrade to an agent, and limit each user to their own agents."
+    },
+    {
+      "title": "Custom routing",
+      "url": "https://developers.cloudflare.com/agents/runtime/routing/custom-routing",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/routing/custom-routing/index.md",
+      "section": "Runtime",
+      "description": "Reach a Lifecycle Durable Object without the default /agents/:binding/:name URL. Pick the object on the server, forward requests with getByName(), and call it over RPC."
+    },
+    {
+      "title": "HTTP and Server-Sent Events",
+      "url": "https://developers.cloudflare.com/agents/runtime/routing/http-sse",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/routing/http-sse/index.md",
+      "section": "Runtime",
+      "description": "Handle HTTP requests in onRequest() and stream responses with Server-Sent Events from a Durable Object with the Lifecycle."
+    },
+    {
+      "title": "Routing",
+      "url": "https://developers.cloudflare.com/agents/runtime/routing",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/routing/index.md",
+      "section": "Runtime",
+      "description": "Route HTTP requests and WebSocket upgrades from your Worker to a named Durable Object with routeAgentRequest(), and choose how to name your agents."
+    },
+    {
+      "title": "Routing options",
+      "url": "https://developers.cloudflare.com/agents/runtime/routing/options",
+      "mdUrl": "https://developers.cloudflare.com/agents/runtime/routing/options/index.md",
+      "section": "Runtime",
+      "description": "Configure routeAgentRequest() with a URL prefix, CORS headers, jurisdiction and location hints, startup props, and retries for transient Durable Object errors."
+    },
+    {
+      "title": "Execution",
+      "url": "https://developers.cloudflare.com/agents/skills/execution",
+      "mdUrl": "https://developers.cloudflare.com/agents/skills/execution/index.md",
+      "section": "Agent Skills",
+      "description": "Run Agent Skills scripts with a Computer Workspace backend, or with the experimental skill script runner."
+    },
+    {
+      "title": "Agent Skills",
+      "url": "https://developers.cloudflare.com/agents/skills",
+      "mdUrl": "https://developers.cloudflare.com/agents/skills/index.md",
+      "section": "Agent Skills",
+      "description": "Give an agent on-demand instructions, references, and scripts as Agent Skills, loaded from a Computer Workspace, R2, or code."
+    },
+    {
+      "title": "Code",
+      "url": "https://developers.cloudflare.com/agents/skills/sources/code",
+      "mdUrl": "https://developers.cloudflare.com/agents/skills/sources/code/index.md",
+      "section": "Agent Skills",
+      "description": "Define Agent Skills in code with skills.manifest(), for tests and small fixed sets of skills."
+    },
+    {
+      "title": "Computer",
+      "url": "https://developers.cloudflare.com/agents/skills/sources/computer",
+      "mdUrl": "https://developers.cloudflare.com/agents/skills/sources/computer/index.md",
+      "section": "Agent Skills",
+      "description": "Store Agent Skills as files in a Computer Workspace, so skills the agent or a user writes are available on the next turn."
+    },
+    {
+      "title": "R2",
+      "url": "https://developers.cloudflare.com/agents/skills/sources/r2",
+      "mdUrl": "https://developers.cloudflare.com/agents/skills/sources/r2/index.md",
+      "section": "Agent Skills",
+      "description": "Load Agent Skills from an R2 bucket that uses the Agent Skills directory layout."
+    },
+    {
+      "title": "AI Search",
+      "url": "https://developers.cloudflare.com/agents/tools/ai-search",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/ai-search/index.md",
+      "section": "Tools",
+      "description": "Give agents retrieval capabilities with Cloudflare AI Search."
+    },
+    {
+      "title": "Browser",
+      "url": "https://developers.cloudflare.com/agents/tools/browser",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/browser/index.md",
+      "section": "Tools",
+      "description": "Give your agent a browser that remembers tabs, cookies, and logins between turns, and can open sites your agent serves itself. Use it with Pi Durable, the AI SDK, or another harness."
+    },
+    {
+      "title": "AI SDK integration",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/ai-sdk",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/ai-sdk/index.md",
+      "section": "Tools",
+      "description": "Use AI SDK tools with Code Mode through createCodeTool(), namespaced providers, or ToolSetConnector for durable execution."
+    },
+    {
+      "title": "Code Mode API reference",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/api-reference",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/api-reference/index.md",
+      "section": "Tools",
+      "description": "Reference the public classes, functions, options, runtime methods, connector hooks, and result types exported by Code Mode."
+    },
+    {
+      "title": "Browser integration",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/browser",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/browser/index.md",
+      "section": "Tools",
+      "description": "Run model-generated code against browser-owned tools with the Code Mode iframe executor and an Agent chat UI."
+    },
+    {
+      "title": "Create a durable Code Mode runtime",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/durable-runtime",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/durable-runtime/index.md",
+      "section": "Tools",
+      "description": "Create a Code Mode runtime with connectors, direct host APIs, durable approvals, rollback, execution history, and reusable snippets."
+    },
+    {
+      "title": "How Code Mode works",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/how-it-works",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/how-it-works/index.md",
+      "section": "Tools",
+      "description": "Learn how Code Mode isolates generated code and makes approvals, replay, rollback, and reuse durable."
+    },
+    {
+      "title": "Code Mode",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/index.md",
+      "section": "Tools",
+      "description": "Use Code Mode to let models discover and compose tools by writing code as a compact, executable plan."
+    },
+    {
+      "title": "Use MCP tools with Code Mode",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/mcp",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/mcp/index.md",
+      "section": "Tools",
+      "description": "Expose tools from an existing MCP connection to models through a durable Code Mode runtime."
+    },
+    {
+      "title": "Use an OpenAPI service with Code Mode",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/openapi",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/openapi/index.md",
+      "section": "Tools",
+      "description": "Turn OpenAPI operations into typed Code Mode connector methods while keeping authentication in the host Worker."
+    },
+    {
+      "title": "Use Code Mode with TanStack AI",
+      "url": "https://developers.cloudflare.com/agents/tools/codemode/tanstack-ai",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/codemode/tanstack-ai/index.md",
+      "section": "Tools",
+      "description": "Use @cloudflare/codemode/tanstack-ai to expose namespaced TanStack AI server tools through chat()."
+    },
+    {
+      "title": "File system",
+      "url": "https://developers.cloudflare.com/agents/tools/filesystem",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/filesystem/index.md",
+      "section": "Tools",
+      "description": "Give an agent a virtual file system stored in its Durable Object, with file tools for the model and an optional JavaScript runtime."
+    },
+    {
+      "title": "Tools",
+      "url": "https://developers.cloudflare.com/agents/tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/index.md",
+      "section": "Tools"
+    },
+    {
+      "title": "MCP",
+      "url": "https://developers.cloudflare.com/agents/tools/mcp",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/mcp/index.md",
+      "section": "Tools",
+      "description": "Connect agents to external Model Context Protocol servers and use their tools in model calls."
+    },
+    {
+      "title": "Agentic Payments",
+      "url": "https://developers.cloudflare.com/agents/tools/payments",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/index.md",
+      "section": "Tools",
+      "description": "Let AI agents pay for services with x402 or Machine Payments Protocol (MPP) through Cloudflare's Agents SDK."
+    },
+    {
+      "title": "Charge for HTTP content",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/mpp-charge-for-http-content",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/mpp-charge-for-http-content/index.md",
+      "section": "Tools",
+      "description": "Gate HTTP endpoints with MPP payments using the mpp-proxy template on Cloudflare Workers."
+    },
+    {
+      "title": "Accept payments with MPP",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/mpp/accept-payments",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/mpp/accept-payments/index.md",
+      "section": "Tools",
+      "description": "Accept Machine Payments Protocol (MPP) payments from an origin, Cloudflare Worker route, or Model Context Protocol (MCP) tool."
+    },
+    {
+      "title": "MPP (Machine Payments Protocol)",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/mpp",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/mpp/index.md",
+      "section": "Tools",
+      "description": "Accept and make payments using Machine Payments Protocol (MPP) with Cloudflare Workers and the Agents SDK."
+    },
+    {
+      "title": "Pay from the Agents SDK",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/mpp/pay-from-agents-sdk",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/mpp/pay-from-agents-sdk/index.md",
+      "section": "Tools",
+      "description": "Configure a Cloudflare Agent to pay HTTP services and Model Context Protocol (MCP) tools with Machine Payments Protocol (MPP)."
+    },
+    {
+      "title": "Charge for HTTP content",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/x402/charge-for-http-content",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/x402/charge-for-http-content/index.md",
+      "section": "Tools",
+      "description": "Gate HTTP endpoints with x402 payments using a Cloudflare Worker proxy."
+    },
+    {
+      "title": "Charge for MCP tools",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/x402/charge-for-mcp-tools",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/x402/charge-for-mcp-tools/index.md",
+      "section": "Tools",
+      "description": "Charge per tool call in an MCP server using paidTool."
+    },
+    {
+      "title": "x402",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/x402",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/x402/index.md",
+      "section": "Tools",
+      "description": "Accept and make machine-to-machine payments using the x402 HTTP payment protocol on Cloudflare Workers and the Agents SDK."
+    },
+    {
+      "title": "Pay from Agents SDK",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/x402/pay-from-agents-sdk",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/x402/pay-from-agents-sdk/index.md",
+      "section": "Tools",
+      "description": "Use withX402Client to pay for resources from a Cloudflare Agent."
+    },
+    {
+      "title": "Pay from coding tools",
+      "url": "https://developers.cloudflare.com/agents/tools/payments/x402/pay-with-tool-plugins",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/payments/x402/pay-with-tool-plugins/index.md",
+      "section": "Tools",
+      "description": "Add x402 payment handling to OpenCode and Claude Code."
+    },
+    {
+      "title": "Sandbox",
+      "url": "https://developers.cloudflare.com/agents/tools/sandbox",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/sandbox/index.md",
+      "section": "Tools",
+      "description": "Give an agent a Linux sandbox to run shell commands, scripts, and tests."
+    },
+    {
+      "title": "Skills",
+      "url": "https://developers.cloudflare.com/agents/tools/skills",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/skills/index.md",
+      "section": "Tools",
+      "description": "Give your agent Agent Skills tools to discover, load, and read skills on demand. Use Think, Pi Durable, AI SDK, or your own harness."
+    },
+    {
+      "title": "Web fetch",
+      "url": "https://developers.cloudflare.com/agents/tools/web-fetch",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/web-fetch/index.md",
+      "section": "Tools",
+      "description": "Give your agent a web fetch tool with document conversion, pagination, and request controls. Use Pi Durable, AI SDK, TanStack AI, or your own harness."
+    },
+    {
+      "title": "Web search",
+      "url": "https://developers.cloudflare.com/agents/tools/web-search",
+      "mdUrl": "https://developers.cloudflare.com/agents/tools/web-search/index.md",
+      "section": "Tools",
+      "description": "Give your agent a web search tool backed by the Cloudflare Web Search API. Use Pi Durable, AI SDK, TanStack AI, or your own harness."
+    },
+    {
+      "title": "MCP server portals",
+      "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals",
+      "mdUrl": "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/index.md",
+      "section": "Model Context Protocol (MCP)",
+      "description": "Centralize multiple MCP servers onto a single endpoint and customize the tools, prompts, and resources available to users."
+    }
+  ],
+  "releases": [
+    {
+      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.13.0",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/ai-chat@0.13.0",
+      "title": "agents @cloudflare/ai-chat@0.13.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.13.0",
+      "publishedAt": "2026-12-15T21:09:39Z",
+      "summary": "This release adds a tracing property that sends each turn's invoke_agent span through the otlp binding, recording content by default. Pass the same object to wrapAISDK in onChat..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/think@0.26.0",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/think@0.26.0",
+      "title": "agents @cloudflare/think@0.26.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.26.0",
+      "publishedAt": "2026-12-15T21:09:36Z",
+      "summary": "This release adds a tracing property that sends each turn's invoke_agent , chat and execute_tool spans through the otlp binding, recording content by default, and removes Think'..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.37.0",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.37.0",
+      "title": "agents agents@0.37.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.0",
+      "publishedAt": "2026-12-15T21:09:33Z",
+      "summary": "This release sends GenAI spans from the AI SDK, AIChatAgent and Think through the otlp binding, so their model and tool calls show in the Agents view of the Cloudflare dashboard..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/think@0.25.3",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/think@0.25.3",
+      "title": "agents @cloudflare/think@0.25.3",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.3",
+      "publishedAt": "2026-12-15T12:35:33Z",
+      "summary": "Patch Changes #4085 2198c75 Thanks @ben-reitz ! - approveExecution() and rejectExecution() throw Error(\"Connection is readonly\") when called from a readonly connection, as setSt..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.12.7",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/ai-chat@0.12.7",
+      "title": "agents @cloudflare/ai-chat@0.12.7",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.7",
+      "publishedAt": "2026-12-15T12:35:30Z",
+      "summary": "Patch Changes #4083 ddeafed Thanks @ben-reitz ! - AIChatAgent stores only the tool calls its model made: a call a client's chat request or pushed transcript adds is left out whi..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.36.3",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.36.3",
+      "title": "agents agents@0.36.3",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.3",
+      "publishedAt": "2026-12-15T12:35:27Z",
+      "summary": "Patch Changes #4082 69947b1 Thanks @ben-reitz ! - A chat request from a readonly connection adds only its new user messages, without tool parts, and changes no message the chat ..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/voice-deepgram@0.2.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/voice-deepgram@0.2.1",
+      "title": "agents @cloudflare/voice-deepgram@0.2.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fvoice-deepgram%400.2.1",
+      "publishedAt": "2026-12-14T15:17:01Z",
+      "summary": "Patch Changes #3554 af51d73 Thanks @github-actions ! - Fix DeepgramSTT failing to connect on Workers: the WebSocket upgrade now uses an https:// URL, because fetch() rejects wss..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.9",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/codemode@0.5.9",
+      "title": "agents @cloudflare/codemode@0.5.9",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.9",
+      "publishedAt": "2026-12-14T15:16:58Z",
+      "summary": "Patch Changes #2898 8196f50 Thanks @github-actions ! - DynamicWorkerExecutor now reports an error when sandbox code throws a non-Error value (string, object, null , undefined ) ..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/worker-bundler@0.2.8",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/worker-bundler@0.2.8",
+      "title": "agents @cloudflare/worker-bundler@0.2.8",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fworker-bundler%400.2.8",
+      "publishedAt": "2026-12-14T15:16:55Z",
+      "summary": "Patch Changes #4081 d215fbd Thanks @ben-reitz ! - createTypescriptLanguageService takes an optional typescriptLibs map of TypeScript's library declarations and uses it instead o..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.8",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/codemode@0.5.8",
+      "title": "agents @cloudflare/codemode@0.5.8",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.8",
+      "publishedAt": "2026-12-14T12:00:18Z",
+      "summary": "Patch Changes #4063 3fae621 Thanks @github-actions ! - Fix truncateResponse() and truncateResult() splitting UTF-16 surrogate pairs when truncating. #4062 9417e1e Thanks @github..."
+    }
+  ]
+}

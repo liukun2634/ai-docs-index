@@ -12,7 +12,14 @@ import {
   collectColumnMdUrls,
   renderCapabilityMatrix,
 } from '../src/render/capability-matrix';
-import { buildSearchIndex, querySearchHits } from '../src/render/command-palette';
+import { renderChangesFeed } from '../src/render/changes-feed';
+import { renderSdksAndSkillSection } from '../src/render/sdk-traps';
+import {
+  buildSearchIndex,
+  querySearchHits,
+  renderCommandPalette,
+} from '../src/render/command-palette';
+import { generateSelfLlmsTxt } from '../scripts/lib/llms-generator';
 import type { ApiPayload, ChangesPayload } from '../src/types';
 
 async function loadSnapshots(): Promise<{ api: ApiPayload; changes: ChangesPayload }> {
@@ -86,5 +93,52 @@ describe('Round 1 UI hierarchy, search cockpit, and capability matrix focus', ()
     expect(matrixHtml).toContain('Compaction / Context');
     expect(matrixHtml).not.toContain('Structured Outputs');
     expect(matrixHtml).toContain(expectedMdUrls.join('\n'));
+  });
+
+  it('eliminates bare ↗ emoji fallback, renders dynamic indexed doc counts, and dogfoods /llms.txt across 16 ecosystems', async () => {
+    const { api, changes } = await loadSnapshots();
+    expect(api.stats.totalProviders).toBe(16);
+    expect(api.stats.totalIndexedDocs).toBeGreaterThanOrEqual(5000);
+
+    const state = createInitialState();
+    state.paletteOpen = true;
+    const hits = querySearchHits(buildSearchIndex(api), 'mistral');
+    expect(hits.length).toBeGreaterThan(0);
+
+    const headerHtml = renderHeader(api, state, '/ai-docs-index/');
+    const heroHtml = renderHeroAndKpi(api, changes, state);
+    const matrixHtml = renderCapabilityMatrix(api, state);
+    const feedHtml = renderChangesFeed(api, changes, state, '/ai-docs-index/');
+    const sdkHtml = renderSdksAndSkillSection(api, state, '/ai-docs-index/');
+    const paletteHtml = renderCommandPalette(hits, state, api.stats.totalIndexedDocs);
+
+    const combinedHtml = [
+      headerHtml,
+      heroHtml,
+      matrixHtml,
+      feedHtml,
+      sdkHtml,
+      paletteHtml,
+    ].join('\n');
+
+    expect(combinedHtml).not.toContain('↗');
+    expect(combinedHtml).not.toContain('3,300+');
+    expect(heroHtml).toContain(
+      `Search ${api.stats.totalIndexedDocs.toLocaleString('en-US')} official .md docs`,
+    );
+    expect(paletteHtml).toContain(
+      `Search ${api.stats.totalIndexedDocs.toLocaleString('en-US')} official .md docs`,
+    );
+    expect(headerHtml).toContain('href="/ai-docs-index/llms.txt"');
+    expect(sdkHtml).toContain('href="/ai-docs-index/llms.txt"');
+
+    const llmsTxt = await readFile(path.join(process.cwd(), 'public', 'llms.txt'), 'utf8');
+    expect(llmsTxt).toBe(generateSelfLlmsTxt(api));
+    expect(llmsTxt).toContain('# ai-docs-index');
+    expect(llmsTxt).toContain('https://liukun2634.github.io/ai-docs-index/api.json');
+    expect(llmsTxt).toContain('GitHub Copilot');
+    expect(llmsTxt).toContain('Mistral AI');
+    expect(llmsTxt).toContain('Cloudflare Agents');
+    expect(llmsTxt).toContain('PydanticAI');
   });
 });

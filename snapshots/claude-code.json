@@ -1,7 +1,7 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-16T10:39:00.435Z",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
@@ -1706,7 +1706,7 @@
       "title": "claude-code v2.1.348",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "publishedAt": "2026-12-15T20:07:02Z",
-      "summary": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to ..."
+      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.347",
@@ -1717,7 +1717,7 @@
       "title": "claude-code v2.1.347",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "publishedAt": "2026-12-14T19:55:28Z",
-      "summary": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to..."
+      "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an act..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.346",
@@ -1728,7 +1728,7 @@
       "title": "claude-code v2.1.346",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
       "publishedAt": "2026-12-11T19:54:56Z",
-      "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to ..."
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude pl..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.345",
@@ -1739,7 +1739,7 @@
       "title": "claude-code v2.1.345",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "publishedAt": "2026-12-10T22:04:55Z",
-      "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to s..."
+      "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text..."
     },
     {
       "id": "release:anthropics/claude-code:v2.1.341",
@@ -1750,7 +1750,62 @@
       "title": "claude-code v2.1.341",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "publishedAt": "2026-12-09T20:25:55Z",
-      "summary": "## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions st..."
+      "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting i..."
+    },
+    {
+      "id": "release:anthropics/claude-code:v2.1.340",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.340",
+      "title": "claude-code v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "publishedAt": "2026-12-08T22:05:51Z",
+      "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use ..."
+    },
+    {
+      "id": "release:anthropics/claude-code:v2.1.339",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.339",
+      "title": "claude-code v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "publishedAt": "2026-12-07T21:23:46Z",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization tha..."
+    },
+    {
+      "id": "release:anthropics/claude-code:v2.1.337",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.337",
+      "title": "claude-code v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "publishedAt": "2026-12-04T19:25:32Z",
+      "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugi..."
+    },
+    {
+      "id": "release:anthropics/claude-code:v2.1.336",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.336",
+      "title": "claude-code v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "publishedAt": "2026-12-03T20:16:11Z",
+      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks alrea..."
+    },
+    {
+      "id": "release:anthropics/claude-code:v2.1.335",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.335",
+      "title": "claude-code v2.1.335",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "publishedAt": "2026-12-03T00:17:36Z",
+      "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp ..."
     }
   ]
 }

@@ -3,74 +3,69 @@ name: Cursor
 category: agent_harness
 order: 10
 tagline: AI-first code editor & background cloud agents with .cursor/rules/*.mdc, @Docs indexing, and MCP tools.
-docsHomeUrl: https://docs.cursor.com
+docsHomeUrl: https://cursor.com/docs
 changelogUrl: https://cursor.com/changelog
-llmsTxt:
-  url: https://docs.cursor.com/llms.txt
-  expectedDomains:
-    - docs.cursor.com
-    - cursor.com
 canonicalSdks:
   - language: CLI
     packageName: cursor-agent / .cursor/mcp.json
     installCmd: Configure .cursor/rules/*.mdc & .cursor/mcp.json
-    docsUrl: https://docs.cursor.com/context/rules
+    docsUrl: https://cursor.com/docs/context/rules
     preferredApi: Project Rules (.cursor/rules) + AGENTS.md
 deprecatedTraps:
   - legacyTarget: Monolithic root .cursorrules file
     severity: warning
     replacement: Migrate to scoped .cursor/rules/*.mdc files (glob/agent-requested) or AGENTS.md
     reason: Legacy root .cursorrules is deprecated in favor of composable, path-scoped .cursor/rules/*.mdc files.
-    migrationUrl: https://docs.cursor.com/context/rules
+    migrationUrl: https://cursor.com/docs/context/rules
 capabilities:
   prompt_caching:
     status: supported
     label: Automatic provider prefix caching & codebase index
-    humanUrl: https://docs.cursor.com/context/codebase-indexing
+    humanUrl: https://cursor.com/docs/context/codebase-indexing
     mdUrl: null
   tool_calling:
     status: supported
     label: Agent terminal, semantic search, lints, & edits
-    humanUrl: https://docs.cursor.com/chat/agent
+    humanUrl: https://cursor.com/docs/agent/overview
     mdUrl: null
   structured_outputs:
     status: via_integration
     label: Via MCP tool schemas & headless CLI JSON output
-    humanUrl: https://docs.cursor.com/context/model-context-protocol
+    humanUrl: https://cursor.com/docs/context/mcp
     mdUrl: null
   agents_subagents:
     status: supported
     label: Foreground Agent + parallel Cloud Background Agents
-    humanUrl: https://docs.cursor.com/background-agent
+    humanUrl: https://cursor.com/docs/background-agent
     mdUrl: null
   compaction_context:
     status: supported
     label: Path-scoped .mdc rules, @Docs, & context summarization
-    humanUrl: https://docs.cursor.com/context/rules
+    humanUrl: https://cursor.com/docs/context/rules
     mdUrl: null
   mcp:
     status: supported
     label: .cursor/mcp.json (stdio & Streamable HTTP + OAuth)
-    humanUrl: https://docs.cursor.com/context/model-context-protocol
+    humanUrl: https://cursor.com/docs/context/mcp
     mdUrl: null
   evals:
     status: via_integration
     label: BugBot PR review & workspace test-loop verification
-    humanUrl: https://docs.cursor.com/bugbot
+    humanUrl: https://cursor.com/docs/bugbot
     mdUrl: null
 highlights:
   - title: Project Rules (.cursor/rules/*.mdc)
     category: architecture
-    humanUrl: https://docs.cursor.com/context/rules
+    humanUrl: https://cursor.com/docs/context/rules
     mdUrl: null
     summary: Scoped glob-matched and agent-selected rules replacing legacy monolithic .cursorrules files.
   - title: Model Context Protocol (MCP) in Cursor
     category: agents
-    humanUrl: https://docs.cursor.com/context/model-context-protocol
+    humanUrl: https://cursor.com/docs/context/mcp
     mdUrl: null
     summary: Connect local stdio and remote HTTP MCP servers via .cursor/mcp.json with one-click deep links.
   - title: Background Agents Architecture
     category: agents
-    humanUrl: https://docs.cursor.com/background-agent
+    humanUrl: https://cursor.com/docs/background-agent
     mdUrl: null
     summary: Isolated remote VM environments for asynchronous multi-PR engineering tasks.

@@ -156,4 +156,106 @@ describe('velocity & Atom feed generation', () => {
     expect(xml).toContain('<feed xmlns="http://www.w3.org/2005/Atom">');
     expect(xml).toContain('Compaction &amp; Memory &lt;beta&gt;');
   });
+
+  it('caps monorepo release bursts in feed events to 2 per (provider, day) while preserving raw velocity counts and prioritizing releaseTagPrefix', () => {
+    const burstReleases = [
+      {
+        id: 'r1',
+        providerId: 'vercel-ai-sdk',
+        providerName: 'Vercel AI SDK',
+        repo: 'vercel/ai',
+        tag: '@ai-sdk/zai@2.0.5',
+        title: '@ai-sdk/zai@2.0.5',
+        url: 'https://github.com/vercel/ai/releases/tag/1',
+        publishedAt: '2026-12-15T18:05:00Z',
+        summary: 'Patch',
+      },
+      {
+        id: 'r2',
+        providerId: 'vercel-ai-sdk',
+        providerName: 'Vercel AI SDK',
+        repo: 'vercel/ai',
+        tag: '@ai-sdk/react@2.0.5',
+        title: '@ai-sdk/react@2.0.5',
+        url: 'https://github.com/vercel/ai/releases/tag/2',
+        publishedAt: '2026-12-15T18:04:00Z',
+        summary: 'Patch',
+      },
+      {
+        id: 'r3',
+        providerId: 'vercel-ai-sdk',
+        providerName: 'Vercel AI SDK',
+        repo: 'vercel/ai',
+        tag: 'ai@6.1.0',
+        title: 'ai@6.1.0',
+        url: 'https://github.com/vercel/ai/releases/tag/3',
+        publishedAt: '2026-12-15T18:01:00Z',
+        summary: 'Core SDK release',
+      },
+      {
+        id: 'r4',
+        providerId: 'vercel-ai-sdk',
+        providerName: 'Vercel AI SDK',
+        repo: 'vercel/ai',
+        tag: '@ai-sdk/mcp@1.1.0',
+        title: '@ai-sdk/mcp@1.1.0',
+        url: 'https://github.com/vercel/ai/releases/tag/4',
+        publishedAt: '2026-12-15T18:00:00Z',
+        summary: 'MCP client',
+      },
+    ];
+
+    const burstSnap: ProviderSnapshot = {
+      ...baseSnapshot,
+      providerId: 'vercel-ai-sdk',
+      providerName: 'Vercel AI SDK',
+      syncedAt: '2026-12-15T20:00:00.000Z',
+      releases: burstReleases,
+    };
+
+    const burstReg: ProviderRegistryYaml = {
+      id: 'vercel-ai-sdk',
+      name: 'Vercel AI SDK',
+      category: 'framework',
+      order: 11,
+      tagline: 'AI SDK',
+      docsHomeUrl: 'https://ai-sdk.dev/docs/introduction',
+      canonicalSdks: [
+        {
+          language: 'TypeScript',
+          packageName: 'ai',
+          installCmd: 'npm install ai',
+          repo: 'vercel/ai',
+          releaseTagPrefix: 'ai@',
+          docsUrl: 'https://ai-sdk.dev/docs/introduction',
+        },
+      ],
+      deprecatedTraps: [],
+      capabilities: {
+        prompt_caching: { status: 'supported', label: 'Yes' },
+        tool_calling: { status: 'supported', label: 'Yes' },
+        structured_outputs: { status: 'supported', label: 'Yes' },
+        agents_subagents: { status: 'supported', label: 'Yes' },
+        compaction_context: { status: 'supported', label: 'Yes' },
+        mcp: { status: 'supported', label: 'Yes' },
+        evals: { status: 'supported', label: 'Yes' },
+      },
+      highlights: [],
+    };
+
+    const payload = buildChangesPayload(
+      [burstReg],
+      new Map([['vercel-ai-sdk', burstSnap]]),
+      [],
+      '2026-12-15T20:00:00.000Z',
+    );
+
+    expect(payload.windowSummary.releases7d).toBe(4);
+    const feedReleaseTags = payload.events
+      .filter((e) => e.kind === 'sdk_release')
+      .map((e) => e.tag);
+    expect(feedReleaseTags).toHaveLength(2);
+    expect(feedReleaseTags).toContain('ai@6.1.0');
+    expect(feedReleaseTags).not.toContain('@ai-sdk/react@2.0.5');
+  });
 });

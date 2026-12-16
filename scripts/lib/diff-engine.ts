@@ -213,7 +213,43 @@ export function buildChangesPayload(
 
   velocityByProvider.sort((a, b) => b.total30d - a.total30d || b.indexedDocs - a.indexedDocs);
 
-  const combinedEvents = [...docHistoryEvents, ...releaseEvents, ...highlightEvents].sort((a, b) => {
+  // Prevent monorepo Changeset release bursts from flooding the activity feed:
+  // prioritize canonical releaseTagPrefix matches on the same day, and cap feed releases to 2 per (providerId, YYYY-MM-DD).
+  const preferredPrefixesByProvider = new Map<string, string[]>();
+  for (const reg of registries) {
+    const prefixes = reg.canonicalSdks
+      .map((s) => s.releaseTagPrefix)
+      .filter((p): p is string => Boolean(p));
+    if (prefixes.length > 0) {
+      preferredPrefixesByProvider.set(reg.id, prefixes);
+    }
+  }
+
+  const sortedReleasesForFeed = [...releaseEvents].sort((a, b) => {
+    const dayA = a.timestamp.slice(0, 10);
+    const dayB = b.timestamp.slice(0, 10);
+    if (a.providerId === b.providerId && dayA === dayB) {
+      const prefixes = preferredPrefixesByProvider.get(a.providerId);
+      if (prefixes) {
+        const aPref = prefixes.some((p) => (a.tag ?? '').startsWith(p)) ? 1 : 0;
+        const bPref = prefixes.some((p) => (b.tag ?? '').startsWith(p)) ? 1 : 0;
+        if (aPref !== bPref) return bPref - aPref;
+      }
+    }
+    return Date.parse(b.timestamp) - Date.parse(a.timestamp);
+  });
+
+  const perProviderDayCount = new Map<string, number>();
+  const cappedReleaseEvents: ChangeEvent[] = [];
+  for (const relEv of sortedReleasesForFeed) {
+    const dayBucket = `${relEv.providerId}:${relEv.timestamp.slice(0, 10)}`;
+    const seenCount = perProviderDayCount.get(dayBucket) ?? 0;
+    if (seenCount >= 2) continue;
+    perProviderDayCount.set(dayBucket, seenCount + 1);
+    cappedReleaseEvents.push(relEv);
+  }
+
+  const combinedEvents = [...docHistoryEvents, ...cappedReleaseEvents, ...highlightEvents].sort((a, b) => {
     // Keep genuine timestamped doc diffs and SDK releases ordered newest-first ahead of static curated highlights
     const aIsHighlight = a.kind === 'curated_highlight' ? 1 : 0;
     const bIsHighlight = b.kind === 'curated_highlight' ? 1 : 0;

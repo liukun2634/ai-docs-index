@@ -1,12 +1,9 @@
 {
   "providerId": "cursor",
   "providerName": "Cursor",
-  "syncedAt": "2026-12-16T10:39:00.435Z",
-  "llmsTxtStatus": "domain_mismatch",
-  "llmsTxtUrls": [
-    "https://docs.cursor.com/llms.txt"
-  ],
-  "llmsTxtError": "https://docs.cursor.com/llms.txt redirected to unexpected host (docs.grok.com)",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "llmsTxtStatus": "not_published",
+  "llmsTxtUrls": [],
   "docCount": 0,
   "docs": [],
   "releases": []

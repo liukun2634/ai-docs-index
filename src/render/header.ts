@@ -42,10 +42,18 @@ export function renderHeader(api: ApiPayload, state: UiState, baseUrl: string): 
         </button>
 
         <a
+          href="${esc(baseUrl)}llms.txt"
+          target="_blank"
+          rel="noopener"
+          class="hidden md:inline-flex items-center rounded-lg border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-2.5 py-1.5 font-mono text-[11px] text-emerald-700 dark:text-emerald-300 hover:border-emerald-500/50 shadow-2xs dark:shadow-none transition-colors"
+          title="Machine-readable llms.txt index for coding agents"
+        >llms.txt</a>
+
+        <a
           href="${esc(baseUrl)}api.json"
           target="_blank"
           rel="noopener"
-          class="hidden md:inline-flex items-center rounded-lg border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-2.5 py-1.5 font-mono text-[11px] text-zinc-700 dark:text-zinc-300 hover:border-emerald-500/50 shadow-2xs dark:shadow-none transition-colors"
+          class="hidden md:inline-flex items-center rounded-lg border border-zinc-200/95 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-2.5 py-1.5 font-mono text-[11px] text-zinc-700 dark:text-zinc-300 hover:border-sky-500/50 shadow-2xs dark:shadow-none transition-colors"
           title="Static JSON API"
         >api.json</a>
 

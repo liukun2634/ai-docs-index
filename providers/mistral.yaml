@@ -1,0 +1,78 @@
+id: mistral
+name: Mistral AI
+category: model_lab
+order: 6.5
+tagline: Frontier open & commercial reasoning, coding (Codestral / Devstral), Conversations API, and Managed Agents platform.
+docsHomeUrl: https://docs.mistral.ai
+changelogUrl: https://docs.mistral.ai/resources/changelogs
+llmsTxt:
+  url: https://docs.mistral.ai/llms.txt
+  expectedDomains:
+    - docs.mistral.ai
+  rawMdPattern: Prefix path with /llms/ and append /llms.txt (e.g. docs.mistral.ai/llms/<path>/llms.txt)
+canonicalSdks:
+  - language: Python
+    packageName: mistralai
+    installCmd: pip install mistralai
+    repo: mistralai/client-python
+    docsUrl: https://docs.mistral.ai/getting-started/clients
+    preferredApi: "from mistralai import Mistral -> client.chat.complete(...)"
+  - language: TypeScript
+    packageName: "@mistralai/mistralai"
+    installCmd: npm install @mistralai/mistralai
+    repo: mistralai/client-ts
+    docsUrl: https://docs.mistral.ai/getting-started/clients
+    preferredApi: "new Mistral({ apiKey }) -> client.chat.complete(...)"
+deprecatedTraps:
+  - legacyTarget: Pre-v1 `from mistralai.client import MistralClient` and `ChatMessage` imports
+    severity: critical
+    replacement: Upgrade to `mistralai >= 1.0` and use `from mistralai import Mistral` with `client.chat.complete(...)`
+    reason: "`MistralClient`, `MistralAsyncClient`, and `ChatMessage` were removed in the v1.0 unified SDK rewrite."
+    migrationUrl: https://docs.mistral.ai/getting-started/clients
+capabilities:
+  prompt_caching:
+    status: supported
+    label: Conversations & prefix KV prompt caching
+    humanUrl: https://docs.mistral.ai/inference/conversations/advanced/prompt-caching
+    mdUrl: https://docs.mistral.ai/llms/inference/conversations/advanced/prompt-caching/llms.txt
+  tool_calling:
+    status: supported
+    label: Parallel function calling + built-in Connectors
+    humanUrl: https://docs.mistral.ai/inference/conversations/function-calling
+    mdUrl: https://docs.mistral.ai/llms/inference/conversations/function-calling/llms.txt
+  structured_outputs:
+    status: supported
+    label: Strict JSON Schema response_format & Pydantic parsing
+    humanUrl: https://docs.mistral.ai/inference/conversations/structured-output
+    mdUrl: https://docs.mistral.ai/llms/inference/conversations/structured-output/llms.txt
+  agents_subagents:
+    status: supported
+    label: Mistral Studio Managed Agents, Vibe CLI, & sandboxes
+    humanUrl: https://docs.mistral.ai/studio/agents
+    mdUrl: https://docs.mistral.ai/llms/studio/agents/llms.txt
+  compaction_context:
+    status: supported
+    label: Stateful Conversations & Managed Agent session history
+    humanUrl: https://docs.mistral.ai/studio/agents/learn/sessions
+    mdUrl: https://docs.mistral.ai/llms/studio/agents/learn/sessions/llms.txt
+  mcp:
+    status: supported
+    label: Native MCP Connectors & Studio MCP server integration
+    humanUrl: https://docs.mistral.ai/studio/agents/learn/agent/connectors
+    mdUrl: https://docs.mistral.ai/llms/studio/agents/learn/agent/connectors/llms.txt
+  evals:
+    status: supported
+    label: Observability traces, datasets, & Evaluations API
+    humanUrl: https://docs.mistral.ai/api/endpoint/beta/observability/evaluations
+    mdUrl: https://docs.mistral.ai/llms/api/endpoint/beta/observability/evaluations/llms.txt
+highlights:
+  - title: Managed Agents, Sandboxes & Hooks Architecture
+    category: agents
+    humanUrl: https://docs.mistral.ai/studio/agents/learn
+    mdUrl: https://docs.mistral.ai/llms/studio/agents/learn/llms.txt
+    summary: Build stateful agents with Linux sandboxes, lifecycle hooks, guardrails, and MCP connectors.
+  - title: Prompt Caching in Mistral Inference & Conversations
+    category: architecture
+    humanUrl: https://docs.mistral.ai/inference/conversations/advanced/prompt-caching
+    mdUrl: https://docs.mistral.ai/llms/inference/conversations/advanced/prompt-caching/llms.txt
+    summary: Maximize cache reuse across multi-turn conversations, system instructions, and tool definitions.

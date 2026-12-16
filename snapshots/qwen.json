@@ -1,7 +1,7 @@
 {
   "providerId": "qwen",
   "providerName": "Qwen (Alibaba)",
-  "syncedAt": "2026-12-16T10:39:00.435Z",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
   "llmsTxtStatus": "not_published",
   "llmsTxtUrls": [],
   "docCount": 0,
@@ -16,7 +16,7 @@
       "title": "Qwen-Agent v0.0.26",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.26",
       "publishedAt": "2025-05-29T09:36:00Z",
-      "summary": "- bugfix: support set sse_read_timeout and automatic reconnection for mcp"
+      "summary": "bugfix: support set sse_read_timeout and automatic reconnection for mcp"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.25",
@@ -27,7 +27,7 @@
       "title": "Qwen-Agent v0.0.25",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.25",
       "publishedAt": "2025-05-22T10:29:30Z",
-      "summary": "- support streamable-http for mcp - change license to apache 2.0"
+      "summary": "support streamable-http for mcp change license to apache 2.0"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.24",
@@ -38,7 +38,7 @@
       "title": "Qwen-Agent v0.0.24",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.24",
       "publishedAt": "2025-05-19T11:19:10Z",
-      "summary": "- allow tool response to be empty string - add a fallback for invalid tool call output - support resource in mcp server as tool - support transformers models, audio input, and f..."
+      "summary": "allow tool response to be empty string add a fallback for invalid tool call output support resource in mcp server as tool support transformers models, audio input, and fix openvino"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.23",
@@ -49,7 +49,7 @@
       "title": "Qwen-Agent v0.0.23",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.23",
       "publishedAt": "2025-05-16T04:48:21Z",
-      "summary": "- fix missing dashscope api_key after creating fncall_agent with qwen3"
+      "summary": "fix missing dashscope api_key after creating fncall_agent with qwen3"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.22",
@@ -60,7 +60,62 @@
       "title": "Qwen-Agent v0.0.22",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.22",
       "publishedAt": "2025-05-08T13:21:46Z",
-      "summary": "- add Qwen3 examples and MCP cookbooks - change keygen model in rag - bugfix: pass reasoning_content to oai interface"
+      "summary": "add Qwen3 examples and MCP cookbooks change keygen model in rag bugfix: pass reasoning_content to oai interface"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.21",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.21",
+      "title": "Qwen-Agent v0.0.21",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.21",
+      "publishedAt": "2025-05-01T18:36:04Z",
+      "summary": "add qwen3 example fix bug of typewriter_print for code_interpreter"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.20",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.20",
+      "title": "Qwen-Agent v0.0.20",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.20",
+      "publishedAt": "2025-04-28T17:42:00Z",
+      "summary": "fix mcp dangling processes add truncation for function role set QWEN_AGENT_MAX_LLM_CALL_PER_RUN=20, QWEN_AGENT_DEFAULT_MAX_INPUT_TOKENS=58k"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.18",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.18",
+      "title": "Qwen-Agent v0.0.18",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.18",
+      "publishedAt": "2025-04-01T08:51:47Z",
+      "summary": "llm: Add omni support gui: Modify the dependency version of gradio"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.17",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.17",
+      "title": "Qwen-Agent v0.0.17",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.17",
+      "publishedAt": "2025-03-30T12:47:02Z",
+      "summary": "Adjust MCP as an optional dependency Modify some search strategy in RAG"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.16",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.16",
+      "title": "Qwen-Agent v0.0.16",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.16",
+      "publishedAt": "2025-03-18T09:06:32Z",
+      "summary": "Add reasoning_content filed to Message Adjust the default Function Call template Add a function to assist in printing streaming str response on the terminal"
     }
   ]
 }

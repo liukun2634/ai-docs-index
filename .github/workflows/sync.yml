@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: sync-ai-docs-index
@@ -34,6 +36,8 @@ jobs:
         run: npm run sync
 
       - name: Validate unit tests & production build
+        env:
+          BASE_PATH: /ai-docs-index/
         run: |
           npm test
           npm run build:pages
@@ -42,10 +46,33 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add snapshots/ public/api.json public/changes.json public/feed.xml
+          git add snapshots/ public/api.json public/changes.json public/feed.xml public/llms.txt
           if git diff --cached --quiet; then
             echo "No snapshot or feed changes detected."
           else
             git commit -m "chore(sync): update live llms.txt snapshots and SDK release feeds"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: sync
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

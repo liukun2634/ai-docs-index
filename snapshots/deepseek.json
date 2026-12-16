@@ -1,12 +1,9 @@
 {
   "providerId": "deepseek",
   "providerName": "DeepSeek",
-  "syncedAt": "2026-12-16T10:39:00.435Z",
-  "llmsTxtStatus": "unreachable",
-  "llmsTxtUrls": [
-    "https://api-docs.deepseek.com/llms.txt"
-  ],
-  "llmsTxtError": "https://api-docs.deepseek.com/llms.txt returned HTTP 404",
+  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "llmsTxtStatus": "not_published",
+  "llmsTxtUrls": [],
   "docCount": 0,
   "docs": [],
   "releases": []

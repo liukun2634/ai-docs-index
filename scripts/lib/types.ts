@@ -23,6 +23,7 @@ export interface CanonicalSdk {
   packageName: string;
   installCmd: string;
   repo?: string;
+  releaseTagPrefix?: string;
   docsUrl: string;
   preferredApi?: string;
   latestVersion?: string;

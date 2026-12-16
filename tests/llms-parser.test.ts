@@ -13,7 +13,7 @@ describe('providers/*.yaml registry validation', () => {
   it('parses all curated YAML provider files cleanly with all 7 capability columns', async () => {
     const providersDir = path.resolve(process.cwd(), 'providers');
     const files = (await readdir(providersDir)).filter((f) => f.endsWith('.yaml'));
-    expect(files.length).toBeGreaterThanOrEqual(12);
+    expect(files.length).toBe(16);
 
     const requiredKeys: CapabilityKey[] = [
       'prompt_caching',
@@ -79,6 +79,30 @@ describe('deriveHumanAndMdUrls', () => {
       url: 'https://modelcontextprotocol.io/specification/2026-07-28/basic/transports',
       mdUrl: 'https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/index.md',
     });
+
+    expect(deriveHumanAndMdUrls('https://ai-sdk.dev/docs/agents/overview')).toEqual({
+      url: 'https://ai-sdk.dev/docs/agents/overview',
+      mdUrl: 'https://ai-sdk.dev/docs/agents/overview.md',
+    });
+
+    expect(
+      deriveHumanAndMdUrls(
+        'https://docs.mistral.ai/llms/inference/conversations/function-calling/llms.txt',
+      ),
+    ).toEqual({
+      url: 'https://docs.mistral.ai/inference/conversations/function-calling',
+      mdUrl: 'https://docs.mistral.ai/llms/inference/conversations/function-calling/llms.txt',
+    });
+
+    expect(
+      deriveHumanAndMdUrls(
+        'https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview',
+      ),
+    ).toEqual({
+      url: 'https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview',
+      mdUrl:
+        'https://docs.github.com/api/article/body?pathname=%2Fen%2Fcopilot%2Fhow-tos%2Fcopilot-cli%2Fuse-copilot-cli%2Foverview',
+    });
   });
 });
 
@@ -126,5 +150,59 @@ describe('parseLlmsTxt', () => {
       section: 'Core Guides › Advanced',
       description: 'Isolate context windows.',
     });
+  });
+
+  it('parses YAML frontmatter doc bundles (ai-sdk.dev style) while ignoring inline body bullets and standalone horizontal rules', () => {
+    const bundleSample = `
+# AI SDK Full Bundle
+
+---
+title: "Tools and Tool Calling"
+description: Learn how to define Zod tools and multi-step loops.
+url: "https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling"
+docs_index: /llms.txt
+---
+
+Here is the full article body:
+- [Unrelated External Link](https://www.promptingguide.ai/techniques): Should NOT be indexed from prose body!
+
+---
+title: Building Agents
+description: Build ToolLoopAgent workflows.
+url: "https://ai-sdk.dev/docs/agents/overview"
+---
+
+More article body text.
+`;
+
+    const docs = parseLlmsTxt(bundleSample, 'https://ai-sdk.dev/llms.txt');
+    expect(docs).toHaveLength(2);
+    expect(docs[0]).toEqual({
+      title: 'Building Agents',
+      url: 'https://ai-sdk.dev/docs/agents/overview',
+      mdUrl: 'https://ai-sdk.dev/docs/agents/overview.md',
+      section: 'agents',
+      description: 'Build ToolLoopAgent workflows.',
+    });
+    expect(docs[1]).toEqual({
+      title: 'Tools and Tool Calling',
+      url: 'https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling',
+      mdUrl: 'https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling.md',
+      section: 'ai-sdk-core',
+      description: 'Learn how to define Zod tools and multi-step loops.',
+    });
+
+    // Standalone Markdown horizontal rule (---) should not suppress standard link list parsing
+    const hrListSample = `
+# Pydantic AI
+
+---
+
+## Core Concepts
+- [Structured Output](https://pydantic.dev/docs/ai/core-concepts/output/index.md): Validated outputs.
+`;
+    const hrDocs = parseLlmsTxt(hrListSample, 'https://ai.pydantic.dev/llms.txt');
+    expect(hrDocs).toHaveLength(1);
+    expect(hrDocs[0].url).toBe('https://pydantic.dev/docs/ai/core-concepts/output');
   });
 });

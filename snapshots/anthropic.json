@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1166,
+  "docCount": 1215,
   "docs": [
     {
       "title": "Additional resources",
@@ -141,6 +141,202 @@
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector.md",
       "section": "English › Messages"
+    },
+    {
+      "title": "Add a server",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/add-a-server",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/add-a-server.md",
+      "section": "English › Messages",
+      "description": "Add an MCP server to a tunnel in Claude Enterprise"
+    },
+    {
+      "title": "Apply a change",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/apply-a-change",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/apply-a-change.md",
+      "section": "English › Messages",
+      "description": "Apply a change to an MCP tunnel in Claude Enterprise"
+    },
+    {
+      "title": "Certificate requirements",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificate-requirements",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificate-requirements.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel certificate requirements in Claude Enterprise"
+    },
+    {
+      "title": "Your own certificates",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificates",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificates.md",
+      "section": "English › Messages",
+      "description": "Your own certificates for MCP tunnels in Claude Enterprise"
+    },
+    {
+      "title": "Check a tunnel",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/check-a-tunnel",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/check-a-tunnel.md",
+      "section": "English › Messages",
+      "description": "Check an MCP tunnel in Claude Enterprise"
+    },
+    {
+      "title": "Configuration",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/configuration",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/configuration.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel stack configuration in Claude Enterprise"
+    },
+    {
+      "title": "Wrong domain or ID",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/correct-a-domain-or-id",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/correct-a-domain-or-id.md",
+      "section": "English › Messages",
+      "description": "Wrong MCP tunnel domain or ID in Claude Enterprise"
+    },
+    {
+      "title": "Forward proxy",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/forward-proxy",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/forward-proxy.md",
+      "section": "English › Messages",
+      "description": "Set up a forward proxy for an MCP tunnel in Claude Enterprise"
+    },
+    {
+      "title": "Limits and credentials",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/limits",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/limits.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel limits and credentials in Claude Enterprise"
+    },
+    {
+      "title": "Expiry and renewal",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/maintain",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/maintain.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel expiry and renewal in Claude Enterprise"
+    },
+    {
+      "title": "Your server certificate",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/manage-your-certificates",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/manage-your-certificates.md",
+      "section": "English › Messages",
+      "description": "Add, check, and renew your own MCP tunnel certificates in Claude Enterprise"
+    },
+    {
+      "title": "Migration from earlier releases",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/migration",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/migration.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel migration in Claude Enterprise"
+    },
+    {
+      "title": "Network requirements",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/network-requirements",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/network-requirements.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel network requirements in Claude Enterprise"
+    },
+    {
+      "title": "OAuth sign-in",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/oauth",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/oauth.md",
+      "section": "English › Messages",
+      "description": "Set up OAuth sign-in through an MCP tunnel in Claude Enterprise"
+    },
+    {
+      "title": "How it works",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/overview",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/overview.md",
+      "section": "English › Messages",
+      "description": "MCP tunnels in Claude Enterprise"
+    },
+    {
+      "title": "Releases",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/releases",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/releases.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel releases in Claude Enterprise"
+    },
+    {
+      "title": "Remove a tunnel",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/remove-a-tunnel",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/remove-a-tunnel.md",
+      "section": "English › Messages",
+      "description": "Remove an MCP tunnel in Claude Enterprise"
+    },
+    {
+      "title": "Setup repairs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel setup repairs in Claude Enterprise"
+    },
+    {
+      "title": "Connect token",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-a-connect-token",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-a-connect-token.md",
+      "section": "English › Messages",
+      "description": "Replace an MCP tunnel connect token in Claude Enterprise"
+    },
+    {
+      "title": "CA",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-the-ca",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-the-ca.md",
+      "section": "English › Messages",
+      "description": "Replace an MCP tunnel CA in Claude Enterprise"
+    },
+    {
+      "title": "Compromised tunnel",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-compromise",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-compromise.md",
+      "section": "English › Messages",
+      "description": "Respond to a compromised MCP tunnel in Claude Enterprise"
+    },
+    {
+      "title": "Leaked credential",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-leak",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-leak.md",
+      "section": "English › Messages",
+      "description": "Respond to a leaked MCP tunnel credential in Claude Enterprise"
+    },
+    {
+      "title": "Security model",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/security",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/security.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel security model in Claude Enterprise"
+    },
+    {
+      "title": "With Docker Compose",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup-docker-compose",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup-docker-compose.md",
+      "section": "English › Messages",
+      "description": "Set up an MCP tunnel in Claude Enterprise with Docker Compose"
+    },
+    {
+      "title": "With Helm",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup.md",
+      "section": "English › Messages",
+      "description": "Set up an MCP tunnel in Claude Enterprise with Helm"
+    },
+    {
+      "title": "Several clusters or hosts",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/several-installs",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/several-installs.md",
+      "section": "English › Messages",
+      "description": "MCP tunnels on several clusters or hosts in Claude Enterprise"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "MCP tunnel troubleshooting in Claude Enterprise"
+    },
+    {
+      "title": "How it works",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-platform/overview",
+      "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-platform/overview.md",
+      "section": "English › Messages",
+      "description": "MCP tunnels on Claude Platform"
     },
     {
       "title": "Architecture and components",
@@ -4618,6 +4814,72 @@
       "section": "English › API Reference"
     },
     {
+      "title": "Telemetry Destinations",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Create a Telemetry Destination",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/create",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/create.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Delete a Telemetry Destination",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/delete",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/delete.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "List Telemetry Destinations",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/list",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/list.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Retrieve a Telemetry Destination",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/retrieve",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/retrieve.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Test a Telemetry Destination",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/test",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/test.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Update a Telemetry Destination",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/update",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/update.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Workspaces",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Add a Telemetry Destination Workspace",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces/add",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces/add.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "List Telemetry Destination Workspaces",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces/list",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces/list.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Remove a Telemetry Destination Workspace",
+      "url": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces/remove",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/telemetry_destinations/workspaces/remove.md",
+      "section": "English › API Reference"
+    },
+    {
       "title": "Users",
       "url": "https://platform.claude.com/docs/en/api/organization/users",
       "mdUrl": "https://platform.claude.com/docs/en/api/organization/users.md",
@@ -5435,6 +5697,13 @@
       "description": "Ruby SDK"
     },
     {
+      "title": "Rust (beta)",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust",
+      "mdUrl": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust.md",
+      "section": "English › SDKs, CLI, and libraries",
+      "description": "Rust SDK"
+    },
+    {
       "title": "Get started",
       "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
       "mdUrl": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform.md",
@@ -5873,6 +6142,13 @@
       "section": "English › Admin"
     },
     {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api-troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api-troubleshooting.md",
+      "section": "English › Admin",
+      "description": "Safety Cases API troubleshooting"
+    },
+    {
       "title": "Safety Cases API",
       "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/safety-cases-api.md",
@@ -6027,6 +6303,62 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/overview.md",
       "section": "English › Admin",
       "description": "Claude Platform OAuth"
+    },
+    {
+      "title": "Connector testing",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-from-your-connector-test",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-from-your-connector-test.md",
+      "section": "English › Admin",
+      "description": "Test and turn on sign-up from your connector (EAP)"
+    },
+    {
+      "title": "From your connector",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-from-your-connector",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-from-your-connector.md",
+      "section": "English › Admin",
+      "description": "Let people sign up from your connector (EAP)"
+    },
+    {
+      "title": "Sign-in connections",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-connections",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-connections.md",
+      "section": "English › Admin",
+      "description": "Sign-in connections (EAP)"
+    },
+    {
+      "title": "How to sign users in",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-flow",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-flow.md",
+      "section": "English › Admin",
+      "description": "How to sign users in (EAP)"
+    },
+    {
+      "title": "ID token signatures",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-id-token-signatures",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-id-token-signatures.md",
+      "section": "English › Admin",
+      "description": "Verify ID token signatures (EAP)"
+    },
+    {
+      "title": "Scopes, tokens, and claims",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-scopes-tokens-and-claims",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-scopes-tokens-and-claims.md",
+      "section": "English › Admin",
+      "description": "Sign-in scopes, tokens, and claims (EAP)"
+    },
+    {
+      "title": "Setup",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-setup",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-setup.md",
+      "section": "English › Admin",
+      "description": "Set up your sign-in app (EAP)"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude.md",
+      "section": "English › Admin",
+      "description": "Let people sign in with Claude (EAP)"
     },
     {
       "title": "Overview",
@@ -7272,16 +7604,93 @@
     }
   ],
   "sdkVersions": {
-    "python": "2.21.0",
-    "typescript": "1.21.0",
-    "go": "2.23.0",
-    "java": "3.22.0",
-    "ruby": "2.21.0",
-    "csharp": "13.21.0",
-    "php": "1.21.0",
-    "cli": "2.20.0"
+    "python": "2.22.0",
+    "typescript": "1.22.0",
+    "go": "2.24.0",
+    "java": "3.23.0",
+    "ruby": "2.22.0",
+    "csharp": "13.22.0",
+    "php": "1.22.0",
+    "cli": "2.21.0"
   },
   "releases": [
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.2",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "google-cloud-sdk-v1.2.2",
+      "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
+      "publishedAt": "2026-12-16T16:44:10Z",
+      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.2",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "aws-sdk-v1.2.2",
+      "title": "anthropic-sdk-typescript aws-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2",
+      "publishedAt": "2026-12-16T16:44:06Z",
+      "summary": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS c..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.2",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "foundry-sdk-v1.2.2",
+      "title": "anthropic-sdk-typescript foundry-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
+      "publishedAt": "2026-12-16T16:44:02Z",
+      "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "bedrock-sdk-v1.4.0",
+      "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
+      "publishedAt": "2026-12-16T16:43:59Z",
+      "summary": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `Ant..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.2",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "vertex-sdk-v1.2.2",
+      "title": "anthropic-sdk-typescript vertex-sdk-v1.2.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.2",
+      "publishedAt": "2026-12-16T16:43:55Z",
+      "summary": "### Chores * **internal:** remove unused dev dependencies"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.22.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "sdk-v1.22.0",
+      "title": "anthropic-sdk-typescript sdk-v1.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.22.0",
+      "publishedAt": "2026-12-16T16:43:51Z",
+      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetr..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.22.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.22.0",
+      "title": "anthropic-sdk-python v2.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "publishedAt": "2026-12-16T16:42:17Z",
+      "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetr..."
+    },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.1",
       "providerId": "anthropic",
@@ -7291,7 +7700,7 @@
       "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:13:09Z",
-      "summary": "Chores internal: tidy tests and tool configs"
+      "summary": "### Chores * **internal:** tidy tests and tool configs"
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.1",
@@ -7302,7 +7711,7 @@
       "title": "anthropic-sdk-typescript aws-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:13:05Z",
-      "summary": "Chores internal: tidy tests and tool configs"
+      "summary": "### Chores * **internal:** tidy tests and tool configs"
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.1",
@@ -7313,7 +7722,7 @@
       "title": "anthropic-sdk-typescript foundry-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:13:02Z",
-      "summary": "Chores internal: tidy tests and tool configs Documentation readme: pass a resource name, not a hostname, as resource The examples passed a hostname, which the client would turn ..."
+      "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.3.1",
@@ -7324,7 +7733,7 @@
       "title": "anthropic-sdk-typescript bedrock-sdk-v1.3.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
       "publishedAt": "2026-12-14T20:12:58Z",
-      "summary": "Chores internal: tidy tests and tool configs"
+      "summary": "### Chores * **internal:** tidy tests and tool configs"
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.1",
@@ -7335,7 +7744,7 @@
       "title": "anthropic-sdk-typescript vertex-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:12:54Z",
-      "summary": "Bug Fixes vertex: avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an APIConnectionError . Chores internal: tidy ..."
+      "summary": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.21.0",
@@ -7346,7 +7755,7 @@
       "title": "anthropic-sdk-typescript sdk-v1.21.0",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
       "publishedAt": "2026-12-14T20:12:50Z",
-      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha..."
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.21.0",
@@ -7357,7 +7766,7 @@
       "title": "anthropic-sdk-python v2.21.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
       "publishedAt": "2026-12-14T20:12:18Z",
-      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha..."
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.20.0",
@@ -7368,7 +7777,7 @@
       "title": "anthropic-sdk-typescript sdk-v1.20.0",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
       "publishedAt": "2026-12-10T18:11:12Z",
-      "summary": "Features api: add claude.ai Project filtering and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filt..."
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:*..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.20.0",
@@ -7379,18 +7788,7 @@
       "title": "anthropic-sdk-python v2.20.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
       "publishedAt": "2026-12-10T18:10:09Z",
-      "summary": "Features api: add claude.ai Project filtering and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filt..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "google-cloud-sdk-v1.2.0",
-      "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.0",
-      "publishedAt": "2026-12-09T18:49:45Z",
-      "summary": "Features support importing package.json from each package Bug Fixes google-cloud: send compliance routes to the organization endpoint"
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:*..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.0",
@@ -7401,7 +7799,7 @@
       "title": "anthropic-sdk-typescript vertex-sdk-v1.2.0",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
       "publishedAt": "2026-12-09T18:49:29Z",
-      "summary": "Features support importing package.json from each package"
+      "summary": "### Features * support importing package.json from each package"
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.19.0",
@@ -7412,7 +7810,7 @@
       "title": "anthropic-sdk-typescript sdk-v1.19.0",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
       "publishedAt": "2026-12-09T18:49:25Z",
-      "summary": "Features api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools . Managed Agents gains asy..."
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed A..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.19.0",
@@ -7423,7 +7821,7 @@
       "title": "anthropic-sdk-python v2.19.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
       "publishedAt": "2026-12-09T18:49:16Z",
-      "summary": "Features api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools . Managed Agents gains asy..."
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed A..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.18.0",
@@ -7434,7 +7832,7 @@
       "title": "anthropic-sdk-python v2.18.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
       "publishedAt": "2026-12-07T18:36:26Z",
-      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer s..."
+      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles reso..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.17.0",
@@ -7445,7 +7843,7 @@
       "title": "anthropic-sdk-python v2.17.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
       "publishedAt": "2026-12-03T18:31:03Z",
-      "summary": "Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dro..."
+      "summary": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code ### Bug Fixes * **cl..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.16.0",
@@ -7456,7 +7854,7 @@
       "title": "anthropic-sdk-python v2.16.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
       "publishedAt": "2026-12-01T16:38:55Z",
-      "summary": "Features api: add support for Claude Managed Agents on Amazon Bedrock api: add the storage_not_ready error code tools: add max_concurrent_calls to the session tool runner and th..."
+      "summary": "### Features * **api:** add support for Claude Managed Agents on Amazon Bedrock * **api:** add the storage_not_ready error code * **tools:** add `max_concurrent_calls` to the se..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.15.0",
@@ -7467,7 +7865,7 @@
       "title": "anthropic-sdk-python v2.15.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
       "publishedAt": "2026-11-30T19:30:21Z",
-      "summary": "Features api: add api_key_requester_unconfirmed error code to the Admin API api: add error codes for cost report size limits api: add the user_profile_cleared error code to work..."
+      "summary": "### Features * **api:** add api_key_requester_unconfirmed error code to the Admin API * **api:** add error codes for cost report size limits * **api:** add the user_profile_clea..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.14.0",
@@ -7478,7 +7876,7 @@
       "title": "anthropic-sdk-python v2.14.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
       "publishedAt": "2026-11-24T21:00:57Z",
-      "summary": "Features api: add Google-managed data controls for Google Cloud projects api: add Google-managed data controls for user profiles api: add support for compliance review cases, no..."
+      "summary": "### Features * **api:** add Google-managed data controls for Google Cloud projects * **api:** add Google-managed data controls for user profiles * **api:** add support for compl..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.13.0",
@@ -7489,7 +7887,7 @@
       "title": "anthropic-sdk-python v2.13.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
       "publishedAt": "2026-11-23T18:34:26Z",
-      "summary": "Features api: add an error code to Message Batches creation api: add External Storage to the Admin API beta api: add webhook events for external storage failure and recovery Bug..."
+      "summary": "### Features * **api:** add an error code to Message Batches creation * **api:** add External Storage to the Admin API beta * **api:** add webhook events for external storage fa..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.12.0",
@@ -7500,7 +7898,51 @@
       "title": "anthropic-sdk-python v2.12.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
       "publishedAt": "2026-11-20T15:56:21Z",
-      "summary": "Features api: add the image_dimensions_too_large error code Bug Fixes bedrock: send the user profile ID in the request body Amazon Bedrock reads user_profile_id from the request..."
+      "summary": "### Features * **api:** add the image_dimensions_too_large error code ### Bug Fixes * **bedrock:** send the user profile ID in the request body Amazon Bedrock reads `user_profil..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.11.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.11.0",
+      "title": "anthropic-sdk-python v2.11.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
+      "publishedAt": "2026-11-19T19:14:21Z",
+      "summary": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Bug Fixes * **client..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.10.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.10.0",
+      "title": "anthropic-sdk-python v2.10.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
+      "publishedAt": "2026-11-17T18:28:13Z",
+      "summary": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes f..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.9.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.9.0",
+      "title": "anthropic-sdk-python v2.9.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0",
+      "publishedAt": "2026-11-16T16:47:17Z",
+      "summary": "### Features * **api:** add source and error codes to the RBAC Role read endpoints * **api:** add Update Bundle, which sets a Claude Tag Bundle's instructions, and return instru..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.8.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.8.0",
+      "title": "anthropic-sdk-python v2.8.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
+      "publishedAt": "2026-11-10T16:32:58Z",
+      "summary": "### Features * **api:** add Claude Tag metrics to the analytics summaries and users reports * **api:** add reply_mode to Claude Tag Slack channel settings ### Bug Fixes * **bedr..."
     }
   ]
 }

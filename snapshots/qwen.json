@@ -1,7 +1,7 @@
 {
   "providerId": "qwen",
   "providerName": "Qwen (Alibaba)",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "not_published",
   "llmsTxtUrls": [],
   "docCount": 0,
@@ -16,7 +16,7 @@
       "title": "Qwen-Agent v0.0.26",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.26",
       "publishedAt": "2025-05-29T09:36:00Z",
-      "summary": "bugfix: support set sse_read_timeout and automatic reconnection for mcp"
+      "summary": "- bugfix: support set sse_read_timeout and automatic reconnection for mcp"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.25",
@@ -27,7 +27,7 @@
       "title": "Qwen-Agent v0.0.25",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.25",
       "publishedAt": "2025-05-22T10:29:30Z",
-      "summary": "support streamable-http for mcp change license to apache 2.0"
+      "summary": "- support streamable-http for mcp - change license to apache 2.0"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.24",
@@ -38,7 +38,7 @@
       "title": "Qwen-Agent v0.0.24",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.24",
       "publishedAt": "2025-05-19T11:19:10Z",
-      "summary": "allow tool response to be empty string add a fallback for invalid tool call output support resource in mcp server as tool support transformers models, audio input, and fix openvino"
+      "summary": "- allow tool response to be empty string - add a fallback for invalid tool call output - support resource in mcp server as tool - support transformers models, audio input, and f..."
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.23",
@@ -49,7 +49,7 @@
       "title": "Qwen-Agent v0.0.23",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.23",
       "publishedAt": "2025-05-16T04:48:21Z",
-      "summary": "fix missing dashscope api_key after creating fncall_agent with qwen3"
+      "summary": "- fix missing dashscope api_key after creating fncall_agent with qwen3"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.22",
@@ -60,7 +60,7 @@
       "title": "Qwen-Agent v0.0.22",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.22",
       "publishedAt": "2025-05-08T13:21:46Z",
-      "summary": "add Qwen3 examples and MCP cookbooks change keygen model in rag bugfix: pass reasoning_content to oai interface"
+      "summary": "- add Qwen3 examples and MCP cookbooks - change keygen model in rag - bugfix: pass reasoning_content to oai interface"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.21",
@@ -71,7 +71,7 @@
       "title": "Qwen-Agent v0.0.21",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.21",
       "publishedAt": "2025-05-01T18:36:04Z",
-      "summary": "add qwen3 example fix bug of typewriter_print for code_interpreter"
+      "summary": "- add qwen3 example - fix bug of typewriter_print for code_interpreter"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.20",
@@ -82,7 +82,7 @@
       "title": "Qwen-Agent v0.0.20",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.20",
       "publishedAt": "2025-04-28T17:42:00Z",
-      "summary": "fix mcp dangling processes add truncation for function role set QWEN_AGENT_MAX_LLM_CALL_PER_RUN=20, QWEN_AGENT_DEFAULT_MAX_INPUT_TOKENS=58k"
+      "summary": "- fix mcp dangling processes - add truncation for function role - set QWEN_AGENT_MAX_LLM_CALL_PER_RUN=20, QWEN_AGENT_DEFAULT_MAX_INPUT_TOKENS=58k"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.18",
@@ -93,7 +93,7 @@
       "title": "Qwen-Agent v0.0.18",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.18",
       "publishedAt": "2025-04-01T08:51:47Z",
-      "summary": "llm: Add omni support gui: Modify the dependency version of gradio"
+      "summary": "- llm: Add omni support - gui: Modify the dependency version of gradio"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.17",
@@ -104,7 +104,7 @@
       "title": "Qwen-Agent v0.0.17",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.17",
       "publishedAt": "2025-03-30T12:47:02Z",
-      "summary": "Adjust MCP as an optional dependency Modify some search strategy in RAG"
+      "summary": "- Adjust MCP as an optional dependency - Modify some search strategy in RAG"
     },
     {
       "id": "release:QwenLM/Qwen-Agent:v0.0.16",
@@ -115,7 +115,62 @@
       "title": "Qwen-Agent v0.0.16",
       "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.16",
       "publishedAt": "2025-03-18T09:06:32Z",
-      "summary": "Add reasoning_content filed to Message Adjust the default Function Call template Add a function to assist in printing streaming str response on the terminal"
+      "summary": "- Add reasoning_content filed to Message - Adjust the default Function Call template - Add a function to assist in printing streaming str response on the terminal"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.15",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.15",
+      "title": "Qwen-Agent v0.0.15",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.15",
+      "publishedAt": "2024-12-13T06:58:11Z",
+      "summary": "- support optional image prefix for vl fn-call - support video understanding"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.14",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.14",
+      "title": "Qwen-Agent v0.0.14",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.14",
+      "publishedAt": "2024-12-12T07:58:39Z",
+      "summary": "- support completion interface for oai - add qwen-audio support and support env for default settings - rm upload image prefix"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.13",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.13",
+      "title": "Qwen-Agent v0.0.13",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.13",
+      "publishedAt": "2024-12-04T08:19:09Z",
+      "summary": "- update modelscope_studio version and fix Windows encoding issues"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.12",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.12",
+      "title": "Qwen-Agent v0.0.12",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.12",
+      "publishedAt": "2024-12-03T06:38:40Z",
+      "summary": "- upgrade gui to gradio 5 based"
+    },
+    {
+      "id": "release:QwenLM/Qwen-Agent:v0.0.11",
+      "providerId": "qwen",
+      "providerName": "Qwen (Alibaba)",
+      "repo": "QwenLM/Qwen-Agent",
+      "tag": "v0.0.11",
+      "title": "Qwen-Agent v0.0.11",
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.11",
+      "publishedAt": "2024-11-29T08:46:45Z",
+      "summary": "- fix signal conflicts in code interpreter - support nous tool-call prompt"
     }
   ]
 }

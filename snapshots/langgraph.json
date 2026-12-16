@@ -1,7 +1,7 @@
 {
   "providerId": "langgraph",
   "providerName": "LangGraph",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://langchain-ai.github.io/langgraph/llms.txt"
@@ -269,6 +269,28 @@
   ],
   "releases": [
     {
+      "id": "release:langchain-ai/langgraph:1.3.4",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "1.3.4",
+      "title": "langgraph langgraph==1.3.4",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+      "publishedAt": "2026-12-16T17:53:02Z",
+      "summary": "Changes since 1.3.3 * release(langgraph): 1.3.4 (#10208) * release(checkpoint): 4.4.1 (#10207) * feat(langgraph): deprecate `step_timeout` on `invoke()` and `stream()` (#10205) ..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:checkpoint==4.4.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpoint==4.4.1",
+      "title": "langgraph langgraph-checkpoint==4.4.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+      "publishedAt": "2026-12-16T17:15:24Z",
+      "summary": "Changes since checkpoint==4.4.0 * release(checkpoint): 4.4.1 (#10207) * fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)"
+    },
+    {
       "id": "release:langchain-ai/langgraph:cli==0.5.2",
       "providerId": "langgraph",
       "providerName": "LangGraph",
@@ -277,7 +299,7 @@
       "title": "langgraph langgraph-cli==0.5.2",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
       "publishedAt": "2026-12-15T17:57:10Z",
-      "summary": "Changes since cli==0.5.1 release(cli): 0.5.2 ( #10190 ) fix(cli): patch minimatch in JavaScript examples ( #10178 ) chore(cli): add deprecation warning for langgraph up and bill..."
+      "summary": "Changes since cli==0.5.1 * release(cli): 0.5.2 (#10190) * fix(cli): patch minimatch in JavaScript examples (#10178) * chore(cli): add deprecation warning for`langgraph up` and b..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.2",
@@ -286,9 +308,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph-cli@1.10.2",
       "title": "langgraphjs @langchain/langgraph-cli@1.10.2",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-cli%401.10.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.2",
       "publishedAt": "2026-12-15T02:03:54Z",
-      "summary": "Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-api@1.10.2"
+      "summary": "### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-api@1..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/react@2.1.1",
@@ -297,9 +319,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/react@2.1.1",
       "title": "langgraphjs @langchain/react@2.1.1",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Freact%402.1.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.1.1",
       "publishedAt": "2026-12-15T02:03:51Z",
-      "summary": "Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-sdk@1.18.3"
+      "summary": "### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-sdk@1..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-api@1.10.2",
@@ -308,9 +330,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph-api@1.10.2",
       "title": "langgraphjs @langchain/langgraph-api@1.10.2",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-api%401.10.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-api%401.10.2",
       "publishedAt": "2026-12-15T02:03:48Z",
-      "summary": "Patch Changes #3602 cf5894b Thanks @eliornl ! - The warning for the deprecated thread stream routes no longer sends @langchain/vue , @langchain/svelte and @langchain/angular 1.x..."
+      "summary": "### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.3",
@@ -319,9 +341,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph-sdk@1.18.3",
       "title": "langgraphjs @langchain/langgraph-sdk@1.18.3",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-sdk%401.18.3",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-sdk%401.18.3",
       "publishedAt": "2026-12-15T02:03:45Z",
-      "summary": "Patch Changes #3602 cf5894b Thanks @eliornl ! - @langchain/vue , @langchain/svelte and @langchain/angular are no longer maintained, so the README and the deprecation notes on Ht..."
+      "summary": "### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.2",
@@ -330,7 +352,7 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph-ui@1.10.2",
       "title": "langgraphjs @langchain/langgraph-ui@1.10.2",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-ui%401.10.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.2",
       "publishedAt": "2026-12-15T02:03:42Z",
       "summary": "No changes in this release."
     },
@@ -354,7 +376,7 @@
       "title": "langgraph langgraph-checkpoint==4.4.0",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
       "publishedAt": "2026-12-14T22:29:11Z",
-      "summary": "Changes since checkpoint==4.3.2 release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty g..."
+      "summary": "Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/react@2.1.0",
@@ -363,9 +385,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/react@2.1.0",
       "title": "langgraphjs @langchain/react@2.1.0",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Freact%402.1.0",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.1.0",
       "publishedAt": "2026-12-14T19:11:40Z",
-      "summary": "Minor Changes #3587 fee65d6 Thanks @eliornl ! - useChannel and useChannelEffect take subgraphs: true , which adds the events of the subgraphs below the target, nested ones inclu..."
+      "summary": "### Minor Changes - [#3587](https://github.com/langchain-ai/langgraphjs/pull/3587) [`fee65d6`](https://github.com/langchain-ai/langgraphjs/commit/fee65d647ff5c03355413a63dbc201a..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph@1.8.1",
@@ -374,9 +396,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph@1.8.1",
       "title": "langgraphjs @langchain/langgraph@1.8.1",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph%401.8.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.1",
       "publishedAt": "2026-12-14T19:11:37Z",
-      "summary": "Patch Changes #3584 d10f8a7 Thanks @eliornl ! - RemoteGraph.streamEvents({ version: \"v3\" }) marks its client.threads.stream() calls, so the SDK's deprecation warning for that me..."
+      "summary": "### Patch Changes - [#3584](https://github.com/langchain-ai/langgraphjs/pull/3584) [`d10f8a7`](https://github.com/langchain-ai/langgraphjs/commit/d10f8a78ef3e711e57841a0ab2847f5..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.2",
@@ -385,9 +407,20 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph-sdk@1.18.2",
       "title": "langgraphjs @langchain/langgraph-sdk@1.18.2",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-sdk%401.18.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-sdk%401.18.2",
       "publishedAt": "2026-12-14T19:11:34Z",
-      "summary": "Patch Changes #3587 fee65d6 Thanks @eliornl ! - StreamOrchestrator hands channel listeners each event of a main-graph subgraph once. On a server that filters by namespace (Agent..."
+      "summary": "### Patch Changes - [#3587](https://github.com/langchain-ai/langgraphjs/pull/3587) [`fee65d6`](https://github.com/langchain-ai/langgraphjs/commit/fee65d647ff5c03355413a63dbc201a..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-cli@1.10.1",
+      "title": "langgraphjs @langchain/langgraph-cli@1.10.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.1",
+      "publishedAt": "2026-12-12T00:58:24Z",
+      "summary": "### Patch Changes - Updated dependencies [[`1c0ec32`](https://github.com/langchain-ai/langgraphjs/commit/1c0ec32cf478483cf6380898cf80f586030b1b05)]: - @langchain/langgraph-api@1..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/vue@1.2.18",
@@ -396,9 +429,9 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/vue@1.2.18",
       "title": "langgraphjs @langchain/vue@1.2.18",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Fvue%401.2.18",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/vue%401.2.18",
       "publishedAt": "2026-12-12T00:58:18Z",
-      "summary": "Patch Changes Updated dependencies [ a7fd11b ]: @langchain/langgraph-sdk@1.18.1"
+      "summary": "### Patch Changes - Updated dependencies [[`a7fd11b`](https://github.com/langchain-ai/langgraphjs/commit/a7fd11b091b33a6cba8bbfc42a3938dca060053c)]: - @langchain/langgraph-sdk@1..."
     },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/svelte@1.2.18",
@@ -407,9 +440,53 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/svelte@1.2.18",
       "title": "langgraphjs @langchain/svelte@1.2.18",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Fsvelte%401.2.18",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/svelte%401.2.18",
       "publishedAt": "2026-12-12T00:58:15Z",
-      "summary": "Patch Changes Updated dependencies [ a7fd11b ]: @langchain/langgraph-sdk@1.18.1"
+      "summary": "### Patch Changes - Updated dependencies [[`a7fd11b`](https://github.com/langchain-ai/langgraphjs/commit/a7fd11b091b33a6cba8bbfc42a3938dca060053c)]: - @langchain/langgraph-sdk@1..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/react@2.0.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/react@2.0.1",
+      "title": "langgraphjs @langchain/react@2.0.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.0.1",
+      "publishedAt": "2026-12-12T00:58:12Z",
+      "summary": "### Patch Changes - Updated dependencies [[`a7fd11b`](https://github.com/langchain-ai/langgraphjs/commit/a7fd11b091b33a6cba8bbfc42a3938dca060053c)]: - @langchain/langgraph-sdk@1..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph@1.8.0",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph@1.8.0",
+      "title": "langgraphjs @langchain/langgraph@1.8.0",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.0",
+      "publishedAt": "2026-12-12T00:58:06Z",
+      "summary": "### Minor Changes - [#3582](https://github.com/langchain-ai/langgraphjs/pull/3582) [`6e8ee41`](https://github.com/langchain-ai/langgraphjs/commit/6e8ee417cffc9ad38890e9b68d7c8c3..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-sdk@1.18.1",
+      "title": "langgraphjs @langchain/langgraph-sdk@1.18.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-sdk%401.18.1",
+      "publishedAt": "2026-12-12T00:58:03Z",
+      "summary": "### Patch Changes - [#3583](https://github.com/langchain-ai/langgraphjs/pull/3583) [`a7fd11b`](https://github.com/langchain-ai/langgraphjs/commit/a7fd11b091b33a6cba8bbfc42a3938d..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.1",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-ui@1.10.1",
+      "title": "langgraphjs @langchain/langgraph-ui@1.10.1",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.1",
+      "publishedAt": "2026-12-12T00:58:00Z",
+      "summary": "No changes in this release."
     },
     {
       "id": "release:langchain-ai/langgraph:1.3.3",
@@ -420,7 +497,7 @@
       "title": "langgraph langgraph==1.3.3",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
       "publishedAt": "2026-12-12T00:30:23Z",
-      "summary": "Changes since 1.3.2 release(langgraph): 1.3.3 ( #10141 ) feat(langgraph): deprecate v3 event streaming ( #10137 ) fix(langgraph): let two runs on one TranscriptChannel thread bo..."
+      "summary": "Changes since 1.3.2 * release(langgraph): 1.3.3 (#10141) * feat(langgraph): deprecate v3 event streaming (#10137) * fix(langgraph): let two runs on one TranscriptChannel thread ..."
     },
     {
       "id": "release:langchain-ai/langgraph:sdk==0.4.17",
@@ -431,7 +508,7 @@
       "title": "langgraph langgraph-sdk==0.4.17",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
       "publishedAt": "2026-12-12T00:27:42Z",
-      "summary": "Changes since sdk==0.4.16 release(langgraph): 1.3.3 ( #10141 ) release(sdk-py): 0.4.17 ( #10140 ) feat(sdk-py): deprecate client.threads.stream() ( #10138 ) chore(deps): bump la..."
+      "summary": "Changes since sdk==0.4.16 * release(langgraph): 1.3.3 (#10141) * release(sdk-py): 0.4.17 (#10140) * feat(sdk-py): deprecate client.threads.stream() (#10138) * chore(deps): bump ..."
     },
     {
       "id": "release:langchain-ai/langgraph:cli==0.5.1",
@@ -442,7 +519,7 @@
       "title": "langgraph langgraph-cli==0.5.1",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
       "publishedAt": "2026-12-11T00:26:40Z",
-      "summary": "Changes since cli==0.5.0 release(cli): 0.5.1 ( #10114 ) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra ( #10113 ) fix(cli): honor --agent-server-type for --i..."
+      "summary": "Changes since cli==0.5.0 * release(cli): 0.5.1 (#10114) * fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (#10113) * fix(cli): honor --agent-server-type for -..."
     },
     {
       "id": "release:langchain-ai/langgraph:1.3.2",
@@ -453,7 +530,29 @@
       "title": "langgraph langgraph==1.3.2",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2",
       "publishedAt": "2026-12-10T17:48:10Z",
-      "summary": "Changes since 1.3.1 fix(langgraph): bump TranscriptChannel's version on unchanged writes ( #10106 ) fix(langgraph): require langgraph-sdk 0.4.16 or newer ( #10107 ) release(chec..."
+      "summary": "Changes since 1.3.1 * fix(langgraph): bump TranscriptChannel's version on unchanged writes (#10106) * fix(langgraph): require langgraph-sdk 0.4.16 or newer (#10107) * release(ch..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:checkpointsqlite==3.2.0",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpointsqlite==3.2.0",
+      "title": "langgraph langgraph-checkpoint-sqlite==3.2.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
+      "publishedAt": "2026-12-10T17:30:16Z",
+      "summary": "Changes since checkpointsqlite==3.1.3 * release(checkpoint-sqlite): 3.2.0 (#10104) * fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) * chore(deps..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:checkpointpostgres==3.3.0",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpointpostgres==3.3.0",
+      "title": "langgraph langgraph-checkpoint-postgres==3.3.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+      "publishedAt": "2026-12-10T17:27:22Z",
+      "summary": "Changes since checkpointpostgres==3.2.1 * release(checkpoint-postgres): 3.3.0 (#10105) * fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) * chore(..."
     },
     {
       "id": "release:langchain-ai/langgraph:sdk==0.4.16",
@@ -464,7 +563,7 @@
       "title": "langgraph langgraph-sdk==0.4.16",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.16",
       "publishedAt": "2026-12-10T17:22:19Z",
-      "summary": "Changes since sdk==0.4.15 release(sdk-py): 0.4.16 ( #10103 ) fix(deps): replace orjson with meteorjson in the Python SDK and stores ( #10101 ) release(langgraph): 1.3.2 ( #10100..."
+      "summary": "Changes since sdk==0.4.15 * release(sdk-py): 0.4.16 (#10103) * fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) * release(langgraph): 1.3.2 (#1010..."
     },
     {
       "id": "release:langchain-ai/langgraph:1.3.1",
@@ -475,7 +574,7 @@
       "title": "langgraph langgraph==1.3.1",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
       "publishedAt": "2026-12-10T01:28:12Z",
-      "summary": "Changes since 1.3.0 release(langgraph): 1.3.1 ( #10096 ) perf(langgraph): avoid copying already-stamped message writes ( #10080 ) perf(langgraph): maintain message ID index acro..."
+      "summary": "Changes since 1.3.0 * release(langgraph): 1.3.1 (#10096) * perf(langgraph): avoid copying already-stamped message writes (#10080) * perf(langgraph): maintain message ID index ac..."
     },
     {
       "id": "release:langchain-ai/langgraph:sdk==0.4.15",
@@ -486,7 +585,18 @@
       "title": "langgraph langgraph-sdk==0.4.15",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15",
       "publishedAt": "2026-12-10T00:54:58Z",
-      "summary": "Changes since sdk==0.4.14 release(sdk-py): 0.4.15 ( #10095 ) release(langgraph): 1.3.0 ( #9994 ) chore(deps): bump langchain-core from 1.8.5 to 1.9.0 in /libs/sdk-py in the mino..."
+      "summary": "Changes since sdk==0.4.14 * release(sdk-py): 0.4.15 (#10095) * release(langgraph): 1.3.0 (#9994) * chore(deps): bump langchain-core from 1.8.5 to 1.9.0 in /libs/sdk-py in the mi..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:1.3.0",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "1.3.0",
+      "title": "langgraph langgraph==1.3.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+      "publishedAt": "2026-12-08T22:33:18Z",
+      "summary": "Changes since 1.2.25 * release(langgraph): 1.3.0 (#9994) * perf(langgraph): optimize StreamMessagesHandler output, subgraph, and v2 streaming paths (#10072) * perf(langgraph): s..."
     }
   ]
 }

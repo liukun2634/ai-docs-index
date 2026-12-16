@@ -1,7 +1,7 @@
 {
   "providerId": "vercel-ai-sdk",
   "providerName": "Vercel AI SDK",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai-sdk.dev/llms.txt"
@@ -3287,114 +3287,169 @@
   ],
   "releases": [
     {
-      "id": "release:vercel/ai:@ai-sdk/xai@5.0.64",
+      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.213",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/xai@5.0.64",
-      "title": "ai @ai-sdk/xai@5.0.64",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.64",
-      "publishedAt": "2026-12-15T23:33:47Z",
-      "summary": "Patch Changes 3dfe5a9 : remove retired grok model ids and add grok-imagine-video-1.5-lite"
+      "tag": "@ai-sdk/workflow-harness@1.0.213",
+      "title": "ai @ai-sdk/workflow-harness@1.0.213",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.213",
+      "publishedAt": "2026-12-16T20:22:07Z",
+      "summary": "### Patch Changes - @ai-sdk/harness@2.0.1"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.211",
+      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.131",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow-harness@1.0.211",
-      "title": "ai @ai-sdk/workflow-harness@1.0.211",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.211",
-      "publishedAt": "2026-12-15T23:33:46Z",
-      "summary": "Patch Changes @ai-sdk/harness@1.0.211"
+      "tag": "@ai-sdk/workflow@2.0.131",
+      "title": "ai @ai-sdk/workflow@2.0.131",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.131",
+      "publishedAt": "2026-12-16T20:22:04Z",
+      "summary": "### Patch Changes - d3bb360: fix(workflow): count SSE parser stream errors toward `maxConsecutiveErrors` - Updated dependencies [105c6d3] - ai@7.1.9"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.129",
+      "id": "release:vercel/ai:@ai-sdk/vue@4.0.199",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow@2.0.129",
-      "title": "ai @ai-sdk/workflow@2.0.129",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.129",
-      "publishedAt": "2026-12-15T23:33:44Z",
-      "summary": "Patch Changes 64516bc : feat(workflow): accept a step function that creates the model, so models wrapped with wrapLanguageModel() work with WorkflowAgent 70df099 : fix(workflow)..."
+      "tag": "@ai-sdk/vue@4.0.199",
+      "title": "ai @ai-sdk/vue@4.0.199",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.199",
+      "publishedAt": "2026-12-16T20:22:01Z",
+      "summary": "### Patch Changes - Updated dependencies [105c6d3] - ai@7.1.9"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@4.0.197",
+      "id": "release:vercel/ai:@ai-sdk/tui@1.0.200",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@4.0.197",
-      "title": "ai @ai-sdk/vue@4.0.197",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.197",
-      "publishedAt": "2026-12-15T23:33:43Z",
-      "summary": "Patch Changes ai@7.1.7"
+      "tag": "@ai-sdk/tui@1.0.200",
+      "title": "ai @ai-sdk/tui@1.0.200",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.200",
+      "publishedAt": "2026-12-16T20:21:58Z",
+      "summary": "### Patch Changes - Updated dependencies [105c6d3] - ai@7.1.9"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@3.0.348",
+      "id": "release:vercel/ai:ai@7.1.9",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@3.0.348",
-      "title": "ai @ai-sdk/vue@3.0.348",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%403.0.348",
-      "publishedAt": "2026-12-15T23:31:18Z",
-      "summary": "Patch Changes ai@6.0.348"
+      "tag": "ai@7.1.9",
+      "title": "ai ai@7.1.9",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.9",
+      "publishedAt": "2026-12-16T20:20:22Z",
+      "summary": "### Patch Changes - 105c6d3: fix(ai): preserve text citations in `streamText` `onLanguageModelCallEnd` content - Updated dependencies [8721c4e] - Updated dependencies [5af1545] ..."
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/zai@3.0.70",
+      "id": "release:vercel/ai:@ai-sdk/zai@3.0.71",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/zai@3.0.70",
-      "title": "ai @ai-sdk/zai@3.0.70",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.70",
-      "publishedAt": "2026-12-15T18:51:44Z",
-      "summary": "Patch Changes fcf320a : Add model-aware typed providerOptions across all model types for Tier 3 providers. Updated dependencies [ 0aa9b3f ] Updated dependencies [ caf9e56 ] @ai-..."
+      "tag": "@ai-sdk/zai@3.0.71",
+      "title": "ai @ai-sdk/zai@3.0.71",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.71",
+      "publishedAt": "2026-12-16T16:02:44Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [ea7d695] - Updated dependencies [759022f] - @ai-sdk/provider-utils@5.0.94 - @ai-sdk/provider@4.0.42 - ..."
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/xai@5.0.63",
+      "id": "release:vercel/ai:@ai-sdk/xai@5.0.65",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/xai@5.0.63",
-      "title": "ai @ai-sdk/xai@5.0.63",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.63",
-      "publishedAt": "2026-12-15T18:51:40Z",
-      "summary": "Patch Changes 7827ef1 : Add model-aware typed providerOptions across all model types for Tier 1 providers (OpenAI, Anthropic, Google, xAI). Updated dependencies [ 0aa9b3f ] @ai-..."
+      "tag": "@ai-sdk/xai@5.0.65",
+      "title": "ai @ai-sdk/xai@5.0.65",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.65",
+      "publishedAt": "2026-12-16T16:02:41Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [ea7d695] - Updated dependencies [759022f] - @ai-sdk/provider-utils@5.0.94 - @ai-sdk/provider@4.0.42"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.210",
+      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.212",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow-harness@1.0.210",
-      "title": "ai @ai-sdk/workflow-harness@1.0.210",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.210",
-      "publishedAt": "2026-12-15T18:51:37Z",
-      "summary": "Patch Changes Updated dependencies [ 8e609bb ] @ai-sdk/harness@1.0.210"
+      "tag": "@ai-sdk/workflow-harness@1.0.212",
+      "title": "ai @ai-sdk/workflow-harness@1.0.212",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.212",
+      "publishedAt": "2026-12-16T16:02:38Z",
+      "summary": "### Patch Changes - 759022f: chore(workflow-harness): deprecate package in favor of `HarnessV2` and its `HarnessAgent` iteration being natively durable - Updated dependencies [7..."
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.128",
+      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.130",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow@2.0.128",
-      "title": "ai @ai-sdk/workflow@2.0.128",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.128",
-      "publishedAt": "2026-12-15T18:51:34Z",
-      "summary": "Patch Changes Updated dependencies [ 0aa9b3f ] Updated dependencies [ f91a433 ] ai@7.1.6 @ai-sdk/provider@4.0.41 @ai-sdk/provider-utils@5.0.93"
+      "tag": "@ai-sdk/workflow@2.0.130",
+      "title": "ai @ai-sdk/workflow@2.0.130",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.130",
+      "publishedAt": "2026-12-16T16:02:35Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [8f17ea9] - Updated dependencies [96916f5] - Updated dependencies [ea7d695] - Updated dependencies [1a4..."
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@4.0.196",
+      "id": "release:vercel/ai:@ai-sdk/vue@4.0.198",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@4.0.196",
-      "title": "ai @ai-sdk/vue@4.0.196",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.196",
-      "publishedAt": "2026-12-15T18:51:32Z",
-      "summary": "Patch Changes Updated dependencies [ 0aa9b3f ] Updated dependencies [ f91a433 ] ai@7.1.6 @ai-sdk/provider-utils@5.0.93"
+      "tag": "@ai-sdk/vue@4.0.198",
+      "title": "ai @ai-sdk/vue@4.0.198",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.198",
+      "publishedAt": "2026-12-16T16:02:32Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [8f17ea9] - Updated dependencies [96916f5] - Updated dependencies [ea7d695] - Updated dependencies [1a4..."
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/voyage@2.0.96",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/voyage@2.0.96",
+      "title": "ai @ai-sdk/voyage@2.0.96",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/voyage%402.0.96",
+      "publishedAt": "2026-12-16T16:02:29Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [ea7d695] - Updated dependencies [759022f] - @ai-sdk/provider-utils@5.0.94 - @ai-sdk/provider@4.0.42"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/valibot@3.0.94",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/valibot@3.0.94",
+      "title": "ai @ai-sdk/valibot@3.0.94",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/valibot%403.0.94",
+      "publishedAt": "2026-12-16T16:02:26Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [759022f] - @ai-sdk/provider-utils@5.0.94"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/typesafe-ai@3.0.53",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/typesafe-ai@3.0.53",
+      "title": "ai @ai-sdk/typesafe-ai@3.0.53",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/typesafe-ai%403.0.53",
+      "publishedAt": "2026-12-16T16:02:23Z",
+      "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [ea7d695] - Updated dependencies [759022f] - @ai-sdk/provider-utils@5.0.94 - @ai-sdk/provider@4.0.42"
+    },
+    {
+      "id": "release:vercel/ai:@ai-sdk/tui@1.0.199",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/tui@1.0.199",
+      "title": "ai @ai-sdk/tui@1.0.199",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.199",
+      "publishedAt": "2026-12-16T16:02:20Z",
+      "summary": "### Patch Changes - Updated dependencies [8f17ea9] - Updated dependencies [96916f5] - Updated dependencies [ea7d695] - Updated dependencies [1a4307a] - Updated dependencies [05f..."
+    },
+    {
+      "id": "release:vercel/ai:ai@7.1.8",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "repo": "vercel/ai",
+      "tag": "ai@7.1.8",
+      "title": "ai ai@7.1.8",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.8",
+      "publishedAt": "2026-12-16T15:58:17Z",
+      "summary": "### Patch Changes - 8f17ea9: Infer Gateway and upstream `providerOptions` from the selected Gateway model, including when you pass a language model ID directly as a string. - 96..."
     }
   ]
 }

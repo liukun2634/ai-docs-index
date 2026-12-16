@@ -1,7 +1,7 @@
 {
   "providerId": "pydantic-ai",
   "providerName": "PydanticAI",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai.pydantic.dev/llms.txt"
@@ -2730,17 +2730,6 @@
   ],
   "releases": [
     {
-      "id": "release:pydantic/pydantic-ai:clai2-bleeding",
-      "providerId": "pydantic-ai",
-      "providerName": "PydanticAI",
-      "repo": "pydantic/pydantic-ai",
-      "tag": "clai2-bleeding",
-      "title": "pydantic-ai CLAI2 bleeding",
-      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
-      "publishedAt": "2026-12-16T15:10:13Z",
-      "summary": "Sdists rebuilt from main for /update on the CLAI bleeding channel. Not a release."
-    },
-    {
       "id": "release:pydantic/pydantic-ai:v2.81.0",
       "providerId": "pydantic-ai",
       "providerName": "PydanticAI",
@@ -2749,7 +2738,7 @@
       "title": "pydantic-ai v2.81.0 (2026-12-11)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0",
       "publishedAt": "2026-12-11T18:51:02Z",
-      "summary": "What's Changed 🚀 Features Report tool exceptions to the model in Pax's stock agent with ReportToolErrors , and let harness ReportToolErrors pass WorkspaceUnavailableError throu..."
+      "summary": "## What's Changed ### 🚀 Features * Report tool exceptions to the model in Pax's stock agent with `ReportToolErrors`, and let harness `ReportToolErrors` pass `WorkspaceUnavailab..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v1.107.12",
@@ -2759,8 +2748,8 @@
       "tag": "v1.107.12",
       "title": "pydantic-ai v1.107.12 (2026-12-08)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12",
-      "publishedAt": "2026-12-09T04:05:24Z",
-      "summary": "Security GHSA-hhg5-78fg-8wp7 ( CVE-2026-148247 , medium): a client-submitted file URL that names a file in the model provider's storage, such as a Gemini Files API or Cloud Stor..."
+      "publishedAt": "2026-12-09T00:09:35Z",
+      "summary": "## Security - **[GHSA-hhg5-78fg-8wp7](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-hhg5-78fg-8wp7)** (CVE-2026-148247, medium): a client-submitted file URL t..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.80.0",
@@ -2770,8 +2759,8 @@
       "tag": "v2.80.0",
       "title": "pydantic-ai v2.80.0 (2026-12-08)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
-      "publishedAt": "2026-12-09T04:05:19Z",
-      "summary": "Security GHSA-7rc6-jpf2-2wcw (CVE-2026-148141, high): a page that PlaywrightBrowser or CDPBrowser opens could make the browser reach loopback, private-network and link-local add..."
+      "publishedAt": "2026-12-09T00:06:06Z",
+      "summary": "## Security - **[GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)** (CVE-2026-148141, high): a page that `PlaywrightBrowser`..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.79.0",
@@ -2782,7 +2771,7 @@
       "title": "pydantic-ai v2.79.0 (2026-12-04)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
       "publishedAt": "2026-12-04T21:37:44Z",
-      "summary": "What's Changed 🚀 Features Add FileSystem(max_media_bytes=) to set the largest image, PDF or video read_file returns as the file itself by @DouweM in #15475 Add ConvertFiles , a..."
+      "summary": "## What's Changed ### 🚀 Features * Add `FileSystem(max_media_bytes=)` to set the largest image, PDF or video `read_file` returns as the file itself by @DouweM in https://github..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.78.0",
@@ -2793,7 +2782,7 @@
       "title": "pydantic-ai v2.78.0 (2026-12-02)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
       "publishedAt": "2026-12-02T16:07:21Z",
-      "summary": "What's Changed ⚠️ Compatibility Notes Attach a workspace a capability function supplies before for_run , so for_run can read ctx.workspace by @DouweM in #10528 A for_run now see..."
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Attach a workspace a capability function supplies before `for_run`, so `for_run` can read `ctx.workspace` by @DouweM in https://gi..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.77.0",
@@ -2804,7 +2793,7 @@
       "title": "pydantic-ai v2.77.0 (2026-11-27)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
       "publishedAt": "2026-11-27T23:32:31Z",
-      "summary": "What's Changed ⚠️ Compatibility Notes Add SQLite, Postgres and MongoDB backends for ConversationStore , and rename the Pax session store to SqliteSessionStore by @DouweM in #104..."
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Add SQLite, Postgres and MongoDB backends for `ConversationStore`, and rename the Pax session store to `SqliteSessionStore` by @Do..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.76.0",
@@ -2815,7 +2804,7 @@
       "title": "pydantic-ai v2.76.0 (2026-11-26)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.76.0",
       "publishedAt": "2026-11-26T23:49:06Z",
-      "summary": "What's Changed ⚠️ Compatibility Notes Reveal tools mid-session in realtime sessions on models that take tool updates, via RealtimeModelProfile.supports_tool_updates and UpdateTo..."
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Reveal tools mid-session in realtime sessions on models that take tool updates, via `RealtimeModelProfile.supports_tool_updates` a..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.75.0",
@@ -2826,7 +2815,7 @@
       "title": "pydantic-ai v2.75.0 (2026-11-25)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.75.0",
       "publishedAt": "2026-11-25T18:21:00Z",
-      "summary": "What's Changed ⚠️ Compatibility Notes Keep workspace files below 'operator' authority out of the instructions in RepoContext , Skills and Memory , and add lowest_authority_under..."
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Keep workspace files below `'operator'` authority out of the instructions in `RepoContext`, `Skills` and `Memory`, and add `lowest..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.74.0",
@@ -2836,8 +2825,74 @@
       "tag": "v2.74.0",
       "title": "pydantic-ai v2.74.0 (2026-11-24)",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0",
-      "publishedAt": "2026-11-25T00:43:56Z",
-      "summary": "What's Changed 🛡️ Security GHSA-wm3r-gc4c-q7qg (medium, CVE-2026-136639): Pydantic AI Harness's PlaywrightBrowser private-address block did not refuse IPv6 site-local addresses..."
+      "publishedAt": "2026-11-24T23:22:14Z",
+      "summary": "## What's Changed ### 🛡️ Security * [GHSA-wm3r-gc4c-q7qg](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-wm3r-gc4c-q7qg) (medium, CVE-2026-136639): Pydantic A..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v1.107.11",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v1.107.11",
+      "title": "pydantic-ai v1.107.11 (2026-11-24)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.11",
+      "publishedAt": "2026-11-24T21:24:35Z",
+      "summary": "## What's Changed ### 🛡️ Security * [GHSA-7xcv-6766-v6v5](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7xcv-6766-v6v5) (medium, CVE-2026-136643): Online eva..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.73.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.73.0",
+      "title": "pydantic-ai v2.73.0 (2026-11-23)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.73.0",
+      "publishedAt": "2026-11-24T03:53:12Z",
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Warn with `DeprecatedModelWarning` when a request targets a model Anthropic or OpenAI has deprecated by @dsfaccini in https://gith..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.71.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.71.0",
+      "title": "pydantic-ai v2.71.0 (2026-11-18)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0",
+      "publishedAt": "2026-11-19T02:13:05Z",
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Let `Peers(network)` join an `InMemoryPeerNetwork` under the agent's `name`, and rename `PeerNetwork` to `PeerConnection` by @dsfa..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.70.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.70.0",
+      "title": "pydantic-ai v2.70.0 (2026-11-17)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.70.0",
+      "publishedAt": "2026-11-17T22:44:30Z",
+      "summary": "## What's Changed ### 🛡️ Security * [GHSA-m4cr-m4qc-9hh3](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-m4cr-m4qc-9hh3) (high): With `strip_ansi=True`, Pydan..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:v2.69.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.69.0",
+      "title": "pydantic-ai v2.69.0 (2026-11-16)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.69.0",
+      "publishedAt": "2026-11-17T01:03:25Z",
+      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Fold `RequestInput` into `HandleDeferredToolCalls`, whose handler can take a resume token by @DouweM in https://github.com/pydanti..."
+    },
+    {
+      "id": "release:pydantic/pydantic-ai:clai2-bleeding",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "clai2-bleeding",
+      "title": "pydantic-ai CLAI2 bleeding",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/clai2-bleeding",
+      "publishedAt": "2026-10-06T01:25:23Z",
+      "summary": "Sdists rebuilt from `main` for `/update` on the CLAI `bleeding` channel. Not a release."
     }
   ]
 }

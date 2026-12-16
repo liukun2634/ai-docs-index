@@ -1,7 +1,7 @@
 {
   "providerId": "github-copilot",
   "providerName": "GitHub Copilot",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.github.com/llms.txt",
@@ -3952,19 +3952,8 @@
       "tag": "v2.3.0",
       "title": "github-mcp-server GitHub MCP Server 2.3.0",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.3.0",
-      "publishedAt": "2026-11-24T15:32:07Z",
-      "summary": "Highlights Security product update tools Swift added global security advisories Lots of dependency upgrades What's Changed Remove thread_resolution_reason feature flag by @cages..."
-    },
-    {
-      "id": "release:github/github-mcp-server:latest-release",
-      "providerId": "github-copilot",
-      "providerName": "GitHub Copilot",
-      "repo": "github/github-mcp-server",
-      "tag": "latest-release",
-      "title": "github-mcp-server latest-release",
-      "url": "https://github.com/github/github-mcp-server/releases/tag/latest-release",
-      "publishedAt": "2026-11-24T15:18:12Z",
-      "summary": "Release v2.3.0"
+      "publishedAt": "2026-11-24T15:31:54Z",
+      "summary": "## Highlights - Security product update tools - Swift added global security advisories - Lots of dependency upgrades ## What's Changed * Remove thread_resolution_reason feature ..."
     },
     {
       "id": "release:github/github-mcp-server:v2.2.0",
@@ -3975,7 +3964,7 @@
       "title": "github-mcp-server GitHub MCP Server 2.2.0",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.2.0",
       "publishedAt": "2026-11-16T23:30:46Z",
-      "summary": "2.2.0 \"The one with Skills\" What's Changed fix: return non-nil empty completion results by @omgitsads in #3665 Avoid overflow in validation error capacity by @omgitsads in #3772..."
+      "summary": "## 2.2.0 \"The one with Skills\" ## What's Changed * fix: return non-nil empty completion results by @omgitsads in https://github.com/github/github-mcp-server/pull/3665 * Avoid ov..."
     },
     {
       "id": "release:github/github-mcp-server:v2.1.0",
@@ -3986,7 +3975,7 @@
       "title": "github-mcp-server GitHub MCP Server 2.1.0",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.1.0",
       "publishedAt": "2026-11-03T11:11:41Z",
-      "summary": "What's Changed build(deps-dev): bump @types/node from 26.6.4 to 26.6.5 in /ui by @dependabot [bot] in #3516 docs: fix broken MCP SDKs link in host-integration.md by @muba76ma in..."
+      "summary": "## What's Changed * build(deps-dev): bump @types/node from 26.6.4 to 26.6.5 in /ui by @dependabot[bot] in https://github.com/github/github-mcp-server/pull/3516 * docs: fix broke..."
     },
     {
       "id": "release:github/github-mcp-server:v2.0.3",
@@ -3997,7 +3986,7 @@
       "title": "github-mcp-server GitHub MCP Server 2.0.3",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.0.3",
       "publishedAt": "2026-10-21T09:52:29Z",
-      "summary": "What's Changed build(deps): bump @modelcontextprotocol/client from 2.2.0 to 2.3.1 in /ui by @dependabot [bot] in #3462 build(deps-dev): bump @vitejs/plugin-react from 6.1.1 to 6..."
+      "summary": "## What's Changed * build(deps): bump @modelcontextprotocol/client from 2.2.0 to 2.3.1 in /ui by @dependabot[bot] in https://github.com/github/github-mcp-server/pull/3462 * buil..."
     },
     {
       "id": "release:github/github-mcp-server:v2.0.2",
@@ -4008,7 +3997,7 @@
       "title": "github-mcp-server GitHub MCP Server 2.0.2",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.0.2",
       "publishedAt": "2026-10-08T11:33:15Z",
-      "summary": "Bugfix release fix(inventory): restore typed tool HTTP header validation by @SamMorrowDrums in #3454 Full Changelog : v2.0.1...v2.0.2"
+      "summary": "## Bugfix release * fix(inventory): restore typed tool HTTP header validation by @SamMorrowDrums in https://github.com/github/github-mcp-server/pull/3454 **Full Changelog**: htt..."
     },
     {
       "id": "release:github/github-mcp-server:v2.0.1",
@@ -4019,7 +4008,7 @@
       "title": "github-mcp-server GitHub MCP Server 2.0.1",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.0.1",
       "publishedAt": "2026-10-07T08:13:24Z",
-      "summary": "Bugfix Publish proper module path for Go library users. 55edd58 fix(go)!: use the v2 module path for Go consumers ( #3445 )"
+      "summary": "## Bugfix Publish proper module path for Go library users. * 55edd58d5e1127fe7ea3c036bc14dca66f7e41c4 fix(go)!: use the v2 module path for Go consumers (#3445)"
     },
     {
       "id": "release:github/github-mcp-server:v2.0.0",
@@ -4030,7 +4019,7 @@
       "title": "github-mcp-server GitHub MCP Server 2.0.0",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v2.0.0",
       "publishedAt": "2026-10-06T23:34:00Z",
-      "summary": "Highlights ✨ More and more agents are supporting Code Mode or Programmatic Tool Calling so we have added support for structured outputs and output schemas to help do this effect..."
+      "summary": "## Highlights :sparkles: More and more agents are supporting *Code Mode* or *Programmatic Tool Calling* so we have added support for structured outputs and output schemas to hel..."
     },
     {
       "id": "release:github/github-mcp-server:v1.14.0",
@@ -4041,7 +4030,7 @@
       "title": "github-mcp-server GitHub MCP Server 1.14.0",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v1.14.0",
       "publishedAt": "2026-10-02T20:14:37Z",
-      "summary": "What's Changed fix(pull_request_reviews): Update pending pull request review lookup to work when the authenticated actor is a Copilot bot by @Copilot in #3355 build(deps): remed..."
+      "summary": "## What's Changed * fix(pull_request_reviews): Update pending pull request review lookup to work when the authenticated actor is a Copilot bot by @Copilot in https://github.com/..."
     },
     {
       "id": "release:github/github-mcp-server:v1.13.0",
@@ -4052,7 +4041,73 @@
       "title": "github-mcp-server GitHub MCP Server 1.13.0",
       "url": "https://github.com/github/github-mcp-server/releases/tag/v1.13.0",
       "publishedAt": "2026-10-01T19:11:31Z",
-      "summary": "Changelog 85b0399 Add granular tools to hide and unhide issue comments, PR review comments and PR reviews ( #3350 ) What's Changed Preserve versioned STDIO API user agents acros..."
+      "summary": "## Changelog * 85b0399bf214f24f5028d9cedecdd020f646c822 Add granular tools to hide and unhide issue comments, PR review comments and PR reviews (#3350) ## What's Changed * Prese..."
+    },
+    {
+      "id": "release:github/github-mcp-server:v1.12.2",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v1.12.2",
+      "title": "github-mcp-server GitHub MCP Server 1.12.2",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.12.2",
+      "publishedAt": "2026-09-16T10:58:24Z",
+      "summary": "## What's Changed * feat: add update_issue_comment tool by @timrogers in https://github.com/github/github-mcp-server/pull/3284 * feat: add `remove_issue_reaction`, `remove_issue..."
+    },
+    {
+      "id": "release:github/github-mcp-server:v1.12.1",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v1.12.1",
+      "title": "github-mcp-server GitHub MCP Server 1.12.1",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.12.1",
+      "publishedAt": "2026-09-08T19:07:26Z",
+      "summary": "## Bugfix release Oauth protected resource metadata became too permissive in the supported scopes advertised, which has been addressed in this release. ## What's Changed * Retur..."
+    },
+    {
+      "id": "release:github/github-mcp-server:v1.12.0",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v1.12.0",
+      "title": "github-mcp-server GitHub MCP Server 1.12.0",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.12.0",
+      "publishedAt": "2026-09-03T14:05:12Z",
+      "summary": "## Highlights - **New governance tools for agents.** Read and manage repository rulesets and custom properties across repository, organization, and enterprise levels. - **Faster..."
+    },
+    {
+      "id": "release:github/github-mcp-server:v1.11.0",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v1.11.0",
+      "title": "github-mcp-server GitHub MCP Server 1.11.0",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.11.0",
+      "publishedAt": "2026-08-25T14:31:44Z",
+      "summary": "## Highlights - **Smarter OAuth challenges:** per-call scope checks request only the permissions each tool invocation needs with runtime checks where required. - **Improved brow..."
+    },
+    {
+      "id": "release:github/github-mcp-server:v1.10.1",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v1.10.1",
+      "title": "github-mcp-server GitHub MCP Server 1.10.1",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.10.1",
+      "publishedAt": "2026-08-20T09:13:17Z",
+      "summary": "## What's Changed * Fix add_issue_comment schema compatibility regression by @SamMorrowDrums in https://github.com/github/github-mcp-server/pull/3127 **Full Changelog**: https:/..."
+    },
+    {
+      "id": "release:github/github-mcp-server:v1.10.0",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v1.10.0",
+      "title": "github-mcp-server GitHub MCP Server 1.10.0",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.10.0",
+      "publishedAt": "2026-08-19T17:36:14Z",
+      "summary": "## Highlights v1.10.0 is a substantial security, reliability, and compatibility release for the GitHub MCP Server. ### Safer by default - Added confirmed repository deletion wit..."
     }
   ]
 }

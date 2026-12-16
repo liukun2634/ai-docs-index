@@ -1,7 +1,7 @@
 {
   "providerId": "cloudflare-agents",
   "providerName": "Cloudflare Agents",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.cloudflare.com/agents/llms.txt"
@@ -1052,9 +1052,9 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/ai-chat@0.13.0",
       "title": "agents @cloudflare/ai-chat@0.13.0",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.13.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.13.0",
       "publishedAt": "2026-12-15T21:09:39Z",
-      "summary": "This release adds a tracing property that sends each turn's invoke_agent span through the otlp binding, recording content by default. Pass the same object to wrapAISDK in onChat..."
+      "summary": "This release adds a `tracing` property that sends each turn's `invoke_agent` span through the `otlp` binding, recording content by default. Pass the same object to `wrapAISDK` i..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/think@0.26.0",
@@ -1063,9 +1063,9 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/think@0.26.0",
       "title": "agents @cloudflare/think@0.26.0",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.26.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.26.0",
       "publishedAt": "2026-12-15T21:09:36Z",
-      "summary": "This release adds a tracing property that sends each turn's invoke_agent , chat and execute_tool spans through the otlp binding, recording content by default, and removes Think'..."
+      "summary": "This release adds a `tracing` property that sends each turn's `invoke_agent`, `chat` and `execute_tool` spans through the `otlp` binding, recording content by default, and remov..."
     },
     {
       "id": "release:cloudflare/agents:agents@0.37.0",
@@ -1076,7 +1076,7 @@
       "title": "agents agents@0.37.0",
       "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.0",
       "publishedAt": "2026-12-15T21:09:33Z",
-      "summary": "This release sends GenAI spans from the AI SDK, AIChatAgent and Think through the otlp binding, so their model and tool calls show in the Agents view of the Cloudflare dashboard..."
+      "summary": "This release sends GenAI spans from the AI SDK, `AIChatAgent` and `Think` through the `otlp` binding, so their model and tool calls show in the Agents view of the Cloudflare das..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/think@0.25.3",
@@ -1085,9 +1085,9 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/think@0.25.3",
       "title": "agents @cloudflare/think@0.25.3",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fthink%400.25.3",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.25.3",
       "publishedAt": "2026-12-15T12:35:33Z",
-      "summary": "Patch Changes #4085 2198c75 Thanks @ben-reitz ! - approveExecution() and rejectExecution() throw Error(\"Connection is readonly\") when called from a readonly connection, as setSt..."
+      "summary": "### Patch Changes - [#4085](https://github.com/cloudflare/agents/pull/4085) [`2198c75`](https://github.com/cloudflare/agents/commit/2198c75c29ac3219d3ade1cc0fa2aacf74a9cf83) Tha..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.12.7",
@@ -1096,9 +1096,9 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/ai-chat@0.12.7",
       "title": "agents @cloudflare/ai-chat@0.12.7",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fai-chat%400.12.7",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.12.7",
       "publishedAt": "2026-12-15T12:35:30Z",
-      "summary": "Patch Changes #4083 ddeafed Thanks @ben-reitz ! - AIChatAgent stores only the tool calls its model made: a call a client's chat request or pushed transcript adds is left out whi..."
+      "summary": "### Patch Changes - [#4083](https://github.com/cloudflare/agents/pull/4083) [`ddeafed`](https://github.com/cloudflare/agents/commit/ddeafedcc9878ba36f7ad63342d4872ab2c73a5d) Tha..."
     },
     {
       "id": "release:cloudflare/agents:agents@0.36.3",
@@ -1109,7 +1109,7 @@
       "title": "agents agents@0.36.3",
       "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.3",
       "publishedAt": "2026-12-15T12:35:27Z",
-      "summary": "Patch Changes #4082 69947b1 Thanks @ben-reitz ! - A chat request from a readonly connection adds only its new user messages, without tool parts, and changes no message the chat ..."
+      "summary": "### Patch Changes - [#4082](https://github.com/cloudflare/agents/pull/4082) [`69947b1`](https://github.com/cloudflare/agents/commit/69947b10deceed777b3224e80d73339d75148d0c) Tha..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/voice-deepgram@0.2.1",
@@ -1118,9 +1118,9 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/voice-deepgram@0.2.1",
       "title": "agents @cloudflare/voice-deepgram@0.2.1",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fvoice-deepgram%400.2.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-deepgram%400.2.1",
       "publishedAt": "2026-12-14T15:17:01Z",
-      "summary": "Patch Changes #3554 af51d73 Thanks @github-actions ! - Fix DeepgramSTT failing to connect on Workers: the WebSocket upgrade now uses an https:// URL, because fetch() rejects wss..."
+      "summary": "### Patch Changes - [#3554](https://github.com/cloudflare/agents/pull/3554) [`af51d73`](https://github.com/cloudflare/agents/commit/af51d732d66a19959fb1c84710b1f758a401e7bf) Tha..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.9",
@@ -1129,9 +1129,9 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/codemode@0.5.9",
       "title": "agents @cloudflare/codemode@0.5.9",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.9",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.9",
       "publishedAt": "2026-12-14T15:16:58Z",
-      "summary": "Patch Changes #2898 8196f50 Thanks @github-actions ! - DynamicWorkerExecutor now reports an error when sandbox code throws a non-Error value (string, object, null , undefined ) ..."
+      "summary": "### Patch Changes - [#2898](https://github.com/cloudflare/agents/pull/2898) [`8196f50`](https://github.com/cloudflare/agents/commit/8196f50e7e6ce9876b708503aa4a2835fa9d8865) Tha..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/worker-bundler@0.2.8",
@@ -1140,9 +1140,20 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/worker-bundler@0.2.8",
       "title": "agents @cloudflare/worker-bundler@0.2.8",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fworker-bundler%400.2.8",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/worker-bundler%400.2.8",
       "publishedAt": "2026-12-14T15:16:55Z",
-      "summary": "Patch Changes #4081 d215fbd Thanks @ben-reitz ! - createTypescriptLanguageService takes an optional typescriptLibs map of TypeScript's library declarations and uses it instead o..."
+      "summary": "### Patch Changes - [#4081](https://github.com/cloudflare/agents/pull/4081) [`d215fbd`](https://github.com/cloudflare/agents/commit/d215fbd86e76f8c16524c5e9194cbcb2158ba715) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.36.2",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.36.2",
+      "title": "agents agents@0.36.2",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.2",
+      "publishedAt": "2026-12-14T15:16:52Z",
+      "summary": "### Patch Changes - [#2785](https://github.com/cloudflare/agents/pull/2785) [`d1508b2`](https://github.com/cloudflare/agents/commit/d1508b2d53bfa20396898c028703c1ebca39713b) Tha..."
     },
     {
       "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.8",
@@ -1151,9 +1162,53 @@
       "repo": "cloudflare/agents",
       "tag": "@cloudflare/codemode@0.5.8",
       "title": "agents @cloudflare/codemode@0.5.8",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare%2Fcodemode%400.5.8",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.8",
       "publishedAt": "2026-12-14T12:00:18Z",
-      "summary": "Patch Changes #4063 3fae621 Thanks @github-actions ! - Fix truncateResponse() and truncateResult() splitting UTF-16 surrogate pairs when truncating. #4062 9417e1e Thanks @github..."
+      "summary": "### Patch Changes - [#4063](https://github.com/cloudflare/agents/pull/4063) [`3fae621`](https://github.com/cloudflare/agents/commit/3fae621177fdedaf94777f5e2c207686c5a43034) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.36.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.36.1",
+      "title": "agents agents@0.36.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.1",
+      "publishedAt": "2026-12-14T12:00:15Z",
+      "summary": "### Patch Changes - [#4073](https://github.com/cloudflare/agents/pull/4073) [`aa82711`](https://github.com/cloudflare/agents/commit/aa82711f44ff27dede56e0ab59e370297109d866) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.36.0",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.36.0",
+      "title": "agents agents@0.36.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.0",
+      "publishedAt": "2026-12-10T15:45:50Z",
+      "summary": "### Minor Changes - [#4042](https://github.com/cloudflare/agents/pull/4042) [`2479e92`](https://github.com/cloudflare/agents/commit/2479e9292d5bb3dced76e4d3404f254f1a7328ce) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.12.6",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/ai-chat@0.12.6",
+      "title": "agents @cloudflare/ai-chat@0.12.6",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.12.6",
+      "publishedAt": "2026-12-10T15:45:47Z",
+      "summary": "### Patch Changes - [#4051](https://github.com/cloudflare/agents/pull/4051) [`24dffca`](https://github.com/cloudflare/agents/commit/24dffcaa4f1b44bbdbdac07e3589050d1cbb2eb3) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/think@0.25.2",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/think@0.25.2",
+      "title": "agents @cloudflare/think@0.25.2",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.25.2",
+      "publishedAt": "2026-12-10T15:45:44Z",
+      "summary": "### Patch Changes - [#4024](https://github.com/cloudflare/agents/pull/4024) [`52a0879`](https://github.com/cloudflare/agents/commit/52a08792e9cf29ce1771f9197b2a96142dcf4471) Tha..."
     }
   ]
 }

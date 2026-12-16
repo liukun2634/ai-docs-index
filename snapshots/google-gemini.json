@@ -1,12 +1,12 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-16T15:27:26.314Z",
+  "syncedAt": "2026-12-16T20:37:42.406Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
   ],
-  "docCount": 418,
+  "docCount": 417,
   "docs": [
     {
       "title": "Overview",
@@ -821,20 +821,6 @@
       "description": "Retrieves the full details of a single interaction based on its `Interaction.id`."
     },
     {
-      "title": "Live Music API — Overview",
-      "url": "https://aistudio.google.com/api-reference/live-music",
-      "mdUrl": "https://aistudio.google.com/api-reference/live-music.md",
-      "section": "API reference — Real-time APIs",
-      "description": "Reference for the deprecated WebSockets-based Live Music API (Lyria RealTime), shutting down on December 15, 2026."
-    },
-    {
-      "title": "Live Music API — Starting a Live Music session",
-      "url": "https://aistudio.google.com/api-reference/live-music/bidi-generate-music",
-      "mdUrl": "https://aistudio.google.com/api-reference/live-music/bidi-generate-music.md",
-      "section": "API reference — Real-time APIs",
-      "description": "Reference for starting a WebSocket session on the deprecated Live Music API, shutting down on December 15, 2026."
-    },
-    {
       "title": "Live API — Overview",
       "url": "https://aistudio.google.com/api-reference/live",
       "mdUrl": "https://aistudio.google.com/api-reference/live.md",
@@ -1126,14 +1112,14 @@
       "url": "https://aistudio.google.com/docs",
       "mdUrl": "https://aistudio.google.com/docs.md",
       "section": "Get started",
-      "description": "Build apps and agents with Gemini, Gemini Decision 1, Nano Banana, Gemini Omni, and Lyria using the Gemini API documentation and reference."
+      "description": "Build apps and agents with Gemini, Gemini Decision, Nano Banana, Gemini Omni, and Lyria using the Gemini API documentation and reference."
     },
     {
       "title": "Overview (generateContent)",
       "url": "https://aistudio.google.com/docs?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs.md?generate-content=true",
       "section": "Get started",
-      "description": "Build apps and agents with Gemini, Gemini Decision 1, Nano Banana, Gemini Omni, and Lyria using the Gemini API documentation and reference."
+      "description": "Build apps and agents with Gemini, Gemini Decision, Nano Banana, Gemini Omni, and Lyria using the Gemini API documentation and reference."
     },
     {
       "title": "Credentials",
@@ -1780,11 +1766,11 @@
       "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-argon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across co..."
     },
     {
-      "title": "Lyria 3.5 — Lyria prompt guide",
+      "title": "Lyria 4 — Lyria prompt guide",
       "url": "https://aistudio.google.com/docs/lyria-prompt-guide",
       "mdUrl": "https://aistudio.google.com/docs/lyria-prompt-guide.md",
       "section": "Models",
-      "description": "Guide to prompt engineering for music generation with Lyria 3.5 and Lyria RealTime in the Gemini API."
+      "description": "Guide to prompt engineering, audio references, inpainting, outpainting, and stem editing for music generation with Lyria 4 and Lyria 3.5 in the Gemini API."
     },
     {
       "title": "Quickstart",
@@ -2172,6 +2158,13 @@
       "description": "Fast, calibrated multimodal yes/no, choice, and score decisions with zero output tokens."
     },
     {
+      "title": "Gemini Decision 2",
+      "url": "https://aistudio.google.com/docs/models/gemini-decision-2",
+      "mdUrl": "https://aistudio.google.com/docs/models/gemini-decision-2.md",
+      "section": "Models",
+      "description": "Fast, calibrated multimodal yes/no, choice, and score decisions with zero output tokens."
+    },
+    {
       "title": "Gemini Embedding model",
       "url": "https://aistudio.google.com/docs/models/gemini-embedding-001",
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-embedding-001.md",
@@ -2291,11 +2284,18 @@
       "description": "Learn about Lyria 3.5 from Google DeepMind"
     },
     {
+      "title": "Lyria 4",
+      "url": "https://aistudio.google.com/docs/models/lyria-4",
+      "mdUrl": "https://aistudio.google.com/docs/models/lyria-4.md",
+      "section": "Models",
+      "description": "Learn about Lyria 4 from Google DeepMind for 48 kHz stereo song generation up to 5 minutes, instrumental audio references, and iterative song and stem editing."
+    },
+    {
       "title": "Lyria RealTime experimental",
       "url": "https://aistudio.google.com/docs/models/lyria-realtime-exp",
       "mdUrl": "https://aistudio.google.com/docs/models/lyria-realtime-exp.md",
       "section": "Models",
-      "description": "Reference for Lyria RealTime (lyria-realtime-exp), a deprecated experimental music generation model shutting down on December 15, 2026."
+      "description": "Reference for Lyria RealTime (lyria-realtime-exp), an experimental music generation model that was shut down on December 15, 2026."
     },
     {
       "title": "Veo 2.0",
@@ -2319,18 +2319,18 @@
       "description": "Learn about the Veo 3.1 video generation model from Google"
     },
     {
-      "title": "Lyria 3.5 — Lyria 3.5 & Lyria Clip",
+      "title": "Lyria 4 — Music generation",
       "url": "https://aistudio.google.com/docs/music-generation",
       "mdUrl": "https://aistudio.google.com/docs/music-generation.md",
       "section": "Models",
-      "description": "Generate music with the Gemini API using Lyria 3 Clip and Lyria 3.5."
+      "description": "Generate and edit full-length music with Lyria 4, Lyria 3.5, and Lyria 3 Clip in the Gemini API."
     },
     {
-      "title": "Lyria 3.5 — Lyria 3.5 & Lyria Clip (generateContent)",
+      "title": "Lyria 4 — Music generation (generateContent)",
       "url": "https://aistudio.google.com/docs/music-generation?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/music-generation.md?generate-content=true",
       "section": "Models",
-      "description": "Generate music with the Gemini API using Lyria 3 Clip and Lyria 3.5"
+      "description": "Generate and edit full-length music with Lyria 4, Lyria 3.5, and Lyria 3 Clip by using generateContent."
     },
     {
       "title": "Google Cloud Platform — OAuth authentication",
@@ -2401,13 +2401,6 @@
       "mdUrl": "https://aistudio.google.com/docs/rate-limits.md",
       "section": "Resources",
       "description": "Understand request quotas, token limits, and rate limits for the Gemini API."
-    },
-    {
-      "title": "Lyria 3.5 — Lyria RealTime",
-      "url": "https://aistudio.google.com/docs/realtime-music-generation",
-      "mdUrl": "https://aistudio.google.com/docs/realtime-music-generation.md",
-      "section": "Models",
-      "description": "Reference documentation for real-time, streaming music generation with the deprecated Lyria RealTime model (shuts down on December 15, 2026)."
     },
     {
       "title": "Robotics — Agentic vision",
@@ -2935,15 +2928,26 @@
   ],
   "releases": [
     {
-      "id": "release:googleapis/python-genai:v3.10.0",
+      "id": "release:googleapis/js-genai:v3.11.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v3.11.0",
+      "title": "js-genai v3.11.0",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v3.11.0",
+      "publishedAt": "2026-12-16T17:09:25Z",
+      "summary": "## [3.11.0](https://github.com/googleapis/js-genai/compare/v3.10.0...v3.11.0) (2026-12-16) ### Features * expose \"auto\" video processing mode in Interactions API SDKs ([c5e8e3b]..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.11.0",
       "providerId": "google-gemini",
       "providerName": "Google Gemini",
       "repo": "googleapis/python-genai",
-      "tag": "v3.10.0",
-      "title": "python-genai v3.10.0",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
-      "publishedAt": "2026-12-15T20:20:59Z",
-      "summary": "3.10.0 (2026-12-15) Features Add MediaProcessing.AUTO enum value for video processing ( db47898 ) interactions: Update sdk model enum ( 0bdad3c ) Sync Speakeasy OpenAPI generato..."
+      "tag": "v3.11.0",
+      "title": "python-genai v3.11.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
+      "publishedAt": "2026-12-16T17:06:52Z",
+      "summary": "## [3.11.0](https://github.com/googleapis/python-genai/compare/v3.10.0...v3.11.0) (2026-12-16) ### Features * Expose \"auto\" video processing mode in Interactions API SDKs ([db47..."
     },
     {
       "id": "release:googleapis/js-genai:v3.10.0",
@@ -2954,18 +2958,18 @@
       "title": "js-genai v3.10.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.10.0",
       "publishedAt": "2026-12-15T20:20:24Z",
-      "summary": "3.10.0 (2026-12-15) Features add MediaProcessing.AUTO enum value for video processing ( d8639c0 ) interactions: update sdk model enum ( 74ac6ca ) sync Speakeasy OpenAPI generato..."
+      "summary": "## [3.10.0](https://github.com/googleapis/js-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * add MediaProcessing.AUTO enum value for video processing ([d8639c0](http..."
     },
     {
-      "id": "release:googleapis/python-genai:v3.9.0",
+      "id": "release:googleapis/python-genai:v3.10.0",
       "providerId": "google-gemini",
       "providerName": "Google Gemini",
       "repo": "googleapis/python-genai",
-      "tag": "v3.9.0",
-      "title": "python-genai v3.9.0",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
-      "publishedAt": "2026-12-09T23:51:27Z",
-      "summary": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( 21d0dbd ) Expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ..."
+      "tag": "v3.10.0",
+      "title": "python-genai v3.10.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
+      "publishedAt": "2026-12-15T20:16:26Z",
+      "summary": "## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](..."
     },
     {
       "id": "release:googleapis/js-genai:v3.9.0",
@@ -2976,7 +2980,18 @@
       "title": "js-genai v3.9.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.9.0",
       "publishedAt": "2026-12-09T23:44:37Z",
-      "summary": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( ac0446e ) expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ..."
+      "summary": "## [3.9.0](https://github.com/googleapis/js-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([ac0446e](https://gi..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.9.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v3.9.0",
+      "title": "python-genai v3.9.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
+      "publishedAt": "2026-12-09T23:41:53Z",
+      "summary": "## [3.9.0](https://github.com/googleapis/python-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([21d0dbd](https:..."
     },
     {
       "id": "release:googleapis/python-genai:v3.8.0",
@@ -2986,8 +3001,8 @@
       "tag": "v3.8.0",
       "title": "python-genai v3.8.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
-      "publishedAt": "2026-12-08T02:57:27Z",
-      "summary": "3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 8b2a15a ) Add image config, metadata, and citation fields to Interactions API..."
+      "publishedAt": "2026-12-08T02:53:29Z",
+      "summary": "## [3.8.0](https://github.com/googleapis/python-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metad..."
     },
     {
       "id": "release:googleapis/js-genai:v3.8.0",
@@ -2998,7 +3013,7 @@
       "title": "js-genai v3.8.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.8.0",
       "publishedAt": "2026-12-08T02:52:22Z",
-      "summary": "3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 6637766 ) Add image config, metadata, and citation fields to Interactions API..."
+      "summary": "## [3.8.0](https://github.com/googleapis/js-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metadata`..."
     },
     {
       "id": "release:googleapis/js-genai:v3.7.0",
@@ -3009,7 +3024,7 @@
       "title": "js-genai v3.7.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.7.0",
       "publishedAt": "2026-12-03T00:07:20Z",
-      "summary": "3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 97f0e98 ) Add SystemInputStep to the Interactions API ( 1a4805f ) Add text_normalization to ..."
+      "summary": "## [3.7.0](https://github.com/googleapis/js-genai/compare/v3.6.1...v3.7.0) (2026-12-02) ### Features * Add `stream_function_call_arguments` to `GenerationConfig` ([97f0e98](http..."
     },
     {
       "id": "release:googleapis/python-genai:v3.7.0",
@@ -3019,8 +3034,8 @@
       "tag": "v3.7.0",
       "title": "python-genai v3.7.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
-      "publishedAt": "2026-12-02T23:46:48Z",
-      "summary": "3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 130b593 ) Add SystemInputStep to the Interactions API ( 26e7c22 ) Add text_normalization to ..."
+      "publishedAt": "2026-12-02T23:40:36Z",
+      "summary": "## [3.7.0](https://github.com/googleapis/python-genai/compare/v3.6.1...v3.7.0) (2026-12-02) ### Features * Add `stream_function_call_arguments` to `GenerationConfig` ([130b593](..."
     },
     {
       "id": "release:googleapis/js-genai:v3.6.1",
@@ -3031,7 +3046,7 @@
       "title": "js-genai v3.6.1",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.6.1",
       "publishedAt": "2026-11-18T21:52:37Z",
-      "summary": "3.6.1 (2026-11-18) Bug Fixes update sdk enum ( 634630d )"
+      "summary": "## [3.6.1](https://github.com/googleapis/js-genai/compare/v3.6.0...v3.6.1) (2026-11-18) ### Bug Fixes * update sdk enum ([634630d](https://github.com/googleapis/js-genai/commit/..."
     },
     {
       "id": "release:googleapis/python-genai:v3.6.1",
@@ -3041,8 +3056,8 @@
       "tag": "v3.6.1",
       "title": "python-genai v3.6.1",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.1",
-      "publishedAt": "2026-11-18T21:51:55Z",
-      "summary": "3.6.1 (2026-11-18) Bug Fixes Update sdk enum ( 4c4ab16 )"
+      "publishedAt": "2026-11-18T21:48:51Z",
+      "summary": "## [3.6.1](https://github.com/googleapis/python-genai/compare/v3.6.0...v3.6.1) (2026-11-18) ### Bug Fixes * Update sdk enum ([4c4ab16](https://github.com/googleapis/python-genai..."
     },
     {
       "id": "release:googleapis/js-genai:v3.6.0",
@@ -3053,7 +3068,7 @@
       "title": "js-genai v3.6.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.6.0",
       "publishedAt": "2026-11-18T07:18:47Z",
-      "summary": "3.6.0 (2026-11-18) Features sdk: Add tool retrieval and function result schemas in public SDK ( 3fb59de )"
+      "summary": "## [3.6.0](https://github.com/googleapis/js-genai/compare/v3.5.0...v3.6.0) (2026-11-18) ### Features * **sdk:** Add tool retrieval and function result schemas in public SDK ([3f..."
     },
     {
       "id": "release:googleapis/python-genai:v3.6.0",
@@ -3063,8 +3078,8 @@
       "tag": "v3.6.0",
       "title": "python-genai v3.6.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.6.0",
-      "publishedAt": "2026-11-18T07:12:53Z",
-      "summary": "3.6.0 (2026-11-18) Features sdk: Add tool retrieval and function result schemas in public SDK ( 34e62b1 ) Bug Fixes api_client: Retry google.auth TransportError when retries are..."
+      "publishedAt": "2026-11-18T07:09:36Z",
+      "summary": "## [3.6.0](https://github.com/googleapis/python-genai/compare/v3.5.0...v3.6.0) (2026-11-18) ### Features * **sdk:** Add tool retrieval and function result schemas in public SDK ..."
     },
     {
       "id": "release:googleapis/js-genai:v3.5.0",
@@ -3075,7 +3090,7 @@
       "title": "js-genai v3.5.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.5.0",
       "publishedAt": "2026-11-18T02:50:26Z",
-      "summary": "3.5.0 (2026-11-18) Features environments: introduce self-hosted BYOS mode, system_instruction, custom_config, and environment_key in SDKs and CLI ( 814b960 ) Generate Live Inter..."
+      "summary": "## [3.5.0](https://github.com/googleapis/js-genai/compare/v3.4.0...v3.5.0) (2026-11-18) ### Features * **environments:** introduce self-hosted BYOS mode, system_instruction, cus..."
     },
     {
       "id": "release:googleapis/python-genai:v3.5.0",
@@ -3085,8 +3100,8 @@
       "tag": "v3.5.0",
       "title": "python-genai v3.5.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.5.0",
-      "publishedAt": "2026-11-18T02:20:03Z",
-      "summary": "3.5.0 (2026-11-18) Features environments: Introduce self-hosted BYOS mode, system_instruction, custom_config, and environment_key in SDKs and CLI ( d76a21d ) Generate Live Inter..."
+      "publishedAt": "2026-11-18T02:17:01Z",
+      "summary": "## [3.5.0](https://github.com/googleapis/python-genai/compare/v3.4.0...v3.5.0) (2026-11-18) ### Features * **environments:** Introduce self-hosted BYOS mode, system_instruction,..."
     },
     {
       "id": "release:googleapis/python-genai:v3.4.0",
@@ -3096,8 +3111,8 @@
       "tag": "v3.4.0",
       "title": "python-genai v3.4.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.4.0",
-      "publishedAt": "2026-11-16T21:33:28Z",
-      "summary": "3.4.0 (2026-11-16) Features Add tool search types to the Interactions SDKs ( ce09088 ) Deprecate non-interactions names in google.genai.interactions. ( f551f8f ) interactions: E..."
+      "publishedAt": "2026-11-16T21:30:16Z",
+      "summary": "## [3.4.0](https://github.com/googleapis/python-genai/compare/v3.3.0...v3.4.0) (2026-11-16) ### Features * Add tool search types to the Interactions SDKs ([ce09088](https://gith..."
     },
     {
       "id": "release:googleapis/js-genai:v3.4.0",
@@ -3108,7 +3123,7 @@
       "title": "js-genai v3.4.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.4.0",
       "publishedAt": "2026-11-16T20:43:05Z",
-      "summary": "3.4.0 (2026-11-16) Features Add tool search types to the Interactions SDKs ( dd109f4 ) interactions: expose static file processing options ( 9f081ac ) support batch inputs and u..."
+      "summary": "## [3.4.0](https://github.com/googleapis/js-genai/compare/v3.3.0...v3.4.0) (2026-11-16) ### Features * Add tool search types to the Interactions SDKs ([dd109f4](https://github.c..."
     },
     {
       "id": "release:googleapis/js-genai:v3.3.0",
@@ -3119,7 +3134,7 @@
       "title": "js-genai v3.3.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.3.0",
       "publishedAt": "2026-11-12T20:47:03Z",
-      "summary": "3.3.0 (2026-11-12) Features Add XHIGH and xhigh to ThinkingLevel across GenAI SDKs and CLI. ( 9f4d0ed ) Add missing enum values to FinishReason and ReinforcementTuningThinkingLe..."
+      "summary": "## [3.3.0](https://github.com/googleapis/js-genai/compare/v3.2.0...v3.3.0) (2026-11-12) ### Features * Add `XHIGH` and `xhigh` to `ThinkingLevel` across GenAI SDKs and CLI. ([9f..."
     },
     {
       "id": "release:googleapis/python-genai:v3.3.0",
@@ -3129,19 +3144,8 @@
       "tag": "v3.3.0",
       "title": "python-genai v3.3.0",
       "url": "https://github.com/googleapis/python-genai/releases/tag/v3.3.0",
-      "publishedAt": "2026-11-12T19:46:21Z",
-      "summary": "3.3.0 (2026-11-12) Features Add --flavor=interactions-eap packaging and scrub private exports ( 39f6abe ) Add XHIGH and xhigh to ThinkingLevel across GenAI SDKs and CLI. ( 300f1..."
-    },
-    {
-      "id": "release:googleapis/python-genai:v3.2.0",
-      "providerId": "google-gemini",
-      "providerName": "Google Gemini",
-      "repo": "googleapis/python-genai",
-      "tag": "v3.2.0",
-      "title": "python-genai v3.2.0",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.2.0",
-      "publishedAt": "2026-11-11T17:27:29Z",
-      "summary": "3.2.0 (2026-11-11) Features Add the Decisions API ( client.decisions.create ) to the GenAI SDKs ( 9efe1e4 ) environments: Introduce self-hosted BYOS mode, system_instruction, cu..."
+      "publishedAt": "2026-11-12T19:37:25Z",
+      "summary": "## [3.3.0](https://github.com/googleapis/python-genai/compare/v3.2.0...v3.3.0) (2026-11-12) ### Features * Add --flavor=interactions-eap packaging and scrub private exports ([39..."
     },
     {
       "id": "release:googleapis/js-genai:v3.2.0",
@@ -3152,7 +3156,106 @@
       "title": "js-genai v3.2.0",
       "url": "https://github.com/googleapis/js-genai/releases/tag/v3.2.0",
       "publishedAt": "2026-11-11T17:22:34Z",
-      "summary": "3.2.0 (2026-11-11) Features add the Decisions API ( client.decisions.create ) to the GenAI SDKs ( 3712be2 ) environments: introduce self-hosted BYOS mode, system_instruction, cu..."
+      "summary": "## [3.2.0](https://github.com/googleapis/js-genai/compare/v3.1.0...v3.2.0) (2026-11-11) ### Features * add the Decisions API (`client.decisions.create`) to the GenAI SDKs ([3712..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.2.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v3.2.0",
+      "title": "python-genai v3.2.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.2.0",
+      "publishedAt": "2026-11-11T17:22:30Z",
+      "summary": "## [3.2.0](https://github.com/googleapis/python-genai/compare/v3.1.0...v3.2.0) (2026-11-11) ### Features * Add the Decisions API (`client.decisions.create`) to the GenAI SDKs ([..."
+    },
+    {
+      "id": "release:googleapis/js-genai:v3.1.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v3.1.0",
+      "title": "js-genai v3.1.0",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v3.1.0",
+      "publishedAt": "2026-11-10T20:17:01Z",
+      "summary": "## [3.1.0](https://github.com/googleapis/js-genai/compare/v3.0.0...v3.1.0) (2026-11-10) ### Features * add `gemini-omni-1.2-flash` and make it the `gemini-api video` default ([c..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.1.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v3.1.0",
+      "title": "python-genai v3.1.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.1.0",
+      "publishedAt": "2026-11-10T20:13:56Z",
+      "summary": "## [3.1.0](https://github.com/googleapis/python-genai/compare/v3.0.0...v3.1.0) (2026-11-10) ### Features * Add `gemini-omni-1.2-flash` and make it the `gemini-api video` default..."
+    },
+    {
+      "id": "release:googleapis/js-genai:v3.0.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v3.0.0",
+      "title": "js-genai v3.0.0",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v3.0.0",
+      "publishedAt": "2026-11-06T04:00:36Z",
+      "summary": "## [3.0.0](https://github.com/googleapis/js-genai/compare/v2.32.0...v3.0.0) (2026-11-06) ### ⚠ BREAKING CHANGES * **Default Gemini Developer API version is now `v1` (was `v1beta..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.0.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v3.0.0",
+      "title": "python-genai v3.0.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.0.0",
+      "publishedAt": "2026-11-06T02:02:16Z",
+      "summary": "## [3.0.0](https://github.com/googleapis/python-genai/compare/v2.34.0...v3.0.0) (2026-11-05) ### ⚠ BREAKING CHANGES * **Default Gemini Developer API version is now `v1` (was `v1..."
+    },
+    {
+      "id": "release:googleapis/js-genai:v2.32.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v2.32.0",
+      "title": "js-genai v2.32.0",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v2.32.0",
+      "publishedAt": "2026-10-29T06:21:29Z",
+      "summary": "## [2.32.0](https://github.com/googleapis/js-genai/compare/v2.31.0...v2.32.0) (2026-10-29) ### Features * Add support for continuation_token and requires_continuation status ([c..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v2.34.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v2.34.0",
+      "title": "python-genai v2.34.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v2.34.0",
+      "publishedAt": "2026-10-29T06:20:17Z",
+      "summary": "## [2.34.0](https://github.com/googleapis/python-genai/compare/v2.33.0...v2.34.0) (2026-10-29) ### Features * Add support for continuation_token and requires_continuation status..."
+    },
+    {
+      "id": "release:googleapis/js-genai:v2.31.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v2.31.0",
+      "title": "js-genai v2.31.0",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v2.31.0",
+      "publishedAt": "2026-10-23T00:15:32Z",
+      "summary": "## [2.31.0](https://github.com/googleapis/js-genai/compare/v2.30.0...v2.31.0) (2026-10-22) ### Features * Add `store` to `GenerateContentConfig` (Gemini Developer API only) and ..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v2.33.0",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v2.33.0",
+      "title": "python-genai v2.33.0",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v2.33.0",
+      "publishedAt": "2026-10-22T23:56:12Z",
+      "summary": "## [2.33.0](https://github.com/googleapis/python-genai/compare/v2.32.0...v2.33.0) (2026-10-22) ### Features * Add `store` to `GenerateContentConfig` (Gemini Developer API only) ..."
     }
   ]
 }

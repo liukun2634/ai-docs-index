@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-15T16:23:53.650Z",
+  "generatedAt": "2026-12-16T10:39:00.435Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,14 +11,14 @@
   },
   "stats": {
     "totalProviders": 12,
-    "totalIndexedDocs": 3338,
+    "totalIndexedDocs": 3355,
     "providersWithLlmsTxt": 8,
     "providersWithDocsMcp": 3,
     "totalCanonicalSdks": 23,
     "totalDeprecatedTraps": 23,
-    "changes7d": 0,
-    "changes30d": 0,
-    "releases7d": 46,
+    "changes7d": 35,
+    "changes30d": 35,
+    "releases7d": 49,
     "releases30d": 65
   },
   "capabilityColumns": [
@@ -92,8 +92,8 @@
           "repo": "openai/openai-python",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v3.69.1",
-          "latestReleaseAt": "2026-12-14T22:08:00Z"
+          "latestVersion": "v3.71.0",
+          "latestReleaseAt": "2026-12-16T06:52:09Z"
         },
         {
           "language": "TypeScript",
@@ -102,8 +102,8 @@
           "repo": "openai/openai-node",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v7.74.1",
-          "latestReleaseAt": "2026-12-14T22:07:57Z"
+          "latestVersion": "v7.76.0",
+          "latestReleaseAt": "2026-12-16T06:50:40Z"
         },
         {
           "language": "Python",
@@ -113,7 +113,7 @@
           "docsUrl": "https://developers.openai.com/api/docs/guides/agents",
           "preferredApi": "Agent / Runner.run(...)",
           "latestVersion": "v1.0.0-alpha.7",
-          "latestReleaseAt": "2026-12-14T18:56:50Z"
+          "latestReleaseAt": "2026-12-14T18:53:29Z"
         }
       ],
       "deprecatedTraps": [
@@ -207,8 +207,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
-      "indexedDocCount": 293,
+      "syncedAt": "2026-12-16T10:39:00.435Z",
+      "indexedDocCount": 294,
       "docs": [
         {
           "title": "OpenAI Developers",
@@ -2014,6 +2014,13 @@
           "description": "Countries and territories that currently support access to our API services."
         },
         {
+          "title": "Tokenizer",
+          "url": "https://developers.openai.com/api/docs/tokenizer",
+          "mdUrl": "https://developers.openai.com/api/docs/tokenizer.md",
+          "section": "Tokenizer",
+          "description": "Count tokens and characters, inspect token IDs, and compare how different OpenAI models tokenize the same text."
+        },
+        {
           "title": "Meeting minutes",
           "url": "https://developers.openai.com/api/docs/tutorials/meeting-minutes",
           "mdUrl": "https://developers.openai.com/api/docs/tutorials/meeting-minutes.md",
@@ -2254,6 +2261,50 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/openai-python:v3.71.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.71.0",
+          "title": "openai-python v3.71.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
+          "publishedAt": "2026-12-16T06:52:09Z",
+          "summary": "## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#4431](https://github..."
+        },
+        {
+          "id": "release:openai/openai-node:v7.76.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.76.0",
+          "title": "openai-node v7.76.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.76.0",
+          "publishedAt": "2026-12-16T06:50:40Z",
+          "summary": "## [7.76.0](https://github.com/openai/openai-node/compare/v7.75.0...v7.76.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#3304](https://github.c..."
+        },
+        {
+          "id": "release:openai/openai-node:v7.75.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.75.0",
+          "title": "openai-node v7.75.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.75.0",
+          "publishedAt": "2026-12-16T01:54:13Z",
+          "summary": "## [7.75.0](https://github.com/openai/openai-node/compare/v7.74.1...v7.75.0) (2026-12-16) ### Features * **api:** add gpt-6.3-astra-law to Responses models ([#3283](https://gith..."
+        },
+        {
+          "id": "release:openai/openai-python:v3.70.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.70.0",
+          "title": "openai-python v3.70.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
+          "publishedAt": "2026-12-16T01:52:35Z",
+          "summary": "## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16) ### Features * **api:** add agent session budget warning event ([#4427](https://githu..."
+        },
+        {
           "id": "release:openai/openai-python:v3.69.1",
           "providerId": "openai",
           "providerName": "OpenAI",
@@ -2262,7 +2313,7 @@
           "title": "openai-python v3.69.1",
           "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
           "publishedAt": "2026-12-14T22:08:00Z",
-          "summary": "3.69.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #4413 ) ( a9fe185 ) Chores api: use native constants for additional fixed schema values ( #4..."
+          "summary": "## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#4413](htt..."
         },
         {
           "id": "release:openai/openai-node:v7.74.1",
@@ -2273,51 +2324,7 @@
           "title": "openai-node v7.74.1",
           "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
           "publishedAt": "2026-12-14T22:07:57Z",
-          "summary": "7.74.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #3281 ) ( a9566cd ) Chores api: use native constants for additional fixed schema values ( #3..."
-        },
-        {
-          "id": "release:openai/openai-agents-python:v1.0.0-alpha.7",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-agents-python",
-          "tag": "v1.0.0-alpha.7",
-          "title": "openai-agents-python OpenAI Agents SDK v1.0.0-alpha.7",
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
-          "publishedAt": "2026-12-14T18:56:50Z",
-          "summary": "OpenAI Agents SDK for Python v1.0.0-alpha.7 Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arri..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.69.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.69.0",
-          "title": "openai-python v3.69.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
-          "publishedAt": "2026-12-14T15:30:50Z",
-          "summary": "3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )"
-        },
-        {
-          "id": "release:openai/openai-node:v7.74.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.74.0",
-          "title": "openai-node v7.74.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.74.0",
-          "publishedAt": "2026-12-12T04:27:41Z",
-          "summary": "7.74.0 (2026-12-12) Features api: flag mixed query parameters and request options ( #3270 ) ( befe4b3 ) api: support agent session expiration ( #3271 ) ( e341595 ) expose retry ..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.68.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.68.0",
-          "title": "openai-python v3.68.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
-          "publishedAt": "2026-12-12T04:27:21Z",
-          "summary": "3.68.0 (2026-12-12) Features api: support agent session expiration ( #4401 ) ( 2be3787 )"
+          "summary": "## [7.74.1](https://github.com/openai/openai-node/compare/v7.74.0...v7.74.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#3281](https..."
         }
       ]
     },
@@ -2448,12 +2455,12 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
-      "indexedDocCount": 1155,
+      "syncedAt": "2026-12-16T10:39:00.435Z",
+      "indexedDocCount": 1166,
       "sdkVersions": {
         "python": "2.21.0",
         "typescript": "1.21.0",
-        "go": "2.22.0",
+        "go": "2.23.0",
         "java": "3.22.0",
         "ruby": "2.21.0",
         "csharp": "13.21.0",
@@ -8167,6 +8174,13 @@
           "description": "List organizations, users, roles, groups, and settings"
         },
         {
+          "title": "Retention and encryption",
+          "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention.md",
+          "section": "English › Admin",
+          "description": "Attestation retention and encryption"
+        },
+        {
           "title": "Check events against results",
           "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/check-events-against-results",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/check-events-against-results.md",
@@ -8262,6 +8276,13 @@
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage.md",
           "section": "English › Admin",
           "description": "Customer-owned storage"
+        },
+        {
+          "title": "Cyber Verification Program",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program.md",
+          "section": "English › Admin",
+          "description": "Use the Cyber Verification Program with Enterprise Frontier Safeguards"
         },
         {
           "title": "Manage",
@@ -8393,6 +8414,13 @@
           "description": "IP allowlisting"
         },
         {
+          "title": "Buttons",
+          "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md",
+          "section": "English › Admin",
+          "description": "Link your Claude organization button"
+        },
+        {
           "title": "Endpoints and parameters",
           "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/endpoints-and-parameters",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/endpoints-and-parameters.md",
@@ -8425,13 +8453,6 @@
           "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer.md",
           "section": "English › Admin"
-        },
-        {
-          "title": "Link button",
-          "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button",
-          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button.md",
-          "section": "English › Admin",
-          "description": "Link your Claude organization button"
         },
         {
           "title": "Manage customers",
@@ -8580,8 +8601,7 @@
           "title": "Usage and Cost API (legacy)",
           "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-api",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/usage-cost-api.md",
-          "section": "English › Admin",
-          "description": "Usage and Cost API"
+          "section": "English › Admin"
         },
         {
           "title": "User management",
@@ -9093,10 +9113,24 @@
           "section": "English › Managed Agents"
         },
         {
+          "title": "Git access",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories.md",
+          "section": "English › Managed Agents",
+          "description": "Git repositories for self-hosted Claude Managed Agents"
+        },
+        {
           "title": "Inference provider",
           "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider",
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider.md",
           "section": "English › Managed Agents"
+        },
+        {
+          "title": "Provider feature support",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support.md",
+          "section": "English › Managed Agents",
+          "description": "Feature support by inference provider"
         },
         {
           "title": "Keep a pause in a restore",
@@ -9112,6 +9146,13 @@
           "section": "English › Managed Agents"
         },
         {
+          "title": "MCP servers",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers.md",
+          "section": "English › Managed Agents",
+          "description": "MCP servers for self-hosted Claude Managed Agents"
+        },
+        {
           "title": "Pause an agent",
           "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent",
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent.md",
@@ -9124,6 +9165,13 @@
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/quickstart.md",
           "section": "English › Managed Agents",
           "description": "Get started with self-hosted Claude Managed Agents"
+        },
+        {
+          "title": "Restore a backup",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup.md",
+          "section": "English › Managed Agents",
+          "description": "Restore a database backup"
         },
         {
           "title": "Overview",
@@ -9167,6 +9215,20 @@
           "description": "Risk detection troubleshooting"
         },
         {
+          "title": "Roll back",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back.md",
+          "section": "English › Managed Agents",
+          "description": "Roll back an upgrade"
+        },
+        {
+          "title": "Sandbox files",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md",
+          "section": "English › Managed Agents",
+          "description": "Sandbox files and time limit in self-hosted Claude Managed Agents"
+        },
+        {
           "title": "Stop a sandbox",
           "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/stop-a-sandbox",
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/stop-a-sandbox.md",
@@ -9174,11 +9236,32 @@
           "description": "Stop a sandbox on your server"
         },
         {
-          "title": "Upgrade",
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting.md",
+          "section": "English › Managed Agents",
+          "description": "Self-hosted Claude Managed Agents troubleshooting"
+        },
+        {
+          "title": "Upgrade steps",
           "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade",
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade.md",
           "section": "English › Managed Agents",
           "description": "Upgrade self-hosted Claude Managed Agents"
+        },
+        {
+          "title": "Special cases",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases.md",
+          "section": "English › Managed Agents",
+          "description": "Special cases for self-hosted upgrades"
+        },
+        {
+          "title": "Web tools",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools.md",
+          "section": "English › Managed Agents",
+          "description": "Web tools for self-hosted Claude Managed Agents"
         },
         {
           "title": "Authorization grants",
@@ -9658,7 +9741,7 @@
           "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.1",
           "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
           "publishedAt": "2026-12-14T20:13:09Z",
-          "summary": "Chores internal: tidy tests and tool configs"
+          "summary": "### Chores * **internal:** tidy tests and tool configs"
         },
         {
           "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.1",
@@ -9669,7 +9752,7 @@
           "title": "anthropic-sdk-typescript foundry-sdk-v1.2.1",
           "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
           "publishedAt": "2026-12-14T20:13:02Z",
-          "summary": "Chores internal: tidy tests and tool configs Documentation readme: pass a resource name, not a hostname, as resource The examples passed a hostname, which the client would turn ..."
+          "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which ..."
         },
         {
           "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.3.1",
@@ -9680,7 +9763,7 @@
           "title": "anthropic-sdk-typescript bedrock-sdk-v1.3.1",
           "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
           "publishedAt": "2026-12-14T20:12:58Z",
-          "summary": "Chores internal: tidy tests and tool configs"
+          "summary": "### Chores * **internal:** tidy tests and tool configs"
         },
         {
           "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.1",
@@ -9691,7 +9774,7 @@
           "title": "anthropic-sdk-typescript vertex-sdk-v1.2.1",
           "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
           "publishedAt": "2026-12-14T20:12:54Z",
-          "summary": "Bug Fixes vertex: avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an APIConnectionError . Chores internal: tidy ..."
+          "summary": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores ..."
         },
         {
           "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.21.0",
@@ -9702,7 +9785,7 @@
           "title": "anthropic-sdk-typescript sdk-v1.21.0",
           "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
           "publishedAt": "2026-12-14T20:12:50Z",
-          "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha..."
+          "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
         },
         {
           "id": "release:anthropics/anthropic-sdk-python:v2.21.0",
@@ -9713,7 +9796,7 @@
           "title": "anthropic-sdk-python v2.21.0",
           "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
           "publishedAt": "2026-12-14T20:12:18Z",
-          "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha..."
+          "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
         }
       ]
     },
@@ -9746,8 +9829,8 @@
           "repo": "googleapis/python-genai",
           "docsUrl": "https://aistudio.google.com/docs/get-started",
           "preferredApi": "client.interactions.create(...)",
-          "latestVersion": "v3.9.0",
-          "latestReleaseAt": "2026-12-09T23:51:27Z"
+          "latestVersion": "v3.10.0",
+          "latestReleaseAt": "2026-12-15T20:16:26Z"
         },
         {
           "language": "TypeScript",
@@ -9756,8 +9839,8 @@
           "repo": "googleapis/js-genai",
           "docsUrl": "https://aistudio.google.com/docs/get-started",
           "preferredApi": "ai.interactions.create(...)",
-          "latestVersion": "v3.9.0",
-          "latestReleaseAt": "2026-12-09T23:44:37Z"
+          "latestVersion": "v3.10.0",
+          "latestReleaseAt": "2026-12-15T20:20:24Z"
         }
       ],
       "deprecatedTraps": [
@@ -9844,7 +9927,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -12774,15 +12857,26 @@
       ],
       "recentReleases": [
         {
-          "id": "release:googleapis/python-genai:v3.9.0",
+          "id": "release:googleapis/js-genai:v3.10.0",
+          "providerId": "google-gemini",
+          "providerName": "Google Gemini",
+          "repo": "googleapis/js-genai",
+          "tag": "v3.10.0",
+          "title": "js-genai v3.10.0",
+          "url": "https://github.com/googleapis/js-genai/releases/tag/v3.10.0",
+          "publishedAt": "2026-12-15T20:20:24Z",
+          "summary": "## [3.10.0](https://github.com/googleapis/js-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * add MediaProcessing.AUTO enum value for video processing ([d8639c0](http..."
+        },
+        {
+          "id": "release:googleapis/python-genai:v3.10.0",
           "providerId": "google-gemini",
           "providerName": "Google Gemini",
           "repo": "googleapis/python-genai",
-          "tag": "v3.9.0",
-          "title": "python-genai v3.9.0",
-          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
-          "publishedAt": "2026-12-09T23:51:27Z",
-          "summary": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( 21d0dbd ) Expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ..."
+          "tag": "v3.10.0",
+          "title": "python-genai v3.10.0",
+          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
+          "publishedAt": "2026-12-15T20:16:26Z",
+          "summary": "## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](..."
         },
         {
           "id": "release:googleapis/js-genai:v3.9.0",
@@ -12793,7 +12887,18 @@
           "title": "js-genai v3.9.0",
           "url": "https://github.com/googleapis/js-genai/releases/tag/v3.9.0",
           "publishedAt": "2026-12-09T23:44:37Z",
-          "summary": "3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( ac0446e ) expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ..."
+          "summary": "## [3.9.0](https://github.com/googleapis/js-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([ac0446e](https://gi..."
+        },
+        {
+          "id": "release:googleapis/python-genai:v3.9.0",
+          "providerId": "google-gemini",
+          "providerName": "Google Gemini",
+          "repo": "googleapis/python-genai",
+          "tag": "v3.9.0",
+          "title": "python-genai v3.9.0",
+          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
+          "publishedAt": "2026-12-09T23:41:53Z",
+          "summary": "## [3.9.0](https://github.com/googleapis/python-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([21d0dbd](https:..."
         },
         {
           "id": "release:googleapis/python-genai:v3.8.0",
@@ -12803,8 +12908,8 @@
           "tag": "v3.8.0",
           "title": "python-genai v3.8.0",
           "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
-          "publishedAt": "2026-12-08T02:57:27Z",
-          "summary": "3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 8b2a15a ) Add image config, metadata, and citation fields to Interactions API..."
+          "publishedAt": "2026-12-08T02:53:29Z",
+          "summary": "## [3.8.0](https://github.com/googleapis/python-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metad..."
         },
         {
           "id": "release:googleapis/js-genai:v3.8.0",
@@ -12815,29 +12920,7 @@
           "title": "js-genai v3.8.0",
           "url": "https://github.com/googleapis/js-genai/releases/tag/v3.8.0",
           "publishedAt": "2026-12-08T02:52:22Z",
-          "summary": "3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 6637766 ) Add image config, metadata, and citation fields to Interactions API..."
-        },
-        {
-          "id": "release:googleapis/js-genai:v3.7.0",
-          "providerId": "google-gemini",
-          "providerName": "Google Gemini",
-          "repo": "googleapis/js-genai",
-          "tag": "v3.7.0",
-          "title": "js-genai v3.7.0",
-          "url": "https://github.com/googleapis/js-genai/releases/tag/v3.7.0",
-          "publishedAt": "2026-12-03T00:07:20Z",
-          "summary": "3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 97f0e98 ) Add SystemInputStep to the Interactions API ( 1a4805f ) Add text_normalization to ..."
-        },
-        {
-          "id": "release:googleapis/python-genai:v3.7.0",
-          "providerId": "google-gemini",
-          "providerName": "Google Gemini",
-          "repo": "googleapis/python-genai",
-          "tag": "v3.7.0",
-          "title": "python-genai v3.7.0",
-          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.7.0",
-          "publishedAt": "2026-12-02T23:46:48Z",
-          "summary": "3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 130b593 ) Add SystemInputStep to the Interactions API ( 26e7c22 ) Add text_normalization to ..."
+          "summary": "## [3.8.0](https://github.com/googleapis/js-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metadata`..."
         }
       ]
     },
@@ -12955,8 +13038,8 @@
         }
       ],
       "llmsTxtStatus": "unreachable",
-      "llmsTxtError": "https://api-docs.deepseek.com/llms.txt: fetch failed",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "llmsTxtError": "https://api-docs.deepseek.com/llms.txt returned HTTP 404",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -13065,7 +13148,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -13078,7 +13161,7 @@
           "title": "Qwen-Agent v0.0.26",
           "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.26",
           "publishedAt": "2025-05-29T09:36:00Z",
-          "summary": "bugfix: support set sse_read_timeout and automatic reconnection for mcp"
+          "summary": "- bugfix: support set sse_read_timeout and automatic reconnection for mcp"
         },
         {
           "id": "release:QwenLM/Qwen-Agent:v0.0.25",
@@ -13089,7 +13172,7 @@
           "title": "Qwen-Agent v0.0.25",
           "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.25",
           "publishedAt": "2025-05-22T10:29:30Z",
-          "summary": "support streamable-http for mcp change license to apache 2.0"
+          "summary": "- support streamable-http for mcp - change license to apache 2.0"
         },
         {
           "id": "release:QwenLM/Qwen-Agent:v0.0.24",
@@ -13100,7 +13183,7 @@
           "title": "Qwen-Agent v0.0.24",
           "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.24",
           "publishedAt": "2025-05-19T11:19:10Z",
-          "summary": "allow tool response to be empty string add a fallback for invalid tool call output support resource in mcp server as tool support transformers models, audio input, and fix openvino"
+          "summary": "- allow tool response to be empty string - add a fallback for invalid tool call output - support resource in mcp server as tool - support transformers models, audio input, and f..."
         },
         {
           "id": "release:QwenLM/Qwen-Agent:v0.0.23",
@@ -13111,7 +13194,7 @@
           "title": "Qwen-Agent v0.0.23",
           "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.23",
           "publishedAt": "2025-05-16T04:48:21Z",
-          "summary": "fix missing dashscope api_key after creating fncall_agent with qwen3"
+          "summary": "- fix missing dashscope api_key after creating fncall_agent with qwen3"
         },
         {
           "id": "release:QwenLM/Qwen-Agent:v0.0.22",
@@ -13122,7 +13205,7 @@
           "title": "Qwen-Agent v0.0.22",
           "url": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.22",
           "publishedAt": "2025-05-08T13:21:46Z",
-          "summary": "add Qwen3 examples and MCP cookbooks change keygen model in rag bugfix: pass reasoning_content to oai interface"
+          "summary": "- add Qwen3 examples and MCP cookbooks - change keygen model in rag - bugfix: pass reasoning_content to oai interface"
         }
       ]
     },
@@ -13243,8 +13326,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
-      "indexedDocCount": 605,
+      "syncedAt": "2026-12-16T10:39:00.435Z",
+      "indexedDocCount": 607,
       "docs": [
         {
           "title": "API catalog",
@@ -13308,6 +13391,12 @@
           "url": "https://docs.grok.com/build/agents-window/account/teams/admin-api",
           "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/admin-api.md",
           "section": "Grok Build — Cloud and APIs"
+        },
+        {
+          "title": "Teams — Agentic settings",
+          "url": "https://docs.grok.com/build/agents-window/account/teams/agentic-settings",
+          "mdUrl": "https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md",
+          "section": "Grok Build — Admin & plans"
         },
         {
           "title": "APIs — Admin API — AI Code Tracking API",
@@ -13951,6 +14040,12 @@
           "section": "Grok Build — Cloud and APIs"
         },
         {
+          "title": "Cloud Agents — Environment setup — Nested virtualization",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization",
+          "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md",
+          "section": "Grok Build — Cloud and APIs"
+        },
+        {
           "title": "Security — Private connectivity",
           "url": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity",
           "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/private-connectivity.md",
@@ -14104,6 +14199,12 @@
           "title": "Enterprise — Controls by surface",
           "url": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface",
           "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/controls-by-surface.md",
+          "section": "Grok Build — Admin & plans"
+        },
+        {
+          "title": "Enterprise — Custom roles",
+          "url": "https://docs.grok.com/build/agents-window/enterprise/custom-roles",
+          "mdUrl": "https://docs.grok.com/build/agents-window/enterprise/custom-roles.md",
           "section": "Grok Build — Admin & plans"
         },
         {
@@ -15082,12 +15183,6 @@
           "title": "Origin — Browse",
           "url": "https://docs.grok.com/build/agents-window/origin/browse",
           "mdUrl": "https://docs.grok.com/build/agents-window/origin/browse.md",
-          "section": "Grok Build — Cloud and APIs"
-        },
-        {
-          "title": "Origin — CI optimizer",
-          "url": "https://docs.grok.com/build/agents-window/origin/ci-optimizer",
-          "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci-optimizer.md",
           "section": "Grok Build — Cloud and APIs"
         },
         {
@@ -16968,7 +17063,7 @@
           "title": "xai-sdk-python v1.21.0",
           "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.21.0",
           "publishedAt": "2026-10-23T19:47:17Z",
-          "summary": "What's Changed Update changelog by @Omar-V2 in #220 Add safety_identifier to chat.create by @rokujix in #221 Add guidelines to chat.create by @rokujix in #229 Allow protobuf 7 b..."
+          "summary": "## What's Changed * Update changelog by @Omar-V2 in https://github.com/xai-org/xai-sdk-python/pull/220 * Add safety_identifier to chat.create by @rokujix in https://github.com/x..."
         },
         {
           "id": "release:xai-org/xai-sdk-python:v1.20.0",
@@ -16979,7 +17074,7 @@
           "title": "xai-sdk-python v1.20.0",
           "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.20.0",
           "publishedAt": "2026-09-24T18:05:54Z",
-          "summary": "What's Changed Update changelog by @Omar-V2 in #199 Fetch the correct version from PyPI in the release workflow by @Omar-V2 in #200 Update changelog by @Omar-V2 in #201 Add last..."
+          "summary": "## What's Changed * Update changelog by @Omar-V2 in https://github.com/xai-org/xai-sdk-python/pull/199 * Fetch the correct version from PyPI in the release workflow by @Omar-V2 ..."
         },
         {
           "id": "release:xai-org/xai-sdk-python:v1.19.0",
@@ -16990,7 +17085,7 @@
           "title": "xai-sdk-python v1.19.0",
           "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.19.0",
           "publishedAt": "2026-08-18T18:02:24Z",
-          "summary": "What's Changed Update README examples to use grok-4.6 by @gyang-xai in #191 Set tool_call_id when replaying tool outputs via chat.append(response) by @Omar-V2 in #192 Add qualit..."
+          "summary": "## What's Changed * Update README examples to use grok-4.6 by @gyang-xai in https://github.com/xai-org/xai-sdk-python/pull/191 * Set `tool_call_id` when replaying tool outputs v..."
         },
         {
           "id": "release:xai-org/xai-sdk-python:v1.18.0",
@@ -17001,18 +17096,18 @@
           "title": "xai-sdk-python v1.18.0",
           "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.18.0",
           "publishedAt": "2026-08-13T01:27:00Z",
-          "summary": "What's Changed Accept xhigh reasoning_effort and add grok-4.6 to ChatModel by @gyang-xai in #189 chore: bump version to 1.18.0 by @gyang-xai in #190 Full Changelog : v1.17.1...v..."
+          "summary": "## What's Changed * Accept xhigh reasoning_effort and add grok-4.6 to ChatModel by @gyang-xai in https://github.com/xai-org/xai-sdk-python/pull/189 * chore: bump version to 1.18..."
         },
         {
-          "id": "release:xai-org/xai-sdk-python:v1.17.1",
+          "id": "release:xai-org/xai-sdk-python:v1.17.0",
           "providerId": "xai",
           "providerName": "xAI (Grok)",
           "repo": "xai-org/xai-sdk-python",
-          "tag": "v1.17.1",
-          "title": "xai-sdk-python v1.17.1",
-          "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.17.1",
-          "publishedAt": "2026-07-14T17:02:47Z",
-          "summary": "Release version 1.17.1 of the xAI Python SDK"
+          "tag": "v1.17.0",
+          "title": "xai-sdk-python v1.17.0",
+          "url": "https://github.com/xai-org/xai-sdk-python/releases/tag/v1.17.0",
+          "publishedAt": "2026-06-12T03:44:39Z",
+          "summary": "## What's Changed * feat: add service_tier support for priority processing by @double-di in https://github.com/xai-org/xai-sdk-python/pull/163 * chore: bump version to 1.17.0 by..."
         }
       ]
     },
@@ -17138,7 +17233,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -19531,7 +19626,7 @@
           "title": "typescript-sdk 2.5.0",
           "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
           "publishedAt": "2026-12-08T15:44:59Z",
-          "summary": "Package Version @modelcontextprotocol/client 2.5.0 @modelcontextprotocol/server 2.5.0 @modelcontextprotocol/core 2.5.0 @modelcontextprotocol/server-legacy 2.5.0 @modelcontextpro..."
+          "summary": "| Package | Version | |---|---| | `@modelcontextprotocol/client` | 2.5.0 | | `@modelcontextprotocol/server` | 2.5.0 | | `@modelcontextprotocol/core` | 2.5.0 | | `@modelcontextpr..."
         },
         {
           "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server-legacy@2.5.0",
@@ -19540,9 +19635,9 @@
           "repo": "modelcontextprotocol/typescript-sdk",
           "tag": "@modelcontextprotocol/server-legacy@2.5.0",
           "title": "typescript-sdk @modelcontextprotocol/server-legacy@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.5.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0",
           "publishedAt": "2026-12-08T15:38:59Z",
-          "summary": "Patch Changes Updated dependencies [ bb3111f ]: @modelcontextprotocol/core@2.5.0"
+          "summary": "### Patch Changes - Updated dependencies [[`bb3111f`](https://github.com/modelcontextprotocol/typescript-sdk/commit/bb3111ff469c167e4ca1c770e9699714ce2dd6c1)]: - @modelcontextpr..."
         },
         {
           "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/core@2.5.0",
@@ -19551,9 +19646,9 @@
           "repo": "modelcontextprotocol/typescript-sdk",
           "tag": "@modelcontextprotocol/core@2.5.0",
           "title": "typescript-sdk @modelcontextprotocol/core@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.5.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/core%402.5.0",
           "publishedAt": "2026-12-08T15:38:53Z",
-          "summary": "Patch Changes #3254 bb3111f Thanks @ochafik ! - The package manifests now declare sideEffects , so bundlers can leave out the modules an app does not use. The Cloudflare Workers..."
+          "summary": "### Patch Changes - [#3254](https://github.com/modelcontextprotocol/typescript-sdk/pull/3254) [`bb3111f`](https://github.com/modelcontextprotocol/typescript-sdk/commit/bb3111ff4..."
         },
         {
           "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/codemod@2.5.0",
@@ -19562,9 +19657,9 @@
           "repo": "modelcontextprotocol/typescript-sdk",
           "tag": "@modelcontextprotocol/codemod@2.5.0",
           "title": "typescript-sdk @modelcontextprotocol/codemod@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.5.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/codemod%402.5.0",
           "publishedAt": "2026-12-08T15:38:50Z",
-          "summary": "No content."
+          "summary": "Official SDK release published on GitHub."
         },
         {
           "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server@2.5.0",
@@ -19573,9 +19668,9 @@
           "repo": "modelcontextprotocol/typescript-sdk",
           "tag": "@modelcontextprotocol/server@2.5.0",
           "title": "typescript-sdk @modelcontextprotocol/server@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.5.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0",
           "publishedAt": "2026-12-08T15:38:47Z",
-          "summary": "Minor Changes #2370 2ada652 Thanks @mattzcarey ! - Add a logger option to Client , McpServer , createMcpHandler and the built-in OAuth providers such as ClientCredentialsProvide..."
+          "summary": "### Minor Changes - [#2370](https://github.com/modelcontextprotocol/typescript-sdk/pull/2370) [`2ada652`](https://github.com/modelcontextprotocol/typescript-sdk/commit/2ada652d0..."
         },
         {
           "id": "release:modelcontextprotocol/python-sdk:v2.3.0",
@@ -19586,7 +19681,7 @@
           "title": "python-sdk v2.3.0",
           "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0",
           "publishedAt": "2026-10-02T22:02:27Z",
-          "summary": "pip install -U mcp . Docs: https://py.sdk.modelcontextprotocol.io/ Mostly fixes, plus three new options. A few things behave differently, so skim these first: Behaviour changes ..."
+          "summary": "`pip install -U mcp`. Docs: https://py.sdk.modelcontextprotocol.io/ Mostly fixes, plus three new options. A few things behave differently, so skim these first: ## Behaviour chan..."
         }
       ]
     },
@@ -19613,8 +19708,8 @@
           "repo": "anthropics/claude-code",
           "docsUrl": "https://code.claude.com/docs/en/overview",
           "preferredApi": "claude / claude -p \"...\" --output-format stream-json",
-          "latestVersion": "v2.1.347",
-          "latestReleaseAt": "2026-12-14T19:55:28Z"
+          "latestVersion": "v2.1.348",
+          "latestReleaseAt": "2026-12-15T20:07:02Z"
         },
         {
           "language": "TypeScript",
@@ -19708,81 +19803,81 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
-      "indexedDocCount": 238,
+      "syncedAt": "2026-12-16T10:39:00.435Z",
+      "indexedDocCount": 241,
       "docs": [
         {
-          "title": "German (227 pages)",
+          "title": "German (230 pages)",
           "url": "https://code.claude.com/docs/_llms/de.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen."
         },
         {
-          "title": "Spanish (227 pages)",
+          "title": "Spanish (230 pages)",
           "url": "https://code.claude.com/docs/_llms/es.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos."
         },
         {
-          "title": "French (227 pages)",
+          "title": "French (230 pages)",
           "url": "https://code.claude.com/docs/_llms/fr.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources."
         },
         {
-          "title": "Indonesian (227 pages)",
+          "title": "Indonesian (230 pages)",
           "url": "https://code.claude.com/docs/_llms/id.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya."
         },
         {
-          "title": "Italian (227 pages)",
+          "title": "Italian (230 pages)",
           "url": "https://code.claude.com/docs/_llms/it.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse."
         },
         {
-          "title": "Japanese (227 pages)",
+          "title": "Japanese (230 pages)",
           "url": "https://code.claude.com/docs/_llms/jp.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース."
         },
         {
-          "title": "Korean (227 pages)",
+          "title": "Korean (230 pages)",
           "url": "https://code.claude.com/docs/_llms/ko.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스."
         },
         {
-          "title": "Brazilian Portuguese (227 pages)",
+          "title": "Brazilian Portuguese (230 pages)",
           "url": "https://code.claude.com/docs/_llms/pt-br.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos."
         },
         {
-          "title": "Russian (227 pages)",
+          "title": "Russian (230 pages)",
           "url": "https://code.claude.com/docs/_llms/ru.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы."
         },
         {
-          "title": "Simplified Chinese (227 pages)",
+          "title": "Simplified Chinese (230 pages)",
           "url": "https://code.claude.com/docs/_llms/zh-cn.txt",
           "mdUrl": null,
           "section": "Indexes",
           "description": "快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源."
         },
         {
-          "title": "Traditional Chinese (227 pages)",
+          "title": "Traditional Chinese (230 pages)",
           "url": "https://code.claude.com/docs/_llms/zh-tw.txt",
           "mdUrl": null,
           "section": "Indexes",
@@ -20459,6 +20554,27 @@
           "mdUrl": "https://code.claude.com/docs/en/desktop-scheduled-tasks.md",
           "section": "Getting started › Overview",
           "description": "Set up scheduled tasks in Claude Code Desktop to run Claude automatically on a recurring basis for daily code reviews, dependency audits, or morning briefings."
+        },
+        {
+          "title": "Manage SSH sessions for your organization",
+          "url": "https://code.claude.com/docs/en/desktop-ssh-admin",
+          "mdUrl": "https://code.claude.com/docs/en/desktop-ssh-admin.md",
+          "section": "Getting started › Overview",
+          "description": "Restrict which hosts Claude Desktop connects to over SSH, give your team saved SSH connections, and review what Desktop installs and runs on a remote machine."
+        },
+        {
+          "title": "Troubleshoot SSH sessions in Claude Desktop",
+          "url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting",
+          "mdUrl": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md",
+          "section": "Getting started › Overview",
+          "description": "Fix SSH connections that fail and SSH sessions that stop in Claude Desktop. Find the message that Desktop shows, then follow the steps for it."
+        },
+        {
+          "title": "SSH sessions in Claude Desktop",
+          "url": "https://code.claude.com/docs/en/desktop-ssh",
+          "mdUrl": "https://code.claude.com/docs/en/desktop-ssh.md",
+          "section": "Getting started › Overview",
+          "description": "Run Claude Code on a remote machine over SSH from Claude Desktop, and leave a task running there."
         },
         {
           "title": "Claude Code Desktop in WSL",
@@ -21291,7 +21407,7 @@
           "url": "https://code.claude.com/docs/en/tools-reference",
           "mdUrl": "https://code.claude.com/docs/en/tools-reference.md",
           "section": "Reference › Reference",
-          "description": "Reference for the tools Claude Code can use, including permission requirements and per-tool behavior."
+          "description": "Reference for the tools Claude Code can use, including permission rule formats and per-tool behavior."
         },
         {
           "title": "Troubleshoot installation and login",
@@ -21380,6 +21496,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/claude-code:v2.1.348",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.348",
+          "title": "claude-code v2.1.348",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+          "publishedAt": "2026-12-15T20:07:02Z",
+          "summary": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to ..."
+        },
+        {
           "id": "release:anthropics/claude-code:v2.1.347",
           "providerId": "claude-code",
           "providerName": "Claude Code",
@@ -21388,7 +21515,7 @@
           "title": "claude-code v2.1.347",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
           "publishedAt": "2026-12-14T19:55:28Z",
-          "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an act..."
+          "summary": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to..."
         },
         {
           "id": "release:anthropics/claude-code:v2.1.346",
@@ -21399,7 +21526,7 @@
           "title": "claude-code v2.1.346",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
           "publishedAt": "2026-12-11T19:54:56Z",
-          "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude pl..."
+          "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to ..."
         },
         {
           "id": "release:anthropics/claude-code:v2.1.345",
@@ -21410,7 +21537,7 @@
           "title": "claude-code v2.1.345",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
           "publishedAt": "2026-12-10T22:04:55Z",
-          "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text..."
+          "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to s..."
         },
         {
           "id": "release:anthropics/claude-code:v2.1.341",
@@ -21421,18 +21548,7 @@
           "title": "claude-code v2.1.341",
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
           "publishedAt": "2026-12-09T20:25:55Z",
-          "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting i..."
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.340",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.340",
-          "title": "claude-code v2.1.340",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-          "publishedAt": "2026-12-08T22:05:51Z",
-          "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use ..."
+          "summary": "## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions st..."
         }
       ]
     },
@@ -21460,8 +21576,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.179.0-alpha.4",
-          "latestReleaseAt": "2026-12-15T14:08:41Z"
+          "latestVersion": "rust-v0.180.0-alpha.2",
+          "latestReleaseAt": "2026-12-16T04:53:59Z"
         },
         {
           "language": "TypeScript",
@@ -21555,7 +21671,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 220,
       "docs": [
         {
@@ -23098,14 +23214,47 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.2",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.2",
+          "title": "codex 0.180.0-alpha.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+          "publishedAt": "2026-12-16T04:53:59Z",
+          "summary": "Release 0.180.0-alpha.2"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.179.0-alpha.5",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.179.0-alpha.5",
+          "title": "codex 0.179.0-alpha.5",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+          "publishedAt": "2026-12-16T02:26:00Z",
+          "summary": "Release 0.179.0-alpha.5"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.178.0",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.178.0",
+          "title": "codex 0.178.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+          "publishedAt": "2026-12-15T22:13:51Z",
+          "summary": "## New Features - New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changi..."
+        },
+        {
           "id": "release:openai/codex:rust-v0.179.0-alpha.4",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
           "tag": "rust-v0.179.0-alpha.4",
-          "title": "codex rust-v0.179.0-alpha.4",
+          "title": "codex 0.179.0-alpha.4",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
-          "publishedAt": "2026-12-15T14:08:41Z",
+          "publishedAt": "2026-12-15T16:40:51Z",
           "summary": "Release 0.179.0-alpha.4"
         },
         {
@@ -23116,41 +23265,8 @@
           "tag": "rust-v0.179.0-alpha.3",
           "title": "codex 0.179.0-alpha.3",
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
-          "publishedAt": "2026-12-15T04:11:44Z",
+          "publishedAt": "2026-12-15T04:06:58Z",
           "summary": "Release 0.179.0-alpha.3"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.179.0-alpha.2",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.179.0-alpha.2",
-          "title": "codex 0.179.0-alpha.2",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
-          "publishedAt": "2026-12-14T22:13:53Z",
-          "summary": "Release 0.179.0-alpha.2"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.178.0-alpha.7",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.178.0-alpha.7",
-          "title": "codex 0.178.0-alpha.7",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
-          "publishedAt": "2026-12-14T20:15:22Z",
-          "summary": "Release 0.178.0-alpha.7"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.1",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.1",
-          "title": "codex rust-v0.180.0-alpha.1",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
-          "publishedAt": "2026-12-14T19:24:01Z",
-          "summary": "Release 0.180.0-alpha.1"
         }
       ]
     },
@@ -23256,7 +23372,7 @@
       ],
       "llmsTxtStatus": "domain_mismatch",
       "llmsTxtError": "https://docs.cursor.com/llms.txt redirected to unexpected host (docs.grok.com)",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -23284,8 +23400,8 @@
           "repo": "vercel/ai",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "@ai-sdk/zai@3.0.69",
-          "latestReleaseAt": "2026-12-12T03:01:32Z"
+          "latestVersion": "ai@7.1.7",
+          "latestReleaseAt": "2026-12-15T23:27:31Z"
         }
       ],
       "deprecatedTraps": [
@@ -23366,64 +23482,64 @@
       ],
       "llmsTxtStatus": "unreachable",
       "llmsTxtError": "https://ai-sdk.dev/llms.txt: The operation was aborted due to timeout",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/zai@3.0.69",
+          "id": "release:vercel/ai:ai@7.1.7",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/zai@3.0.69",
-          "title": "ai @ai-sdk/zai@3.0.69",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.69",
-          "publishedAt": "2026-12-12T03:01:32Z",
-          "summary": "Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92 @ai-sdk/openai-compatible@3.0.105"
+          "tag": "ai@7.1.7",
+          "title": "ai ai@7.1.7",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.7",
+          "publishedAt": "2026-12-15T23:27:31Z",
+          "summary": "### Patch Changes - Updated dependencies [0115278] - @ai-sdk/gateway@4.0.169"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/xai@5.0.62",
+          "id": "release:vercel/ai:ai@5.0.300",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/xai@5.0.62",
-          "title": "ai @ai-sdk/xai@5.0.62",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.62",
-          "publishedAt": "2026-12-12T03:01:29Z",
-          "summary": "Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92"
+          "tag": "ai@5.0.300",
+          "title": "ai ai@5.0.300",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.300",
+          "publishedAt": "2026-12-15T23:26:40Z",
+          "summary": "### Patch Changes - Updated dependencies [c3116d8] - @ai-sdk/gateway@2.0.191"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.209",
+          "id": "release:vercel/ai:ai@6.0.348",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.209",
-          "title": "ai @ai-sdk/workflow-harness@1.0.209",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.209",
-          "publishedAt": "2026-12-12T03:01:25Z",
-          "summary": "Patch Changes @ai-sdk/harness@1.0.209"
+          "tag": "ai@6.0.348",
+          "title": "ai ai@6.0.348",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.348",
+          "publishedAt": "2026-12-15T23:26:18Z",
+          "summary": "### Patch Changes - Updated dependencies [95151e5] - Updated dependencies [a121a74] - @ai-sdk/gateway@3.0.253"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.127",
+          "id": "release:vercel/ai:@ai-sdk/zai@3.0.70",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.127",
-          "title": "ai @ai-sdk/workflow@2.0.127",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.127",
-          "publishedAt": "2026-12-12T03:01:22Z",
-          "summary": "Patch Changes d18fcc9 : refactor: replace remaining local record guards with shared isRecord Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependenci..."
+          "tag": "@ai-sdk/zai@3.0.70",
+          "title": "ai @ai-sdk/zai@3.0.70",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.70",
+          "publishedAt": "2026-12-15T18:51:44Z",
+          "summary": "### Patch Changes - fcf320a: Add model-aware typed `providerOptions` across all model types for Tier 3 providers. - Updated dependencies [0aa9b3f] - Updated dependencies [caf9e5..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@4.0.195",
+          "id": "release:vercel/ai:ai@7.1.6",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@4.0.195",
-          "title": "ai @ai-sdk/vue@4.0.195",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.195",
-          "publishedAt": "2026-12-12T03:01:19Z",
-          "summary": "Patch Changes Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependencies [ d18fcc9 ] Updated dependencies [ 8f41d40 ] Updated dependencies [ 2a7964a ..."
+          "tag": "ai@7.1.6",
+          "title": "ai ai@7.1.6",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.6",
+          "publishedAt": "2026-12-15T18:47:22Z",
+          "summary": "### Patch Changes - 0aa9b3f: Add model-aware `providerOptions` typing helpers (`WithProviderOptions`, `InferModelProviderOptions`, `ModelProviderOptionsInput`, `NarrowProviderOp..."
         }
       ]
     },
@@ -23451,8 +23567,8 @@
           "repo": "langchain-ai/langgraph",
           "docsUrl": "https://docs.langchain.com/oss/python/langgraph/quickstart",
           "preferredApi": "StateGraph / @entrypoint + @task Functional API",
-          "latestVersion": "checkpointconformance==0.0.3",
-          "latestReleaseAt": "2026-12-14T23:05:17Z"
+          "latestVersion": "cli==0.5.2",
+          "latestReleaseAt": "2026-12-15T17:57:10Z"
         },
         {
           "language": "TypeScript",
@@ -23549,7 +23665,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-15T16:23:53.650Z",
+      "syncedAt": "2026-12-16T10:39:00.435Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -23813,15 +23929,26 @@
       ],
       "recentReleases": [
         {
+          "id": "release:langchain-ai/langgraph:cli==0.5.2",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraph",
+          "tag": "cli==0.5.2",
+          "title": "langgraph langgraph-cli==0.5.2",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+          "publishedAt": "2026-12-15T17:57:10Z",
+          "summary": "Changes since cli==0.5.1 * release(cli): 0.5.2 (#10190) * fix(cli): patch minimatch in JavaScript examples (#10178) * chore(cli): add deprecation warning for`langgraph up` and b..."
+        },
+        {
           "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.2",
           "providerId": "langgraph",
           "providerName": "LangGraph",
           "repo": "langchain-ai/langgraphjs",
           "tag": "@langchain/langgraph-cli@1.10.2",
           "title": "langgraphjs @langchain/langgraph-cli@1.10.2",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-cli%401.10.2",
+          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.2",
           "publishedAt": "2026-12-15T02:03:54Z",
-          "summary": "Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-api@1.10.2"
+          "summary": "### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-api@1..."
         },
         {
           "id": "release:langchain-ai/langgraphjs:@langchain/react@2.1.1",
@@ -23830,9 +23957,9 @@
           "repo": "langchain-ai/langgraphjs",
           "tag": "@langchain/react@2.1.1",
           "title": "langgraphjs @langchain/react@2.1.1",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Freact%402.1.1",
+          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.1.1",
           "publishedAt": "2026-12-15T02:03:51Z",
-          "summary": "Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-sdk@1.18.3"
+          "summary": "### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-sdk@1..."
         },
         {
           "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-api@1.10.2",
@@ -23841,9 +23968,9 @@
           "repo": "langchain-ai/langgraphjs",
           "tag": "@langchain/langgraph-api@1.10.2",
           "title": "langgraphjs @langchain/langgraph-api@1.10.2",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-api%401.10.2",
+          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-api%401.10.2",
           "publishedAt": "2026-12-15T02:03:48Z",
-          "summary": "Patch Changes #3602 cf5894b Thanks @eliornl ! - The warning for the deprecated thread stream routes no longer sends @langchain/vue , @langchain/svelte and @langchain/angular 1.x..."
+          "summary": "### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc..."
         },
         {
           "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.3",
@@ -23852,9 +23979,9 @@
           "repo": "langchain-ai/langgraphjs",
           "tag": "@langchain/langgraph-sdk@1.18.3",
           "title": "langgraphjs @langchain/langgraph-sdk@1.18.3",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-sdk%401.18.3",
+          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-sdk%401.18.3",
           "publishedAt": "2026-12-15T02:03:45Z",
-          "summary": "Patch Changes #3602 cf5894b Thanks @eliornl ! - @langchain/vue , @langchain/svelte and @langchain/angular are no longer maintained, so the README and the deprecation notes on Ht..."
+          "summary": "### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc..."
         },
         {
           "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.2",
@@ -23863,20 +23990,9 @@
           "repo": "langchain-ai/langgraphjs",
           "tag": "@langchain/langgraph-ui@1.10.2",
           "title": "langgraphjs @langchain/langgraph-ui@1.10.2",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-ui%401.10.2",
+          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.2",
           "publishedAt": "2026-12-15T02:03:42Z",
           "summary": "No changes in this release."
-        },
-        {
-          "id": "release:langchain-ai/langgraph:checkpointconformance==0.0.3",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraph",
-          "tag": "checkpointconformance==0.0.3",
-          "title": "langgraph langgraph-checkpoint-conformance==0.0.3",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
-          "publishedAt": "2026-12-14T23:05:17Z",
-          "summary": "Initial release"
         }
       ]
     }

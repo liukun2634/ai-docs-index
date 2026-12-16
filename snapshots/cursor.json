@@ -1,7 +1,7 @@
 {
   "providerId": "cursor",
   "providerName": "Cursor",
-  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "syncedAt": "2026-12-16T10:39:00.435Z",
   "llmsTxtStatus": "domain_mismatch",
   "llmsTxtUrls": [
     "https://docs.cursor.com/llms.txt"

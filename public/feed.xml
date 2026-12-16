@@ -5,12 +5,420 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-15T14:08:41Z</updated>
+  <updated>2026-12-16T10:39:00.435Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Retention and encryption</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Attestation retention and encryption (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Cyber Verification Program</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Use the Cyber Verification Program with Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Buttons</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Link your Claude organization button (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/manage-claude/usage-cost-api.md:2026-12-16</id>
+    <title>[Anthropic · Updated Doc] Usage and Cost API (legacy)</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/usage-cost-api" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated documentation entry in English › Admin. (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/usage-cost-api.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Git access</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Git repositories for self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Provider feature support</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Feature support by inference provider (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] MCP servers</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: MCP servers for self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Restore a backup</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Restore a database backup (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Roll back</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Roll back an upgrade (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Sandbox files</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Sandbox files and time limit in self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Troubleshooting</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Self-hosted Claude Managed Agents troubleshooting (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade.md:2026-12-16</id>
+    <title>[Anthropic · Updated Doc] Upgrade steps</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Managed Agents): Upgrade self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Special cases</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Special cases for self-hosted upgrades (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools.md:2026-12-16</id>
+    <title>[Anthropic · New Doc] Web tools</title>
+    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Managed Agents: Web tools for self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button.md:2026-12-16</id>
+    <title>[Anthropic · Removed Doc] Link button</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Anthropic llms.txt (English › Admin). (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/tokenizer.md:2026-12-16</id>
+    <title>[OpenAI · New Doc] Tokenizer</title>
+    <link href="https://developers.openai.com/api/docs/tokenizer" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Tokenizer: Count tokens and characters, inspect token IDs, and compare how different OpenAI models tokenize the same text. (Raw Markdown: https://developers.openai.com/api/docs/tokenizer.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md:2026-12-16</id>
+    <title>[xAI (Grok) · New Doc] Teams — Agentic settings</title>
+    <link href="https://docs.grok.com/build/agents-window/account/teams/agentic-settings" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/account/teams/agentic-settings.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md:2026-12-16</id>
+    <title>[xAI (Grok) · New Doc] Cloud Agents — Environment setup — Nested virtualization</title>
+    <link href="https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/enterprise/custom-roles.md:2026-12-16</id>
+    <title>[xAI (Grok) · New Doc] Enterprise — Custom roles</title>
+    <link href="https://docs.grok.com/build/agents-window/enterprise/custom-roles" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/enterprise/custom-roles.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:xai:https://docs.grok.com/build/agents-window/origin/ci-optimizer.md:2026-12-16</id>
+    <title>[xAI (Grok) · Removed Doc] Origin — CI optimizer</title>
+    <link href="https://docs.grok.com/build/agents-window/origin/ci-optimizer" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from xAI (Grok) llms.txt (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/origin/ci-optimizer.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/de.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] German (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/de.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/es.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Spanish (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/es.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/fr.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] French (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/fr.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/id.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Indonesian (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/id.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/it.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Italian (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/it.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/jp.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Japanese (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/jp.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/ko.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Korean (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/ko.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): 시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/pt-br.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Brazilian Portuguese (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/pt-br.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/ru.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Russian (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/ru.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/zh-cn.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Simplified Chinese (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/zh-cn.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): 快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/zh-tw.txt:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Traditional Chinese (230 pages)</title>
+    <link href="https://code.claude.com/docs/_llms/zh-tw.txt" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Indexes): 快速入門, 使用 Claude Code 打造, 外掛, 管理, 設定, 參考資料, Agent SDK, 資源.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/desktop-ssh-admin.md:2026-12-16</id>
+    <title>[Claude Code · New Doc] Manage SSH sessions for your organization</title>
+    <link href="https://code.claude.com/docs/en/desktop-ssh-admin" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Getting started › Overview: Restrict which hosts Claude Desktop connects to over SSH, give your team saved SSH connections, and review what Desktop installs and runs on a remote machine. (Raw Markdown: https://code.claude.com/docs/en/desktop-ssh-admin.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md:2026-12-16</id>
+    <title>[Claude Code · New Doc] Troubleshoot SSH sessions in Claude Desktop</title>
+    <link href="https://code.claude.com/docs/en/desktop-ssh-troubleshooting" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Getting started › Overview: Fix SSH connections that fail and SSH sessions that stop in Claude Desktop. Find the message that Desktop shows, then follow the steps for it. (Raw Markdown: https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/desktop-ssh.md:2026-12-16</id>
+    <title>[Claude Code · New Doc] SSH sessions in Claude Desktop</title>
+    <link href="https://code.claude.com/docs/en/desktop-ssh" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Getting started › Overview: Run Claude Code on a remote machine over SSH from Claude Desktop, and leave a task running there. (Raw Markdown: https://code.claude.com/docs/en/desktop-ssh.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/en/tools-reference.md:2026-12-16</id>
+    <title>[Claude Code · Updated Doc] Tools reference</title>
+    <link href="https://code.claude.com/docs/en/tools-reference" rel="alternate" />
+    <updated>2026-12-16T10:39:00.435Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Reference › Reference): Reference for the tools Claude Code can use, including permission rule formats and per-tool behavior. (Raw Markdown: https://code.claude.com/docs/en/tools-reference.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-python:v3.71.0</id>
+    <title>[OpenAI · SDK Release] openai-python v3.71.0</title>
+    <link href="https://github.com/openai/openai-python/releases/tag/v3.71.0" rel="alternate" />
+    <updated>2026-12-16T06:52:09Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#4431](https://github...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-node:v7.76.0</id>
+    <title>[OpenAI · SDK Release] openai-node v7.76.0</title>
+    <link href="https://github.com/openai/openai-node/releases/tag/v7.76.0" rel="alternate" />
+    <updated>2026-12-16T06:50:40Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [7.76.0](https://github.com/openai/openai-node/compare/v7.75.0...v7.76.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#3304](https://github.c...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.2</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.180.0-alpha.2</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2" rel="alternate" />
+    <updated>2026-12-16T04:53:59Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.180.0-alpha.2</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.179.0-alpha.5</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.179.0-alpha.5</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5" rel="alternate" />
+    <updated>2026-12-16T02:26:00Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.179.0-alpha.5</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-node:v7.75.0</id>
+    <title>[OpenAI · SDK Release] openai-node v7.75.0</title>
+    <link href="https://github.com/openai/openai-node/releases/tag/v7.75.0" rel="alternate" />
+    <updated>2026-12-16T01:54:13Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [7.75.0](https://github.com/openai/openai-node/compare/v7.74.1...v7.75.0) (2026-12-16) ### Features * **api:** add gpt-6.3-astra-law to Responses models ([#3283](https://gith...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-python:v3.70.0</id>
+    <title>[OpenAI · SDK Release] openai-python v3.70.0</title>
+    <link href="https://github.com/openai/openai-python/releases/tag/v3.70.0" rel="alternate" />
+    <updated>2026-12-16T01:52:35Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16) ### Features * **api:** add agent session budget warning event ([#4427](https://githu...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.7</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.7</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.7" rel="alternate" />
+    <updated>2026-12-15T23:27:31Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [0115278] - @ai-sdk/gateway@4.0.169</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@5.0.300</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@5.0.300</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%405.0.300" rel="alternate" />
+    <updated>2026-12-15T23:26:40Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [c3116d8] - @ai-sdk/gateway@2.0.191</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.348</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.348</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.348" rel="alternate" />
+    <updated>2026-12-15T23:26:18Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [95151e5] - Updated dependencies [a121a74] - @ai-sdk/gateway@3.0.253</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.178.0</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.178.0</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" rel="alternate" />
+    <updated>2026-12-15T22:13:51Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## New Features - New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changi...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:googleapis/js-genai:v3.10.0</id>
+    <title>[Google Gemini · SDK Release] js-genai v3.10.0</title>
+    <link href="https://github.com/googleapis/js-genai/releases/tag/v3.10.0" rel="alternate" />
+    <updated>2026-12-15T20:20:24Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [3.10.0](https://github.com/googleapis/js-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * add MediaProcessing.AUTO enum value for video processing ([d8639c0](http...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:googleapis/python-genai:v3.10.0</id>
+    <title>[Google Gemini · SDK Release] python-genai v3.10.0</title>
+    <link href="https://github.com/googleapis/python-genai/releases/tag/v3.10.0" rel="alternate" />
+    <updated>2026-12-15T20:16:26Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.348</id>
+    <title>[Claude Code · SDK Release] claude-code v2.1.348</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348" rel="alternate" />
+    <updated>2026-12-15T20:07:02Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to ...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/zai@3.0.70</id>
+    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/zai@3.0.70</title>
+    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.70" rel="alternate" />
+    <updated>2026-12-15T18:51:44Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - fcf320a: Add model-aware typed `providerOptions` across all model types for Tier 3 providers. - Updated dependencies [0aa9b3f] - Updated dependencies [caf9e5...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.6</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.6</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.6" rel="alternate" />
+    <updated>2026-12-15T18:47:22Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - 0aa9b3f: Add model-aware `providerOptions` typing helpers (`WithProviderOptions`, `InferModelProviderOptions`, `ModelProviderOptionsInput`, `NarrowProviderOp...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:langchain-ai/langgraph:cli==0.5.2</id>
+    <title>[LangGraph · SDK Release] langgraph langgraph-cli==0.5.2</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2" rel="alternate" />
+    <updated>2026-12-15T17:57:10Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Changes since cli==0.5.1 * release(cli): 0.5.2 (#10190) * fix(cli): patch minimatch in JavaScript examples (#10178) * chore(cli): add deprecation warning for`langgraph up` and b...</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:release:openai/codex:rust-v0.179.0-alpha.4</id>
-    <title>[OpenAI Codex · SDK Release] codex rust-v0.179.0-alpha.4</title>
+    <title>[OpenAI Codex · SDK Release] codex 0.179.0-alpha.4</title>
     <link href="https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4" rel="alternate" />
-    <updated>2026-12-15T14:08:41Z</updated>
+    <updated>2026-12-15T16:40:51Z</updated>
     <category term="sdk_release" label="SDK Release" />
     <summary>Release 0.179.0-alpha.4</summary>
   </entry>
@@ -18,46 +426,46 @@
     <id>urn:ai-docs-index:release:openai/codex:rust-v0.179.0-alpha.3</id>
     <title>[OpenAI Codex · SDK Release] codex 0.179.0-alpha.3</title>
     <link href="https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3" rel="alternate" />
-    <updated>2026-12-15T04:11:44Z</updated>
+    <updated>2026-12-15T04:06:58Z</updated>
     <category term="sdk_release" label="SDK Release" />
     <summary>Release 0.179.0-alpha.3</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.2</id>
     <title>[LangGraph · SDK Release] langgraphjs @langchain/langgraph-cli@1.10.2</title>
-    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-cli%401.10.2" rel="alternate" />
+    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.2" rel="alternate" />
     <updated>2026-12-15T02:03:54Z</updated>
     <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-api@1.10.2</summary>
+    <summary>### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-api@1...</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:langchain-ai/langgraphjs:@langchain/react@2.1.1</id>
     <title>[LangGraph · SDK Release] langgraphjs @langchain/react@2.1.1</title>
-    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Freact%402.1.1" rel="alternate" />
+    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.1.1" rel="alternate" />
     <updated>2026-12-15T02:03:51Z</updated>
     <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes Updated dependencies [ cf5894b ]: @langchain/langgraph-sdk@1.18.3</summary>
+    <summary>### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-sdk@1...</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:langchain-ai/langgraphjs:@langchain/langgraph-api@1.10.2</id>
     <title>[LangGraph · SDK Release] langgraphjs @langchain/langgraph-api@1.10.2</title>
-    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-api%401.10.2" rel="alternate" />
+    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-api%401.10.2" rel="alternate" />
     <updated>2026-12-15T02:03:48Z</updated>
     <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes #3602 cf5894b Thanks @eliornl ! - The warning for the deprecated thread stream routes no longer sends @langchain/vue , @langchain/svelte and @langchain/angular 1.x...</summary>
+    <summary>### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc...</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.3</id>
     <title>[LangGraph · SDK Release] langgraphjs @langchain/langgraph-sdk@1.18.3</title>
-    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-sdk%401.18.3" rel="alternate" />
+    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-sdk%401.18.3" rel="alternate" />
     <updated>2026-12-15T02:03:45Z</updated>
     <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes #3602 cf5894b Thanks @eliornl ! - @langchain/vue , @langchain/svelte and @langchain/angular are no longer maintained, so the README and the deprecation notes on Ht...</summary>
+    <summary>### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc...</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.2</id>
     <title>[LangGraph · SDK Release] langgraphjs @langchain/langgraph-ui@1.10.2</title>
-    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain%2Flanggraph-ui%401.10.2" rel="alternate" />
+    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.2" rel="alternate" />
     <updated>2026-12-15T02:03:42Z</updated>
     <category term="sdk_release" label="SDK Release" />
     <summary>No changes in this release.</summary>
@@ -76,414 +484,6 @@
     <link href="https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0" rel="alternate" />
     <updated>2026-12-14T22:29:11Z</updated>
     <category term="sdk_release" label="SDK Release" />
-    <summary>Changes since checkpoint==4.3.2 release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty g...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.179.0-alpha.2</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.179.0-alpha.2</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2" rel="alternate" />
-    <updated>2026-12-14T22:13:53Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.179.0-alpha.2</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.69.1</id>
-    <title>[OpenAI · SDK Release] openai-python v3.69.1</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.69.1" rel="alternate" />
-    <updated>2026-12-14T22:08:00Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.69.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #4413 ) ( a9fe185 ) Chores api: use native constants for additional fixed schema values ( #4...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.74.1</id>
-    <title>[OpenAI · SDK Release] openai-node v7.74.1</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.74.1" rel="alternate" />
-    <updated>2026-12-14T22:07:57Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>7.74.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #3281 ) ( a9566cd ) Chores api: use native constants for additional fixed schema values ( #3...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.178.0-alpha.7</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.178.0-alpha.7</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7" rel="alternate" />
-    <updated>2026-12-14T20:15:22Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.178.0-alpha.7</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.1</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript google-cloud-sdk-v1.2.1</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1" rel="alternate" />
-    <updated>2026-12-14T20:13:09Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Chores internal: tidy tests and tool configs</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.1</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript foundry-sdk-v1.2.1</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1" rel="alternate" />
-    <updated>2026-12-14T20:13:02Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Chores internal: tidy tests and tool configs Documentation readme: pass a resource name, not a hostname, as resource The examples passed a hostname, which the client would turn ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.3.1</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript bedrock-sdk-v1.3.1</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1" rel="alternate" />
-    <updated>2026-12-14T20:12:58Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Chores internal: tidy tests and tool configs</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.1</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript vertex-sdk-v1.2.1</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1" rel="alternate" />
-    <updated>2026-12-14T20:12:54Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Bug Fixes vertex: avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an APIConnectionError . Chores internal: tidy ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:sdk-v1.21.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript sdk-v1.21.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0" rel="alternate" />
-    <updated>2026-12-14T20:12:50Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-python:v2.21.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-python v2.21.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0" rel="alternate" />
-    <updated>2026-12-14T20:12:18Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.347</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.347</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" rel="alternate" />
-    <updated>2026-12-14T19:55:28Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>What&apos;s changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an act...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.1</id>
-    <title>[OpenAI Codex · SDK Release] codex rust-v0.180.0-alpha.1</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1" rel="alternate" />
-    <updated>2026-12-14T19:24:01Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.180.0-alpha.1</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-agents-python:v1.0.0-alpha.7</id>
-    <title>[OpenAI · SDK Release] openai-agents-python OpenAI Agents SDK v1.0.0-alpha.7</title>
-    <link href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7" rel="alternate" />
-    <updated>2026-12-14T18:56:50Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>OpenAI Agents SDK for Python v1.0.0-alpha.7 Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arri...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.69.0</id>
-    <title>[OpenAI · SDK Release] openai-python v3.69.0</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.69.0" rel="alternate" />
-    <updated>2026-12-14T15:30:50Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.74.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.74.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.74.0" rel="alternate" />
-    <updated>2026-12-12T04:27:41Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>7.74.0 (2026-12-12) Features api: flag mixed query parameters and request options ( #3270 ) ( befe4b3 ) api: support agent session expiration ( #3271 ) ( e341595 ) expose retry ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.68.0</id>
-    <title>[OpenAI · SDK Release] openai-python v3.68.0</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.68.0" rel="alternate" />
-    <updated>2026-12-12T04:27:21Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.68.0 (2026-12-12) Features api: support agent session expiration ( #4401 ) ( 2be3787 )</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/zai@3.0.69</id>
-    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/zai@3.0.69</title>
-    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.69" rel="alternate" />
-    <updated>2026-12-12T03:01:32Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92 @ai-sdk/openai-compatible@3.0.105</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/xai@5.0.62</id>
-    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/xai@5.0.62</title>
-    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.62" rel="alternate" />
-    <updated>2026-12-12T03:01:29Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes Updated dependencies [ 9ac8756 ] @ai-sdk/provider-utils@5.0.92</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/workflow-harness@1.0.209</id>
-    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/workflow-harness@1.0.209</title>
-    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.209" rel="alternate" />
-    <updated>2026-12-12T03:01:25Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes @ai-sdk/harness@1.0.209</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/workflow@2.0.127</id>
-    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/workflow@2.0.127</title>
-    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.127" rel="alternate" />
-    <updated>2026-12-12T03:01:22Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes d18fcc9 : refactor: replace remaining local record guards with shared isRecord Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependenci...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/vue@4.0.195</id>
-    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/vue@4.0.195</title>
-    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fvue%404.0.195" rel="alternate" />
-    <updated>2026-12-12T03:01:19Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes Updated dependencies [ 958a7bf ] Updated dependencies [ 9ac8756 ] Updated dependencies [ d18fcc9 ] Updated dependencies [ 8f41d40 ] Updated dependencies [ 2a7964a ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:langchain-ai/langgraph:1.3.3</id>
-    <title>[LangGraph · SDK Release] langgraph langgraph==1.3.3</title>
-    <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.3" rel="alternate" />
-    <updated>2026-12-12T00:30:23Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Changes since 1.3.2 release(langgraph): 1.3.3 ( #10141 ) feat(langgraph): deprecate v3 event streaming ( #10137 ) fix(langgraph): let two runs on one TranscriptChannel thread bo...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:langchain-ai/langgraph:sdk==0.4.17</id>
-    <title>[LangGraph · SDK Release] langgraph langgraph-sdk==0.4.17</title>
-    <link href="https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17" rel="alternate" />
-    <updated>2026-12-12T00:27:42Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Changes since sdk==0.4.16 release(langgraph): 1.3.3 ( #10141 ) release(sdk-py): 0.4.17 ( #10140 ) feat(sdk-py): deprecate client.threads.stream() ( #10138 ) chore(deps): bump la...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.346</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.346</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.346" rel="alternate" />
-    <updated>2026-12-11T19:54:56Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>What&apos;s changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude pl...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.67.0</id>
-    <title>[OpenAI · SDK Release] openai-python v3.67.0</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.67.0" rel="alternate" />
-    <updated>2026-12-11T19:46:27Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.67.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( ecdc740 ) api: add hosted and client-side video reads ( ecdc740 ) api: add organization a...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.73.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.73.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.73.0" rel="alternate" />
-    <updated>2026-12-11T19:44:19Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>7.73.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( cd99538 ) api: add hosted and client-side video reads ( cd99538 ) api: add organization a...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:langchain-ai/langgraph:cli==0.5.1</id>
-    <title>[LangGraph · SDK Release] langgraph langgraph-cli==0.5.1</title>
-    <link href="https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1" rel="alternate" />
-    <updated>2026-12-11T00:26:40Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Changes since cli==0.5.0 release(cli): 0.5.1 ( #10114 ) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra ( #10113 ) fix(cli): honor --agent-server-type for --i...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.345</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.345</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345" rel="alternate" />
-    <updated>2026-12-10T22:04:55Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>What&apos;s changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don&apos;t run again Added Shift-click to select text...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-python:v2.20.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-python v2.20.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0" rel="alternate" />
-    <updated>2026-12-10T18:10:09Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Features api: add claude.ai Project filtering and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filt...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/python-genai:v3.9.0</id>
-    <title>[Google Gemini · SDK Release] python-genai v3.9.0</title>
-    <link href="https://github.com/googleapis/python-genai/releases/tag/v3.9.0" rel="alternate" />
-    <updated>2026-12-09T23:51:27Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( 21d0dbd ) Expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/js-genai:v3.9.0</id>
-    <title>[Google Gemini · SDK Release] js-genai v3.9.0</title>
-    <link href="https://github.com/googleapis/js-genai/releases/tag/v3.9.0" rel="alternate" />
-    <updated>2026-12-09T23:44:37Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.9.0 (2026-12-09) Features Add language_code to AudioTranscription and WordInfo ( ac0446e ) expose Agent.environment , Agent.environment_id , and AgentEnvironment in the GenAI ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.72.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.72.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.72.0" rel="alternate" />
-    <updated>2026-12-09T22:20:14Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>7.72.0 (2026-12-09) Features api: add moderation options to image edits ( #3249 ) ( 0834439 ) api: add subagent token usage ( #3239 ) ( e84f0bd ) api: expose image model IDs in ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.341</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.341</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341" rel="alternate" />
-    <updated>2026-12-09T20:25:55Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>What&apos;s changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting i...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-python:v2.19.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-python v2.19.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0" rel="alternate" />
-    <updated>2026-12-09T18:49:16Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Features api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools . Managed Agents gains asy...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-agents-python:v0.27.0</id>
-    <title>[OpenAI · SDK Release] openai-agents-python v0.27.0</title>
-    <link href="https://github.com/openai/openai-agents-python/releases/tag/v0.27.0" rel="alternate" />
-    <updated>2026-12-09T18:30:20Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>0.27.0 (2026-12-09) Features realtime: include the call ID in tool start and end events ( #6450 ) ( 383b222 ) tracing: let processors opt in to function tool call IDs ( #6526 ) ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-agents-python:v1.0.0-alpha.6</id>
-    <title>[OpenAI · SDK Release] openai-agents-python OpenAI Agents SDK v1.0.0-alpha.6</title>
-    <link href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6" rel="alternate" />
-    <updated>2026-12-09T05:58:13Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.340</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.340</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340" rel="alternate" />
-    <updated>2026-12-08T22:05:51Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>What&apos;s changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:v2.5.0</id>
-    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk 2.5.0</title>
-    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0" rel="alternate" />
-    <updated>2026-12-08T15:44:59Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Package Version @modelcontextprotocol/client 2.5.0 @modelcontextprotocol/server 2.5.0 @modelcontextprotocol/core 2.5.0 @modelcontextprotocol/server-legacy 2.5.0 @modelcontextpro...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server-legacy@2.5.0</id>
-    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk @modelcontextprotocol/server-legacy@2.5.0</title>
-    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.5.0" rel="alternate" />
-    <updated>2026-12-08T15:38:59Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes Updated dependencies [ bb3111f ]: @modelcontextprotocol/core@2.5.0</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/core@2.5.0</id>
-    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk @modelcontextprotocol/core@2.5.0</title>
-    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.5.0" rel="alternate" />
-    <updated>2026-12-08T15:38:53Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Patch Changes #3254 bb3111f Thanks @ochafik ! - The package manifests now declare sideEffects , so bundlers can leave out the modules an app does not use. The Cloudflare Workers...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/codemod@2.5.0</id>
-    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk @modelcontextprotocol/codemod@2.5.0</title>
-    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.5.0" rel="alternate" />
-    <updated>2026-12-08T15:38:50Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>No content.</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server@2.5.0</id>
-    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk @modelcontextprotocol/server@2.5.0</title>
-    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.5.0" rel="alternate" />
-    <updated>2026-12-08T15:38:47Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Minor Changes #2370 2ada652 Thanks @mattzcarey ! - Add a logger option to Client , McpServer , createMcpHandler and the built-in OAuth providers such as ClientCredentialsProvide...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/python-genai:v3.8.0</id>
-    <title>[Google Gemini · SDK Release] python-genai v3.8.0</title>
-    <link href="https://github.com/googleapis/python-genai/releases/tag/v3.8.0" rel="alternate" />
-    <updated>2026-12-08T02:57:27Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 8b2a15a ) Add image config, metadata, and citation fields to Interactions API...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/js-genai:v3.8.0</id>
-    <title>[Google Gemini · SDK Release] js-genai v3.8.0</title>
-    <link href="https://github.com/googleapis/js-genai/releases/tag/v3.8.0" rel="alternate" />
-    <updated>2026-12-08T02:52:22Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.8.0 (2026-12-08) Features Add ImageConfig.background , ImageConfig.task and Part.image_metadata ( 6637766 ) Add image config, metadata, and citation fields to Interactions API...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.66.0</id>
-    <title>[OpenAI · SDK Release] openai-python v3.66.0</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.66.0" rel="alternate" />
-    <updated>2026-12-07T20:09:43Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access progr...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-agents-python:v1.0.0-alpha.5</id>
-    <title>[OpenAI · SDK Release] openai-agents-python OpenAI Agents SDK v1.0.0-alpha.5</title>
-    <link href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5" rel="alternate" />
-    <updated>2026-12-07T19:05:24Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=&quot;all&quot; on Sandbox when you creat...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-python:v2.18.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-python v2.18.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0" rel="alternate" />
-    <updated>2026-12-07T18:36:26Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer s...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.71.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.71.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.71.0" rel="alternate" />
-    <updated>2026-12-05T04:19:34Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>7.71.0 (2026-12-05) Features api: group Completions usage and costs by completion window ( #3243 ) ( 03107ed ) Bug Fixes examples: stage offline Node media before verification (...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-agents-python:v1.0.0-alpha.4</id>
-    <title>[OpenAI · SDK Release] openai-agents-python OpenAI Agents SDK v1.0.0-alpha.4</title>
-    <link href="https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4" rel="alternate" />
-    <updated>2026-12-04T03:46:21Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to Agent . When you omit instructions, the default prompt stays in place. Se...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-python:v2.17.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-python v2.17.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0" rel="alternate" />
-    <updated>2026-12-03T18:31:03Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dro...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/js-genai:v3.7.0</id>
-    <title>[Google Gemini · SDK Release] js-genai v3.7.0</title>
-    <link href="https://github.com/googleapis/js-genai/releases/tag/v3.7.0" rel="alternate" />
-    <updated>2026-12-03T00:07:20Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>3.7.0 (2026-12-02) Features Add stream_function_call_arguments to GenerationConfig ( 97f0e98 ) Add SystemInputStep to the Interactions API ( 1a4805f ) Add text_normalization to ...</summary>
+    <summary>Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty...</summary>
   </entry>
 </feed>

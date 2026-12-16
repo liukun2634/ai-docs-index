@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-15T16:23:53.650Z",
+  "syncedAt": "2026-12-16T10:39:00.435Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1155,
+  "docCount": 1166,
   "docs": [
     {
       "title": "Additional resources",
@@ -5714,6 +5714,13 @@
       "description": "List organizations, users, roles, groups, and settings"
     },
     {
+      "title": "Retention and encryption",
+      "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/attestation-retention.md",
+      "section": "English › Admin",
+      "description": "Attestation retention and encryption"
+    },
+    {
       "title": "Check events against results",
       "url": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/check-events-against-results",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/compliance-security-posture/check-events-against-results.md",
@@ -5809,6 +5816,13 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage.md",
       "section": "English › Admin",
       "description": "Customer-owned storage"
+    },
+    {
+      "title": "Cyber Verification Program",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/cyber-verification-program.md",
+      "section": "English › Admin",
+      "description": "Use the Cyber Verification Program with Enterprise Frontier Safeguards"
     },
     {
       "title": "Manage",
@@ -5940,6 +5954,13 @@
       "description": "IP allowlisting"
     },
     {
+      "title": "Buttons",
+      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md",
+      "section": "English › Admin",
+      "description": "Link your Claude organization button"
+    },
+    {
       "title": "Endpoints and parameters",
       "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/endpoints-and-parameters",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/endpoints-and-parameters.md",
@@ -5972,13 +5993,6 @@
       "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-and-bill-a-customer.md",
       "section": "English › Admin"
-    },
-    {
-      "title": "Link button",
-      "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button",
-      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/link-button.md",
-      "section": "English › Admin",
-      "description": "Link your Claude organization button"
     },
     {
       "title": "Manage customers",
@@ -6127,8 +6141,7 @@
       "title": "Usage and Cost API (legacy)",
       "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-api",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/usage-cost-api.md",
-      "section": "English › Admin",
-      "description": "Usage and Cost API"
+      "section": "English › Admin"
     },
     {
       "title": "User management",
@@ -6640,10 +6653,24 @@
       "section": "English › Managed Agents"
     },
     {
+      "title": "Git access",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/git-repositories.md",
+      "section": "English › Managed Agents",
+      "description": "Git repositories for self-hosted Claude Managed Agents"
+    },
+    {
       "title": "Inference provider",
       "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider",
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider.md",
       "section": "English › Managed Agents"
+    },
+    {
+      "title": "Provider feature support",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support.md",
+      "section": "English › Managed Agents",
+      "description": "Feature support by inference provider"
     },
     {
       "title": "Keep a pause in a restore",
@@ -6659,6 +6686,13 @@
       "section": "English › Managed Agents"
     },
     {
+      "title": "MCP servers",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/mcp-servers.md",
+      "section": "English › Managed Agents",
+      "description": "MCP servers for self-hosted Claude Managed Agents"
+    },
+    {
       "title": "Pause an agent",
       "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent",
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/pause-an-agent.md",
@@ -6671,6 +6705,13 @@
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/quickstart.md",
       "section": "English › Managed Agents",
       "description": "Get started with self-hosted Claude Managed Agents"
+    },
+    {
+      "title": "Restore a backup",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/restore-a-backup.md",
+      "section": "English › Managed Agents",
+      "description": "Restore a database backup"
     },
     {
       "title": "Overview",
@@ -6714,6 +6755,20 @@
       "description": "Risk detection troubleshooting"
     },
     {
+      "title": "Roll back",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/roll-back.md",
+      "section": "English › Managed Agents",
+      "description": "Roll back an upgrade"
+    },
+    {
+      "title": "Sandbox files",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md",
+      "section": "English › Managed Agents",
+      "description": "Sandbox files and time limit in self-hosted Claude Managed Agents"
+    },
+    {
       "title": "Stop a sandbox",
       "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/stop-a-sandbox",
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/stop-a-sandbox.md",
@@ -6721,11 +6776,32 @@
       "description": "Stop a sandbox on your server"
     },
     {
-      "title": "Upgrade",
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/troubleshooting.md",
+      "section": "English › Managed Agents",
+      "description": "Self-hosted Claude Managed Agents troubleshooting"
+    },
+    {
+      "title": "Upgrade steps",
       "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade",
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade.md",
       "section": "English › Managed Agents",
       "description": "Upgrade self-hosted Claude Managed Agents"
+    },
+    {
+      "title": "Special cases",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade/special-cases.md",
+      "section": "English › Managed Agents",
+      "description": "Special cases for self-hosted upgrades"
+    },
+    {
+      "title": "Web tools",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/web-tools.md",
+      "section": "English › Managed Agents",
+      "description": "Web tools for self-hosted Claude Managed Agents"
     },
     {
       "title": "Authorization grants",
@@ -7198,7 +7274,7 @@
   "sdkVersions": {
     "python": "2.21.0",
     "typescript": "1.21.0",
-    "go": "2.22.0",
+    "go": "2.23.0",
     "java": "3.22.0",
     "ruby": "2.21.0",
     "csharp": "13.21.0",
@@ -7215,7 +7291,7 @@
       "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:13:09Z",
-      "summary": "Chores internal: tidy tests and tool configs"
+      "summary": "### Chores * **internal:** tidy tests and tool configs"
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.1",
@@ -7226,7 +7302,7 @@
       "title": "anthropic-sdk-typescript foundry-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:13:02Z",
-      "summary": "Chores internal: tidy tests and tool configs Documentation readme: pass a resource name, not a hostname, as resource The examples passed a hostname, which the client would turn ..."
+      "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.3.1",
@@ -7237,7 +7313,7 @@
       "title": "anthropic-sdk-typescript bedrock-sdk-v1.3.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
       "publishedAt": "2026-12-14T20:12:58Z",
-      "summary": "Chores internal: tidy tests and tool configs"
+      "summary": "### Chores * **internal:** tidy tests and tool configs"
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.1",
@@ -7248,7 +7324,7 @@
       "title": "anthropic-sdk-typescript vertex-sdk-v1.2.1",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:12:54Z",
-      "summary": "Bug Fixes vertex: avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an APIConnectionError . Chores internal: tidy ..."
+      "summary": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.21.0",
@@ -7259,7 +7335,7 @@
       "title": "anthropic-sdk-typescript sdk-v1.21.0",
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
       "publishedAt": "2026-12-14T20:12:50Z",
-      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha..."
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.21.0",
@@ -7270,7 +7346,7 @@
       "title": "anthropic-sdk-python v2.21.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0",
       "publishedAt": "2026-12-14T20:12:18Z",
-      "summary": "Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add cha..."
+      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.20.0",
@@ -7281,7 +7357,7 @@
       "title": "anthropic-sdk-python v2.20.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
       "publishedAt": "2026-12-10T18:10:09Z",
-      "summary": "Features api: add claude.ai Project filtering and grouping to the usage and cost reports api: add delivery_health.traces to beta telemetry destinations api: add Project tag filt..."
+      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:*..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.19.0",
@@ -7292,7 +7368,7 @@
       "title": "anthropic-sdk-python v2.19.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
       "publishedAt": "2026-12-09T18:49:16Z",
-      "summary": "Features api: add async tools and Managed Agents custom tool policies Adds status on tool results, the wait_20261101 tool and capabilities.async_tools . Managed Agents gains asy..."
+      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed A..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.18.0",
@@ -7303,7 +7379,7 @@
       "title": "anthropic-sdk-python v2.18.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
       "publishedAt": "2026-12-07T18:36:26Z",
-      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer s..."
+      "summary": "### Features * **api:** add plugin_id to organization skills analytics * **api:** add policy attestations and eligibility lists to beta user profiles The beta user profiles reso..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.17.0",
@@ -7314,7 +7390,7 @@
       "title": "anthropic-sdk-python v2.17.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
       "publishedAt": "2026-12-03T18:31:03Z",
-      "summary": "Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dro..."
+      "summary": "### Features * **api:** add the beta analytics list of projects in the new projects experience * **api:** add the organization_url_fetch_disabled error code ### Bug Fixes * **cl..."
     }
   ]
 }

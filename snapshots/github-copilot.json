@@ -1,7 +1,7 @@
 {
   "providerId": "github-copilot",
   "providerName": "GitHub Copilot",
-  "syncedAt": "2026-12-17T03:58:49.609Z",
+  "syncedAt": "2026-12-17T17:27:43.882Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.github.com/llms.txt",
@@ -3945,6 +3945,17 @@
   ],
   "releases": [
     {
+      "id": "release:github/github-mcp-server:v2.4.1",
+      "providerId": "github-copilot",
+      "providerName": "GitHub Copilot",
+      "repo": "github/github-mcp-server",
+      "tag": "v2.4.1",
+      "title": "github-mcp-server GitHub MCP Server 2.4.1",
+      "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.1",
+      "publishedAt": "2026-12-17T13:32:37Z",
+      "summary": "## Changelog ## What's Changed * Add list_code_quality_findings tool to code_quality toolset by @carogalvin in https://github.com/github/github-mcp-server/pull/3564 * Fix PR tri..."
+    },
+    {
       "id": "release:github/github-mcp-server:v2.3.0",
       "providerId": "github-copilot",
       "providerName": "GitHub Copilot",
@@ -4097,17 +4108,6 @@
       "url": "https://github.com/github/github-mcp-server/releases/tag/v1.10.1",
       "publishedAt": "2026-08-20T09:13:17Z",
       "summary": "## What's Changed * Fix add_issue_comment schema compatibility regression by @SamMorrowDrums in https://github.com/github/github-mcp-server/pull/3127 **Full Changelog**: https:/..."
-    },
-    {
-      "id": "release:github/github-mcp-server:v1.10.0",
-      "providerId": "github-copilot",
-      "providerName": "GitHub Copilot",
-      "repo": "github/github-mcp-server",
-      "tag": "v1.10.0",
-      "title": "github-mcp-server GitHub MCP Server 1.10.0",
-      "url": "https://github.com/github/github-mcp-server/releases/tag/v1.10.0",
-      "publishedAt": "2026-08-19T17:36:14Z",
-      "summary": "## Highlights v1.10.0 is a substantial security, reliability, and compatibility release for the GitHub MCP Server. ### Safer by default - Added confirmed repository deletion wit..."
     }
   ]
 }

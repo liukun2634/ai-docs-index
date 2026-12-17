@@ -5,7 +5,111 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-17T03:58:49.609Z</updated>
+  <updated>2026-12-17T17:27:43.882Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/long-decode.md:2026-12-17</id>
+    <title>[Google Gemini · Updated Doc] Long decode</title>
+    <link href="https://aistudio.google.com/docs/long-decode" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Core capabilities): Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execution or client-si... (Raw Markdown: https://aistudio.google.com/docs/long-decode.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/long-decode.md?generate-content=true:2026-12-17</id>
+    <title>[Google Gemini · Updated Doc] Long decode (generateContent)</title>
+    <link href="https://aistudio.google.com/docs/long-decode?generate-content=true" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Core capabilities): Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across continuation hops. (Raw Markdown: https://aistudio.google.com/docs/long-decode.md?generate-content=true)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-argon.md:2026-12-17</id>
+    <title>[Google Gemini · Updated Doc] Gemini 4 Argon</title>
+    <link href="https://aistudio.google.com/docs/models/gemini-4-argon" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-argon.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-argon.md:2026-12-17</id>
+    <title>[Google Gemini · Updated Doc] What&apos;s new in Gemini 4 Argon</title>
+    <link href="https://aistudio.google.com/docs/whats-new-gemini-4-argon" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-argon.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true:2026-12-17</id>
+    <title>[Google Gemini · Updated Doc] What&apos;s new in Gemini 4 Argon (generateContent)</title>
+    <link href="https://aistudio.google.com/docs/whats-new-gemini-4-argon?generate-content=true" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/help/ai-features/android-app.md:2026-12-17</id>
+    <title>[xAI (Grok) · New Doc] Cloud Agents — Mobile — Grok Build for Android</title>
+    <link href="https://docs.grok.com/build/agents-window/help/ai-features/android-app" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/help/ai-features/android-app.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/admin/billing-usage/studio-pricing/llms.txt:2026-12-17</id>
+    <title>[Mistral AI · New Doc] Studio Pricing</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/studio-pricing" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Self-serve prices for Studio features on Mistral Cloud: per-execution Workflows rates, how executions are counted, and how usage draws on your monthly included budget. (Raw Markdown: https://docs.mistral.ai/llms/admin/billing-usage/studio-pricing/llms.txt)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/resources/release-notes/workflows-ga/llms.txt:2026-12-17</id>
+    <title>[Mistral AI · New Doc] Workflows General Availability</title>
+    <link href="https://docs.mistral.ai/resources/release-notes/workflows-ga" rel="alternate" />
+    <updated>2026-12-17T17:27:43.882Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Resources: 2026-12-17 · Improvement · Studio (Raw Markdown: https://docs.mistral.ai/llms/resources/release-notes/workflows-ga/llms.txt)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.11</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.11</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.11" rel="alternate" />
+    <updated>2026-12-17T16:46:13Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [afb8e01] - @ai-sdk/provider@4.0.43 - @ai-sdk/gateway@4.0.173 - @ai-sdk/provider-utils@5.0.95</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:cloudflare/agents:@cloudflare/codemode@0.5.10</id>
+    <title>[Cloudflare Agents · SDK Release] agents @cloudflare/codemode@0.5.10</title>
+    <link href="https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10" rel="alternate" />
+    <updated>2026-12-17T16:33:52Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Tha...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:cloudflare/agents:agents@0.37.1</id>
+    <title>[Cloudflare Agents · SDK Release] agents agents@0.37.1</title>
+    <link href="https://github.com/cloudflare/agents/releases/tag/agents%400.37.1" rel="alternate" />
+    <updated>2026-12-17T16:33:49Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - [#4108](https://github.com/cloudflare/agents/pull/4108) [`6a87aad`](https://github.com/cloudflare/agents/commit/6a87aaddaa532d2ce4f2e45ef87ea00c6aed4129) Tha...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:github/github-mcp-server:v2.4.1</id>
+    <title>[GitHub Copilot · SDK Release] github-mcp-server GitHub MCP Server 2.4.1</title>
+    <link href="https://github.com/github/github-mcp-server/releases/tag/v2.4.1" rel="alternate" />
+    <updated>2026-12-17T13:32:37Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## Changelog ## What&apos;s Changed * Add list_code_quality_findings tool to code_quality toolset by @carogalvin in https://github.com/github/github-mcp-server/pull/3564 * Fix PR tri...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.349</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.349</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.349" rel="alternate" />
+    <updated>2026-12-17T05:04:22Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [d54e919] - @ai-sdk/gateway@3.0.254</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api.md:2026-12-17</id>
     <title>[Anthropic · Updated Doc] Overview</title>
@@ -381,109 +485,5 @@
     <updated>2026-12-16T20:37:42.406Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under English › Messages: Add, check, and renew your own MCP tunnel certificates in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/manage-your-certificates.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/migration.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Migration from earlier releases</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/migration" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel migration in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/migration.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/network-requirements.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Network requirements</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/network-requirements" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel network requirements in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/network-requirements.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/oauth.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] OAuth sign-in</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/oauth" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Set up OAuth sign-in through an MCP tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/oauth.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/overview.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] How it works</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/overview" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnels in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/releases.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Releases</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/releases" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel releases in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/releases.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/remove-a-tunnel.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Remove a tunnel</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/remove-a-tunnel" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Remove an MCP tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/remove-a-tunnel.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Setup repairs</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel setup repairs in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/repairs.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-a-connect-token.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Connect token</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-a-connect-token" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Replace an MCP tunnel connect token in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-a-connect-token.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-the-ca.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] CA</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-the-ca" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Replace an MCP tunnel CA in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/replace-the-ca.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-compromise.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Compromised tunnel</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-compromise" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Respond to a compromised MCP tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-compromise.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-leak.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Leaked credential</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-leak" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Respond to a leaked MCP tunnel credential in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/respond-to-a-leak.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/security.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Security model</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/security" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel security model in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/security.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup-docker-compose.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] With Docker Compose</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup-docker-compose" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Set up an MCP tunnel in Claude Enterprise with Docker Compose (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/setup-docker-compose.md)</summary>
   </entry>
 </feed>

@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-17T03:58:49.609Z",
+  "syncedAt": "2026-12-17T17:27:43.882Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 610,
+  "docCount": 611,
   "docs": [
     {
       "title": "API catalog",
@@ -1235,6 +1235,12 @@
       "url": "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming",
       "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming.md",
       "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "Cloud Agents — Mobile — Grok Build for Android",
+      "url": "https://docs.grok.com/build/agents-window/help/ai-features/android-app",
+      "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/android-app.md",
+      "section": "Grok Build — Cloud and APIs"
     },
     {
       "title": "Agent — Ask mode",

@@ -1,7 +1,7 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-17T03:58:49.609Z",
+  "syncedAt": "2026-12-17T17:27:43.882Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
@@ -1756,14 +1756,14 @@
       "url": "https://aistudio.google.com/docs/long-decode",
       "mdUrl": "https://aistudio.google.com/docs/long-decode.md",
       "section": "Core capabilities",
-      "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-argon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execut..."
+      "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execution or client-si..."
     },
     {
       "title": "Long decode (generateContent)",
       "url": "https://aistudio.google.com/docs/long-decode?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
       "section": "Core capabilities",
-      "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-argon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across co..."
+      "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across continuation hops."
     },
     {
       "title": "Lyria 4 — Lyria prompt guide",
@@ -2113,7 +2113,7 @@
       "url": "https://aistudio.google.com/docs/models/gemini-4-argon",
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-argon.md",
       "section": "Models",
-      "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon starting December 15, 2026."
+      "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon."
     },
     {
       "title": "Gemini 4 Carbon specs",
@@ -2846,14 +2846,14 @@
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md",
       "section": "Models",
-      "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon starting December 15, 2026. Covers the 1M shared context window, long decode, pricing, and A..."
+      "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details."
     },
     {
       "title": "What's new in Gemini 4 Argon (generateContent)",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true",
       "section": "Models",
-      "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon starting December 15, 2026. Covers the 1M shared context window, long decode, pricing, and A..."
+      "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details."
     },
     {
       "title": "Gemini 4 Carbon",

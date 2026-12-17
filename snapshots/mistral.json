@@ -1,12 +1,12 @@
 {
   "providerId": "mistral",
   "providerName": "Mistral AI",
-  "syncedAt": "2026-12-17T03:58:49.609Z",
+  "syncedAt": "2026-12-17T17:27:43.882Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.mistral.ai/llms.txt"
   ],
-  "docCount": 812,
+  "docCount": 814,
   "docs": [
     {
       "title": "API reference",
@@ -91,6 +91,13 @@
       "mdUrl": "https://docs.mistral.ai/llms/admin/billing-usage/llms.txt",
       "section": "Admin overview",
       "description": "Review your plan, manage payment and credits, download invoices, track usage, and set spending limits for your Organization."
+    },
+    {
+      "title": "Studio Pricing",
+      "url": "https://docs.mistral.ai/admin/billing-usage/studio-pricing",
+      "mdUrl": "https://docs.mistral.ai/llms/admin/billing-usage/studio-pricing/llms.txt",
+      "section": "Admin overview",
+      "description": "Self-serve prices for Studio features on Mistral Cloud: per-execution Workflows rates, how executions are counted, and how usage draws on your monthly included budget."
     },
     {
       "title": "Subscription",
@@ -2699,6 +2706,13 @@
       "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/vibe-slides-public-preview/llms.txt",
       "section": "Resources",
       "description": "2026-12-03 · What's new · Vibe Work"
+    },
+    {
+      "title": "Workflows General Availability",
+      "url": "https://docs.mistral.ai/resources/release-notes/workflows-ga",
+      "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/workflows-ga/llms.txt",
+      "section": "Resources",
+      "description": "2026-12-17 · Improvement · Studio"
     },
     {
       "title": "SDK Clients",

@@ -1,7 +1,7 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-17T03:58:49.609Z",
+  "syncedAt": "2026-12-17T17:27:43.882Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
@@ -7668,6 +7668,7 @@
     "ruby": "2.22.0",
     "csharp": "13.22.0",
     "php": "1.22.0",
+    "rust": "0.2.0",
     "cli": "2.21.0"
   },
   "releases": [

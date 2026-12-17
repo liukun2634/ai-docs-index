@@ -1,7 +1,7 @@
 {
   "providerId": "cloudflare-agents",
   "providerName": "Cloudflare Agents",
-  "syncedAt": "2026-12-17T03:58:49.609Z",
+  "syncedAt": "2026-12-17T17:27:43.882Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.cloudflare.com/agents/llms.txt"
@@ -1046,6 +1046,28 @@
   ],
   "releases": [
     {
+      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.10",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/codemode@0.5.10",
+      "title": "agents @cloudflare/codemode@0.5.10",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10",
+      "publishedAt": "2026-12-17T16:33:52Z",
+      "summary": "### Patch Changes - [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.37.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.37.1",
+      "title": "agents agents@0.37.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.1",
+      "publishedAt": "2026-12-17T16:33:49Z",
+      "summary": "### Patch Changes - [#4108](https://github.com/cloudflare/agents/pull/4108) [`6a87aad`](https://github.com/cloudflare/agents/commit/6a87aaddaa532d2ce4f2e45ef87ea00c6aed4129) Tha..."
+    },
+    {
       "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.13.0",
       "providerId": "cloudflare-agents",
       "providerName": "Cloudflare Agents",
@@ -1187,28 +1209,6 @@
       "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.0",
       "publishedAt": "2026-12-10T15:45:50Z",
       "summary": "### Minor Changes - [#4042](https://github.com/cloudflare/agents/pull/4042) [`2479e92`](https://github.com/cloudflare/agents/commit/2479e9292d5bb3dced76e4d3404f254f1a7328ce) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.12.6",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/ai-chat@0.12.6",
-      "title": "agents @cloudflare/ai-chat@0.12.6",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.12.6",
-      "publishedAt": "2026-12-10T15:45:47Z",
-      "summary": "### Patch Changes - [#4051](https://github.com/cloudflare/agents/pull/4051) [`24dffca`](https://github.com/cloudflare/agents/commit/24dffcaa4f1b44bbdbdac07e3589050d1cbb2eb3) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/think@0.25.2",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/think@0.25.2",
-      "title": "agents @cloudflare/think@0.25.2",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.25.2",
-      "publishedAt": "2026-12-10T15:45:44Z",
-      "summary": "### Patch Changes - [#4024](https://github.com/cloudflare/agents/pull/4024) [`52a0879`](https://github.com/cloudflare/agents/commit/52a08792e9cf29ce1771f9197b2a96142dcf4471) Tha..."
     }
   ]
 }

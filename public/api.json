@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-17T03:58:49.609Z",
+  "generatedAt": "2026-12-17T17:27:43.882Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5813,
+    "totalIndexedDocs": 5816,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
-    "changes7d": 130,
-    "changes30d": 130,
-    "releases7d": 123,
-    "releases30d": 215
+    "changes7d": 138,
+    "changes30d": 138,
+    "releases7d": 121,
+    "releases30d": 216
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 294,
       "docs": [
         {
@@ -2456,7 +2456,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 1223,
       "sdkVersions": {
         "python": "2.22.0",
@@ -2466,6 +2466,7 @@
         "ruby": "2.22.0",
         "csharp": "13.22.0",
         "php": "1.22.0",
+        "rust": "0.2.0",
         "cli": "2.21.0"
       },
       "docs": [
@@ -10317,7 +10318,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 417,
       "docs": [
         {
@@ -12068,14 +12069,14 @@
           "url": "https://aistudio.google.com/docs/long-decode",
           "mdUrl": "https://aistudio.google.com/docs/long-decode.md",
           "section": "Core capabilities",
-          "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-argon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execut..."
+          "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execution or client-si..."
         },
         {
           "title": "Long decode (generateContent)",
           "url": "https://aistudio.google.com/docs/long-decode?generate-content=true",
           "mdUrl": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
           "section": "Core capabilities",
-          "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-argon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across co..."
+          "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across continuation hops."
         },
         {
           "title": "Lyria 4 — Lyria prompt guide",
@@ -12425,7 +12426,7 @@
           "url": "https://aistudio.google.com/docs/models/gemini-4-argon",
           "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-argon.md",
           "section": "Models",
-          "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon starting December 15, 2026."
+          "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon."
         },
         {
           "title": "Gemini 4 Carbon specs",
@@ -13158,14 +13159,14 @@
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md",
           "section": "Models",
-          "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon starting December 15, 2026. Covers the 1M shared context window, long decode, pricing, and A..."
+          "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details."
         },
         {
           "title": "What's new in Gemini 4 Argon (generateContent)",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-argon?generate-content=true",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true",
           "section": "Models",
-          "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that routes to Gemini 4 Carbon starting December 15, 2026. Covers the 1M shared context window, long decode, pricing, and A..."
+          "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details."
         },
         {
           "title": "Gemini 4 Carbon",
@@ -13415,7 +13416,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -13524,7 +13525,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -13713,8 +13714,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
-      "indexedDocCount": 610,
+      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "indexedDocCount": 611,
       "docs": [
         {
           "title": "API catalog",
@@ -14943,6 +14944,12 @@
           "url": "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming",
           "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/ai-pair-programming.md",
           "section": "Grok Build — Agents Window"
+        },
+        {
+          "title": "Cloud Agents — Mobile — Grok Build for Android",
+          "url": "https://docs.grok.com/build/agents-window/help/ai-features/android-app",
+          "mdUrl": "https://docs.grok.com/build/agents-window/help/ai-features/android-app.md",
+          "section": "Grok Build — Cloud and APIs"
         },
         {
           "title": "Agent — Ask mode",
@@ -17636,8 +17643,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
-      "indexedDocCount": 812,
+      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "indexedDocCount": 814,
       "docs": [
         {
           "title": "API reference",
@@ -17722,6 +17729,13 @@
           "mdUrl": "https://docs.mistral.ai/llms/admin/billing-usage/llms.txt",
           "section": "Admin overview",
           "description": "Review your plan, manage payment and credits, download invoices, track usage, and set spending limits for your Organization."
+        },
+        {
+          "title": "Studio Pricing",
+          "url": "https://docs.mistral.ai/admin/billing-usage/studio-pricing",
+          "mdUrl": "https://docs.mistral.ai/llms/admin/billing-usage/studio-pricing/llms.txt",
+          "section": "Admin overview",
+          "description": "Self-serve prices for Studio features on Mistral Cloud: per-execution Workflows rates, how executions are counted, and how usage draws on your monthly included budget."
         },
         {
           "title": "Subscription",
@@ -20330,6 +20344,13 @@
           "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/vibe-slides-public-preview/llms.txt",
           "section": "Resources",
           "description": "2026-12-03 · What's new · Vibe Work"
+        },
+        {
+          "title": "Workflows General Availability",
+          "url": "https://docs.mistral.ai/resources/release-notes/workflows-ga",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/workflows-ga/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-17 · Improvement · Studio"
         },
         {
           "title": "SDK Clients",
@@ -23505,7 +23526,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -26075,7 +26096,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 241,
       "docs": [
         {
@@ -27954,7 +27975,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 220,
       "docs": [
         {
@@ -29599,8 +29620,8 @@
           "repo": "github/github-mcp-server",
           "docsUrl": "https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp",
           "preferredApi": "Remote https://api.githubcopilot.com/mcp/ or local stdio container",
-          "latestVersion": "v2.3.0",
-          "latestReleaseAt": "2026-11-24T15:31:54Z"
+          "latestVersion": "v2.4.1",
+          "latestReleaseAt": "2026-12-17T13:32:37Z"
         },
         {
           "language": "Multi",
@@ -29694,7 +29715,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 562,
       "docs": [
         {
@@ -33633,6 +33654,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:github/github-mcp-server:v2.4.1",
+          "providerId": "github-copilot",
+          "providerName": "GitHub Copilot",
+          "repo": "github/github-mcp-server",
+          "tag": "v2.4.1",
+          "title": "github-mcp-server GitHub MCP Server 2.4.1",
+          "url": "https://github.com/github/github-mcp-server/releases/tag/v2.4.1",
+          "publishedAt": "2026-12-17T13:32:37Z",
+          "summary": "## Changelog ## What's Changed * Add list_code_quality_findings tool to code_quality toolset by @carogalvin in https://github.com/github/github-mcp-server/pull/3564 * Fix PR tri..."
+        },
+        {
           "id": "release:github/github-mcp-server:v2.3.0",
           "providerId": "github-copilot",
           "providerName": "GitHub Copilot",
@@ -33686,17 +33718,6 @@
           "url": "https://github.com/github/github-mcp-server/releases/tag/v2.0.2",
           "publishedAt": "2026-10-08T11:33:15Z",
           "summary": "## Bugfix release * fix(inventory): restore typed tool HTTP header validation by @SamMorrowDrums in https://github.com/github/github-mcp-server/pull/3454 **Full Changelog**: htt..."
-        },
-        {
-          "id": "release:github/github-mcp-server:v2.0.1",
-          "providerId": "github-copilot",
-          "providerName": "GitHub Copilot",
-          "repo": "github/github-mcp-server",
-          "tag": "v2.0.1",
-          "title": "github-mcp-server GitHub MCP Server 2.0.1",
-          "url": "https://github.com/github/github-mcp-server/releases/tag/v2.0.1",
-          "publishedAt": "2026-10-07T08:13:24Z",
-          "summary": "## Bugfix Publish proper module path for Go library users. * 55edd58d5e1127fe7ea3c036bc14dca66f7e41c4 fix(go)!: use the v2 module path for Go consumers (#3445)"
         }
       ]
     },
@@ -33794,7 +33815,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -33824,8 +33845,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@7.1.9",
-          "latestReleaseAt": "2026-12-16T20:20:22Z"
+          "latestVersion": "ai@7.1.11",
+          "latestReleaseAt": "2026-12-17T16:46:13Z"
         }
       ],
       "deprecatedTraps": [
@@ -33905,7 +33926,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 468,
       "docs": [
         {
@@ -37187,70 +37208,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.213",
+          "id": "release:vercel/ai:@ai-sdk/zai@3.0.72",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.213",
-          "title": "ai @ai-sdk/workflow-harness@1.0.213",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.213",
-          "publishedAt": "2026-12-16T20:22:07Z",
-          "summary": "### Patch Changes - @ai-sdk/harness@2.0.1"
+          "tag": "@ai-sdk/zai@3.0.72",
+          "title": "ai @ai-sdk/zai@3.0.72",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.72",
+          "publishedAt": "2026-12-17T16:50:40Z",
+          "summary": "### Patch Changes - Updated dependencies [afb8e01] - @ai-sdk/provider@4.0.43 - @ai-sdk/openai-compatible@3.0.108 - @ai-sdk/provider-utils@5.0.95"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.131",
+          "id": "release:vercel/ai:@ai-sdk/xai@5.0.66",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.131",
-          "title": "ai @ai-sdk/workflow@2.0.131",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.131",
-          "publishedAt": "2026-12-16T20:22:04Z",
-          "summary": "### Patch Changes - d3bb360: fix(workflow): count SSE parser stream errors toward `maxConsecutiveErrors` - Updated dependencies [105c6d3] - ai@7.1.9"
+          "tag": "@ai-sdk/xai@5.0.66",
+          "title": "ai @ai-sdk/xai@5.0.66",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.66",
+          "publishedAt": "2026-12-17T16:50:37Z",
+          "summary": "### Patch Changes - afb8e01: feat(realtime): add `input-video-append` client event for streaming video frames to realtime models The Google realtime model sends frames as Gemini..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@4.0.199",
+          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.215",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@4.0.199",
-          "title": "ai @ai-sdk/vue@4.0.199",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.199",
-          "publishedAt": "2026-12-16T20:22:01Z",
-          "summary": "### Patch Changes - Updated dependencies [105c6d3] - ai@7.1.9"
+          "tag": "@ai-sdk/workflow-harness@1.0.215",
+          "title": "ai @ai-sdk/workflow-harness@1.0.215",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.215",
+          "publishedAt": "2026-12-17T16:50:34Z",
+          "summary": "### Patch Changes - @ai-sdk/harness@2.0.3"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/tui@1.0.200",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.133",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/tui@1.0.200",
-          "title": "ai @ai-sdk/tui@1.0.200",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.200",
-          "publishedAt": "2026-12-16T20:21:58Z",
-          "summary": "### Patch Changes - Updated dependencies [105c6d3] - ai@7.1.9"
+          "tag": "@ai-sdk/workflow@2.0.133",
+          "title": "ai @ai-sdk/workflow@2.0.133",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.133",
+          "publishedAt": "2026-12-17T16:50:31Z",
+          "summary": "### Patch Changes - Updated dependencies [afb8e01] - @ai-sdk/provider@4.0.43 - ai@7.1.11 - @ai-sdk/provider-utils@5.0.95"
         },
         {
-          "id": "release:vercel/ai:ai@7.1.9",
+          "id": "release:vercel/ai:@ai-sdk/valibot@3.0.95",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "ai@7.1.9",
-          "title": "ai ai@7.1.9",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.9",
-          "publishedAt": "2026-12-16T20:20:22Z",
-          "summary": "### Patch Changes - 105c6d3: fix(ai): preserve text citations in `streamText` `onLanguageModelCallEnd` content - Updated dependencies [8721c4e] - Updated dependencies [5af1545] ..."
+          "tag": "@ai-sdk/valibot@3.0.95",
+          "title": "ai @ai-sdk/valibot@3.0.95",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/valibot%403.0.95",
+          "publishedAt": "2026-12-17T16:50:28Z",
+          "summary": "### Patch Changes - @ai-sdk/provider-utils@5.0.95"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/zai@3.0.71",
+          "id": "release:vercel/ai:@ai-sdk/vue@4.0.201",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/zai@3.0.71",
-          "title": "ai @ai-sdk/zai@3.0.71",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.71",
-          "publishedAt": "2026-12-16T16:02:44Z",
-          "summary": "### Patch Changes - Updated dependencies [759022f] - Updated dependencies [ea7d695] - Updated dependencies [759022f] - @ai-sdk/provider-utils@5.0.94 - @ai-sdk/provider@4.0.42 - ..."
+          "tag": "@ai-sdk/vue@4.0.201",
+          "title": "ai @ai-sdk/vue@4.0.201",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.201",
+          "publishedAt": "2026-12-17T16:50:25Z",
+          "summary": "### Patch Changes - ai@7.1.11 - @ai-sdk/provider-utils@5.0.95"
         }
       ]
     },
@@ -37378,7 +37399,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -37819,7 +37840,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 409,
       "docs": [
         {
@@ -40668,8 +40689,8 @@
           "releaseTagPrefix": "agents@",
           "docsUrl": "https://developers.cloudflare.com/agents/",
           "preferredApi": "Agent Durable Object class + McpAgent + Code Mode",
-          "latestVersion": "agents@0.37.0",
-          "latestReleaseAt": "2026-12-15T21:09:33Z"
+          "latestVersion": "agents@0.37.1",
+          "latestReleaseAt": "2026-12-17T16:33:49Z"
         }
       ],
       "deprecatedTraps": [
@@ -40742,7 +40763,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "syncedAt": "2026-12-17T17:27:43.882Z",
       "indexedDocCount": 148,
       "docs": [
         {
@@ -41783,6 +41804,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.10",
+          "providerId": "cloudflare-agents",
+          "providerName": "Cloudflare Agents",
+          "repo": "cloudflare/agents",
+          "tag": "@cloudflare/codemode@0.5.10",
+          "title": "agents @cloudflare/codemode@0.5.10",
+          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10",
+          "publishedAt": "2026-12-17T16:33:52Z",
+          "summary": "### Patch Changes - [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Tha..."
+        },
+        {
+          "id": "release:cloudflare/agents:agents@0.37.1",
+          "providerId": "cloudflare-agents",
+          "providerName": "Cloudflare Agents",
+          "repo": "cloudflare/agents",
+          "tag": "agents@0.37.1",
+          "title": "agents agents@0.37.1",
+          "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.1",
+          "publishedAt": "2026-12-17T16:33:49Z",
+          "summary": "### Patch Changes - [#4108](https://github.com/cloudflare/agents/pull/4108) [`6a87aad`](https://github.com/cloudflare/agents/commit/6a87aaddaa532d2ce4f2e45ef87ea00c6aed4129) Tha..."
+        },
+        {
           "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.13.0",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
@@ -41825,28 +41868,6 @@
           "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.25.3",
           "publishedAt": "2026-12-15T12:35:33Z",
           "summary": "### Patch Changes - [#4085](https://github.com/cloudflare/agents/pull/4085) [`2198c75`](https://github.com/cloudflare/agents/commit/2198c75c29ac3219d3ade1cc0fa2aacf74a9cf83) Tha..."
-        },
-        {
-          "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.12.7",
-          "providerId": "cloudflare-agents",
-          "providerName": "Cloudflare Agents",
-          "repo": "cloudflare/agents",
-          "tag": "@cloudflare/ai-chat@0.12.7",
-          "title": "agents @cloudflare/ai-chat@0.12.7",
-          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.12.7",
-          "publishedAt": "2026-12-15T12:35:30Z",
-          "summary": "### Patch Changes - [#4083](https://github.com/cloudflare/agents/pull/4083) [`ddeafed`](https://github.com/cloudflare/agents/commit/ddeafedcc9878ba36f7ad63342d4872ab2c73a5d) Tha..."
-        },
-        {
-          "id": "release:cloudflare/agents:agents@0.36.3",
-          "providerId": "cloudflare-agents",
-          "providerName": "Cloudflare Agents",
-          "repo": "cloudflare/agents",
-          "tag": "agents@0.36.3",
-          "title": "agents agents@0.36.3",
-          "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.3",
-          "publishedAt": "2026-12-15T12:35:27Z",
-          "summary": "### Patch Changes - [#4082](https://github.com/cloudflare/agents/pull/4082) [`69947b1`](https://github.com/cloudflare/agents/commit/69947b10deceed777b3224e80d73339d75148d0c) Tha..."
         }
       ]
     }

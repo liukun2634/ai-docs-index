@@ -15,7 +15,17 @@ function fmtNum(n: number): string {
   return n.toLocaleString('en-US');
 }
 
-export function generateHeroBannerSvg(api: ApiPayload): string {
+export interface HeroBannerSvgOptions {
+  rounded?: boolean;
+}
+
+export function buildHeroBannerSvg(
+  api: ApiPayload,
+  opts: HeroBannerSvgOptions = {},
+): string {
+  const rounded = opts.rounded ?? true;
+  const outerRx = rounded ? 18 : 0;
+  const borderRx = rounded ? 17 : 0;
   const docsCount = fmtNum(api.stats.totalIndexedDocs);
   const totalProviders = api.stats.totalProviders;
   const liveLlms = api.stats.providersWithLlmsTxt;
@@ -129,11 +139,11 @@ export function generateHeroBannerSvg(api: ApiPayload): string {
   </defs>
 
   <!-- Canvas Background (Daylight Porcelain) -->
-  <rect width="1200" height="630" rx="18" fill="#f8fafc"/>
-  <rect width="1200" height="630" rx="18" fill="url(#grid)"/>
-  <rect width="1200" height="630" rx="18" fill="url(#glowTeal)"/>
-  <rect width="1200" height="630" rx="18" fill="url(#glowSky)"/>
-  <rect x="1" y="1" width="1198" height="628" rx="17" stroke="#cbd5e1" stroke-width="2"/>
+  <rect width="1200" height="630" rx="${outerRx}" fill="#f8fafc"/>
+  <rect width="1200" height="630" rx="${outerRx}" fill="url(#grid)"/>
+  <rect width="1200" height="630" rx="${outerRx}" fill="url(#glowTeal)"/>
+  <rect width="1200" height="630" rx="${outerRx}" fill="url(#glowSky)"/>
+  <rect x="1" y="1" width="1198" height="628" rx="${borderRx}" stroke="#cbd5e1" stroke-width="2"/>
 
   <!-- Left Column: Brand + Value Prop + KPIs + CLI -->
   <g transform="translate(52, 48)">
@@ -219,8 +229,11 @@ export function generateHeroBannerSvg(api: ApiPayload): string {
 `;
 }
 
+export const generateHeroBannerSvg = buildHeroBannerSvg;
+
 export function renderPngFromSvg(svg: string): Uint8Array {
   const resvg = new Resvg(svg, {
+    background: '#f8fafc',
     fitTo: {
       mode: 'width',
       value: 1200,
@@ -234,11 +247,12 @@ export function renderPngFromSvg(svg: string): Uint8Array {
 }
 
 export async function writeSocialAssets(api: ApiPayload, publicDir: string): Promise<void> {
-  const svg = generateHeroBannerSvg(api);
-  const pngBytes = renderPngFromSvg(svg);
+  const bannerSvg = buildHeroBannerSvg(api, { rounded: true });
+  const ogSvg = buildHeroBannerSvg(api, { rounded: false });
+  const pngBytes = renderPngFromSvg(ogSvg);
 
   await Promise.all([
-    writeFile(path.join(publicDir, 'hero-banner.svg'), svg, 'utf8'),
+    writeFile(path.join(publicDir, 'hero-banner.svg'), bannerSvg, 'utf8'),
     writeFile(path.join(publicDir, 'og-card.png'), pngBytes),
   ]);
 }

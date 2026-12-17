@@ -31,6 +31,7 @@ import {
   renderCommandPalette,
 } from '../src/render/command-palette';
 import { generateSelfLlmsTxt } from '../scripts/lib/llms-generator';
+import { buildHeroBannerSvg } from '../scripts/lib/social-assets';
 import type { ApiPayload, ChangesPayload } from '../src/types';
 
 async function loadSnapshots(): Promise<{ api: ApiPayload; changes: ChangesPayload }> {
@@ -290,11 +291,16 @@ describe('Round 1 UI hierarchy, search cockpit, and capability matrix focus', ()
       ),
     ]);
 
-    // PNG signature: 89 50 4E 47 0D 0A 1A 0A, IHDR width @ offset 16, height @ offset 20
+    // PNG signature: 89 50 4E 47 0D 0A 1A 0A, IHDR width @ offset 16, height @ offset 20, colorType @ offset 25
     expect(pngBuf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))).toBe(true);
     expect(pngBuf.readUInt32BE(16)).toBe(1200);
     expect(pngBuf.readUInt32BE(20)).toBe(630);
     expect(svgRaw).toContain('viewBox="0 0 1200 630"');
+    expect(svgRaw).toContain('<rect width="1200" height="630" rx="18" fill="#f8fafc"/>');
+
+    const flatOgSvg = buildHeroBannerSvg(api, { rounded: false });
+    expect(flatOgSvg).toContain('<rect width="1200" height="630" rx="0" fill="#f8fafc"/>');
+    expect(flatOgSvg).not.toContain('width="1200" height="630" rx="18"');
 
     expect(indexHtml).toContain('property="og:image" content="https://liukun2634.github.io/ai-docs-index/og-card.png"');
     expect(indexHtml).toContain('name="twitter:card" content="summary_large_image"');

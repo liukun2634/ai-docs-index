@@ -1,7 +1,7 @@
 {
   "providerId": "vercel-ai-sdk",
   "providerName": "Vercel AI SDK",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai-sdk.dev/llms.txt"

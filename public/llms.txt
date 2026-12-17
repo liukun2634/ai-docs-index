@@ -1,10 +1,10 @@
 # ai-docs-index
 
-> Zero-backend directory indexing 5,798 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
+> Zero-backend directory indexing 5,813 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
 
 ## Machine-Readable Feeds & Portable Agent Skill
 
-- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,798 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
+- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,813 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
 - [12-Hour Doc Diffs & SDK Releases (changes.json)](https://liukun2634.github.io/ai-docs-index/changes.json): Deterministic 7d/30d documentation diff events and canonical GitHub SDK releases.
 - [Atom / RSS Feed (feed.xml)](https://liukun2634.github.io/ai-docs-index/feed.xml): Subscribe to newly added/updated official AI engineering docs and SDK releases.
 - [Portable Agent Skill (SKILL.md)](https://raw.githubusercontent.com/liukun2634/ai-docs-index/main/skills/ai-docs-index/SKILL.md): Install via `npx skills add liukun2634/ai-docs-index` for Claude Code, GitHub Copilot, Cursor, and OpenAI Codex.
@@ -14,11 +14,11 @@
 
 - [OpenAI](https://developers.openai.com/llms.txt): Responses API, Agents SDK & API, server-side compaction, and native MCP connectors. (294 synced .md pages)
   - [OpenAI Companion llms.txt](https://developers.openai.com/api/docs/llms.txt): Secondary official Markdown index.
-- [Anthropic](https://platform.claude.com/docs/llms.txt): Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP. (1,215 synced .md pages | Official Docs MCP (Streamable HTTP): https://platform.claude.com/docs/mcp)
+- [Anthropic](https://platform.claude.com/docs/llms.txt): Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP. (1,223 synced .md pages | Official Docs MCP (Streamable HTTP): https://platform.claude.com/docs/mcp)
 - [Google Gemini](https://aistudio.google.com/llms.txt): Gemini API & AI Studio via unified Google GenAI SDKs, Interactions API, and 95% implicit caching. (417 synced .md pages | Official Docs MCP (Streamable HTTP): https://gemini-api-docs-mcp.dev)
 - [DeepSeek](https://api-docs.deepseek.com/): OpenAI- and Anthropic-compatible reasoning & chat APIs with automatic disk-backed KV prefix caching. (curated official specs)
 - [Qwen (Alibaba)](https://qwen.readthedocs.io/en/latest/): Qwen3 open-weight & DashScope cloud models, hybrid thinking mode, and Qwen-Agent MCP framework. (curated official specs)
-- [xAI (Grok)](https://docs.x.ai/llms.txt): Grok reasoning & multi-agent APIs, native web/X search tools, Remote MCP, and gRPC Python SDK. (607 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.grok.com/mcp)
+- [xAI (Grok)](https://docs.x.ai/llms.txt): Grok reasoning & multi-agent APIs, native web/X search tools, Remote MCP, and gRPC Python SDK. (610 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.grok.com/mcp)
 - [Mistral AI](https://docs.mistral.ai/llms.txt): Frontier open & commercial reasoning, coding (Codestral / Devstral), Conversations API, and Managed Agents platform. (812 synced .md pages)
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/llms.txt): Open standard for connecting AI hosts and agents to tools, resources, prompts, elicitation, and OAuth 2.1 servers. (366 synced .md pages)
 - [Claude Code](https://code.claude.com/docs/llms.txt): Anthropic's agentic coding CLI, IDE & cloud harness with CLAUDE.md memory, Skills, subagents, hooks, and Agent SDK. (241 synced .md pages)
@@ -28,18 +28,18 @@
 - [Cursor](https://cursor.com/docs): AI-first code editor & background cloud agents with .cursor/rules/*.mdc, @Docs indexing, and MCP tools. (curated official specs)
 - [Vercel AI SDK](https://ai-sdk.dev/llms.txt): Unified TypeScript toolkit (ai) for generateText, streamText, structured Output, ToolLoopAgent, and MCP clients. (468 synced .md pages)
 - [LangGraph](https://langchain-ai.github.io/langgraph/llms.txt): Stateful Pregel graph & Functional API runtime for durable agents, human-in-the-loop interrupts, checkpointers, and subgraphs. (43 synced .md pages)
-- [PydanticAI](https://ai.pydantic.dev/llms.txt): Type-safe Python agent framework by the Pydantic team with model-agnostic tools, dependency injection, MCP, and Pydantic Evals. (405 synced .md pages)
+- [PydanticAI](https://ai.pydantic.dev/llms.txt): Type-safe Python agent framework by the Pydantic team with model-agnostic tools, dependency injection, MCP, and Pydantic Evals. (409 synced .md pages)
 - [Cloudflare Agents](https://developers.cloudflare.com/agents/llms.txt): Stateful edge agent SDK on Durable Objects with built-in SQLite state, hibernating WebSockets, McpAgent, and Code Mode. (148 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.mcp.cloudflare.com/mcp)
 
 ## Canonical SDKs & Preferred Entrypoints
 
-- [OpenAI — openai (Python)](https://developers.openai.com/api/docs/quickstart): Install via `pip install openai` (v3.71.0) — Preferred API: `client.responses.create(...)`
-- [OpenAI — openai (TypeScript)](https://developers.openai.com/api/docs/quickstart): Install via `npm install openai` (v7.76.0) — Preferred API: `client.responses.create(...)`
+- [OpenAI — openai (Python)](https://developers.openai.com/api/docs/quickstart): Install via `pip install openai` (v3.72.0) — Preferred API: `client.responses.create(...)`
+- [OpenAI — openai (TypeScript)](https://developers.openai.com/api/docs/quickstart): Install via `npm install openai` (v7.77.0) — Preferred API: `client.responses.create(...)`
 - [OpenAI — openai-agents (Python)](https://developers.openai.com/api/docs/guides/agents): Install via `pip install openai-agents` (v1.0.0-alpha.7) — Preferred API: `Agent / Runner.run(...)`
 - [Anthropic — anthropic (Python)](https://platform.claude.com/docs/en/api/client-sdks): Install via `pip install anthropic` (v2.22.0) — Preferred API: `client.messages.create(...)`
 - [Anthropic — @anthropic-ai/sdk (TypeScript)](https://platform.claude.com/docs/en/api/client-sdks): Install via `npm install @anthropic-ai/sdk` (sdk-v1.22.0) — Preferred API: `client.messages.create(...)`
-- [Google Gemini — google-genai (Python)](https://aistudio.google.com/docs/get-started): Install via `pip install google-genai` (v3.11.0) — Preferred API: `client.interactions.create(...)`
-- [Google Gemini — @google/genai (TypeScript)](https://aistudio.google.com/docs/get-started): Install via `npm install @google/genai` (v3.11.0) — Preferred API: `ai.interactions.create(...)`
+- [Google Gemini — google-genai (Python)](https://aistudio.google.com/docs/get-started): Install via `pip install google-genai` (v3.11.1) — Preferred API: `client.interactions.create(...)`
+- [Google Gemini — @google/genai (TypeScript)](https://aistudio.google.com/docs/get-started): Install via `npm install @google/genai` (v3.11.1) — Preferred API: `ai.interactions.create(...)`
 - [DeepSeek — openai (base_url=https://api.deepseek.com) (Python)](https://api-docs.deepseek.com/): Install via `pip install openai` — Preferred API: `OpenAI(api_key=..., base_url="https://api.deepseek.com")`
 - [DeepSeek — anthropic (base_url=https://api.deepseek.com/anthropic) (Python)](https://api-docs.deepseek.com/guides/anthropic_api): Install via `pip install anthropic` — Preferred API: `Anthropic(base_url="https://api.deepseek.com/anthropic")`
 - [Qwen (Alibaba) — openai (DashScope compatible-mode) (Python)](https://www.alibabacloud.com/help/en/model-studio/use-qwen-by-calling-api): Install via `pip install openai` — Preferred API: `OpenAI(base_url="https://dashscope-intl.aliyuncs.com/compatible-mode/v1")`
@@ -50,9 +50,9 @@
 - [Mistral AI — @mistralai/mistralai (TypeScript)](https://docs.mistral.ai/getting-started/clients): Install via `npm install @mistralai/mistralai` (v4.2.0) — Preferred API: `new Mistral({ apiKey }) -> client.chat.complete(...)`
 - [Model Context Protocol (MCP) — @modelcontextprotocol/sdk (TypeScript)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `npm install @modelcontextprotocol/sdk zod` (v2.5.0) — Preferred API: `McpServer + StreamableHTTPServerTransport / StdioServerTransport`
 - [Model Context Protocol (MCP) — mcp (Python)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `uv add "mcp[cli]"` (v2.3.0) — Preferred API: `FastMCP("server-name")`
-- [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.350) — Preferred API: `claude / claude -p "..." --output-format stream-json`
+- [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.351) — Preferred API: `claude / claude -p "..." --output-format stream-json`
 - [Claude Code — @anthropic-ai/claude-agent-sdk (TypeScript)](https://code.claude.com/docs/en/features-overview): Install via `npm install @anthropic-ai/claude-agent-sdk` — Preferred API: `query({ prompt, options })`
-- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.180.0-alpha.2) — Preferred API: `codex / codex exec "..."`
+- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.179.0-alpha.5.1) — Preferred API: `codex / codex exec "..."`
 - [OpenAI Codex — @openai/codex-sdk (TypeScript)](https://learn.chatgpt.com/docs/codex-sdk): Install via `npm install @openai/codex-sdk` — Preferred API: `new Codex() -> startThread()`
 - [GitHub Copilot — @github/copilot (CLI)](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview): Install via `npm install -g @github/copilot` — Preferred API: `copilot -p "..." --allow-all-tools`
 - [GitHub Copilot — github/github-mcp-server (Go)](https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp): Install via `docker run -i --rm ghcr.io/github/github-mcp-server` (v2.3.0) — Preferred API: `Remote https://api.githubcopilot.com/mcp/ or local stdio container`
@@ -61,8 +61,8 @@
 - [Vercel AI SDK — ai (TypeScript)](https://ai-sdk.dev/docs/introduction): Install via `npm install ai zod @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google` (ai@7.1.9) — Preferred API: `generateText / streamText / ToolLoopAgent`
 - [LangGraph — langgraph (Python)](https://docs.langchain.com/oss/python/langgraph/quickstart): Install via `pip install -U langgraph` (1.3.4) — Preferred API: `StateGraph / @entrypoint + @task Functional API`
 - [LangGraph — @langchain/langgraph (TypeScript)](https://docs.langchain.com/oss/python/langgraph/overview): Install via `npm install @langchain/langgraph @langchain/core` (@langchain/langgraph@1.8.1) — Preferred API: `new StateGraph(StateAnnotation)`
-- [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.81.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`
-- [PydanticAI — pydantic-evals (Python)](https://pydantic.dev/docs/ai/evals/evals): Install via `uv add pydantic-evals` (v2.81.0) — Preferred API: `Dataset(cases=[...]).evaluate_sync(task_fn)`
+- [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.82.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`
+- [PydanticAI — pydantic-evals (Python)](https://pydantic.dev/docs/ai/evals/evals): Install via `uv add pydantic-evals` (v2.82.0) — Preferred API: `Dataset(cases=[...]).evaluate_sync(task_fn)`
 - [Cloudflare Agents — agents (TypeScript)](https://developers.cloudflare.com/agents/): Install via `npm install agents` (agents@0.37.0) — Preferred API: `Agent Durable Object class + McpAgent + Code Mode`
 
 ## Critical Deprecated-Package & Hallucination Traps to Avoid

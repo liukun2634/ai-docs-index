@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1215,
+  "docCount": 1223,
   "docs": [
     {
       "title": "Additional resources",
@@ -5831,10 +5831,25 @@
       "section": "English › Admin"
     },
     {
-      "title": "Claude Tag API",
+      "title": "Overview",
       "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api.md",
-      "section": "English › Admin"
+      "section": "English › Admin",
+      "description": "Claude Tag API"
+    },
+    {
+      "title": "Bundle plugins",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md",
+      "section": "English › Admin",
+      "description": "Manage a Claude Tag Bundle's plugins"
+    },
+    {
+      "title": "Bundle repositories",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md",
+      "section": "English › Admin",
+      "description": "Manage a Claude Tag Bundle's repositories"
     },
     {
       "title": "Admin API",
@@ -6230,6 +6245,13 @@
       "description": "IP allowlisting"
     },
     {
+      "title": "Microsoft Foundry data handling",
+      "url": "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling.md",
+      "section": "English › Admin",
+      "description": "Data handling on Claude in Microsoft Foundry"
+    },
+    {
       "title": "Buttons",
       "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md",
@@ -6454,6 +6476,13 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags.md",
       "section": "English › Admin",
       "description": "Report usage and cost by project and project tag"
+    },
+    {
+      "title": "Chat and session tags",
+      "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags.md",
+      "section": "English › Admin",
+      "description": "Include chat and session tags in a report"
     },
     {
       "title": "Rules and limits",
@@ -6979,10 +7008,24 @@
       "description": "Differences from the hosted service"
     },
     {
+      "title": "Dynamic workflows",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows.md",
+      "section": "English › Managed Agents",
+      "description": "Dynamic workflows for self-hosted Claude Managed Agents"
+    },
+    {
       "title": "Email",
       "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/email",
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/email.md",
       "section": "English › Managed Agents"
+    },
+    {
+      "title": "Files API",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/files",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/files.md",
+      "section": "English › Managed Agents",
+      "description": "Files API for self-hosted Claude Managed Agents"
     },
     {
       "title": "Git access",
@@ -7016,6 +7059,13 @@
       "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes",
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes.md",
       "section": "English › Managed Agents"
+    },
+    {
+      "title": "Sandboxes on runc",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc.md",
+      "section": "English › Managed Agents",
+      "description": "Run sandboxes under runc"
     },
     {
       "title": "MCP servers",
@@ -7099,6 +7149,13 @@
       "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md",
       "section": "English › Managed Agents",
       "description": "Sandbox files and time limit in self-hosted Claude Managed Agents"
+    },
+    {
+      "title": "Scheduled runs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments",
+      "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments.md",
+      "section": "English › Managed Agents",
+      "description": "Scheduled deployments for self-hosted Claude Managed Agents"
     },
     {
       "title": "Stop a sandbox",
@@ -7607,7 +7664,7 @@
     "python": "2.22.0",
     "typescript": "1.22.0",
     "go": "2.24.0",
-    "java": "3.23.0",
+    "java": "3.24.0",
     "ruby": "2.22.0",
     "csharp": "13.22.0",
     "php": "1.22.0",

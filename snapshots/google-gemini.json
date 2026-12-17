@@ -1,7 +1,7 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
@@ -2928,6 +2928,28 @@
   ],
   "releases": [
     {
+      "id": "release:googleapis/js-genai:v3.11.1",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/js-genai",
+      "tag": "v3.11.1",
+      "title": "js-genai v3.11.1",
+      "url": "https://github.com/googleapis/js-genai/releases/tag/v3.11.1",
+      "publishedAt": "2026-12-16T23:26:49Z",
+      "summary": "## [3.11.1](https://github.com/googleapis/js-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * remove unused Live Interactions fields from generated GenAI SDKs ([98b..."
+    },
+    {
+      "id": "release:googleapis/python-genai:v3.11.1",
+      "providerId": "google-gemini",
+      "providerName": "Google Gemini",
+      "repo": "googleapis/python-genai",
+      "tag": "v3.11.1",
+      "title": "python-genai v3.11.1",
+      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.1",
+      "publishedAt": "2026-12-16T23:25:51Z",
+      "summary": "## [3.11.1](https://github.com/googleapis/python-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * Remove unused Live Interactions fields from generated GenAI SDKs (..."
+    },
+    {
       "id": "release:googleapis/js-genai:v3.11.0",
       "providerId": "google-gemini",
       "providerName": "Google Gemini",
@@ -3234,28 +3256,6 @@
       "url": "https://github.com/googleapis/python-genai/releases/tag/v2.34.0",
       "publishedAt": "2026-10-29T06:20:17Z",
       "summary": "## [2.34.0](https://github.com/googleapis/python-genai/compare/v2.33.0...v2.34.0) (2026-10-29) ### Features * Add support for continuation_token and requires_continuation status..."
-    },
-    {
-      "id": "release:googleapis/js-genai:v2.31.0",
-      "providerId": "google-gemini",
-      "providerName": "Google Gemini",
-      "repo": "googleapis/js-genai",
-      "tag": "v2.31.0",
-      "title": "js-genai v2.31.0",
-      "url": "https://github.com/googleapis/js-genai/releases/tag/v2.31.0",
-      "publishedAt": "2026-10-23T00:15:32Z",
-      "summary": "## [2.31.0](https://github.com/googleapis/js-genai/compare/v2.30.0...v2.31.0) (2026-10-22) ### Features * Add `store` to `GenerateContentConfig` (Gemini Developer API only) and ..."
-    },
-    {
-      "id": "release:googleapis/python-genai:v2.33.0",
-      "providerId": "google-gemini",
-      "providerName": "Google Gemini",
-      "repo": "googleapis/python-genai",
-      "tag": "v2.33.0",
-      "title": "python-genai v2.33.0",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v2.33.0",
-      "publishedAt": "2026-10-22T23:56:12Z",
-      "summary": "## [2.33.0](https://github.com/googleapis/python-genai/compare/v2.32.0...v2.33.0) (2026-10-22) ### Features * Add `store` to `GenerateContentConfig` (Gemini Developer API only) ..."
     }
   ]
 }

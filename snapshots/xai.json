@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 607,
+  "docCount": 610,
   "docs": [
     {
       "title": "API catalog",
@@ -244,6 +244,13 @@
       "description": "Export traces, metrics, and logs to an OTLP collector and tag them per turn."
     },
     {
+      "title": "Origin",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md",
+      "section": "Agent SDK",
+      "description": "Review Origin pull requests and answer comments with an agent that runs on originChannel."
+    },
+    {
       "title": "PagerDuty",
       "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty",
       "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md",
@@ -340,6 +347,13 @@
       "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/connections.md",
       "section": "Agent SDK",
       "description": "Pull in tools from MCP servers: remote, stdio, the signed-in Grok Build account's connectors, and peer agents."
+    },
+    {
+      "title": "Egress IPs",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md",
+      "section": "Agent SDK",
+      "description": "The public IP addresses that hosted agents connect out from, for allowlists on services you run."
     },
     {
       "title": "Evals",
@@ -3408,6 +3422,12 @@
       "title": "Reference and help — Settings and notifications",
       "url": "https://docs.grok.com/grok-bot/settings-and-notifications",
       "mdUrl": "https://docs.grok.com/grok-bot/settings-and-notifications.md",
+      "section": "Grok Bot"
+    },
+    {
+      "title": "Teams and enterprises — Single tenant deployment",
+      "url": "https://docs.grok.com/grok-bot/single-tenant",
+      "mdUrl": "https://docs.grok.com/grok-bot/single-tenant.md",
       "section": "Grok Bot"
     },
     {

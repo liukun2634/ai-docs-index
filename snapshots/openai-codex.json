@@ -1,7 +1,7 @@
 {
   "providerId": "openai-codex",
   "providerName": "OpenAI Codex",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/codex/llms.txt"
@@ -1548,6 +1548,17 @@
   ],
   "releases": [
     {
+      "id": "release:openai/codex:rust-v0.179.0-alpha.5.1",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.179.0-alpha.5.1",
+      "title": "codex 0.179.0-alpha.5.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "publishedAt": "2026-12-17T02:05:13Z",
+      "summary": "Release 0.179.0-alpha.5.1"
+    },
+    {
       "id": "release:openai/codex:rust-v0.180.0-alpha.2",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
@@ -1700,17 +1711,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
       "publishedAt": "2026-12-11T23:26:08Z",
       "summary": "## New Features - GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) ## Bug Fixes - Hide unsupported..."
-    },
-    {
-      "id": "release:openai/codex:rust-v0.177.1",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.177.1",
-      "title": "codex 0.177.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "publishedAt": "2026-12-11T05:52:49Z",
-      "summary": "## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1"
     }
   ]
 }

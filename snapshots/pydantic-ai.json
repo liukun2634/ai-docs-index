@@ -1,12 +1,12 @@
 {
   "providerId": "pydantic-ai",
   "providerName": "PydanticAI",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai.pydantic.dev/llms.txt"
   ],
-  "docCount": 405,
+  "docCount": 409,
   "docs": [
     {
       "title": "anthropic",
@@ -626,6 +626,13 @@
       "description": "Integrate a new durable execution engine with Pydantic AI using the stable backend builder, routing model requests, tool calls and events through your engine."
     },
     {
+      "title": "Engine Compatibility",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility/index.md",
+      "section": "Production › Durable Execution",
+      "description": "Which Pydantic AI capabilities and run features each durable execution engine supports, as checked by the durable engine conformance suite."
+    },
+    {
       "title": "DBOS",
       "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos",
       "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos/index.md",
@@ -714,6 +721,13 @@
       "mdUrl": "https://pydantic.dev/docs/ai/capabilities/model-fallback/index.md",
       "section": "Capabilities › Loop Customization",
       "description": "Fall back to other models when a Pydantic AI model request fails or its response is rejected, with the ModelFallback capability."
+    },
+    {
+      "title": "Model From Credentials",
+      "url": "https://pydantic.dev/docs/ai/capabilities/model-from-credentials",
+      "mdUrl": "https://pydantic.dev/docs/ai/capabilities/model-from-credentials/index.md",
+      "section": "Capabilities › Loop Customization",
+      "description": "Pick a Pydantic AI agent's model from the provider API keys set when a run starts, falling back across them, with the ModelFromCredentials capability."
     },
     {
       "title": "Model Instructions",
@@ -1196,6 +1210,13 @@
       "description": "Run each Pydantic Evals case several times with the repeat parameter to measure the variability of a non-deterministic LLM system and average scores per case."
     },
     {
+      "title": "Pytest Integration",
+      "url": "https://pydantic.dev/docs/ai/evals/how-to/pytest",
+      "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/pytest/index.md",
+      "section": "Pydantic Evals SDK › How-To Guides",
+      "description": "Run a Pydantic Evals dataset from pytest: assert on the report in an ordinary test with your fixtures, or run it from a pytest.mark.eval test."
+    },
+    {
       "title": "Retry Strategies",
       "url": "https://pydantic.dev/docs/ai/evals/how-to/retry-strategies",
       "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/retry-strategies/index.md",
@@ -1452,7 +1473,7 @@
       "url": "https://pydantic.dev/docs/ai/guides/web",
       "mdUrl": "https://pydantic.dev/docs/ai/guides/web/index.md",
       "section": "Interfaces",
-      "description": "Chat with your Pydantic AI agents in a browser using the built-in web chat UI, launched from the clai CLI or served from your own Python application."
+      "description": "Chat with your Pydantic AI agents in a browser using the built-in web chat UI, served from your own Python application or the deprecated clai CLI."
     },
     {
       "title": "Absurd",
@@ -1620,7 +1641,7 @@
       "url": "https://pydantic.dev/docs/ai/harness/conversation-search",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/conversation-search/index.md",
       "section": "Capabilities › Knowledge & Memory",
-      "description": "Let a Pydantic AI agent search its past conversation history, including messages compaction removed from context, with BM25 over Step Persistence snapshots."
+      "description": "Let a Pydantic AI agent search the conversations saved in a ConversationStore, or runs recorded with Step Persistence, with BM25 ranking."
     },
     {
       "title": "Conversation Stores",
@@ -1683,7 +1704,7 @@
       "url": "https://pydantic.dev/docs/ai/harness/dynamic-workflow",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/dynamic-workflow/index.md",
       "section": "Capabilities › Reasoning, Planning & Delegation",
-      "description": "Let a Pydantic AI orchestrator agent coordinate subagents by writing one sandboxed Python script: fan out in parallel, chain, vote, and retry in one tool call."
+      "description": "Let a Pydantic AI orchestrator agent coordinate sub-agents by writing one sandboxed Python script: fan out in parallel, chain, vote, and retry in one tool call."
     },
     {
       "title": "E2B Sandbox",
@@ -1735,6 +1756,13 @@
       "description": "Give a Pydantic AI agent GitHub tools through GitHub's hosted MCP server: read and change repositories, issues, and pull requests with per-user tokens."
     },
     {
+      "title": "Glossary",
+      "url": "https://pydantic.dev/docs/ai/harness/glossary",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/glossary/index.md",
+      "section": "Harness SDK",
+      "description": "The terms the Pydantic AI Harness and Pax docs use: which ones they expect you to know, and what the others mean."
+    },
+    {
       "title": "Goal",
       "url": "https://pydantic.dev/docs/ai/harness/goal",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/goal/index.md",
@@ -1767,7 +1795,7 @@
       "url": "https://pydantic.dev/docs/ai/harness",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/index.md",
       "section": "Harness SDK",
-      "description": "Pydantic AI Harness is the official capability SDK and harness for Pydantic AI: a coding agent, file and shell tools, memory, subagents, and context management."
+      "description": "Pydantic AI Harness is the official capability SDK and harness for Pydantic AI: a coding agent, file and shell tools, memory, sub-agents, and context management."
     },
     {
       "title": "Overview",
@@ -1973,9 +2001,9 @@
       "description": "Have a Pydantic AI agent review and revise its answer before the run ends, for a set number of rounds."
     },
     {
-      "title": "Render Sandbox",
-      "url": "https://pydantic.dev/docs/ai/harness/render-sandbox",
-      "mdUrl": "https://pydantic.dev/docs/ai/harness/render-sandbox/index.md",
+      "title": "Render Sandboxes",
+      "url": "https://pydantic.dev/docs/ai/harness/render-sandboxes",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/render-sandboxes/index.md",
       "section": "Capabilities › Workspaces",
       "description": "Run a Pydantic AI agent's commands and file edits in an isolated Render sandbox instead of on your machine."
     },
@@ -1998,7 +2026,7 @@
       "url": "https://pydantic.dev/docs/ai/harness/repo-context",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/repo-context/index.md",
       "section": "Capabilities › Knowledge & Memory",
-      "description": "Load a repo's AGENTS.md and CLAUDE.md instruction files into a Pydantic AI agent and inventory its skills, subagents, and hooks under .claude or .agents."
+      "description": "Load a repo's AGENTS.md and CLAUDE.md instruction files into a Pydantic AI agent and inventory its skills, sub-agents, and hooks under .claude or .agents."
     },
     {
       "title": "Report Remaining Budget",
@@ -2033,7 +2061,7 @@
       "url": "https://pydantic.dev/docs/ai/harness/researcher",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/researcher/index.md",
       "section": "Harness SDK",
-      "description": "Build a web research agent with Pydantic AI Harness: Researcher combines web search, page fetching, and a research subagent to answer with cited sources."
+      "description": "Build a web research agent with Pydantic AI Harness: Researcher combines web search, page fetching, and a research sub-agent to answer with cited sources."
     },
     {
       "title": "Shell",
@@ -2106,11 +2134,11 @@
       "description": "Save Pydantic AI agent run snapshots to memory, files, SQLite, MongoDB, or PostgreSQL so you can resume or fork a run after a crash, with a ledger of tool side effects."
     },
     {
-      "title": "Subagents",
+      "title": "Sub-agents",
       "url": "https://pydantic.dev/docs/ai/harness/subagents",
       "mdUrl": "https://pydantic.dev/docs/ai/harness/subagents/index.md",
       "section": "Capabilities › Reasoning, Planning & Delegation",
-      "description": "Let a Pydantic AI agent delegate tasks to named subagents through one delegate_task tool, with per-subagent budgets, model choice, and Markdown agent files."
+      "description": "Let a Pydantic AI agent delegate tasks to named sub-agents through one delegate_task tool, with per-sub-agent budgets, model choice, and Markdown agent files."
     },
     {
       "title": "System Reminders",
@@ -2730,6 +2758,17 @@
   ],
   "releases": [
     {
+      "id": "release:pydantic/pydantic-ai:v2.82.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.82.0",
+      "title": "pydantic-ai v2.82.0 (2026-12-16)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
+      "publishedAt": "2026-12-16T21:33:34Z",
+      "summary": "## What's Changed ### 🚀 Features * Store `InstructionDeltaPart`'s authority as a `source`, with `authority` derived from it by @DouweM in https://github.com/pydantic/pydantic-a..."
+    },
+    {
       "id": "release:pydantic/pydantic-ai:v2.81.0",
       "providerId": "pydantic-ai",
       "providerName": "PydanticAI",
@@ -2871,17 +2910,6 @@
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.70.0",
       "publishedAt": "2026-11-17T22:44:30Z",
       "summary": "## What's Changed ### 🛡️ Security * [GHSA-m4cr-m4qc-9hh3](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-m4cr-m4qc-9hh3) (high): With `strip_ansi=True`, Pydan..."
-    },
-    {
-      "id": "release:pydantic/pydantic-ai:v2.69.0",
-      "providerId": "pydantic-ai",
-      "providerName": "PydanticAI",
-      "repo": "pydantic/pydantic-ai",
-      "tag": "v2.69.0",
-      "title": "pydantic-ai v2.69.0 (2026-11-16)",
-      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.69.0",
-      "publishedAt": "2026-11-17T01:03:25Z",
-      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Fold `RequestInput` into `HandleDeferredToolCalls`, whose handler can take a resume token by @DouweM in https://github.com/pydanti..."
     },
     {
       "id": "release:pydantic/pydantic-ai:clai2-bleeding",

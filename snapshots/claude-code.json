@@ -1,7 +1,7 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
@@ -1698,6 +1698,17 @@
   ],
   "releases": [
     {
+      "id": "release:anthropics/claude-code:v2.1.351",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.351",
+      "title": "claude-code v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "publishedAt": "2026-12-16T23:15:14Z",
+      "summary": "## What's changed - Bug fixes and reliability improvements"
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.350",
       "providerId": "claude-code",
       "providerName": "Claude Code",
@@ -1850,17 +1861,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "publishedAt": "2026-11-30T22:30:49Z",
       "summary": "## What's changed - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch - Added the ability for Claude to ..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.332",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.332",
-      "title": "claude-code v2.1.332",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "publishedAt": "2026-11-25T01:32:14Z",
-      "summary": "## What's changed - Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names - Added a `PreSkillShellCommand` hook event ..."
     }
   ]
 }

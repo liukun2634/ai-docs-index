@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T20:37:42.406Z",
+  "generatedAt": "2026-12-17T03:58:49.609Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5798,
+    "totalIndexedDocs": 5813,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
-    "changes7d": 101,
-    "changes30d": 101,
-    "releases7d": 122,
-    "releases30d": 216
+    "changes7d": 130,
+    "changes30d": 130,
+    "releases7d": 123,
+    "releases30d": 215
   },
   "capabilityColumns": [
     {
@@ -92,8 +92,8 @@
           "repo": "openai/openai-python",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v3.71.0",
-          "latestReleaseAt": "2026-12-16T06:52:09Z"
+          "latestVersion": "v3.72.0",
+          "latestReleaseAt": "2026-12-16T22:29:46Z"
         },
         {
           "language": "TypeScript",
@@ -102,8 +102,8 @@
           "repo": "openai/openai-node",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v7.76.0",
-          "latestReleaseAt": "2026-12-16T06:50:40Z"
+          "latestVersion": "v7.77.0",
+          "latestReleaseAt": "2026-12-16T22:29:24Z"
         },
         {
           "language": "Python",
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 294,
       "docs": [
         {
@@ -983,7 +983,7 @@
           "url": "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
           "mdUrl": "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices.md",
           "section": "Guides",
-          "description": "Improve results with practical tips for fine-tuning."
+          "description": "Compare your fine-tuned model with a replacement."
         },
         {
           "title": "Flex processing",
@@ -1018,7 +1018,7 @@
           "url": "https://developers.openai.com/api/docs/guides/graders",
           "mdUrl": "https://developers.openai.com/api/docs/guides/graders.md",
           "section": "Guides",
-          "description": "Learn about graders for fine-tuning workflows."
+          "description": "Reuse saved grading criteria in Promptfoo."
         },
         {
           "title": "Health alerts",
@@ -1577,7 +1577,7 @@
           "url": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
           "mdUrl": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning.md",
           "section": "Guides",
-          "description": "Fine-tune models with example inputs and known good outputs for better results and efficiency."
+          "description": "Find and use an existing fine-tuned model."
         },
         {
           "title": "Terraform provider",
@@ -1794,7 +1794,7 @@
           "url": "https://developers.openai.com/api/docs/guides/vision-fine-tuning",
           "mdUrl": "https://developers.openai.com/api/docs/guides/vision-fine-tuning.md",
           "section": "Guides",
-          "description": "Fine-tune models for better image understanding."
+          "description": "Check when your fine-tuned vision model shuts down."
         },
         {
           "title": "Voice agents",
@@ -2261,6 +2261,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/openai-python:v3.72.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.72.0",
+          "title": "openai-python v3.72.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+          "publishedAt": "2026-12-16T22:29:46Z",
+          "summary": "## [3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#4426](https://github.c..."
+        },
+        {
+          "id": "release:openai/openai-node:v7.77.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.77.0",
+          "title": "openai-node v7.77.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+          "publishedAt": "2026-12-16T22:29:24Z",
+          "summary": "## [7.77.0](https://github.com/openai/openai-node/compare/v7.76.0...v7.77.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#3294](https://github.com..."
+        },
+        {
           "id": "release:openai/openai-python:v3.71.0",
           "providerId": "openai",
           "providerName": "OpenAI",
@@ -2303,28 +2325,6 @@
           "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
           "publishedAt": "2026-12-16T01:52:35Z",
           "summary": "## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16) ### Features * **api:** add agent session budget warning event ([#4427](https://githu..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.69.1",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.69.1",
-          "title": "openai-python v3.69.1",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
-          "publishedAt": "2026-12-14T22:08:00Z",
-          "summary": "## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#4413](htt..."
-        },
-        {
-          "id": "release:openai/openai-node:v7.74.1",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.74.1",
-          "title": "openai-node v7.74.1",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.74.1",
-          "publishedAt": "2026-12-14T22:07:57Z",
-          "summary": "## [7.74.1](https://github.com/openai/openai-node/compare/v7.74.0...v7.74.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#3281](https..."
         }
       ]
     },
@@ -2456,13 +2456,13 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
-      "indexedDocCount": 1215,
+      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "indexedDocCount": 1223,
       "sdkVersions": {
         "python": "2.22.0",
         "typescript": "1.22.0",
         "go": "2.24.0",
-        "java": "3.23.0",
+        "java": "3.24.0",
         "ruby": "2.22.0",
         "csharp": "13.22.0",
         "php": "1.22.0",
@@ -8292,10 +8292,25 @@
           "section": "English › Admin"
         },
         {
-          "title": "Claude Tag API",
+          "title": "Overview",
           "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api.md",
-          "section": "English › Admin"
+          "section": "English › Admin",
+          "description": "Claude Tag API"
+        },
+        {
+          "title": "Bundle plugins",
+          "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md",
+          "section": "English › Admin",
+          "description": "Manage a Claude Tag Bundle's plugins"
+        },
+        {
+          "title": "Bundle repositories",
+          "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md",
+          "section": "English › Admin",
+          "description": "Manage a Claude Tag Bundle's repositories"
         },
         {
           "title": "Admin API",
@@ -8691,6 +8706,13 @@
           "description": "IP allowlisting"
         },
         {
+          "title": "Microsoft Foundry data handling",
+          "url": "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling.md",
+          "section": "English › Admin",
+          "description": "Data handling on Claude in Microsoft Foundry"
+        },
+        {
           "title": "Buttons",
           "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/buttons.md",
@@ -8915,6 +8937,13 @@
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags.md",
           "section": "English › Admin",
           "description": "Report usage and cost by project and project tag"
+        },
+        {
+          "title": "Chat and session tags",
+          "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags.md",
+          "section": "English › Admin",
+          "description": "Include chat and session tags in a report"
         },
         {
           "title": "Rules and limits",
@@ -9440,10 +9469,24 @@
           "description": "Differences from the hosted service"
         },
         {
+          "title": "Dynamic workflows",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows.md",
+          "section": "English › Managed Agents",
+          "description": "Dynamic workflows for self-hosted Claude Managed Agents"
+        },
+        {
           "title": "Email",
           "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/email",
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/email.md",
           "section": "English › Managed Agents"
+        },
+        {
+          "title": "Files API",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/files",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/files.md",
+          "section": "English › Managed Agents",
+          "description": "Files API for self-hosted Claude Managed Agents"
         },
         {
           "title": "Git access",
@@ -9477,6 +9520,13 @@
           "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes",
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes.md",
           "section": "English › Managed Agents"
+        },
+        {
+          "title": "Sandboxes on runc",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc.md",
+          "section": "English › Managed Agents",
+          "description": "Run sandboxes under runc"
         },
         {
           "title": "MCP servers",
@@ -9560,6 +9610,13 @@
           "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/sandbox-files.md",
           "section": "English › Managed Agents",
           "description": "Sandbox files and time limit in self-hosted Claude Managed Agents"
+        },
+        {
+          "title": "Scheduled runs",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments",
+          "mdUrl": "https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments.md",
+          "section": "English › Managed Agents",
+          "description": "Scheduled deployments for self-hosted Claude Managed Agents"
         },
         {
           "title": "Stop a sandbox",
@@ -10162,8 +10219,8 @@
           "repo": "googleapis/python-genai",
           "docsUrl": "https://aistudio.google.com/docs/get-started",
           "preferredApi": "client.interactions.create(...)",
-          "latestVersion": "v3.11.0",
-          "latestReleaseAt": "2026-12-16T17:06:52Z"
+          "latestVersion": "v3.11.1",
+          "latestReleaseAt": "2026-12-16T23:25:51Z"
         },
         {
           "language": "TypeScript",
@@ -10172,8 +10229,8 @@
           "repo": "googleapis/js-genai",
           "docsUrl": "https://aistudio.google.com/docs/get-started",
           "preferredApi": "ai.interactions.create(...)",
-          "latestVersion": "v3.11.0",
-          "latestReleaseAt": "2026-12-16T17:09:25Z"
+          "latestVersion": "v3.11.1",
+          "latestReleaseAt": "2026-12-16T23:26:49Z"
         }
       ],
       "deprecatedTraps": [
@@ -10260,7 +10317,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 417,
       "docs": [
         {
@@ -13183,6 +13240,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:googleapis/js-genai:v3.11.1",
+          "providerId": "google-gemini",
+          "providerName": "Google Gemini",
+          "repo": "googleapis/js-genai",
+          "tag": "v3.11.1",
+          "title": "js-genai v3.11.1",
+          "url": "https://github.com/googleapis/js-genai/releases/tag/v3.11.1",
+          "publishedAt": "2026-12-16T23:26:49Z",
+          "summary": "## [3.11.1](https://github.com/googleapis/js-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * remove unused Live Interactions fields from generated GenAI SDKs ([98b..."
+        },
+        {
+          "id": "release:googleapis/python-genai:v3.11.1",
+          "providerId": "google-gemini",
+          "providerName": "Google Gemini",
+          "repo": "googleapis/python-genai",
+          "tag": "v3.11.1",
+          "title": "python-genai v3.11.1",
+          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.1",
+          "publishedAt": "2026-12-16T23:25:51Z",
+          "summary": "## [3.11.1](https://github.com/googleapis/python-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * Remove unused Live Interactions fields from generated GenAI SDKs (..."
+        },
+        {
           "id": "release:googleapis/js-genai:v3.11.0",
           "providerId": "google-gemini",
           "providerName": "Google Gemini",
@@ -13225,28 +13304,6 @@
           "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
           "publishedAt": "2026-12-15T20:16:26Z",
           "summary": "## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](..."
-        },
-        {
-          "id": "release:googleapis/js-genai:v3.9.0",
-          "providerId": "google-gemini",
-          "providerName": "Google Gemini",
-          "repo": "googleapis/js-genai",
-          "tag": "v3.9.0",
-          "title": "js-genai v3.9.0",
-          "url": "https://github.com/googleapis/js-genai/releases/tag/v3.9.0",
-          "publishedAt": "2026-12-09T23:44:37Z",
-          "summary": "## [3.9.0](https://github.com/googleapis/js-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([ac0446e](https://gi..."
-        },
-        {
-          "id": "release:googleapis/python-genai:v3.9.0",
-          "providerId": "google-gemini",
-          "providerName": "Google Gemini",
-          "repo": "googleapis/python-genai",
-          "tag": "v3.9.0",
-          "title": "python-genai v3.9.0",
-          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
-          "publishedAt": "2026-12-09T23:41:53Z",
-          "summary": "## [3.9.0](https://github.com/googleapis/python-genai/compare/v3.8.0...v3.9.0) (2026-12-09) ### Features * Add language_code to AudioTranscription and WordInfo ([21d0dbd](https:..."
         }
       ]
     },
@@ -13358,7 +13415,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -13467,7 +13524,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -13656,8 +13713,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
-      "indexedDocCount": 607,
+      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "indexedDocCount": 610,
       "docs": [
         {
           "title": "API catalog",
@@ -13895,6 +13952,13 @@
           "description": "Export traces, metrics, and logs to an OTLP collector and tag them per turn."
         },
         {
+          "title": "Origin",
+          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin",
+          "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md",
+          "section": "Agent SDK",
+          "description": "Review Origin pull requests and answer comments with an agent that runs on originChannel."
+        },
+        {
           "title": "PagerDuty",
           "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty",
           "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md",
@@ -13991,6 +14055,13 @@
           "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/connections.md",
           "section": "Agent SDK",
           "description": "Pull in tools from MCP servers: remote, stdio, the signed-in Grok Build account's connectors, and peer agents."
+        },
+        {
+          "title": "Egress IPs",
+          "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips",
+          "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md",
+          "section": "Agent SDK",
+          "description": "The public IP addresses that hosted agents connect out from, for allowlists on services you run."
         },
         {
           "title": "Evals",
@@ -17062,6 +17133,12 @@
           "section": "Grok Bot"
         },
         {
+          "title": "Teams and enterprises — Single tenant deployment",
+          "url": "https://docs.grok.com/grok-bot/single-tenant",
+          "mdUrl": "https://docs.grok.com/grok-bot/single-tenant.md",
+          "section": "Grok Bot"
+        },
+        {
           "title": "Work with your Bot — Skills and routines",
           "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations",
           "mdUrl": "https://docs.grok.com/grok-bot/skills-routines-and-automations.md",
@@ -17559,7 +17636,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 812,
       "docs": [
         {
@@ -23428,7 +23505,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -25903,8 +25980,8 @@
           "repo": "anthropics/claude-code",
           "docsUrl": "https://code.claude.com/docs/en/overview",
           "preferredApi": "claude / claude -p \"...\" --output-format stream-json",
-          "latestVersion": "v2.1.350",
-          "latestReleaseAt": "2026-12-16T19:45:09Z"
+          "latestVersion": "v2.1.351",
+          "latestReleaseAt": "2026-12-16T23:15:14Z"
         },
         {
           "language": "TypeScript",
@@ -25998,7 +26075,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 241,
       "docs": [
         {
@@ -27691,6 +27768,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/claude-code:v2.1.351",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.351",
+          "title": "claude-code v2.1.351",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+          "publishedAt": "2026-12-16T23:15:14Z",
+          "summary": "## What's changed - Bug fixes and reliability improvements"
+        },
+        {
           "id": "release:anthropics/claude-code:v2.1.350",
           "providerId": "claude-code",
           "providerName": "Claude Code",
@@ -27744,17 +27832,6 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
           "publishedAt": "2026-12-11T19:54:56Z",
           "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to ..."
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.345",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.345",
-          "title": "claude-code v2.1.345",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-          "publishedAt": "2026-12-10T22:04:55Z",
-          "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to s..."
         }
       ]
     },
@@ -27782,8 +27859,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.180.0-alpha.2",
-          "latestReleaseAt": "2026-12-16T04:53:59Z"
+          "latestVersion": "rust-v0.179.0-alpha.5.1",
+          "latestReleaseAt": "2026-12-17T02:05:13Z"
         },
         {
           "language": "TypeScript",
@@ -27877,7 +27954,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 220,
       "docs": [
         {
@@ -29420,6 +29497,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.179.0-alpha.5.1",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.179.0-alpha.5.1",
+          "title": "codex 0.179.0-alpha.5.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+          "publishedAt": "2026-12-17T02:05:13Z",
+          "summary": "Release 0.179.0-alpha.5.1"
+        },
+        {
           "id": "release:openai/codex:rust-v0.180.0-alpha.2",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -29473,17 +29561,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
           "publishedAt": "2026-12-15T04:06:58Z",
           "summary": "Release 0.179.0-alpha.3"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.178.0-alpha.5.2",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.178.0-alpha.5.2",
-          "title": "codex 0.178.0-alpha.5.2",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
-          "publishedAt": "2026-12-15T03:44:50Z",
-          "summary": "Release 0.178.0-alpha.5.2"
         }
       ]
     },
@@ -29617,7 +29694,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 562,
       "docs": [
         {
@@ -33717,7 +33794,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -33828,7 +33905,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 468,
       "docs": [
         {
@@ -37301,7 +37378,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -37657,8 +37734,8 @@
           "releaseTagPrefix": "v",
           "docsUrl": "https://pydantic.dev/docs/ai",
           "preferredApi": "Agent('provider:model', deps_type=..., output_type=...)",
-          "latestVersion": "v2.81.0",
-          "latestReleaseAt": "2026-12-11T18:51:02Z"
+          "latestVersion": "v2.82.0",
+          "latestReleaseAt": "2026-12-16T21:33:34Z"
         },
         {
           "language": "Python",
@@ -37668,8 +37745,8 @@
           "releaseTagPrefix": "v",
           "docsUrl": "https://pydantic.dev/docs/ai/evals/evals",
           "preferredApi": "Dataset(cases=[...]).evaluate_sync(task_fn)",
-          "latestVersion": "v2.81.0",
-          "latestReleaseAt": "2026-12-11T18:51:02Z"
+          "latestVersion": "v2.82.0",
+          "latestReleaseAt": "2026-12-16T21:33:34Z"
         }
       ],
       "deprecatedTraps": [
@@ -37742,8 +37819,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
-      "indexedDocCount": 405,
+      "syncedAt": "2026-12-17T03:58:49.609Z",
+      "indexedDocCount": 409,
       "docs": [
         {
           "title": "anthropic",
@@ -38363,6 +38440,13 @@
           "description": "Integrate a new durable execution engine with Pydantic AI using the stable backend builder, routing model requests, tool calls and events through your engine."
         },
         {
+          "title": "Engine Compatibility",
+          "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility",
+          "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility/index.md",
+          "section": "Production › Durable Execution",
+          "description": "Which Pydantic AI capabilities and run features each durable execution engine supports, as checked by the durable engine conformance suite."
+        },
+        {
           "title": "DBOS",
           "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos",
           "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos/index.md",
@@ -38451,6 +38535,13 @@
           "mdUrl": "https://pydantic.dev/docs/ai/capabilities/model-fallback/index.md",
           "section": "Capabilities › Loop Customization",
           "description": "Fall back to other models when a Pydantic AI model request fails or its response is rejected, with the ModelFallback capability."
+        },
+        {
+          "title": "Model From Credentials",
+          "url": "https://pydantic.dev/docs/ai/capabilities/model-from-credentials",
+          "mdUrl": "https://pydantic.dev/docs/ai/capabilities/model-from-credentials/index.md",
+          "section": "Capabilities › Loop Customization",
+          "description": "Pick a Pydantic AI agent's model from the provider API keys set when a run starts, falling back across them, with the ModelFromCredentials capability."
         },
         {
           "title": "Model Instructions",
@@ -38933,6 +39024,13 @@
           "description": "Run each Pydantic Evals case several times with the repeat parameter to measure the variability of a non-deterministic LLM system and average scores per case."
         },
         {
+          "title": "Pytest Integration",
+          "url": "https://pydantic.dev/docs/ai/evals/how-to/pytest",
+          "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/pytest/index.md",
+          "section": "Pydantic Evals SDK › How-To Guides",
+          "description": "Run a Pydantic Evals dataset from pytest: assert on the report in an ordinary test with your fixtures, or run it from a pytest.mark.eval test."
+        },
+        {
           "title": "Retry Strategies",
           "url": "https://pydantic.dev/docs/ai/evals/how-to/retry-strategies",
           "mdUrl": "https://pydantic.dev/docs/ai/evals/how-to/retry-strategies/index.md",
@@ -39189,7 +39287,7 @@
           "url": "https://pydantic.dev/docs/ai/guides/web",
           "mdUrl": "https://pydantic.dev/docs/ai/guides/web/index.md",
           "section": "Interfaces",
-          "description": "Chat with your Pydantic AI agents in a browser using the built-in web chat UI, launched from the clai CLI or served from your own Python application."
+          "description": "Chat with your Pydantic AI agents in a browser using the built-in web chat UI, served from your own Python application or the deprecated clai CLI."
         },
         {
           "title": "Absurd",
@@ -39357,7 +39455,7 @@
           "url": "https://pydantic.dev/docs/ai/harness/conversation-search",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/conversation-search/index.md",
           "section": "Capabilities › Knowledge & Memory",
-          "description": "Let a Pydantic AI agent search its past conversation history, including messages compaction removed from context, with BM25 over Step Persistence snapshots."
+          "description": "Let a Pydantic AI agent search the conversations saved in a ConversationStore, or runs recorded with Step Persistence, with BM25 ranking."
         },
         {
           "title": "Conversation Stores",
@@ -39420,7 +39518,7 @@
           "url": "https://pydantic.dev/docs/ai/harness/dynamic-workflow",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/dynamic-workflow/index.md",
           "section": "Capabilities › Reasoning, Planning & Delegation",
-          "description": "Let a Pydantic AI orchestrator agent coordinate subagents by writing one sandboxed Python script: fan out in parallel, chain, vote, and retry in one tool call."
+          "description": "Let a Pydantic AI orchestrator agent coordinate sub-agents by writing one sandboxed Python script: fan out in parallel, chain, vote, and retry in one tool call."
         },
         {
           "title": "E2B Sandbox",
@@ -39472,6 +39570,13 @@
           "description": "Give a Pydantic AI agent GitHub tools through GitHub's hosted MCP server: read and change repositories, issues, and pull requests with per-user tokens."
         },
         {
+          "title": "Glossary",
+          "url": "https://pydantic.dev/docs/ai/harness/glossary",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/glossary/index.md",
+          "section": "Harness SDK",
+          "description": "The terms the Pydantic AI Harness and Pax docs use: which ones they expect you to know, and what the others mean."
+        },
+        {
           "title": "Goal",
           "url": "https://pydantic.dev/docs/ai/harness/goal",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/goal/index.md",
@@ -39504,7 +39609,7 @@
           "url": "https://pydantic.dev/docs/ai/harness",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/index.md",
           "section": "Harness SDK",
-          "description": "Pydantic AI Harness is the official capability SDK and harness for Pydantic AI: a coding agent, file and shell tools, memory, subagents, and context management."
+          "description": "Pydantic AI Harness is the official capability SDK and harness for Pydantic AI: a coding agent, file and shell tools, memory, sub-agents, and context management."
         },
         {
           "title": "Overview",
@@ -39710,9 +39815,9 @@
           "description": "Have a Pydantic AI agent review and revise its answer before the run ends, for a set number of rounds."
         },
         {
-          "title": "Render Sandbox",
-          "url": "https://pydantic.dev/docs/ai/harness/render-sandbox",
-          "mdUrl": "https://pydantic.dev/docs/ai/harness/render-sandbox/index.md",
+          "title": "Render Sandboxes",
+          "url": "https://pydantic.dev/docs/ai/harness/render-sandboxes",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/render-sandboxes/index.md",
           "section": "Capabilities › Workspaces",
           "description": "Run a Pydantic AI agent's commands and file edits in an isolated Render sandbox instead of on your machine."
         },
@@ -39735,7 +39840,7 @@
           "url": "https://pydantic.dev/docs/ai/harness/repo-context",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/repo-context/index.md",
           "section": "Capabilities › Knowledge & Memory",
-          "description": "Load a repo's AGENTS.md and CLAUDE.md instruction files into a Pydantic AI agent and inventory its skills, subagents, and hooks under .claude or .agents."
+          "description": "Load a repo's AGENTS.md and CLAUDE.md instruction files into a Pydantic AI agent and inventory its skills, sub-agents, and hooks under .claude or .agents."
         },
         {
           "title": "Report Remaining Budget",
@@ -39770,7 +39875,7 @@
           "url": "https://pydantic.dev/docs/ai/harness/researcher",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/researcher/index.md",
           "section": "Harness SDK",
-          "description": "Build a web research agent with Pydantic AI Harness: Researcher combines web search, page fetching, and a research subagent to answer with cited sources."
+          "description": "Build a web research agent with Pydantic AI Harness: Researcher combines web search, page fetching, and a research sub-agent to answer with cited sources."
         },
         {
           "title": "Shell",
@@ -39843,11 +39948,11 @@
           "description": "Save Pydantic AI agent run snapshots to memory, files, SQLite, MongoDB, or PostgreSQL so you can resume or fork a run after a crash, with a ledger of tool side effects."
         },
         {
-          "title": "Subagents",
+          "title": "Sub-agents",
           "url": "https://pydantic.dev/docs/ai/harness/subagents",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/subagents/index.md",
           "section": "Capabilities › Reasoning, Planning & Delegation",
-          "description": "Let a Pydantic AI agent delegate tasks to named subagents through one delegate_task tool, with per-subagent budgets, model choice, and Markdown agent files."
+          "description": "Let a Pydantic AI agent delegate tasks to named sub-agents through one delegate_task tool, with per-sub-agent budgets, model choice, and Markdown agent files."
         },
         {
           "title": "System Reminders",
@@ -40467,6 +40572,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:pydantic/pydantic-ai:v2.82.0",
+          "providerId": "pydantic-ai",
+          "providerName": "PydanticAI",
+          "repo": "pydantic/pydantic-ai",
+          "tag": "v2.82.0",
+          "title": "pydantic-ai v2.82.0 (2026-12-16)",
+          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
+          "publishedAt": "2026-12-16T21:33:34Z",
+          "summary": "## What's Changed ### 🚀 Features * Store `InstructionDeltaPart`'s authority as a `source`, with `authority` derived from it by @DouweM in https://github.com/pydantic/pydantic-a..."
+        },
+        {
           "id": "release:pydantic/pydantic-ai:v2.81.0",
           "providerId": "pydantic-ai",
           "providerName": "PydanticAI",
@@ -40520,17 +40636,6 @@
           "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
           "publishedAt": "2026-12-02T16:07:21Z",
           "summary": "## What's Changed ### ⚠️ Compatibility Notes * Attach a workspace a capability function supplies before `for_run`, so `for_run` can read `ctx.workspace` by @DouweM in https://gi..."
-        },
-        {
-          "id": "release:pydantic/pydantic-ai:v2.77.0",
-          "providerId": "pydantic-ai",
-          "providerName": "PydanticAI",
-          "repo": "pydantic/pydantic-ai",
-          "tag": "v2.77.0",
-          "title": "pydantic-ai v2.77.0 (2026-11-27)",
-          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
-          "publishedAt": "2026-11-27T23:32:31Z",
-          "summary": "## What's Changed ### ⚠️ Compatibility Notes * Add SQLite, Postgres and MongoDB backends for `ConversationStore`, and rename the Pax session store to `SqliteSessionStore` by @Do..."
         }
       ]
     },
@@ -40637,7 +40742,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-16T20:37:42.406Z",
+      "syncedAt": "2026-12-17T03:58:49.609Z",
       "indexedDocCount": 148,
       "docs": [
         {

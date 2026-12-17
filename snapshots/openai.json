@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-16T20:37:42.406Z",
+  "syncedAt": "2026-12-17T03:58:49.609Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -782,7 +782,7 @@
       "url": "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
       "mdUrl": "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices.md",
       "section": "Guides",
-      "description": "Improve results with practical tips for fine-tuning."
+      "description": "Compare your fine-tuned model with a replacement."
     },
     {
       "title": "Flex processing",
@@ -817,7 +817,7 @@
       "url": "https://developers.openai.com/api/docs/guides/graders",
       "mdUrl": "https://developers.openai.com/api/docs/guides/graders.md",
       "section": "Guides",
-      "description": "Learn about graders for fine-tuning workflows."
+      "description": "Reuse saved grading criteria in Promptfoo."
     },
     {
       "title": "Health alerts",
@@ -1376,7 +1376,7 @@
       "url": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
       "mdUrl": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning.md",
       "section": "Guides",
-      "description": "Fine-tune models with example inputs and known good outputs for better results and efficiency."
+      "description": "Find and use an existing fine-tuned model."
     },
     {
       "title": "Terraform provider",
@@ -1593,7 +1593,7 @@
       "url": "https://developers.openai.com/api/docs/guides/vision-fine-tuning",
       "mdUrl": "https://developers.openai.com/api/docs/guides/vision-fine-tuning.md",
       "section": "Guides",
-      "description": "Fine-tune models for better image understanding."
+      "description": "Check when your fine-tuned vision model shuts down."
     },
     {
       "title": "Voice agents",
@@ -2060,6 +2060,28 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-python:v3.72.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.72.0",
+      "title": "openai-python v3.72.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "publishedAt": "2026-12-16T22:29:46Z",
+      "summary": "## [3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#4426](https://github.c..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.77.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.77.0",
+      "title": "openai-node v7.77.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
+      "publishedAt": "2026-12-16T22:29:24Z",
+      "summary": "## [7.77.0](https://github.com/openai/openai-node/compare/v7.76.0...v7.77.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#3294](https://github.com..."
+    },
+    {
       "id": "release:openai/openai-python:v3.71.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2434,17 +2456,6 @@
       "summary": "## [0.26.1](https://github.com/openai/openai-agents-python/compare/v0.26.0...v0.26.1) (2026-11-30) ### Bug Fixes * **deps:** update httpx2 requirement from >=2.16.0 to >=2.16.2 ..."
     },
     {
-      "id": "release:openai/openai-python:v3.60.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.60.0",
-      "title": "openai-python v3.60.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
-      "publishedAt": "2026-11-26T07:09:55Z",
-      "summary": "## [3.60.0](https://github.com/openai/openai-python/compare/v3.59.0...v3.60.0) (2026-11-26) ### Features * **api:** add spend alerts and response compaction fields ([#4335](http..."
-    },
-    {
       "id": "release:openai/openai-node:v7.65.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2487,17 +2498,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
       "publishedAt": "2026-11-23T20:11:07Z",
       "summary": "# Agents SDK v1.0.0-alpha.2 ## Highlights - Resume conversations and pending approvals across workers with Responses or Codex. - Recover supported native Codex command and edit ..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.63.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.63.0",
-      "title": "openai-node v7.63.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.63.0",
-      "publishedAt": "2026-11-23T19:00:04Z",
-      "summary": "## [7.63.0](https://github.com/openai/openai-node/compare/v7.62.0...v7.63.0) (2026-11-23) ### Features * **api:** add spending limits to agent sessions ([#3187](https://github.c..."
     },
     {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.1",

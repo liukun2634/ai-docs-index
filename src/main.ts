@@ -394,6 +394,9 @@ async function bootstrap(): Promise<void> {
         input.focus();
         input.setSelectionRange(input.value.length, input.value.length);
       }
+    } else if (!state.drawerProviderId && window.location.hash.length > 1) {
+      const targetId = decodeURIComponent(window.location.hash.slice(1));
+      document.getElementById(targetId)?.scrollIntoView();
     }
   } catch (err) {
     const app = document.getElementById('app');
@@ -401,10 +404,10 @@ async function bootstrap(): Promise<void> {
       const msg = err instanceof Error ? err.message : String(err);
       app.innerHTML = `
         <div class="min-h-screen flex items-center justify-center p-6">
-          <div class="max-w-md rounded-2xl border border-rose-500/30 bg-rose-500/10 p-6 font-mono text-xs text-rose-700 dark:text-rose-300">
+          <div class="max-w-md rounded-2xl border border-rose-200 dark:border-rose-500/30 bg-rose-50 dark:bg-rose-500/10 p-6 font-mono text-xs text-rose-700 dark:text-rose-300 shadow-xs dark:shadow-none">
             <div class="font-bold text-sm mb-2">Failed to load index snapshot</div>
             <p>${msg.replace(/</g, '&lt;')}</p>
-            <p class="mt-3 text-zinc-500">Run <code>npm run sync</code> locally to generate <code>public/api.json</code> and <code>public/changes.json</code>.</p>
+            <p class="mt-3 text-slate-500 dark:text-zinc-400">Run <code>npm run sync</code> locally to generate <code>public/api.json</code> and <code>public/changes.json</code>.</p>
           </div>
         </div>
       `;

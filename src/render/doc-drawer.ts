@@ -45,29 +45,29 @@ export function renderDrawerResults(provider: ProviderApiRecord, state: UiState)
     });
 
     if (curatedRows.length === 0) {
-      return `<div class="p-6 text-center text-xs text-zinc-500 font-mono">No matching curated specs for "${esc(state.drawerQuery)}".</div>`;
+      return `<div class="p-6 text-center text-xs text-slate-500 dark:text-zinc-500 font-mono">No matching curated specs for "${esc(state.drawerQuery)}".</div>`;
     }
 
     return `
-      <div class="px-4 py-2.5 text-[11px] font-mono text-zinc-500 dark:text-zinc-400 border-b border-zinc-100 dark:border-zinc-800/80 flex items-center justify-between gap-2 bg-zinc-50/70 dark:bg-zinc-900/40">
+      <div class="px-4 py-2.5 text-[11px] font-mono text-slate-500 dark:text-zinc-400 border-b border-slate-100 dark:border-zinc-800/80 flex items-center justify-between gap-2 bg-slate-50/80 dark:bg-zinc-900/40">
         <span>Curated official specs (${curatedRows.length} entries)</span>
-        <a href="${esc(provider.docsHomeUrl)}" target="_blank" rel="noopener noreferrer" class="text-emerald-600 dark:text-emerald-400 hover:underline">Docs Home${extIcon()}</a>
+        <a href="${esc(provider.docsHomeUrl)}" target="_blank" rel="noopener noreferrer" class="text-teal-700 dark:text-emerald-400 hover:underline">Docs Home${extIcon()}</a>
       </div>
-      <div class="divide-y divide-zinc-100 dark:divide-zinc-800/80">
+      <div class="divide-y divide-slate-100 dark:divide-zinc-800/80">
         ${curatedRows
           .map((item) => {
             const copyUrl = item.mdUrl || item.url;
             return `
-            <div class="p-3.5 hover:bg-zinc-50 dark:hover:bg-zinc-900/60 transition-colors flex items-start justify-between gap-3">
+            <div class="p-3.5 hover:bg-slate-50/80 dark:hover:bg-zinc-900/60 transition-colors flex items-start justify-between gap-3">
               <div class="min-w-0">
-                <div class="text-[10px] font-mono uppercase text-zinc-400 dark:text-zinc-500 mb-0.5">${esc(item.badge)}</div>
+                <div class="text-[10px] font-mono uppercase text-slate-400 dark:text-zinc-500 mb-0.5">${esc(item.badge)}</div>
                 <a
                   href="${esc(item.url)}"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="text-xs font-semibold text-zinc-900 dark:text-zinc-100 hover:text-emerald-600 dark:hover:text-emerald-400 break-words"
+                  class="text-xs font-semibold text-slate-900 dark:text-zinc-100 hover:text-teal-700 dark:hover:text-emerald-400 break-words"
                 >${esc(item.title)}${extIcon()}</a>
-                <p class="mt-0.5 text-[11px] text-zinc-500 dark:text-zinc-400 line-clamp-2">${esc(item.summary)}</p>
+                <p class="mt-0.5 text-[11px] text-slate-500 dark:text-zinc-400 line-clamp-2">${esc(item.summary)}</p>
               </div>
               <div class="flex items-center gap-1.5 shrink-0">
                 <button
@@ -76,8 +76,8 @@ export function renderDrawerResults(provider: ProviderApiRecord, state: UiState)
                   data-copy-label="${item.mdUrl ? 'Copied raw .md URL' : 'Copied doc URL'}"
                   class="rounded-md border px-2 py-1 font-mono text-[10px] cursor-pointer ${
                     item.mdUrl
-                      ? 'border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300'
-                      : 'border-zinc-200 dark:border-zinc-700 text-zinc-600 dark:text-zinc-300'
+                      ? 'border-teal-200/90 bg-teal-50 hover:bg-teal-100/80 text-teal-700 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 dark:text-emerald-300'
+                      : 'border-slate-200 dark:border-zinc-700 text-slate-600 dark:text-zinc-300 hover:bg-slate-50 dark:hover:bg-zinc-800'
                   }"
                 >${item.mdUrl ? 'Copy .md' : 'Copy URL'}</button>
               </div>
@@ -90,31 +90,31 @@ export function renderDrawerResults(provider: ProviderApiRecord, state: UiState)
   }
 
   if (shown.length === 0) {
-    return `<div class="p-6 text-center text-xs text-zinc-500 font-mono">No matching docs for "${esc(state.drawerQuery)}".</div>`;
+    return `<div class="p-6 text-center text-xs text-slate-500 dark:text-zinc-500 font-mono">No matching docs for "${esc(state.drawerQuery)}".</div>`;
   }
 
   return `
-    <div class="px-4 py-2 text-[11px] font-mono text-zinc-500 dark:text-zinc-400 border-b border-zinc-100 dark:border-zinc-800/80 flex items-center justify-between">
+    <div class="px-4 py-2 text-[11px] font-mono text-slate-500 dark:text-zinc-400 border-b border-slate-100 dark:border-zinc-800/80 flex items-center justify-between bg-slate-50/60 dark:bg-transparent">
       <span>Showing ${shown.length} of ${formatNumber(filtered.length)} matching pages</span>
-      ${provider.llmsTxt ? `<a href="${esc(provider.llmsTxt.url)}" target="_blank" rel="noopener" class="text-emerald-600 dark:text-emerald-400 hover:underline">Raw llms.txt${extIcon()}</a>` : ''}
+      ${provider.llmsTxt ? `<a href="${esc(provider.llmsTxt.url)}" target="_blank" rel="noopener" class="text-teal-700 dark:text-emerald-400 hover:underline">Raw llms.txt${extIcon()}</a>` : ''}
     </div>
-    <div class="divide-y divide-zinc-100 dark:divide-zinc-800/80">
+    <div class="divide-y divide-slate-100 dark:divide-zinc-800/80">
       ${shown
         .map((doc) => {
           const copyUrl = doc.mdUrl || doc.url;
           return `
-          <div class="p-3.5 hover:bg-zinc-50 dark:hover:bg-zinc-900/60 transition-colors flex items-start justify-between gap-3">
+          <div class="p-3.5 hover:bg-slate-50/80 dark:hover:bg-zinc-900/60 transition-colors flex items-start justify-between gap-3">
             <div class="min-w-0">
-              <div class="text-[10px] font-mono text-zinc-400 dark:text-zinc-500 mb-0.5 truncate">${esc(doc.section)}</div>
+              <div class="text-[10px] font-mono text-slate-400 dark:text-zinc-500 mb-0.5 truncate">${esc(doc.section)}</div>
               <a
                 href="${esc(doc.url)}"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="text-xs font-semibold text-zinc-900 dark:text-zinc-100 hover:text-emerald-600 dark:hover:text-emerald-400 break-words"
+                class="text-xs font-semibold text-slate-900 dark:text-zinc-100 hover:text-teal-700 dark:hover:text-emerald-400 break-words"
               >${esc(doc.title)}${extIcon()}</a>
               ${
                 doc.description
-                  ? `<p class="mt-0.5 text-[11px] text-zinc-500 dark:text-zinc-400 line-clamp-2">${esc(doc.description)}</p>`
+                  ? `<p class="mt-0.5 text-[11px] text-slate-500 dark:text-zinc-400 line-clamp-2">${esc(doc.description)}</p>`
                   : ''
               }
             </div>
@@ -125,8 +125,8 @@ export function renderDrawerResults(provider: ProviderApiRecord, state: UiState)
                 data-copy-label="${doc.mdUrl ? 'Copied raw .md URL' : 'Copied doc URL'}"
                 class="rounded-md border px-2 py-1 font-mono text-[10px] cursor-pointer ${
                   doc.mdUrl
-                    ? 'border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300'
-                    : 'border-zinc-200 dark:border-zinc-700 text-zinc-600 dark:text-zinc-300'
+                    ? 'border-teal-200/90 bg-teal-50 hover:bg-teal-100/80 text-teal-700 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 dark:text-emerald-300'
+                    : 'border-slate-200 dark:border-zinc-700 text-slate-600 dark:text-zinc-300 hover:bg-slate-50 dark:hover:bg-zinc-800'
                 }"
               >${doc.mdUrl ? 'Copy .md' : 'Copy URL'}</button>
             </div>
@@ -155,15 +155,15 @@ export function renderDocDrawer(api: ApiPayload, state: UiState): string {
   <div class="fixed inset-0 z-40 flex justify-end">
     <div
       data-action="close-drawer"
-      class="fixed inset-0 bg-black/50 backdrop-blur-xs transition-opacity"
+      class="fixed inset-0 bg-slate-900/20 dark:bg-black/60 backdrop-blur-xs transition-opacity"
     ></div>
-    <aside class="relative z-10 w-full max-w-2xl bg-white dark:bg-zinc-950 border-l border-zinc-200 dark:border-zinc-800 h-full flex flex-col shadow-2xl">
-      <div class="p-4 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between gap-3">
+    <aside class="relative z-10 w-full max-w-2xl bg-white dark:bg-zinc-950 border-l border-slate-200/90 dark:border-zinc-800 h-full flex flex-col shadow-2xl">
+      <div class="p-4 border-b border-slate-200/90 dark:border-zinc-800 flex items-center justify-between gap-3">
         <div>
-          <div class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400 uppercase font-semibold">
+          <div class="text-[11px] font-mono text-teal-700 dark:text-emerald-400 uppercase font-semibold">
             ${provider.indexedDocCount > 0 ? 'Synced llms.txt Catalog' : 'Curated Official Specs'}
           </div>
-          <h3 class="text-base font-bold text-zinc-950 dark:text-zinc-50">
+          <h3 class="text-base font-bold text-slate-900 dark:text-zinc-50">
             ${esc(provider.name)} ${
               provider.indexedDocCount > 0
                 ? `(${formatNumber(provider.indexedDocCount)} .md pages)`
@@ -174,24 +174,24 @@ export function renderDocDrawer(api: ApiPayload, state: UiState): string {
         <button
           type="button"
           data-action="close-drawer"
-          class="rounded-lg border border-zinc-200 dark:border-zinc-800 px-2.5 py-1 font-mono text-xs text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 cursor-pointer"
+          class="rounded-lg border border-slate-200/90 dark:border-zinc-800 bg-slate-50 hover:bg-slate-100 dark:bg-transparent px-2.5 py-1 font-mono text-xs text-slate-600 hover:text-slate-900 dark:text-zinc-400 dark:hover:text-zinc-100 cursor-pointer"
         >ESC</button>
       </div>
 
-      <div class="p-3.5 border-b border-zinc-200 dark:border-zinc-800 flex flex-col sm:flex-row gap-2">
+      <div class="p-3.5 border-b border-slate-200/90 dark:border-zinc-800 flex flex-col sm:flex-row gap-2">
         <input
           id="drawer-search-input"
           type="search"
           value="${esc(state.drawerQuery)}"
           placeholder="Filter ${esc(provider.name)} pages by title, topic, or URL..."
-          class="flex-1 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-3 py-1.5 text-xs text-zinc-900 dark:text-zinc-100 focus:outline-none focus:border-emerald-500"
+          class="flex-1 rounded-lg border border-slate-200/90 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-900 px-3 py-1.5 text-xs text-slate-900 dark:text-zinc-100 focus:outline-none focus:border-teal-500 dark:focus:border-emerald-500"
         />
         ${
           topSections.length > 1
             ? `<select
                 data-action="set-drawer-section"
                 aria-label="Filter by section"
-                class="rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 px-2.5 py-1.5 text-xs text-zinc-700 dark:text-zinc-200 max-w-[220px]"
+                class="rounded-lg border border-slate-200/90 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-900 px-2.5 py-1.5 text-xs text-slate-700 dark:text-zinc-200 max-w-[220px]"
               >
                 <option value="all" ${state.drawerSection === 'all' ? 'selected' : ''}>All Sections</option>
                 ${topSections

@@ -45,25 +45,25 @@ export function categoryBadgeMeta(category: ProviderCategory): { label: string; 
       return {
         label: 'Model Lab',
         classes:
-          'bg-sky-500/10 text-sky-700 border-sky-500/25 dark:text-sky-300 dark:border-sky-400/25',
+          'bg-sky-50 text-sky-700 border-sky-200/90 dark:bg-sky-500/10 dark:text-sky-300 dark:border-sky-400/25',
       };
     case 'agent_harness':
       return {
         label: 'Agent Harness',
         classes:
-          'bg-violet-500/10 text-violet-700 border-violet-500/25 dark:text-violet-300 dark:border-violet-400/25',
+          'bg-indigo-50 text-indigo-700 border-indigo-200/90 dark:bg-violet-500/10 dark:text-violet-300 dark:border-violet-400/25',
       };
     case 'protocol':
       return {
         label: 'Protocol',
         classes:
-          'bg-emerald-500/10 text-emerald-700 border-emerald-500/25 dark:text-emerald-300 dark:border-emerald-400/25',
+          'bg-teal-50 text-teal-700 border-teal-200/90 dark:bg-emerald-500/10 dark:text-emerald-300 dark:border-emerald-400/25',
       };
     case 'framework':
       return {
         label: 'SDK / Framework',
         classes:
-          'bg-amber-500/10 text-amber-700 border-amber-500/25 dark:text-amber-300 dark:border-amber-400/25',
+          'bg-amber-50 text-amber-800 border-amber-200/90 dark:bg-amber-500/10 dark:text-amber-300 dark:border-amber-400/25',
       };
   }
 }

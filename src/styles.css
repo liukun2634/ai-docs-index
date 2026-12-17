@@ -17,15 +17,24 @@
     background: transparent;
   }
   ::-webkit-scrollbar-thumb {
-    background: rgba(113, 113, 122, 0.35);
+    background: rgba(148, 163, 184, 0.45);
     border-radius: 9999px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: rgba(113, 113, 122, 0.55);
+    background: rgba(100, 116, 139, 0.65);
   }
 }
 
 .bg-grid-subtle {
+  background-size: 32px 32px, 32px 32px, 100% 100%, 100% 100%;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.13) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.13) 1px, transparent 1px),
+    radial-gradient(ellipse 70% 55% at 25% 0%, rgba(13, 148, 136, 0.06), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 80% 10%, rgba(14, 165, 233, 0.06), transparent 70%);
+}
+
+.dark .bg-grid-subtle {
   background-size: 32px 32px;
   background-image:
     linear-gradient(to right, rgba(113, 113, 122, 0.08) 1px, transparent 1px),

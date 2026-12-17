@@ -117,7 +117,7 @@ export function syncUrlFromState(state: UiState): void {
 
 export function createInitialState(searchOverride?: string): UiState {
   const isDark =
-    typeof document !== 'undefined' ? document.documentElement.classList.contains('dark') : true;
+    typeof document !== 'undefined' ? document.documentElement.classList.contains('dark') : false;
   const state: UiState = {
     theme: isDark ? 'dark' : 'light',
     matrixCategory: 'all',

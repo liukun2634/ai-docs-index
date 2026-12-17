@@ -24,6 +24,7 @@ import {
   buildTrapPrWarning,
   renderSdksAndSkillSection,
 } from '../src/render/sdk-traps';
+import { renderDocDrawer } from '../src/render/doc-drawer';
 import {
   buildSearchIndex,
   querySearchHits,
@@ -45,11 +46,72 @@ async function loadSnapshots(): Promise<{ api: ApiPayload; changes: ChangesPaylo
 }
 
 describe('Round 1 UI hierarchy, search cockpit, and capability matrix focus', () => {
-  it('defaults index.html theme script to dark mode when localStorage is unset', async () => {
-    const html = await readFile(path.join(process.cwd(), 'index.html'), 'utf8');
-    expect(html).toContain('<html lang="en" class="dark">');
-    expect(html).toContain("var isDark = stored ? stored === 'dark' : true;");
+  it('defaults index.html and state to Daylight Porcelain light theme with zero unprefixed dark surfaces', async () => {
+    const [html, faviconSvg, heroSvg, { api, changes }] = await Promise.all([
+      readFile(path.join(process.cwd(), 'index.html'), 'utf8'),
+      readFile(path.join(process.cwd(), 'public', 'favicon.svg'), 'utf8'),
+      readFile(path.join(process.cwd(), 'public', 'hero-banner.svg'), 'utf8'),
+      loadSnapshots(),
+    ]);
+
+    expect(html).toContain('<html lang="en">');
+    expect(html).not.toContain('<html lang="en" class="dark">');
+    expect(html).toContain("var isDark = stored === 'dark';");
     expect(html).not.toContain('prefers-color-scheme');
+
+    const state = createInitialState('');
+    expect(state.theme).toBe('light');
+
+    state.paletteOpen = true;
+    state.drawerProviderId = 'openai';
+    const hits = querySearchHits(buildSearchIndex(api), 'openai');
+
+    const renderedSections = [
+      html,
+      renderHeader(api, state, '/ai-docs-index/'),
+      renderHeroAndKpi(api, changes, state),
+      renderCapabilityMatrix(api, state),
+      renderChangesFeed(api, changes, state, '/ai-docs-index/'),
+      renderSdksAndSkillSection(api, state, '/ai-docs-index/'),
+      renderDocDrawer(api, state),
+      renderCommandPalette(hits, state, api.stats.totalIndexedDocs),
+    ].join('\n');
+
+    // Extract all class="..." attributes and ensure zero unprefixed solid dark/black tokens exist
+    const classMatches = [...renderedSections.matchAll(/class="([^"]*)"/g)];
+    const forbiddenLightTokens = new Set([
+      'bg-zinc-950',
+      'bg-zinc-900',
+      'bg-zinc-800',
+      'bg-slate-950',
+      'bg-slate-900',
+      'bg-slate-800',
+      'bg-black',
+      'text-zinc-950',
+    ]);
+
+    const offendingTokens: string[] = [];
+    for (const match of classMatches) {
+      for (const token of match[1].split(/\s+/).filter(Boolean)) {
+        if (token.startsWith('dark:')) continue;
+        if (
+          forbiddenLightTokens.has(token) ||
+          token.startsWith('bg-black/') ||
+          token.startsWith('bg-zinc-950/') ||
+          token.startsWith('bg-zinc-900/') ||
+          token.startsWith('bg-slate-950/')
+        ) {
+          offendingTokens.push(token);
+        }
+      }
+    }
+    expect(offendingTokens).toEqual([]);
+
+    for (const darkHex of ['#09090b', '#000', '#121216', '#0c0c0f', '#0d0d11']) {
+      expect(faviconSvg.toLowerCase()).not.toContain(darkHex);
+      expect(heroSvg.toLowerCase()).not.toContain(darkHex);
+    }
+    expect(heroSvg.toLowerCase()).toContain('#f8fafc');
   });
 
   it('formats provider velocity labels without cryptic 0d/0r tokens', () => {
@@ -143,7 +205,7 @@ describe('Round 1 UI hierarchy, search cockpit, and capability matrix focus', ()
     expect(sdkHtml).toContain('href="/ai-docs-index/llms.txt"');
 
     const llmsTxt = await readFile(path.join(process.cwd(), 'public', 'llms.txt'), 'utf8');
-    expect(llmsTxt).toBe(generateSelfLlmsTxt(api));
+    expect(llmsTxt.replace(/\r\n/g, '\n')).toBe(generateSelfLlmsTxt(api));
     expect(llmsTxt).toContain('# ai-docs-index');
     expect(llmsTxt).toContain('https://liukun2634.github.io/ai-docs-index/api.json');
     expect(llmsTxt).toContain('GitHub Copilot');

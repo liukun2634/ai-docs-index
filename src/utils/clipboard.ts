@@ -4,8 +4,8 @@ export function showToast(message: string): void {
 
   const toast = document.createElement('div');
   toast.className =
-    'pointer-events-auto flex items-center gap-2 rounded-lg border border-emerald-500/30 bg-zinc-900/95 text-zinc-100 dark:bg-zinc-900 dark:text-zinc-100 px-3.5 py-2 text-xs font-mono shadow-lg backdrop-blur transition-all duration-200 translate-y-1 opacity-0';
-  toast.innerHTML = `<span class="inline-block h-2 w-2 rounded-full bg-emerald-400"></span><span></span>`;
+    'pointer-events-auto flex items-center gap-2 rounded-lg border border-teal-200/90 dark:border-emerald-500/30 bg-white/95 dark:bg-zinc-900/95 text-slate-800 dark:text-zinc-100 px-3.5 py-2 text-xs font-mono shadow-lg ring-1 ring-slate-900/5 dark:ring-0 backdrop-blur transition-all duration-200 translate-y-1 opacity-0';
+  toast.innerHTML = `<span class="inline-block h-2 w-2 rounded-full bg-teal-500 dark:bg-emerald-400"></span><span></span>`;
   toast.querySelector('span:last-child')!.textContent = message;
 
   root.appendChild(toast);

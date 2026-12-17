@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,17 +32,17 @@
       (function () {
         try {
           var stored = localStorage.getItem('ai-docs-index-theme');
-          var isDark = stored ? stored === 'dark' : true;
+          var isDark = stored === 'dark';
           document.documentElement.classList.toggle('dark', isDark);
         } catch (e) {}
       })();
     </script>
   </head>
-  <body class="bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased selection:bg-emerald-500/25 selection:text-emerald-700 dark:selection:text-emerald-200">
+  <body class="bg-[#f8fafc] text-slate-800 dark:bg-zinc-950 dark:text-zinc-100 antialiased selection:bg-teal-500/20 selection:text-teal-900 dark:selection:bg-emerald-500/25 dark:selection:text-emerald-200">
     <div id="app">
       <div class="min-h-screen flex items-center justify-center p-6">
-        <div class="flex items-center gap-3 text-sm text-zinc-500 dark:text-zinc-400 font-mono">
-          <span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        <div class="flex items-center gap-3 text-sm text-slate-500 dark:text-zinc-400 font-mono">
+          <span class="inline-block h-2.5 w-2.5 rounded-full bg-teal-600 dark:bg-emerald-500 animate-pulse"></span>
           <span>Loading ai-docs-index snapshot...</span>
         </div>
       </div>

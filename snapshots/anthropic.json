@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1223,
+  "docCount": 1246,
   "docs": [
     {
       "title": "Additional resources",
@@ -6088,6 +6088,19 @@
       "description": "Enterprise Admin API key scopes"
     },
     {
+      "title": "Apply from a vendor's link",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link.md",
+      "section": "English › Admin"
+    },
+    {
+      "title": "Apply for access",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply.md",
+      "section": "English › Admin",
+      "description": "Apply for Enterprise Frontier Safeguards"
+    },
+    {
       "title": "Use a key with EFS",
       "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys.md",
@@ -6149,6 +6162,118 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview.md",
       "section": "English › Admin",
       "description": "Enterprise Frontier Safeguards"
+    },
+    {
+      "title": "On Amazon Bedrock",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock.md",
+      "section": "English › Admin",
+      "description": "Offer Enterprise Frontier Safeguards on Amazon Bedrock"
+    },
+    {
+      "title": "On Google Cloud (Google managed)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud.md",
+      "section": "English › Admin",
+      "description": "Offer Enterprise Frontier Safeguards on Claude Models on Google Cloud (Google managed)"
+    },
+    {
+      "title": "Customer-held bucket setup",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up.md",
+      "section": "English › Admin",
+      "description": "Set up a customer's own bucket and key"
+    },
+    {
+      "title": "Bucket lookup and files",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files.md",
+      "section": "English › Admin",
+      "description": "Customer-held bucket lookup, linked workspaces, and setup files"
+    },
+    {
+      "title": "Customer-held bucket",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket.md",
+      "section": "English › Admin",
+      "description": "Use a customer's own bucket and key"
+    },
+    {
+      "title": "Customer eligibility",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules.md",
+      "section": "English › Admin",
+      "description": "Customer eligibility rules for Enterprise Frontier Safeguards"
+    },
+    {
+      "title": "For your internal organization",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization.md",
+      "section": "English › Admin",
+      "description": "Get Enterprise Frontier Safeguards for your internal organization"
+    },
+    {
+      "title": "Manage EFS customers",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers.md",
+      "section": "English › Admin",
+      "description": "Manage customers on Enterprise Frontier Safeguards"
+    },
+    {
+      "title": "End EFS for a customer",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard.md",
+      "section": "English › Admin",
+      "description": "End Enterprise Frontier Safeguards for a customer"
+    },
+    {
+      "title": "Onboard a customer",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard.md",
+      "section": "English › Admin",
+      "description": "Onboard a customer to Enterprise Frontier Safeguards"
+    },
+    {
+      "title": "Set up your organization",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up.md",
+      "section": "English › Admin",
+      "description": "Set up your organization to offer Enterprise Frontier Safeguards"
+    },
+    {
+      "title": "Status fields and events",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events.md",
+      "section": "English › Admin",
+      "description": "Enterprise Frontier Safeguards status fields and events"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting.md",
+      "section": "English › Admin",
+      "description": "Troubleshoot Enterprise Frontier Safeguards for your customers"
+    },
+    {
+      "title": "Whole-application profile",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application.md",
+      "section": "English › Admin",
+      "description": "Use one user profile for your whole application"
+    },
+    {
+      "title": "Workspaces and platforms",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules.md",
+      "section": "English › Admin",
+      "description": "Workspace and platform rules for offering Enterprise Frontier Safeguards"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms.md",
+      "section": "English › Admin",
+      "description": "Offer Enterprise Frontier Safeguards to your customers"
     },
     {
       "title": "Safety Case files",
@@ -6539,6 +6664,13 @@
       "description": "Check which end customers are eligible"
     },
     {
+      "title": "End-customer applications",
+      "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications.md",
+      "section": "English › Admin",
+      "description": "Let end customers apply for zero data retention"
+    },
+    {
       "title": "How user profiles work",
       "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work.md",
@@ -6556,6 +6688,34 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms.md",
       "section": "English › Admin",
       "description": "Use user profiles on a cloud platform"
+    },
+    {
+      "title": "Promptable offerings",
+      "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings.md",
+      "section": "English › Admin",
+      "description": "Promptable and non-promptable offerings"
+    },
+    {
+      "title": "Offering examples",
+      "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples.md",
+      "section": "English › Admin",
+      "description": "Examples of promptable and non-promptable offerings"
+    },
+    {
+      "title": "Offering guardrails",
+      "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails.md",
+      "section": "English › Admin",
+      "description": "Guardrails that make an offering non-promptable"
+    },
+    {
+      "title": "Offering requirements",
+      "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements.md",
+      "section": "English › Admin",
+      "description": "Requirements for promptable and non-promptable offerings"
     },
     {
       "title": "Manage with the Admin API",

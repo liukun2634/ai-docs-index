@@ -1,7 +1,7 @@
 {
   "providerId": "cloudflare-agents",
   "providerName": "Cloudflare Agents",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.cloudflare.com/agents/llms.txt"
@@ -769,7 +769,7 @@
       "url": "https://developers.cloudflare.com/agents/runtime/observability/tracing",
       "mdUrl": "https://developers.cloudflare.com/agents/runtime/observability/tracing/index.md",
       "section": "Runtime",
-      "description": "Trace model calls, tool runs, and approvals with Workers traces."
+      "description": "Trace agent runs, model calls, and tool calls across invocations, and inspect them in the Agents dashboard."
     },
     {
       "title": "Authentication",

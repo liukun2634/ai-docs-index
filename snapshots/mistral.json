@@ -1,12 +1,12 @@
 {
   "providerId": "mistral",
   "providerName": "Mistral AI",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.mistral.ai/llms.txt"
   ],
-  "docCount": 814,
+  "docCount": 816,
   "docs": [
     {
       "title": "API reference",
@@ -1407,6 +1407,20 @@
       "mdUrl": "https://docs.mistral.ai/llms/models/ministral-8b-24-1/llms.txt",
       "section": "Models",
       "description": "Powerful edge model with extremely high performance/price ratio. Learn more in our [blog post](https://mistral.ai/news/ministraux/)"
+    },
+    {
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "mdUrl": "https://docs.mistral.ai/llms/models/mistral-5-flash/llms.txt",
+      "section": "Models",
+      "description": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combin..."
+    },
+    {
+      "title": "Mistral 5 Nano",
+      "url": "https://docs.mistral.ai/models/mistral-5-nano",
+      "mdUrl": "https://docs.mistral.ai/llms/models/mistral-5-nano/llms.txt",
+      "section": "Models",
+      "description": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive..."
     },
     {
       "title": "Mistral 7B 0.1",

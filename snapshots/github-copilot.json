@@ -1,13 +1,13 @@
 {
   "providerId": "github-copilot",
   "providerName": "GitHub Copilot",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.github.com/llms.txt",
     "https://code.visualstudio.com/llms.txt"
   ],
-  "docCount": 562,
+  "docCount": 563,
   "docs": [
     {
       "title": "Extension Host",
@@ -710,6 +710,13 @@
       "description": "Understand how agents in VS Code use models, context, and tools to complete coding tasks."
     },
     {
+      "title": "Automations",
+      "url": "https://code.visualstudio.com/docs/agents/concepts/automations",
+      "mdUrl": "https://code.visualstudio.com/docs/agents/concepts/automations.md",
+      "section": "Documentation › AI in VS Code",
+      "description": "Understand local and cloud agent automations, triggers, ownership, and safety boundaries in VS Code."
+    },
+    {
       "title": "Context",
       "url": "https://code.visualstudio.com/docs/agents/concepts/context",
       "mdUrl": "https://code.visualstudio.com/docs/agents/concepts/context.md",
@@ -724,7 +731,7 @@
       "description": "Compare agent customization types and understand their scope and behavior in VS Code."
     },
     {
-      "title": "How Models Work",
+      "title": "Language Models",
       "url": "https://code.visualstudio.com/docs/agents/concepts/language-models",
       "mdUrl": "https://code.visualstudio.com/docs/agents/concepts/language-models.md",
       "section": "Documentation › AI in VS Code",

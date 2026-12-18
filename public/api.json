@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-17T17:27:43.882Z",
+  "generatedAt": "2026-12-18T03:20:08.836Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5816,
+    "totalIndexedDocs": 5850,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
-    "changes7d": 138,
-    "changes30d": 138,
-    "releases7d": 121,
-    "releases30d": 216
+    "changes7d": 182,
+    "changes30d": 182,
+    "releases7d": 125,
+    "releases30d": 220
   },
   "capabilityColumns": [
     {
@@ -207,8 +207,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 294,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 295,
       "docs": [
         {
           "title": "OpenAI Developers",
@@ -572,6 +572,13 @@
           "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history.md",
           "section": "Guides",
           "description": "Give your agents persistent memory and access to past sessions."
+        },
+        {
+          "title": "Check an agent's work with outcomes",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes.md",
+          "section": "Guides",
+          "description": "Define success criteria and let the agent revise its work automatically."
         },
         {
           "title": "Session webhooks",
@@ -2456,8 +2463,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 1223,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 1246,
       "sdkVersions": {
         "python": "2.22.0",
         "typescript": "1.22.0",
@@ -8550,6 +8557,19 @@
           "description": "Enterprise Admin API key scopes"
         },
         {
+          "title": "Apply from a vendor's link",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link.md",
+          "section": "English › Admin"
+        },
+        {
+          "title": "Apply for access",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply.md",
+          "section": "English › Admin",
+          "description": "Apply for Enterprise Frontier Safeguards"
+        },
+        {
           "title": "Use a key with EFS",
           "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-managed-keys.md",
@@ -8611,6 +8631,118 @@
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview.md",
           "section": "English › Admin",
           "description": "Enterprise Frontier Safeguards"
+        },
+        {
+          "title": "On Amazon Bedrock",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock.md",
+          "section": "English › Admin",
+          "description": "Offer Enterprise Frontier Safeguards on Amazon Bedrock"
+        },
+        {
+          "title": "On Google Cloud (Google managed)",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud.md",
+          "section": "English › Admin",
+          "description": "Offer Enterprise Frontier Safeguards on Claude Models on Google Cloud (Google managed)"
+        },
+        {
+          "title": "Customer-held bucket setup",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up.md",
+          "section": "English › Admin",
+          "description": "Set up a customer's own bucket and key"
+        },
+        {
+          "title": "Bucket lookup and files",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files.md",
+          "section": "English › Admin",
+          "description": "Customer-held bucket lookup, linked workspaces, and setup files"
+        },
+        {
+          "title": "Customer-held bucket",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket.md",
+          "section": "English › Admin",
+          "description": "Use a customer's own bucket and key"
+        },
+        {
+          "title": "Customer eligibility",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules.md",
+          "section": "English › Admin",
+          "description": "Customer eligibility rules for Enterprise Frontier Safeguards"
+        },
+        {
+          "title": "For your internal organization",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization.md",
+          "section": "English › Admin",
+          "description": "Get Enterprise Frontier Safeguards for your internal organization"
+        },
+        {
+          "title": "Manage EFS customers",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers.md",
+          "section": "English › Admin",
+          "description": "Manage customers on Enterprise Frontier Safeguards"
+        },
+        {
+          "title": "End EFS for a customer",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard.md",
+          "section": "English › Admin",
+          "description": "End Enterprise Frontier Safeguards for a customer"
+        },
+        {
+          "title": "Onboard a customer",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard.md",
+          "section": "English › Admin",
+          "description": "Onboard a customer to Enterprise Frontier Safeguards"
+        },
+        {
+          "title": "Set up your organization",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up.md",
+          "section": "English › Admin",
+          "description": "Set up your organization to offer Enterprise Frontier Safeguards"
+        },
+        {
+          "title": "Status fields and events",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events.md",
+          "section": "English › Admin",
+          "description": "Enterprise Frontier Safeguards status fields and events"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting.md",
+          "section": "English › Admin",
+          "description": "Troubleshoot Enterprise Frontier Safeguards for your customers"
+        },
+        {
+          "title": "Whole-application profile",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application.md",
+          "section": "English › Admin",
+          "description": "Use one user profile for your whole application"
+        },
+        {
+          "title": "Workspaces and platforms",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules.md",
+          "section": "English › Admin",
+          "description": "Workspace and platform rules for offering Enterprise Frontier Safeguards"
+        },
+        {
+          "title": "Overview",
+          "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms.md",
+          "section": "English › Admin",
+          "description": "Offer Enterprise Frontier Safeguards to your customers"
         },
         {
           "title": "Safety Case files",
@@ -9001,6 +9133,13 @@
           "description": "Check which end customers are eligible"
         },
         {
+          "title": "End-customer applications",
+          "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications.md",
+          "section": "English › Admin",
+          "description": "Let end customers apply for zero data retention"
+        },
+        {
           "title": "How user profiles work",
           "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/how-user-profiles-work.md",
@@ -9018,6 +9157,34 @@
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms.md",
           "section": "English › Admin",
           "description": "Use user profiles on a cloud platform"
+        },
+        {
+          "title": "Promptable offerings",
+          "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings.md",
+          "section": "English › Admin",
+          "description": "Promptable and non-promptable offerings"
+        },
+        {
+          "title": "Offering examples",
+          "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples.md",
+          "section": "English › Admin",
+          "description": "Examples of promptable and non-promptable offerings"
+        },
+        {
+          "title": "Offering guardrails",
+          "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails.md",
+          "section": "English › Admin",
+          "description": "Guardrails that make an offering non-promptable"
+        },
+        {
+          "title": "Offering requirements",
+          "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements.md",
+          "section": "English › Admin",
+          "description": "Requirements for promptable and non-promptable offerings"
         },
         {
           "title": "Manage with the Admin API",
@@ -10318,8 +10485,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 417,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 421,
       "docs": [
         {
           "title": "Overview",
@@ -11855,9 +12022,9 @@
           "description": "Use your Google AI subscription plan in Google AI Studio and claim monthly Gemini API credits directly in AI Studio."
         },
         {
-          "title": "Plans and access — Connect with Gemini interest form",
-          "url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest",
-          "mdUrl": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md",
+          "title": "Plans and access — AI Ultra in 3P coding agents: Partner interest form",
+          "url": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest",
+          "mdUrl": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest.md",
           "section": "Google AI Studio",
           "description": "Integrate Google AI Ultra plans on the Gemini API"
         },
@@ -11960,11 +12127,11 @@
           "description": "Download and get started with the Gemini API Libraries + SDKs"
         },
         {
-          "title": "Live",
+          "title": "Live — Overview",
           "url": "https://aistudio.google.com/docs/live-api",
           "mdUrl": "https://aistudio.google.com/docs/live-api.md",
           "section": "Models",
-          "description": "Enable low-latency, real-time voice and video interactions with the Live API."
+          "description": "Build real-time voice and video applications with Gemini Live 1 and Gemini Live Duplex 1 over WebRTC and WebSockets."
         },
         {
           "title": "Best practices",
@@ -11981,6 +12148,13 @@
           "description": "Explore the capabilities and configuration options of the Gemini Live API."
         },
         {
+          "title": "Live — Full-duplex (Gemini Live Duplex 1)",
+          "url": "https://aistudio.google.com/docs/live-api/duplex",
+          "mdUrl": "https://aistudio.google.com/docs/live-api/duplex.md",
+          "section": "Models",
+          "description": "Build real-time, overlapping audio-visual peer experiences with Gemini Live Duplex 1 over WebRTC and WebSockets."
+        },
+        {
           "title": "Ephemeral tokens",
           "url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens",
           "mdUrl": "https://aistudio.google.com/docs/live-api/ephemeral-tokens.md",
@@ -11988,18 +12162,25 @@
           "description": "Learn how to generate short-lived ephemeral tokens for client-side authentication in the Live API."
         },
         {
-          "title": "Get started — Using GenAI SDK",
+          "title": "Get started — Using GenAI SDK (BidiGenerateContent)",
           "url": "https://aistudio.google.com/docs/live-api/get-started-sdk",
           "mdUrl": "https://aistudio.google.com/docs/live-api/get-started-sdk.md",
           "section": "Live API",
           "description": "Build real-time Live API applications using the Google GenAI SDK."
         },
         {
-          "title": "Get started — Using WebSockets",
+          "title": "Get started — Using WebSockets (BidiGenerateContent)",
           "url": "https://aistudio.google.com/docs/live-api/get-started-websocket",
           "mdUrl": "https://aistudio.google.com/docs/live-api/get-started-websocket.md",
           "section": "Live API",
           "description": "Build bidirectional Live API applications directly using raw WebSockets."
+        },
+        {
+          "title": "Get started — Live Interactions API (WebRTC and WebSocket)",
+          "url": "https://aistudio.google.com/docs/live-api/live-interactions",
+          "mdUrl": "https://aistudio.google.com/docs/live-api/live-interactions.md",
+          "section": "Live API",
+          "description": "Stream real-time audio and video over WebRTC and WebSockets with Gemini Live 1 and Gemini Live Duplex 1 on the Live Interactions API."
         },
         {
           "title": "Live transcription",
@@ -12009,7 +12190,7 @@
           "description": "Low-latency, real-time speech-to-text transcription using the gemini-transcribe-live-1 model."
         },
         {
-          "title": "Live translate",
+          "title": "Live — Live translate",
           "url": "https://aistudio.google.com/docs/live-api/live-translate",
           "mdUrl": "https://aistudio.google.com/docs/live-api/live-translate.md",
           "section": "Models",
@@ -12497,6 +12678,20 @@
           "mdUrl": "https://aistudio.google.com/docs/models/gemini-embedding-2.md",
           "section": "Models",
           "description": "Learn about the Gemini Embedding 2 model from Google"
+        },
+        {
+          "title": "Gemini Live 1",
+          "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+          "mdUrl": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+          "section": "Models",
+          "description": "Learn about Gemini Live 1, our production real-time conversational audio and video model across the Live Interactions API and BidiGenerateContent."
+        },
+        {
+          "title": "Gemini Live Duplex 1",
+          "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+          "mdUrl": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md",
+          "section": "Models",
+          "description": "Learn about Gemini Live Duplex 1, Google's full-duplex audio-visual model on the Live Interactions API."
         },
         {
           "title": "Gemini Nano Banana 2.1",
@@ -13416,7 +13611,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -13525,7 +13720,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -13714,8 +13909,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 611,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 612,
       "docs": [
         {
           "title": "API catalog",
@@ -17152,6 +17347,12 @@
           "section": "Grok Bot"
         },
         {
+          "title": "Everywhere you work — Slack",
+          "url": "https://docs.grok.com/grok-bot/slack",
+          "mdUrl": "https://docs.grok.com/grok-bot/slack.md",
+          "section": "Grok Bot"
+        },
+        {
           "title": "Everywhere you work — Tag @bot on X",
           "url": "https://docs.grok.com/grok-bot/tag-on-x",
           "mdUrl": "https://docs.grok.com/grok-bot/tag-on-x.md",
@@ -17289,7 +17490,7 @@
           "url": "https://docs.grok.com/openapi.json",
           "mdUrl": null,
           "section": "Machine-readable resources",
-          "description": "OpenAPI schema for the Grok API (https://api.x.ai)"
+          "description": "OpenAPI schema for the Grok API (https://api.grok.com)"
         },
         {
           "title": "Get started — Overview",
@@ -17643,8 +17844,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 814,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 816,
       "docs": [
         {
           "title": "API reference",
@@ -19045,6 +19246,20 @@
           "mdUrl": "https://docs.mistral.ai/llms/models/ministral-8b-24-1/llms.txt",
           "section": "Models",
           "description": "Powerful edge model with extremely high performance/price ratio. Learn more in our [blog post](https://mistral.ai/news/ministraux/)"
+        },
+        {
+          "title": "Mistral 5 Flash",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "mdUrl": "https://docs.mistral.ai/llms/models/mistral-5-flash/llms.txt",
+          "section": "Models",
+          "description": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combin..."
+        },
+        {
+          "title": "Mistral 5 Nano",
+          "url": "https://docs.mistral.ai/models/mistral-5-nano",
+          "mdUrl": "https://docs.mistral.ai/llms/models/mistral-5-nano/llms.txt",
+          "section": "Models",
+          "description": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive..."
         },
         {
           "title": "Mistral 7B 0.1",
@@ -23428,8 +23643,8 @@
           "repo": "modelcontextprotocol/typescript-sdk",
           "docsUrl": "https://modelcontextprotocol.io/docs/develop/build-server",
           "preferredApi": "McpServer + StreamableHTTPServerTransport / StdioServerTransport",
-          "latestVersion": "v2.5.0",
-          "latestReleaseAt": "2026-12-08T15:44:59Z"
+          "latestVersion": "v2.6.0",
+          "latestReleaseAt": "2026-12-17T19:00:23Z"
         },
         {
           "language": "Python",
@@ -23526,7 +23741,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -25911,70 +26126,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:modelcontextprotocol/typescript-sdk:v2.5.0",
+          "id": "release:modelcontextprotocol/typescript-sdk:v2.6.0",
           "providerId": "mcp",
           "providerName": "Model Context Protocol (MCP)",
           "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "v2.5.0",
-          "title": "typescript-sdk 2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
-          "publishedAt": "2026-12-08T15:44:59Z",
-          "summary": "| Package | Version | |---|---| | `@modelcontextprotocol/client` | 2.5.0 | | `@modelcontextprotocol/server` | 2.5.0 | | `@modelcontextprotocol/core` | 2.5.0 | | `@modelcontextpr..."
+          "tag": "v2.6.0",
+          "title": "typescript-sdk 2.6.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
+          "publishedAt": "2026-12-17T19:00:23Z",
+          "summary": "## New (experimental) - **Events (SEP-3415):** subscribe to server events by polling, push or webhook. (#3209) - **Tasks:** tools can return a task that the client polls. (#2782..."
         },
         {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server-legacy@2.5.0",
+          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/client@2.6.0",
           "providerId": "mcp",
           "providerName": "Model Context Protocol (MCP)",
           "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/server-legacy@2.5.0",
-          "title": "typescript-sdk @modelcontextprotocol/server-legacy@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server-legacy%402.5.0",
-          "publishedAt": "2026-12-08T15:38:59Z",
-          "summary": "### Patch Changes - Updated dependencies [[`bb3111f`](https://github.com/modelcontextprotocol/typescript-sdk/commit/bb3111ff469c167e4ca1c770e9699714ce2dd6c1)]: - @modelcontextpr..."
+          "tag": "@modelcontextprotocol/client@2.6.0",
+          "title": "typescript-sdk @modelcontextprotocol/client@2.6.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.6.0",
+          "publishedAt": "2026-12-17T18:51:10Z",
+          "summary": "### Minor Changes - [#3209](https://github.com/modelcontextprotocol/typescript-sdk/pull/3209) [`abf757e`](https://github.com/modelcontextprotocol/typescript-sdk/commit/abf757e99..."
         },
         {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/client@2.5.0",
+          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/codemod@2.6.0",
           "providerId": "mcp",
           "providerName": "Model Context Protocol (MCP)",
           "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/client@2.5.0",
-          "title": "typescript-sdk @modelcontextprotocol/client@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.5.0",
-          "publishedAt": "2026-12-08T15:38:56Z",
-          "summary": "### Minor Changes - [#2370](https://github.com/modelcontextprotocol/typescript-sdk/pull/2370) [`2ada652`](https://github.com/modelcontextprotocol/typescript-sdk/commit/2ada652d0..."
-        },
-        {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/core@2.5.0",
-          "providerId": "mcp",
-          "providerName": "Model Context Protocol (MCP)",
-          "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/core@2.5.0",
-          "title": "typescript-sdk @modelcontextprotocol/core@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/core%402.5.0",
-          "publishedAt": "2026-12-08T15:38:53Z",
-          "summary": "### Patch Changes - [#3254](https://github.com/modelcontextprotocol/typescript-sdk/pull/3254) [`bb3111f`](https://github.com/modelcontextprotocol/typescript-sdk/commit/bb3111ff4..."
-        },
-        {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/codemod@2.5.0",
-          "providerId": "mcp",
-          "providerName": "Model Context Protocol (MCP)",
-          "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/codemod@2.5.0",
-          "title": "typescript-sdk @modelcontextprotocol/codemod@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/codemod%402.5.0",
-          "publishedAt": "2026-12-08T15:38:50Z",
+          "tag": "@modelcontextprotocol/codemod@2.6.0",
+          "title": "typescript-sdk @modelcontextprotocol/codemod@2.6.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/codemod%402.6.0",
+          "publishedAt": "2026-12-17T18:51:07Z",
           "summary": "Official SDK release published on GitHub."
         },
         {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/server@2.5.0",
+          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/express@2.0.3",
           "providerId": "mcp",
           "providerName": "Model Context Protocol (MCP)",
           "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/server@2.5.0",
-          "title": "typescript-sdk @modelcontextprotocol/server@2.5.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0",
-          "publishedAt": "2026-12-08T15:38:47Z",
-          "summary": "### Minor Changes - [#2370](https://github.com/modelcontextprotocol/typescript-sdk/pull/2370) [`2ada652`](https://github.com/modelcontextprotocol/typescript-sdk/commit/2ada652d0..."
+          "tag": "@modelcontextprotocol/express@2.0.3",
+          "title": "typescript-sdk @modelcontextprotocol/express@2.0.3",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/express%402.0.3",
+          "publishedAt": "2026-12-17T18:51:04Z",
+          "summary": "### Patch Changes - [#3355](https://github.com/modelcontextprotocol/typescript-sdk/pull/3355) [`e22ae49`](https://github.com/modelcontextprotocol/typescript-sdk/commit/e22ae4975..."
+        },
+        {
+          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/core@2.6.0",
+          "providerId": "mcp",
+          "providerName": "Model Context Protocol (MCP)",
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "tag": "@modelcontextprotocol/core@2.6.0",
+          "title": "typescript-sdk @modelcontextprotocol/core@2.6.0",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/core%402.6.0",
+          "publishedAt": "2026-12-17T18:51:01Z",
+          "summary": "### Minor Changes - [#3209](https://github.com/modelcontextprotocol/typescript-sdk/pull/3209) [`abf757e`](https://github.com/modelcontextprotocol/typescript-sdk/commit/abf757e99..."
+        },
+        {
+          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/node@2.1.3",
+          "providerId": "mcp",
+          "providerName": "Model Context Protocol (MCP)",
+          "repo": "modelcontextprotocol/typescript-sdk",
+          "tag": "@modelcontextprotocol/node@2.1.3",
+          "title": "typescript-sdk @modelcontextprotocol/node@2.1.3",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/node%402.1.3",
+          "publishedAt": "2026-12-17T18:50:58Z",
+          "summary": "### Patch Changes - [#3325](https://github.com/modelcontextprotocol/typescript-sdk/pull/3325) [`2442eee`](https://github.com/modelcontextprotocol/typescript-sdk/commit/2442eeec1..."
         }
       ]
     },
@@ -26001,8 +26216,8 @@
           "repo": "anthropics/claude-code",
           "docsUrl": "https://code.claude.com/docs/en/overview",
           "preferredApi": "claude / claude -p \"...\" --output-format stream-json",
-          "latestVersion": "v2.1.351",
-          "latestReleaseAt": "2026-12-16T23:15:14Z"
+          "latestVersion": "v2.1.352",
+          "latestReleaseAt": "2026-12-17T18:35:15Z"
         },
         {
           "language": "TypeScript",
@@ -26096,7 +26311,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 241,
       "docs": [
         {
@@ -26615,7 +26830,7 @@
           "url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits",
           "mdUrl": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md",
           "section": "Administration › Setup and access",
-          "description": "Cap each developer's spend through the Claude apps gateway by day, week, or month. Set limits with an Admin API and the gateway enforces them live on every request."
+          "description": "Cap each developer's spend through the Claude apps gateway by day, week, or month. Set limits with an Admin API; the gateway enforces them live."
         },
         {
           "title": "Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry",
@@ -27789,6 +28004,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/claude-code:v2.1.352",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.352",
+          "title": "claude-code v2.1.352",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+          "publishedAt": "2026-12-17T18:35:15Z",
+          "summary": "## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes t..."
+        },
+        {
           "id": "release:anthropics/claude-code:v2.1.351",
           "providerId": "claude-code",
           "providerName": "Claude Code",
@@ -27842,17 +28068,6 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
           "publishedAt": "2026-12-14T19:55:28Z",
           "summary": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to..."
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.346",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.346",
-          "title": "claude-code v2.1.346",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-          "publishedAt": "2026-12-11T19:54:56Z",
-          "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to ..."
         }
       ]
     },
@@ -27880,8 +28095,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.179.0-alpha.5.1",
-          "latestReleaseAt": "2026-12-17T02:05:13Z"
+          "latestVersion": "rust-v0.179.0",
+          "latestReleaseAt": "2026-12-17T22:51:58Z"
         },
         {
           "language": "TypeScript",
@@ -27975,8 +28190,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 220,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 221,
       "docs": [
         {
           "title": "Codex for Open Source",
@@ -29078,6 +29293,13 @@
           "description": "Arguments, output formats, scan artifacts, and exit codes for the Codex Security CLI."
         },
         {
+          "title": "Get started with Daybreak Red Team",
+          "url": "https://learn.chatgpt.com/docs/security/daybreak-red-team",
+          "mdUrl": "https://learn.chatgpt.com/docs/security/daybreak-red-team.md",
+          "section": "Security",
+          "description": "Plan and run a security scan of one host with Codex."
+        },
+        {
           "title": "Daybreak Defense Factory FAQ",
           "url": "https://learn.chatgpt.com/docs/security/faq",
           "mdUrl": "https://learn.chatgpt.com/docs/security/faq.md",
@@ -29518,6 +29740,39 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.179.0",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.179.0",
+          "title": "codex 0.179.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+          "publishedAt": "2026-12-17T22:51:58Z",
+          "summary": "## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text..."
+        },
+        {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.3",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.3",
+          "title": "codex 0.180.0-alpha.3",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+          "publishedAt": "2026-12-17T21:39:44Z",
+          "summary": "Release 0.180.0-alpha.3"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.179.0-alpha.5.2",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.179.0-alpha.5.2",
+          "title": "codex 0.179.0-alpha.5.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+          "publishedAt": "2026-12-17T19:41:19Z",
+          "summary": "Release 0.179.0-alpha.5.2"
+        },
+        {
           "id": "release:openai/codex:rust-v0.179.0-alpha.5.1",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -29549,39 +29804,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
           "publishedAt": "2026-12-16T02:26:00Z",
           "summary": "Release 0.179.0-alpha.5"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.178.0",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.178.0",
-          "title": "codex 0.178.0",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-          "publishedAt": "2026-12-15T22:13:51Z",
-          "summary": "## New Features - New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changi..."
-        },
-        {
-          "id": "release:openai/codex:rust-v0.179.0-alpha.4",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.179.0-alpha.4",
-          "title": "codex 0.179.0-alpha.4",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
-          "publishedAt": "2026-12-15T16:40:51Z",
-          "summary": "Release 0.179.0-alpha.4"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.179.0-alpha.3",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.179.0-alpha.3",
-          "title": "codex 0.179.0-alpha.3",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
-          "publishedAt": "2026-12-15T04:06:58Z",
-          "summary": "Release 0.179.0-alpha.3"
         }
       ]
     },
@@ -29715,8 +29937,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 562,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 563,
       "docs": [
         {
           "title": "Extension Host",
@@ -30419,6 +30641,13 @@
           "description": "Understand how agents in VS Code use models, context, and tools to complete coding tasks."
         },
         {
+          "title": "Automations",
+          "url": "https://code.visualstudio.com/docs/agents/concepts/automations",
+          "mdUrl": "https://code.visualstudio.com/docs/agents/concepts/automations.md",
+          "section": "Documentation › AI in VS Code",
+          "description": "Understand local and cloud agent automations, triggers, ownership, and safety boundaries in VS Code."
+        },
+        {
           "title": "Context",
           "url": "https://code.visualstudio.com/docs/agents/concepts/context",
           "mdUrl": "https://code.visualstudio.com/docs/agents/concepts/context.md",
@@ -30433,7 +30662,7 @@
           "description": "Compare agent customization types and understand their scope and behavior in VS Code."
         },
         {
-          "title": "How Models Work",
+          "title": "Language Models",
           "url": "https://code.visualstudio.com/docs/agents/concepts/language-models",
           "mdUrl": "https://code.visualstudio.com/docs/agents/concepts/language-models.md",
           "section": "Documentation › AI in VS Code",
@@ -33815,7 +34044,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -33845,8 +34074,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@7.1.11",
-          "latestReleaseAt": "2026-12-17T16:46:13Z"
+          "latestVersion": "ai@7.1.14",
+          "latestReleaseAt": "2026-12-17T22:59:03Z"
         }
       ],
       "deprecatedTraps": [
@@ -33926,8 +34155,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
-      "indexedDocCount": 468,
+      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "indexedDocCount": 469,
       "docs": [
         {
           "title": "Guides",
@@ -34824,6 +35053,13 @@
           "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/cancel-batch.md",
           "section": "reference",
           "description": "API Reference for experimental_cancelBatch."
+        },
+        {
+          "title": "experimental_connectRealtime",
+          "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/connect-realtime",
+          "mdUrl": "https://ai-sdk.dev/docs/reference/ai-sdk-core/connect-realtime.md",
+          "section": "reference",
+          "description": "API reference for experimental_connectRealtime."
         },
         {
           "title": "cosineSimilarity",
@@ -37208,70 +37444,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/zai@3.0.72",
+          "id": "release:vercel/ai:@ai-sdk/zai@3.0.73",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/zai@3.0.72",
-          "title": "ai @ai-sdk/zai@3.0.72",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.72",
-          "publishedAt": "2026-12-17T16:50:40Z",
-          "summary": "### Patch Changes - Updated dependencies [afb8e01] - @ai-sdk/provider@4.0.43 - @ai-sdk/openai-compatible@3.0.108 - @ai-sdk/provider-utils@5.0.95"
+          "tag": "@ai-sdk/zai@3.0.73",
+          "title": "ai @ai-sdk/zai@3.0.73",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.73",
+          "publishedAt": "2026-12-17T23:03:27Z",
+          "summary": "### Patch Changes - Updated dependencies [d4d07c1] - Updated dependencies [38a108e] - @ai-sdk/provider-utils@5.0.96 - @ai-sdk/openai-compatible@3.0.109"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/xai@5.0.66",
+          "id": "release:vercel/ai:@ai-sdk/xai@5.0.67",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/xai@5.0.66",
-          "title": "ai @ai-sdk/xai@5.0.66",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.66",
-          "publishedAt": "2026-12-17T16:50:37Z",
-          "summary": "### Patch Changes - afb8e01: feat(realtime): add `input-video-append` client event for streaming video frames to realtime models The Google realtime model sends frames as Gemini..."
+          "tag": "@ai-sdk/xai@5.0.67",
+          "title": "ai @ai-sdk/xai@5.0.67",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.67",
+          "publishedAt": "2026-12-17T23:03:24Z",
+          "summary": "### Patch Changes - Updated dependencies [d4d07c1] - Updated dependencies [38a108e] - @ai-sdk/provider-utils@5.0.96"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.215",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.136",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.215",
-          "title": "ai @ai-sdk/workflow-harness@1.0.215",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.215",
-          "publishedAt": "2026-12-17T16:50:34Z",
-          "summary": "### Patch Changes - @ai-sdk/harness@2.0.3"
+          "tag": "@ai-sdk/workflow@2.0.136",
+          "title": "ai @ai-sdk/workflow@2.0.136",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.136",
+          "publishedAt": "2026-12-17T23:03:18Z",
+          "summary": "### Patch Changes - Updated dependencies [808ed47] - Updated dependencies [d4d07c1] - Updated dependencies [85e5691] - Updated dependencies [94e47c0] - Updated dependencies [74b..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.133",
+          "id": "release:vercel/ai:ai@7.1.14",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.133",
-          "title": "ai @ai-sdk/workflow@2.0.133",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.133",
-          "publishedAt": "2026-12-17T16:50:31Z",
-          "summary": "### Patch Changes - Updated dependencies [afb8e01] - @ai-sdk/provider@4.0.43 - ai@7.1.11 - @ai-sdk/provider-utils@5.0.95"
+          "tag": "ai@7.1.14",
+          "title": "ai ai@7.1.14",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.14",
+          "publishedAt": "2026-12-17T22:59:03Z",
+          "summary": "### Patch Changes - 808ed47: refactor(ai): deduplicate provider and tool metadata handling in `toUIMessageChunk` - d4d07c1: perf(ai): decouple runtime schema validation from JSO..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/valibot@3.0.95",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.135",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/valibot@3.0.95",
-          "title": "ai @ai-sdk/valibot@3.0.95",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/valibot%403.0.95",
-          "publishedAt": "2026-12-17T16:50:28Z",
-          "summary": "### Patch Changes - @ai-sdk/provider-utils@5.0.95"
+          "tag": "@ai-sdk/workflow@2.0.135",
+          "title": "ai @ai-sdk/workflow@2.0.135",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.135",
+          "publishedAt": "2026-12-17T18:57:21Z",
+          "summary": "### Patch Changes - Updated dependencies [24f345b] - ai@7.1.13"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@4.0.201",
+          "id": "release:vercel/ai:ai@7.1.13",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@4.0.201",
-          "title": "ai @ai-sdk/vue@4.0.201",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.201",
-          "publishedAt": "2026-12-17T16:50:25Z",
-          "summary": "### Patch Changes - ai@7.1.11 - @ai-sdk/provider-utils@5.0.95"
+          "tag": "ai@7.1.13",
+          "title": "ai ai@7.1.13",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.13",
+          "publishedAt": "2026-12-17T18:55:51Z",
+          "summary": "### Patch Changes - 24f345b: Start realtime sessions with an empty configuration when `experimental_connectRealtime` is called without `sessionConfig`. If you send the startup e..."
         }
       ]
     },
@@ -37399,7 +37635,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -37840,7 +38076,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 409,
       "docs": [
         {
@@ -40763,7 +40999,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-17T17:27:43.882Z",
+      "syncedAt": "2026-12-18T03:20:08.836Z",
       "indexedDocCount": 148,
       "docs": [
         {
@@ -41527,7 +41763,7 @@
           "url": "https://developers.cloudflare.com/agents/runtime/observability/tracing",
           "mdUrl": "https://developers.cloudflare.com/agents/runtime/observability/tracing/index.md",
           "section": "Runtime",
-          "description": "Trace model calls, tool runs, and approvals with Workers traces."
+          "description": "Trace agent runs, model calls, and tool calls across invocations, and inspect them in the Agents dashboard."
         },
         {
           "title": "Authentication",

@@ -1,12 +1,12 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
   ],
-  "docCount": 417,
+  "docCount": 421,
   "docs": [
     {
       "title": "Overview",
@@ -1542,9 +1542,9 @@
       "description": "Use your Google AI subscription plan in Google AI Studio and claim monthly Gemini API credits directly in AI Studio."
     },
     {
-      "title": "Plans and access — Connect with Gemini interest form",
-      "url": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest",
-      "mdUrl": "https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md",
+      "title": "Plans and access — AI Ultra in 3P coding agents: Partner interest form",
+      "url": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest",
+      "mdUrl": "https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest.md",
       "section": "Google AI Studio",
       "description": "Integrate Google AI Ultra plans on the Gemini API"
     },
@@ -1647,11 +1647,11 @@
       "description": "Download and get started with the Gemini API Libraries + SDKs"
     },
     {
-      "title": "Live",
+      "title": "Live — Overview",
       "url": "https://aistudio.google.com/docs/live-api",
       "mdUrl": "https://aistudio.google.com/docs/live-api.md",
       "section": "Models",
-      "description": "Enable low-latency, real-time voice and video interactions with the Live API."
+      "description": "Build real-time voice and video applications with Gemini Live 1 and Gemini Live Duplex 1 over WebRTC and WebSockets."
     },
     {
       "title": "Best practices",
@@ -1668,6 +1668,13 @@
       "description": "Explore the capabilities and configuration options of the Gemini Live API."
     },
     {
+      "title": "Live — Full-duplex (Gemini Live Duplex 1)",
+      "url": "https://aistudio.google.com/docs/live-api/duplex",
+      "mdUrl": "https://aistudio.google.com/docs/live-api/duplex.md",
+      "section": "Models",
+      "description": "Build real-time, overlapping audio-visual peer experiences with Gemini Live Duplex 1 over WebRTC and WebSockets."
+    },
+    {
       "title": "Ephemeral tokens",
       "url": "https://aistudio.google.com/docs/live-api/ephemeral-tokens",
       "mdUrl": "https://aistudio.google.com/docs/live-api/ephemeral-tokens.md",
@@ -1675,18 +1682,25 @@
       "description": "Learn how to generate short-lived ephemeral tokens for client-side authentication in the Live API."
     },
     {
-      "title": "Get started — Using GenAI SDK",
+      "title": "Get started — Using GenAI SDK (BidiGenerateContent)",
       "url": "https://aistudio.google.com/docs/live-api/get-started-sdk",
       "mdUrl": "https://aistudio.google.com/docs/live-api/get-started-sdk.md",
       "section": "Live API",
       "description": "Build real-time Live API applications using the Google GenAI SDK."
     },
     {
-      "title": "Get started — Using WebSockets",
+      "title": "Get started — Using WebSockets (BidiGenerateContent)",
       "url": "https://aistudio.google.com/docs/live-api/get-started-websocket",
       "mdUrl": "https://aistudio.google.com/docs/live-api/get-started-websocket.md",
       "section": "Live API",
       "description": "Build bidirectional Live API applications directly using raw WebSockets."
+    },
+    {
+      "title": "Get started — Live Interactions API (WebRTC and WebSocket)",
+      "url": "https://aistudio.google.com/docs/live-api/live-interactions",
+      "mdUrl": "https://aistudio.google.com/docs/live-api/live-interactions.md",
+      "section": "Live API",
+      "description": "Stream real-time audio and video over WebRTC and WebSockets with Gemini Live 1 and Gemini Live Duplex 1 on the Live Interactions API."
     },
     {
       "title": "Live transcription",
@@ -1696,7 +1710,7 @@
       "description": "Low-latency, real-time speech-to-text transcription using the gemini-transcribe-live-1 model."
     },
     {
-      "title": "Live translate",
+      "title": "Live — Live translate",
       "url": "https://aistudio.google.com/docs/live-api/live-translate",
       "mdUrl": "https://aistudio.google.com/docs/live-api/live-translate.md",
       "section": "Models",
@@ -2184,6 +2198,20 @@
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-embedding-2.md",
       "section": "Models",
       "description": "Learn about the Gemini Embedding 2 model from Google"
+    },
+    {
+      "title": "Gemini Live 1",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+      "mdUrl": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+      "section": "Models",
+      "description": "Learn about Gemini Live 1, our production real-time conversational audio and video model across the Live Interactions API and BidiGenerateContent."
+    },
+    {
+      "title": "Gemini Live Duplex 1",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "mdUrl": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md",
+      "section": "Models",
+      "description": "Learn about Gemini Live Duplex 1, Google's full-duplex audio-visual model on the Live Interactions API."
     },
     {
       "title": "Gemini Nano Banana 2.1",

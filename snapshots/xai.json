@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 611,
+  "docCount": 612,
   "docs": [
     {
       "title": "API catalog",
@@ -3443,6 +3443,12 @@
       "section": "Grok Bot"
     },
     {
+      "title": "Everywhere you work — Slack",
+      "url": "https://docs.grok.com/grok-bot/slack",
+      "mdUrl": "https://docs.grok.com/grok-bot/slack.md",
+      "section": "Grok Bot"
+    },
+    {
       "title": "Everywhere you work — Tag @bot on X",
       "url": "https://docs.grok.com/grok-bot/tag-on-x",
       "mdUrl": "https://docs.grok.com/grok-bot/tag-on-x.md",
@@ -3580,7 +3586,7 @@
       "url": "https://docs.grok.com/openapi.json",
       "mdUrl": null,
       "section": "Machine-readable resources",
-      "description": "OpenAPI schema for the Grok API (https://api.x.ai)"
+      "description": "OpenAPI schema for the Grok API (https://api.grok.com)"
     },
     {
       "title": "Get started — Overview",

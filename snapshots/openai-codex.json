@@ -1,12 +1,12 @@
 {
   "providerId": "openai-codex",
   "providerName": "OpenAI Codex",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/codex/llms.txt"
   ],
-  "docCount": 220,
+  "docCount": 221,
   "docs": [
     {
       "title": "Codex for Open Source",
@@ -1108,6 +1108,13 @@
       "description": "Arguments, output formats, scan artifacts, and exit codes for the Codex Security CLI."
     },
     {
+      "title": "Get started with Daybreak Red Team",
+      "url": "https://learn.chatgpt.com/docs/security/daybreak-red-team",
+      "mdUrl": "https://learn.chatgpt.com/docs/security/daybreak-red-team.md",
+      "section": "Security",
+      "description": "Plan and run a security scan of one host with Codex."
+    },
+    {
       "title": "Daybreak Defense Factory FAQ",
       "url": "https://learn.chatgpt.com/docs/security/faq",
       "mdUrl": "https://learn.chatgpt.com/docs/security/faq.md",
@@ -1548,6 +1555,39 @@
   ],
   "releases": [
     {
+      "id": "release:openai/codex:rust-v0.179.0",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.179.0",
+      "title": "codex 0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "publishedAt": "2026-12-17T22:51:58Z",
+      "summary": "## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text..."
+    },
+    {
+      "id": "release:openai/codex:rust-v0.180.0-alpha.3",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.180.0-alpha.3",
+      "title": "codex 0.180.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "publishedAt": "2026-12-17T21:39:44Z",
+      "summary": "Release 0.180.0-alpha.3"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.179.0-alpha.5.2",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.179.0-alpha.5.2",
+      "title": "codex 0.179.0-alpha.5.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "publishedAt": "2026-12-17T19:41:19Z",
+      "summary": "Release 0.179.0-alpha.5.2"
+    },
+    {
       "id": "release:openai/codex:rust-v0.179.0-alpha.5.1",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
@@ -1678,39 +1718,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "publishedAt": "2026-12-12T21:59:07Z",
       "summary": "## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.178.0-alpha.5",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.178.0-alpha.5",
-      "title": "codex 0.178.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
-      "publishedAt": "2026-12-12T20:04:12Z",
-      "summary": "Release 0.178.0-alpha.5"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.178.0-alpha.4",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.178.0-alpha.4",
-      "title": "codex 0.178.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
-      "publishedAt": "2026-12-12T17:32:19Z",
-      "summary": "Release 0.178.0-alpha.4"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.177.3",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.177.3",
-      "title": "codex 0.177.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "publishedAt": "2026-12-11T23:26:08Z",
-      "summary": "## New Features - GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) ## Bug Fixes - Hide unsupported..."
     }
   ]
 }

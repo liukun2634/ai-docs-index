@@ -1,10 +1,10 @@
 # ai-docs-index
 
-> Zero-backend directory indexing 5,816 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
+> Zero-backend directory indexing 5,850 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
 
 ## Machine-Readable Feeds & Portable Agent Skill
 
-- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,816 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
+- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,850 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
 - [12-Hour Doc Diffs & SDK Releases (changes.json)](https://liukun2634.github.io/ai-docs-index/changes.json): Deterministic 7d/30d documentation diff events and canonical GitHub SDK releases.
 - [Atom / RSS Feed (feed.xml)](https://liukun2634.github.io/ai-docs-index/feed.xml): Subscribe to newly added/updated official AI engineering docs and SDK releases.
 - [Portable Agent Skill (SKILL.md)](https://raw.githubusercontent.com/liukun2634/ai-docs-index/main/skills/ai-docs-index/SKILL.md): Install via `npx skills add liukun2634/ai-docs-index` for Claude Code, GitHub Copilot, Cursor, and OpenAI Codex.
@@ -12,21 +12,21 @@
 
 ## Official Upstream llms.txt & Docs MCP Directory
 
-- [OpenAI](https://developers.openai.com/llms.txt): Responses API, Agents SDK & API, server-side compaction, and native MCP connectors. (294 synced .md pages)
+- [OpenAI](https://developers.openai.com/llms.txt): Responses API, Agents SDK & API, server-side compaction, and native MCP connectors. (295 synced .md pages)
   - [OpenAI Companion llms.txt](https://developers.openai.com/api/docs/llms.txt): Secondary official Markdown index.
-- [Anthropic](https://platform.claude.com/docs/llms.txt): Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP. (1,223 synced .md pages | Official Docs MCP (Streamable HTTP): https://platform.claude.com/docs/mcp)
-- [Google Gemini](https://aistudio.google.com/llms.txt): Gemini API & AI Studio via unified Google GenAI SDKs, Interactions API, and 95% implicit caching. (417 synced .md pages | Official Docs MCP (Streamable HTTP): https://gemini-api-docs-mcp.dev)
+- [Anthropic](https://platform.claude.com/docs/llms.txt): Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP. (1,246 synced .md pages | Official Docs MCP (Streamable HTTP): https://platform.claude.com/docs/mcp)
+- [Google Gemini](https://aistudio.google.com/llms.txt): Gemini API & AI Studio via unified Google GenAI SDKs, Interactions API, and 95% implicit caching. (421 synced .md pages | Official Docs MCP (Streamable HTTP): https://gemini-api-docs-mcp.dev)
 - [DeepSeek](https://api-docs.deepseek.com/): OpenAI- and Anthropic-compatible reasoning & chat APIs with automatic disk-backed KV prefix caching. (curated official specs)
 - [Qwen (Alibaba)](https://qwen.readthedocs.io/en/latest/): Qwen3 open-weight & DashScope cloud models, hybrid thinking mode, and Qwen-Agent MCP framework. (curated official specs)
-- [xAI (Grok)](https://docs.x.ai/llms.txt): Grok reasoning & multi-agent APIs, native web/X search tools, Remote MCP, and gRPC Python SDK. (611 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.grok.com/mcp)
-- [Mistral AI](https://docs.mistral.ai/llms.txt): Frontier open & commercial reasoning, coding (Codestral / Devstral), Conversations API, and Managed Agents platform. (814 synced .md pages)
+- [xAI (Grok)](https://docs.x.ai/llms.txt): Grok reasoning & multi-agent APIs, native web/X search tools, Remote MCP, and gRPC Python SDK. (612 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.grok.com/mcp)
+- [Mistral AI](https://docs.mistral.ai/llms.txt): Frontier open & commercial reasoning, coding (Codestral / Devstral), Conversations API, and Managed Agents platform. (816 synced .md pages)
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/llms.txt): Open standard for connecting AI hosts and agents to tools, resources, prompts, elicitation, and OAuth 2.1 servers. (366 synced .md pages)
 - [Claude Code](https://code.claude.com/docs/llms.txt): Anthropic's agentic coding CLI, IDE & cloud harness with CLAUDE.md memory, Skills, subagents, hooks, and Agent SDK. (241 synced .md pages)
-- [OpenAI Codex](https://developers.openai.com/codex/llms.txt): Open-source Rust CLI, Codex SDK, IDE & cloud coding agent with AGENTS.md, sandbox rules, Skills, and subagents. (220 synced .md pages)
-- [GitHub Copilot](https://docs.github.com/llms.txt): GitHub & VS Code agentic coding harness with Copilot CLI, cloud coding agent, custom .agent.md subagents, Skills, and MCP. (562 synced .md pages)
+- [OpenAI Codex](https://developers.openai.com/codex/llms.txt): Open-source Rust CLI, Codex SDK, IDE & cloud coding agent with AGENTS.md, sandbox rules, Skills, and subagents. (221 synced .md pages)
+- [GitHub Copilot](https://docs.github.com/llms.txt): GitHub & VS Code agentic coding harness with Copilot CLI, cloud coding agent, custom .agent.md subagents, Skills, and MCP. (563 synced .md pages)
   - [GitHub Copilot Companion llms.txt](https://code.visualstudio.com/llms.txt): Secondary official Markdown index.
 - [Cursor](https://cursor.com/docs): AI-first code editor & background cloud agents with .cursor/rules/*.mdc, @Docs indexing, and MCP tools. (curated official specs)
-- [Vercel AI SDK](https://ai-sdk.dev/llms.txt): Unified TypeScript toolkit (ai) for generateText, streamText, structured Output, ToolLoopAgent, and MCP clients. (468 synced .md pages)
+- [Vercel AI SDK](https://ai-sdk.dev/llms.txt): Unified TypeScript toolkit (ai) for generateText, streamText, structured Output, ToolLoopAgent, and MCP clients. (469 synced .md pages)
 - [LangGraph](https://langchain-ai.github.io/langgraph/llms.txt): Stateful Pregel graph & Functional API runtime for durable agents, human-in-the-loop interrupts, checkpointers, and subgraphs. (43 synced .md pages)
 - [PydanticAI](https://ai.pydantic.dev/llms.txt): Type-safe Python agent framework by the Pydantic team with model-agnostic tools, dependency injection, MCP, and Pydantic Evals. (409 synced .md pages)
 - [Cloudflare Agents](https://developers.cloudflare.com/agents/llms.txt): Stateful edge agent SDK on Durable Objects with built-in SQLite state, hibernating WebSockets, McpAgent, and Code Mode. (148 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.mcp.cloudflare.com/mcp)
@@ -48,17 +48,17 @@
 - [xAI (Grok) — @ai-sdk/xai / openai (TypeScript)](https://docs.grok.com/developers/sdk/typescript/structured-outputs): Install via `npm install @ai-sdk/xai ai` — Preferred API: `xai('grok-4') or OpenAI(baseURL="https://api.x.ai/v1")`
 - [Mistral AI — mistralai (Python)](https://docs.mistral.ai/getting-started/clients): Install via `pip install mistralai` (v3.12.0) — Preferred API: `from mistralai import Mistral -> client.chat.complete(...)`
 - [Mistral AI — @mistralai/mistralai (TypeScript)](https://docs.mistral.ai/getting-started/clients): Install via `npm install @mistralai/mistralai` (v4.2.0) — Preferred API: `new Mistral({ apiKey }) -> client.chat.complete(...)`
-- [Model Context Protocol (MCP) — @modelcontextprotocol/sdk (TypeScript)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `npm install @modelcontextprotocol/sdk zod` (v2.5.0) — Preferred API: `McpServer + StreamableHTTPServerTransport / StdioServerTransport`
+- [Model Context Protocol (MCP) — @modelcontextprotocol/sdk (TypeScript)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `npm install @modelcontextprotocol/sdk zod` (v2.6.0) — Preferred API: `McpServer + StreamableHTTPServerTransport / StdioServerTransport`
 - [Model Context Protocol (MCP) — mcp (Python)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `uv add "mcp[cli]"` (v2.3.0) — Preferred API: `FastMCP("server-name")`
-- [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.351) — Preferred API: `claude / claude -p "..." --output-format stream-json`
+- [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.352) — Preferred API: `claude / claude -p "..." --output-format stream-json`
 - [Claude Code — @anthropic-ai/claude-agent-sdk (TypeScript)](https://code.claude.com/docs/en/features-overview): Install via `npm install @anthropic-ai/claude-agent-sdk` — Preferred API: `query({ prompt, options })`
-- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.179.0-alpha.5.1) — Preferred API: `codex / codex exec "..."`
+- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.179.0) — Preferred API: `codex / codex exec "..."`
 - [OpenAI Codex — @openai/codex-sdk (TypeScript)](https://learn.chatgpt.com/docs/codex-sdk): Install via `npm install @openai/codex-sdk` — Preferred API: `new Codex() -> startThread()`
 - [GitHub Copilot — @github/copilot (CLI)](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview): Install via `npm install -g @github/copilot` — Preferred API: `copilot -p "..." --allow-all-tools`
 - [GitHub Copilot — github/github-mcp-server (Go)](https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp): Install via `docker run -i --rm ghcr.io/github/github-mcp-server` (v2.4.1) — Preferred API: `Remote https://api.githubcopilot.com/mcp/ or local stdio container`
 - [GitHub Copilot — .github/copilot-instructions.md + .github/agents/*.agent.md + .github/skills/*/SKILL.md (Multi)](https://code.visualstudio.com/docs/agents/customization/overview): Install via `Commit .github/copilot-instructions.md, .github/agents/, and .github/skills/` — Preferred API: `Scoped .instructions.md + .agent.md subagents + portable SKILL.md`
 - [Cursor — cursor-agent / .cursor/mcp.json (CLI)](https://cursor.com/docs/context/rules): Install via `Configure .cursor/rules/*.mdc & .cursor/mcp.json` — Preferred API: `Project Rules (.cursor/rules) + AGENTS.md`
-- [Vercel AI SDK — ai (TypeScript)](https://ai-sdk.dev/docs/introduction): Install via `npm install ai zod @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google` (ai@7.1.11) — Preferred API: `generateText / streamText / ToolLoopAgent`
+- [Vercel AI SDK — ai (TypeScript)](https://ai-sdk.dev/docs/introduction): Install via `npm install ai zod @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google` (ai@7.1.14) — Preferred API: `generateText / streamText / ToolLoopAgent`
 - [LangGraph — langgraph (Python)](https://docs.langchain.com/oss/python/langgraph/quickstart): Install via `pip install -U langgraph` (1.3.4) — Preferred API: `StateGraph / @entrypoint + @task Functional API`
 - [LangGraph — @langchain/langgraph (TypeScript)](https://docs.langchain.com/oss/python/langgraph/overview): Install via `npm install @langchain/langgraph @langchain/core` (@langchain/langgraph@1.8.1) — Preferred API: `new StateGraph(StateAnnotation)`
 - [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.82.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`

@@ -5,7 +5,415 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-17T17:27:43.882Z</updated>
+  <updated>2026-12-18T03:20:08.836Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes.md:2026-12-18</id>
+    <title>[OpenAI · New Doc] Check an agent&apos;s work with outcomes</title>
+    <link href="https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Guides: Define success criteria and let the agent revise its work automatically. (Raw Markdown: https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Apply from a vendor&apos;s link</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › Admin). (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply-from-a-link.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Apply for access</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Apply for Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/apply.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] On Amazon Bedrock</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Offer Enterprise Frontier Safeguards on Amazon Bedrock (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-amazon-bedrock.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] On Google Cloud (Google managed)</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Offer Enterprise Frontier Safeguards on Claude Models on Google Cloud (Google managed) (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-claude-on-google-cloud.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Customer-held bucket setup</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Set up a customer&apos;s own bucket and key (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-set-up.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Bucket lookup and files</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Customer-held bucket lookup, linked workspaces, and setup files (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket-setup-files.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Customer-held bucket</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Use a customer&apos;s own bucket and key (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-customer-bucket.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Customer eligibility</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Customer eligibility rules for Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-eligibility-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] For your internal organization</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Get Enterprise Frontier Safeguards for your internal organization (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-internal-organization.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Manage EFS customers</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Manage customers on Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-manage-customers.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] End EFS for a customer</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: End Enterprise Frontier Safeguards for a customer (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-offboard.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Onboard a customer</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Onboard a customer to Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-onboard.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Set up your organization</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Set up your organization to offer Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-set-up.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Status fields and events</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Enterprise Frontier Safeguards status fields and events (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-status-fields-and-events.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Troubleshooting</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Troubleshoot Enterprise Frontier Safeguards for your customers (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-troubleshooting.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Whole-application profile</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Use one user profile for your whole application (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-whole-application.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Workspaces and platforms</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Workspace and platform rules for offering Enterprise Frontier Safeguards (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms-workspace-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Overview</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Offer Enterprise Frontier Safeguards to your customers (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] End-customer applications</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Let end customers apply for zero data retention (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/user-profiles/end-customer-applications.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Promptable offerings</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Promptable and non-promptable offerings (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Offering examples</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Examples of promptable and non-promptable offerings (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/examples.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Offering guardrails</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Guardrails that make an offering non-promptable (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/guardrails.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements.md:2026-12-18</id>
+    <title>[Anthropic · New Doc] Offering requirements</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Requirements for promptable and non-promptable offerings (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/user-profiles/promptable-offerings/requirements.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/models/mistral-5-flash/llms.txt:2026-12-18</id>
+    <title>[Mistral AI · New Doc] Mistral 5 Flash</title>
+    <link href="https://docs.mistral.ai/models/mistral-5-flash" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models: Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for agentic and coding workloads, it combin... (Raw Markdown: https://docs.mistral.ai/llms/models/mistral-5-flash/llms.txt)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/models/mistral-5-nano/llms.txt:2026-12-18</id>
+    <title>[Mistral AI · New Doc] Mistral 5 Nano</title>
+    <link href="https://docs.mistral.ai/models/mistral-5-nano" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models: Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive... (Raw Markdown: https://docs.mistral.ai/llms/models/mistral-5-nano/llms.txt)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/grok-bot/slack.md:2026-12-18</id>
+    <title>[xAI (Grok) · New Doc] Everywhere you work — Slack</title>
+    <link href="https://docs.grok.com/grok-bot/slack" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Bot). (Raw Markdown: https://docs.grok.com/grok-bot/slack.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:xai:https://docs.grok.com/openapi.json:2026-12-18</id>
+    <title>[xAI (Grok) · Updated Doc] OpenAPI specification</title>
+    <link href="https://docs.grok.com/openapi.json" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Machine-readable resources): OpenAPI schema for the Grok API (https://api.grok.com)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:cloudflare-agents:https://developers.cloudflare.com/agents/runtime/observability/tracing/index.md:2026-12-18</id>
+    <title>[Cloudflare Agents · Updated Doc] Tracing</title>
+    <link href="https://developers.cloudflare.com/agents/runtime/observability/tracing" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Runtime): Trace agent runs, model calls, and tool calls across invocations, and inspect them in the Agents dashboard. (Raw Markdown: https://developers.cloudflare.com/agents/runtime/observability/tracing/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/docs/agents/concepts/automations.md:2026-12-18</id>
+    <title>[GitHub Copilot · New Doc] Automations</title>
+    <link href="https://code.visualstudio.com/docs/agents/concepts/automations" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Documentation › AI in VS Code: Understand local and cloud agent automations, triggers, ownership, and safety boundaries in VS Code. (Raw Markdown: https://code.visualstudio.com/docs/agents/concepts/automations.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agents/concepts/language-models.md:2026-12-18</id>
+    <title>[GitHub Copilot · Updated Doc] Language Models</title>
+    <link href="https://code.visualstudio.com/docs/agents/concepts/language-models" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Documentation › AI in VS Code): Understand language models, tokens, context limits, and model choices for AI tasks in VS Code. (Raw Markdown: https://code.visualstudio.com/docs/agents/concepts/language-models.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest.md:2026-12-18</id>
+    <title>[Google Gemini · New Doc] Plans and access — AI Ultra in 3P coding agents: Partner interest form</title>
+    <link href="https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Google AI Studio: Integrate Google AI Ultra plans on the Gemini API (Raw Markdown: https://aistudio.google.com/docs/google-ai-ultra-coding-agent-interest.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/live-api.md:2026-12-18</id>
+    <title>[Google Gemini · Updated Doc] Live — Overview</title>
+    <link href="https://aistudio.google.com/docs/live-api" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Build real-time voice and video applications with Gemini Live 1 and Gemini Live Duplex 1 over WebRTC and WebSockets. (Raw Markdown: https://aistudio.google.com/docs/live-api.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/live-api/duplex.md:2026-12-18</id>
+    <title>[Google Gemini · New Doc] Live — Full-duplex (Gemini Live Duplex 1)</title>
+    <link href="https://aistudio.google.com/docs/live-api/duplex" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models: Build real-time, overlapping audio-visual peer experiences with Gemini Live Duplex 1 over WebRTC and WebSockets. (Raw Markdown: https://aistudio.google.com/docs/live-api/duplex.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/live-api/get-started-sdk.md:2026-12-18</id>
+    <title>[Google Gemini · Updated Doc] Get started — Using GenAI SDK (BidiGenerateContent)</title>
+    <link href="https://aistudio.google.com/docs/live-api/get-started-sdk" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Live API): Build real-time Live API applications using the Google GenAI SDK. (Raw Markdown: https://aistudio.google.com/docs/live-api/get-started-sdk.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/live-api/get-started-websocket.md:2026-12-18</id>
+    <title>[Google Gemini · Updated Doc] Get started — Using WebSockets (BidiGenerateContent)</title>
+    <link href="https://aistudio.google.com/docs/live-api/get-started-websocket" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Live API): Build bidirectional Live API applications directly using raw WebSockets. (Raw Markdown: https://aistudio.google.com/docs/live-api/get-started-websocket.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/live-api/live-interactions.md:2026-12-18</id>
+    <title>[Google Gemini · New Doc] Get started — Live Interactions API (WebRTC and WebSocket)</title>
+    <link href="https://aistudio.google.com/docs/live-api/live-interactions" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Live API: Stream real-time audio and video over WebRTC and WebSockets with Gemini Live 1 and Gemini Live Duplex 1 on the Live Interactions API. (Raw Markdown: https://aistudio.google.com/docs/live-api/live-interactions.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/live-api/live-translate.md:2026-12-18</id>
+    <title>[Google Gemini · Updated Doc] Live — Live translate</title>
+    <link href="https://aistudio.google.com/docs/live-api/live-translate" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Perform low-latency, real-time speech-to-speech translation with Live API. (Raw Markdown: https://aistudio.google.com/docs/live-api/live-translate.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/models/gemini-live-1.md:2026-12-18</id>
+    <title>[Google Gemini · New Doc] Gemini Live 1</title>
+    <link href="https://aistudio.google.com/docs/models/gemini-live-1" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models: Learn about Gemini Live 1, our production real-time conversational audio and video model across the Live Interactions API and BidiGenerateContent. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-live-1.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/models/gemini-live-duplex-1.md:2026-12-18</id>
+    <title>[Google Gemini · New Doc] Gemini Live Duplex 1</title>
+    <link href="https://aistudio.google.com/docs/models/gemini-live-duplex-1" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models: Learn about Gemini Live Duplex 1, Google&apos;s full-duplex audio-visual model on the Live Interactions API. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-live-duplex-1.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:google-gemini:https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md:2026-12-18</id>
+    <title>[Google Gemini · Removed Doc] Plans and access — Connect with Gemini interest form</title>
+    <link href="https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Google Gemini llms.txt (Google AI Studio). (Raw Markdown: https://aistudio.google.com/docs/google-ai-ultra-coding-app-interest.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md:2026-12-18</id>
+    <title>[Claude Code · Updated Doc] Claude apps gateway spend limits</title>
+    <link href="https://code.claude.com/docs/en/claude-apps-gateway-spend-limits" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Administration › Setup and access): Cap each developer&apos;s spend through the Claude apps gateway by day, week, or month. Set limits with an Admin API; the gateway enforces them live. (Raw Markdown: https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:openai-codex:https://learn.chatgpt.com/docs/security/daybreak-red-team.md:2026-12-18</id>
+    <title>[OpenAI Codex · New Doc] Get started with Daybreak Red Team</title>
+    <link href="https://learn.chatgpt.com/docs/security/daybreak-red-team" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Security: Plan and run a security scan of one host with Codex. (Raw Markdown: https://learn.chatgpt.com/docs/security/daybreak-red-team.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:vercel-ai-sdk:https://ai-sdk.dev/docs/reference/ai-sdk-core/connect-realtime.md:2026-12-18</id>
+    <title>[Vercel AI SDK · New Doc] experimental_connectRealtime</title>
+    <link href="https://ai-sdk.dev/docs/reference/ai-sdk-core/connect-realtime" rel="alternate" />
+    <updated>2026-12-18T03:20:08.836Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under reference: API reference for experimental_connectRealtime. (Raw Markdown: https://ai-sdk.dev/docs/reference/ai-sdk-core/connect-realtime.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.14</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.14</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.14" rel="alternate" />
+    <updated>2026-12-17T22:59:03Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - 808ed47: refactor(ai): deduplicate provider and tool metadata handling in `toUIMessageChunk` - d4d07c1: perf(ai): decouple runtime schema validation from JSO...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.179.0</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.179.0</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" rel="alternate" />
+    <updated>2026-12-17T22:51:58Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.3</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.180.0-alpha.3</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3" rel="alternate" />
+    <updated>2026-12-17T21:39:44Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.180.0-alpha.3</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:v2.6.0</id>
+    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk 2.6.0</title>
+    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0" rel="alternate" />
+    <updated>2026-12-17T19:00:23Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## New (experimental) - **Events (SEP-3415):** subscribe to server events by polling, push or webhook. (#3209) - **Tasks:** tools can return a task that the client polls. (#2782...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.13</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.13</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.13" rel="alternate" />
+    <updated>2026-12-17T18:55:51Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - 24f345b: Start realtime sessions with an empty configuration when `experimental_connectRealtime` is called without `sessionConfig`. If you send the startup e...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/client@2.6.0</id>
+    <title>[Model Context Protocol (MCP) · SDK Release] typescript-sdk @modelcontextprotocol/client@2.6.0</title>
+    <link href="https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/client%402.6.0" rel="alternate" />
+    <updated>2026-12-17T18:51:10Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Minor Changes - [#3209](https://github.com/modelcontextprotocol/typescript-sdk/pull/3209) [`abf757e`](https://github.com/modelcontextprotocol/typescript-sdk/commit/abf757e99...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.352</id>
+    <title>[Claude Code · SDK Release] claude-code v2.1.352</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352" rel="alternate" />
+    <updated>2026-12-17T18:35:15Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes t...</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/long-decode.md:2026-12-17</id>
     <title>[Google Gemini · Updated Doc] Long decode</title>
@@ -71,419 +479,11 @@
     <summary>New official doc indexed under Resources: 2026-12-17 · Improvement · Studio (Raw Markdown: https://docs.mistral.ai/llms/resources/release-notes/workflows-ga/llms.txt)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.11</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.11</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.11" rel="alternate" />
-    <updated>2026-12-17T16:46:13Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - Updated dependencies [afb8e01] - @ai-sdk/provider@4.0.43 - @ai-sdk/gateway@4.0.173 - @ai-sdk/provider-utils@5.0.95</summary>
-  </entry>
-  <entry>
     <id>urn:ai-docs-index:release:cloudflare/agents:@cloudflare/codemode@0.5.10</id>
     <title>[Cloudflare Agents · SDK Release] agents @cloudflare/codemode@0.5.10</title>
     <link href="https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10" rel="alternate" />
     <updated>2026-12-17T16:33:52Z</updated>
     <category term="sdk_release" label="SDK Release" />
     <summary>### Patch Changes - [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Tha...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:cloudflare/agents:agents@0.37.1</id>
-    <title>[Cloudflare Agents · SDK Release] agents agents@0.37.1</title>
-    <link href="https://github.com/cloudflare/agents/releases/tag/agents%400.37.1" rel="alternate" />
-    <updated>2026-12-17T16:33:49Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - [#4108](https://github.com/cloudflare/agents/pull/4108) [`6a87aad`](https://github.com/cloudflare/agents/commit/6a87aaddaa532d2ce4f2e45ef87ea00c6aed4129) Tha...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:github/github-mcp-server:v2.4.1</id>
-    <title>[GitHub Copilot · SDK Release] github-mcp-server GitHub MCP Server 2.4.1</title>
-    <link href="https://github.com/github/github-mcp-server/releases/tag/v2.4.1" rel="alternate" />
-    <updated>2026-12-17T13:32:37Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## Changelog ## What&apos;s Changed * Add list_code_quality_findings tool to code_quality toolset by @carogalvin in https://github.com/github/github-mcp-server/pull/3564 * Fix PR tri...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.349</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.349</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.349" rel="alternate" />
-    <updated>2026-12-17T05:04:22Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - Updated dependencies [d54e919] - @ai-sdk/gateway@3.0.254</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api.md:2026-12-17</id>
-    <title>[Anthropic · Updated Doc] Overview</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (English › Admin): Claude Tag API (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Bundle plugins</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Manage a Claude Tag Bundle&apos;s plugins (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Bundle repositories</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Manage a Claude Tag Bundle&apos;s repositories (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Microsoft Foundry data handling</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Data handling on Claude in Microsoft Foundry (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Chat and session tags</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Include chat and session tags in a report (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Dynamic workflows</title>
-    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Managed Agents: Dynamic workflows for self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/dynamic-workflows.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/files.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Files API</title>
-    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/files" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Managed Agents: Files API for self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/files.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Sandboxes on runc</title>
-    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Managed Agents: Run sandboxes under runc (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments.md:2026-12-17</id>
-    <title>[Anthropic · New Doc] Scheduled runs</title>
-    <link href="https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Managed Agents: Scheduled deployments for self-hosted Claude Managed Agents (Raw Markdown: https://platform.claude.com/docs/en/managed-agents/self-hosted/scheduled-deployments.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md:2026-12-17</id>
-    <title>[xAI (Grok) · New Doc] Origin</title>
-    <link href="https://docs.grok.com/build/agents-window/agent-sdk/guides/origin" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Agent SDK: Review Origin pull requests and answer comments with an agent that runs on originChannel. (Raw Markdown: https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md:2026-12-17</id>
-    <title>[xAI (Grok) · New Doc] Egress IPs</title>
-    <link href="https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Agent SDK: The public IP addresses that hosted agents connect out from, for allowlists on services you run. (Raw Markdown: https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/grok-bot/single-tenant.md:2026-12-17</id>
-    <title>[xAI (Grok) · New Doc] Teams and enterprises — Single tenant deployment</title>
-    <link href="https://docs.grok.com/grok-bot/single-tenant" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to xAI (Grok) (Grok Bot). (Raw Markdown: https://docs.grok.com/grok-bot/single-tenant.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:openai:https://developers.openai.com/api/docs/guides/fine-tuning-best-practices.md:2026-12-17</id>
-    <title>[OpenAI · Updated Doc] Fine-tuning best practices</title>
-    <link href="https://developers.openai.com/api/docs/guides/fine-tuning-best-practices" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Guides): Compare your fine-tuned model with a replacement. (Raw Markdown: https://developers.openai.com/api/docs/guides/fine-tuning-best-practices.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:openai:https://developers.openai.com/api/docs/guides/graders.md:2026-12-17</id>
-    <title>[OpenAI · Updated Doc] Graders</title>
-    <link href="https://developers.openai.com/api/docs/guides/graders" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Guides): Reuse saved grading criteria in Promptfoo. (Raw Markdown: https://developers.openai.com/api/docs/guides/graders.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:openai:https://developers.openai.com/api/docs/guides/supervised-fine-tuning.md:2026-12-17</id>
-    <title>[OpenAI · Updated Doc] Supervised fine-tuning</title>
-    <link href="https://developers.openai.com/api/docs/guides/supervised-fine-tuning" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Guides): Find and use an existing fine-tuned model. (Raw Markdown: https://developers.openai.com/api/docs/guides/supervised-fine-tuning.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:openai:https://developers.openai.com/api/docs/guides/vision-fine-tuning.md:2026-12-17</id>
-    <title>[OpenAI · Updated Doc] Vision fine-tuning</title>
-    <link href="https://developers.openai.com/api/docs/guides/vision-fine-tuning" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Guides): Check when your fine-tuned vision model shuts down. (Raw Markdown: https://developers.openai.com/api/docs/guides/vision-fine-tuning.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility/index.md:2026-12-17</id>
-    <title>[PydanticAI · New Doc] Engine Compatibility</title>
-    <link href="https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Production › Durable Execution: Which Pydantic AI capabilities and run features each durable execution engine supports, as checked by the durable engine conformance suite. (Raw Markdown: https://pydantic.dev/docs/ai/capabilities/durable_execution/compatibility/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/capabilities/model-from-credentials/index.md:2026-12-17</id>
-    <title>[PydanticAI · New Doc] Model From Credentials</title>
-    <link href="https://pydantic.dev/docs/ai/capabilities/model-from-credentials" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Capabilities › Loop Customization: Pick a Pydantic AI agent&apos;s model from the provider API keys set when a run starts, falling back across them, with the ModelFromCredentials capability. (Raw Markdown: https://pydantic.dev/docs/ai/capabilities/model-from-credentials/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/evals/how-to/pytest/index.md:2026-12-17</id>
-    <title>[PydanticAI · New Doc] Pytest Integration</title>
-    <link href="https://pydantic.dev/docs/ai/evals/how-to/pytest" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Pydantic Evals SDK › How-To Guides: Run a Pydantic Evals dataset from pytest: assert on the report in an ordinary test with your fixtures, or run it from a pytest.mark.eval test. (Raw Markdown: https://pydantic.dev/docs/ai/evals/how-to/pytest/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/guides/web/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Web Chat UI</title>
-    <link href="https://pydantic.dev/docs/ai/guides/web" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Interfaces): Chat with your Pydantic AI agents in a browser using the built-in web chat UI, served from your own Python application or the deprecated clai CLI. (Raw Markdown: https://pydantic.dev/docs/ai/guides/web/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/harness/conversation-search/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Conversation Search</title>
-    <link href="https://pydantic.dev/docs/ai/harness/conversation-search" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Capabilities › Knowledge &amp; Memory): Let a Pydantic AI agent search the conversations saved in a ConversationStore, or runs recorded with Step Persistence, with BM25 ranking. (Raw Markdown: https://pydantic.dev/docs/ai/harness/conversation-search/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/harness/dynamic-workflow/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Dynamic Workflow</title>
-    <link href="https://pydantic.dev/docs/ai/harness/dynamic-workflow" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Capabilities › Reasoning, Planning &amp; Delegation): Let a Pydantic AI orchestrator agent coordinate sub-agents by writing one sandboxed Python script: fan out in parallel, chain, vote, and retry in one tool call. (Raw Markdown: https://pydantic.dev/docs/ai/harness/dynamic-workflow/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/glossary/index.md:2026-12-17</id>
-    <title>[PydanticAI · New Doc] Glossary</title>
-    <link href="https://pydantic.dev/docs/ai/harness/glossary" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Harness SDK: The terms the Pydantic AI Harness and Pax docs use: which ones they expect you to know, and what the others mean. (Raw Markdown: https://pydantic.dev/docs/ai/harness/glossary/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/harness/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Overview</title>
-    <link href="https://pydantic.dev/docs/ai/harness" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Harness SDK): Pydantic AI Harness is the official capability SDK and harness for Pydantic AI: a coding agent, file and shell tools, memory, sub-agents, and context management. (Raw Markdown: https://pydantic.dev/docs/ai/harness/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/render-sandboxes/index.md:2026-12-17</id>
-    <title>[PydanticAI · New Doc] Render Sandboxes</title>
-    <link href="https://pydantic.dev/docs/ai/harness/render-sandboxes" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Capabilities › Workspaces: Run a Pydantic AI agent&apos;s commands and file edits in an isolated Render sandbox instead of on your machine. (Raw Markdown: https://pydantic.dev/docs/ai/harness/render-sandboxes/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/harness/repo-context/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Repo Context</title>
-    <link href="https://pydantic.dev/docs/ai/harness/repo-context" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Capabilities › Knowledge &amp; Memory): Load a repo&apos;s AGENTS.md and CLAUDE.md instruction files into a Pydantic AI agent and inventory its skills, sub-agents, and hooks under .claude or .agents. (Raw Markdown: https://pydantic.dev/docs/ai/harness/repo-context/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/harness/researcher/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Researcher</title>
-    <link href="https://pydantic.dev/docs/ai/harness/researcher" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Harness SDK): Build a web research agent with Pydantic AI Harness: Researcher combines web search, page fetching, and a research sub-agent to answer with cited sources. (Raw Markdown: https://pydantic.dev/docs/ai/harness/researcher/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/harness/subagents/index.md:2026-12-17</id>
-    <title>[PydanticAI · Updated Doc] Sub-agents</title>
-    <link href="https://pydantic.dev/docs/ai/harness/subagents" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Capabilities › Reasoning, Planning &amp; Delegation): Let a Pydantic AI agent delegate tasks to named sub-agents through one delegate_task tool, with per-sub-agent budgets, model choice, and Markdown agent files. (Raw Markdown: https://pydantic.dev/docs/ai/harness/subagents/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:pydantic-ai:https://pydantic.dev/docs/ai/harness/render-sandbox/index.md:2026-12-17</id>
-    <title>[PydanticAI · Removed Doc] Render Sandbox</title>
-    <link href="https://pydantic.dev/docs/ai/harness/render-sandbox" rel="alternate" />
-    <updated>2026-12-17T03:58:49.609Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from PydanticAI llms.txt (Capabilities › Workspaces). (Raw Markdown: https://pydantic.dev/docs/ai/harness/render-sandbox/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.179.0-alpha.5.1</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.179.0-alpha.5.1</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1" rel="alternate" />
-    <updated>2026-12-17T02:05:13Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.179.0-alpha.5.1</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/js-genai:v3.11.1</id>
-    <title>[Google Gemini · SDK Release] js-genai v3.11.1</title>
-    <link href="https://github.com/googleapis/js-genai/releases/tag/v3.11.1" rel="alternate" />
-    <updated>2026-12-16T23:26:49Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [3.11.1](https://github.com/googleapis/js-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * remove unused Live Interactions fields from generated GenAI SDKs ([98b...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:googleapis/python-genai:v3.11.1</id>
-    <title>[Google Gemini · SDK Release] python-genai v3.11.1</title>
-    <link href="https://github.com/googleapis/python-genai/releases/tag/v3.11.1" rel="alternate" />
-    <updated>2026-12-16T23:25:51Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [3.11.1](https://github.com/googleapis/python-genai/compare/v3.11.0...v3.11.1) (2026-12-16) ### Bug Fixes * Remove unused Live Interactions fields from generated GenAI SDKs (...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.351</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.351</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.351" rel="alternate" />
-    <updated>2026-12-16T23:15:14Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## What&apos;s changed - Bug fixes and reliability improvements</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.72.0</id>
-    <title>[OpenAI · SDK Release] openai-python v3.72.0</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.72.0" rel="alternate" />
-    <updated>2026-12-16T22:29:46Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#4426](https://github.c...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.77.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.77.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.77.0" rel="alternate" />
-    <updated>2026-12-16T22:29:24Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [7.77.0](https://github.com/openai/openai-node/compare/v7.76.0...v7.77.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#3294](https://github.com...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:pydantic/pydantic-ai:v2.82.0</id>
-    <title>[PydanticAI · SDK Release] pydantic-ai v2.82.0 (2026-12-16)</title>
-    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0" rel="alternate" />
-    <updated>2026-12-16T21:33:34Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## What&apos;s Changed ### 🚀 Features * Store `InstructionDeltaPart`&apos;s authority as a `source`, with `authority` derived from it by @DouweM in https://github.com/pydantic/pydantic-a...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/add-a-server.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Add a server</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/add-a-server" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Add an MCP server to a tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/add-a-server.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/apply-a-change.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Apply a change</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/apply-a-change" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Apply a change to an MCP tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/apply-a-change.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificate-requirements.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Certificate requirements</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificate-requirements" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel certificate requirements in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificate-requirements.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificates.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Your own certificates</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificates" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Your own certificates for MCP tunnels in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/certificates.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/check-a-tunnel.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Check a tunnel</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/check-a-tunnel" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Check an MCP tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/check-a-tunnel.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/configuration.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Configuration</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/configuration" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel stack configuration in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/configuration.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/correct-a-domain-or-id.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Wrong domain or ID</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/correct-a-domain-or-id" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Wrong MCP tunnel domain or ID in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/correct-a-domain-or-id.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/forward-proxy.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Forward proxy</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/forward-proxy" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Set up a forward proxy for an MCP tunnel in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/forward-proxy.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/limits.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Limits and credentials</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/limits" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel limits and credentials in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/limits.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/maintain.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Expiry and renewal</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/maintain" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: MCP tunnel expiry and renewal in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/maintain.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/manage-your-certificates.md:2026-12-16</id>
-    <title>[Anthropic · New Doc] Your server certificate</title>
-    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/manage-your-certificates" rel="alternate" />
-    <updated>2026-12-16T20:37:42.406Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Add, check, and renew your own MCP tunnel certificates in Claude Enterprise (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/manage-your-certificates.md)</summary>
   </entry>
 </feed>

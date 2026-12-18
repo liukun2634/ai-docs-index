@@ -1,13 +1,13 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-17T17:27:43.882Z",
+  "syncedAt": "2026-12-18T03:20:08.836Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
     "https://developers.openai.com/api/docs/llms.txt"
   ],
-  "docCount": 294,
+  "docCount": 295,
   "docs": [
     {
       "title": "OpenAI Developers",
@@ -371,6 +371,13 @@
       "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history.md",
       "section": "Guides",
       "description": "Give your agents persistent memory and access to past sessions."
+    },
+    {
+      "title": "Check an agent's work with outcomes",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes.md",
+      "section": "Guides",
+      "description": "Define success criteria and let the agent revise its work automatically."
     },
     {
       "title": "Session webhooks",

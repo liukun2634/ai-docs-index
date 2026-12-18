@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-18T03:20:08.836Z",
+  "syncedAt": "2026-12-18T17:09:25.374Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 612,
+  "docCount": 615,
   "docs": [
     {
       "title": "API catalog",
@@ -221,6 +221,13 @@
       "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/jev.md",
       "section": "Agent SDK",
       "description": "Use typed Jev decisions to filter findings, route pull requests, and gate review actions."
+    },
+    {
+      "title": "Linear",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/linear",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md",
+      "section": "Agent SDK",
+      "description": "Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it."
     },
     {
       "title": "Host MCP OAuth",
@@ -721,9 +728,21 @@
       "section": "Grok Build — Cloud and APIs"
     },
     {
+      "title": "Cloud Agents — Environment setup — macOS Cloud Agents",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/macos",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/macos.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
       "title": "Cloud Agents — Capabilities — Agent metadata",
       "url": "https://docs.grok.com/build/agents-window/cloud-agent/metadata",
       "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/metadata.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Cloud Agents — Overview — Mobile development guide",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/mobile-development",
+      "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md",
       "section": "Grok Build — Cloud and APIs"
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T03:20:08.836Z",
+  "generatedAt": "2026-12-18T17:09:25.374Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5850,
+    "totalIndexedDocs": 5923,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
-    "changes7d": 182,
-    "changes30d": 182,
-    "releases7d": 125,
-    "releases30d": 220
+    "changes7d": 257,
+    "changes30d": 257,
+    "releases7d": 133,
+    "releases30d": 221
   },
   "capabilityColumns": [
     {
@@ -92,8 +92,8 @@
           "repo": "openai/openai-python",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v3.72.0",
-          "latestReleaseAt": "2026-12-16T22:29:46Z"
+          "latestVersion": "v3.74.0",
+          "latestReleaseAt": "2026-12-18T17:09:18Z"
         },
         {
           "language": "TypeScript",
@@ -102,8 +102,8 @@
           "repo": "openai/openai-node",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v7.77.0",
-          "latestReleaseAt": "2026-12-16T22:29:24Z"
+          "latestVersion": "v7.78.0",
+          "latestReleaseAt": "2026-12-18T03:39:36Z"
         },
         {
           "language": "Python",
@@ -112,8 +112,8 @@
           "repo": "openai/openai-agents-python",
           "docsUrl": "https://developers.openai.com/api/docs/guides/agents",
           "preferredApi": "Agent / Runner.run(...)",
-          "latestVersion": "v1.0.0-alpha.7",
-          "latestReleaseAt": "2026-12-14T18:53:29Z"
+          "latestVersion": "v0.28.0",
+          "latestReleaseAt": "2026-12-18T17:02:54Z"
         }
       ],
       "deprecatedTraps": [
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 295,
       "docs": [
         {
@@ -1221,7 +1221,7 @@
           "url": "https://developers.openai.com/api/docs/guides/live",
           "mdUrl": "https://developers.openai.com/api/docs/guides/live.md",
           "section": "Guides",
-          "description": "Build with GPT-Live, choose a backend, and connect your first browser voice session."
+          "description": "Connect GPT-Live to a microphone and camera, then delegate tasks to your backend."
         },
         {
           "title": "Migrate to the Responses API",
@@ -2268,6 +2268,50 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/openai-python:v3.74.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.74.0",
+          "title": "openai-python v3.74.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+          "publishedAt": "2026-12-18T17:09:18Z",
+          "summary": "## [3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ..."
+        },
+        {
+          "id": "release:openai/openai-agents-python:v0.28.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-agents-python",
+          "tag": "v0.28.0",
+          "title": "openai-agents-python v0.28.0",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+          "publishedAt": "2026-12-18T17:02:54Z",
+          "summary": "## [0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18) ### Features * add an optional typed A2A client for Python agents ([#6725](htt..."
+        },
+        {
+          "id": "release:openai/openai-node:v7.78.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.78.0",
+          "title": "openai-node v7.78.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
+          "publishedAt": "2026-12-18T03:39:36Z",
+          "summary": "## [7.78.0](https://github.com/openai/openai-node/compare/v7.77.0...v7.78.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#3325](https://github..."
+        },
+        {
+          "id": "release:openai/openai-python:v3.73.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.73.0",
+          "title": "openai-python v3.73.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+          "publishedAt": "2026-12-18T03:37:56Z",
+          "summary": "## [3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#4461](https://gith..."
+        },
+        {
           "id": "release:openai/openai-python:v3.72.0",
           "providerId": "openai",
           "providerName": "OpenAI",
@@ -2288,50 +2332,6 @@
           "url": "https://github.com/openai/openai-node/releases/tag/v7.77.0",
           "publishedAt": "2026-12-16T22:29:24Z",
           "summary": "## [7.77.0](https://github.com/openai/openai-node/compare/v7.76.0...v7.77.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#3294](https://github.com..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.71.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.71.0",
-          "title": "openai-python v3.71.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.71.0",
-          "publishedAt": "2026-12-16T06:52:09Z",
-          "summary": "## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#4431](https://github..."
-        },
-        {
-          "id": "release:openai/openai-node:v7.76.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.76.0",
-          "title": "openai-node v7.76.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.76.0",
-          "publishedAt": "2026-12-16T06:50:40Z",
-          "summary": "## [7.76.0](https://github.com/openai/openai-node/compare/v7.75.0...v7.76.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#3304](https://github.c..."
-        },
-        {
-          "id": "release:openai/openai-node:v7.75.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.75.0",
-          "title": "openai-node v7.75.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.75.0",
-          "publishedAt": "2026-12-16T01:54:13Z",
-          "summary": "## [7.75.0](https://github.com/openai/openai-node/compare/v7.74.1...v7.75.0) (2026-12-16) ### Features * **api:** add gpt-6.3-astra-law to Responses models ([#3283](https://gith..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.70.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.70.0",
-          "title": "openai-python v3.70.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.70.0",
-          "publishedAt": "2026-12-16T01:52:35Z",
-          "summary": "## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16) ### Features * **api:** add agent session budget warning event ([#4427](https://githu..."
         }
       ]
     },
@@ -2463,7 +2463,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 1246,
       "sdkVersions": {
         "python": "2.22.0",
@@ -10387,8 +10387,8 @@
           "repo": "googleapis/python-genai",
           "docsUrl": "https://aistudio.google.com/docs/get-started",
           "preferredApi": "client.interactions.create(...)",
-          "latestVersion": "v3.11.1",
-          "latestReleaseAt": "2026-12-16T23:25:51Z"
+          "latestVersion": "v3.12.0",
+          "latestReleaseAt": "2026-12-18T16:29:31Z"
         },
         {
           "language": "TypeScript",
@@ -10397,8 +10397,8 @@
           "repo": "googleapis/js-genai",
           "docsUrl": "https://aistudio.google.com/docs/get-started",
           "preferredApi": "ai.interactions.create(...)",
-          "latestVersion": "v3.11.1",
-          "latestReleaseAt": "2026-12-16T23:26:49Z"
+          "latestVersion": "v3.12.0",
+          "latestReleaseAt": "2026-12-18T16:29:44Z"
         }
       ],
       "deprecatedTraps": [
@@ -10485,8 +10485,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
-      "indexedDocCount": 421,
+      "syncedAt": "2026-12-18T17:09:25.374Z",
+      "indexedDocCount": 473,
       "docs": [
         {
           "title": "Overview",
@@ -13413,6 +13413,370 @@
           "description": "Access Google AI Studio and manage settings with a Workspace account."
         },
         {
+          "title": "Learn with Google AI Studio",
+          "url": "https://aistudio.google.com/learn",
+          "mdUrl": "https://aistudio.google.com/learn.md",
+          "section": "Learn",
+          "description": "Learn by building with Google AI Studio and the Gemini API. Hands-on guides, prompt tips, and working apps you can open and remix."
+        },
+        {
+          "title": "Agentic video understanding in Gemini: Developer Guide",
+          "url": "https://aistudio.google.com/learn/agentic-video-understanding-with-gemini",
+          "mdUrl": "https://aistudio.google.com/learn/agentic-video-understanding-with-gemini.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Analyzing long-form video in multimodal LLMs with Agentic video understanding in Gemini 3.7 Flash."
+        },
+        {
+          "title": "Build custom web apps by chatting with Gemini",
+          "url": "https://aistudio.google.com/learn/ai-app-builder",
+          "mdUrl": "https://aistudio.google.com/learn/ai-app-builder.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Build custom web apps, games, and tools without code in Google AI Studio. Describe your idea in chat, upload a sketch, or remix a featured app at no cost."
+        },
+        {
+          "title": "AI UI design: 8 ways to make vibe-coded apps look better",
+          "url": "https://aistudio.google.com/learn/ai-ui-design-google-ai-studio",
+          "mdUrl": "https://aistudio.google.com/learn/ai-ui-design-google-ai-studio.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Go from idea to polished web app in minutes. Learn how to combine smart prompting with AI Studio’s built-in UI tools to create beautiful looking apps."
+        },
+        {
+          "title": "Automate PDF processing with the Gemini API",
+          "url": "https://aistudio.google.com/learn/automate-pdf-with-the-gemini-api",
+          "mdUrl": "https://aistudio.google.com/learn/automate-pdf-with-the-gemini-api.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Process document batches, extract typed JSON schemas, and query complex charts at scale using the Google GenAI SDK and the Files API with Gemini models."
+        },
+        {
+          "title": "Build a custom web app to analyze PDFs in Google AI Studio",
+          "url": "https://aistudio.google.com/learn/build-a-custom-app-with-pdf",
+          "mdUrl": "https://aistudio.google.com/learn/build-a-custom-app-with-pdf.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Describe your document tool in natural language and build an interactive web app with Gemini vision to parse invoices, audit contracts, and extract tables."
+        },
+        {
+          "title": "How to build Android apps with Firebase in minutes",
+          "url": "https://aistudio.google.com/learn/build-android-apps",
+          "mdUrl": "https://aistudio.google.com/learn/build-android-apps.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Describe your app in Google AI Studio, connect Firebase, and install it straight from Google Play in minutes."
+        },
+        {
+          "title": "How to build an app from a single mockup or sketch",
+          "url": "https://aistudio.google.com/learn/build-app-from-drawing",
+          "mdUrl": "https://aistudio.google.com/learn/build-app-from-drawing.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Turn your app mockup into functional software with Google AI Studio. Turn ideas and physical drawings into app components without any coding knowledge required."
+        },
+        {
+          "title": "Build apps with Gemini 3.8 Flash",
+          "url": "https://aistudio.google.com/learn/build-apps-with-gemini-3-8-flash",
+          "mdUrl": "https://aistudio.google.com/learn/build-apps-with-gemini-3-8-flash.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Build interactive apps in minutes with Gemini 3.8 Flash in Google AI Studio. Create SVG generators and data dashboards for free. Start building today."
+        },
+        {
+          "title": "How to Build a Custom Text to Speech AI Voice Generator in AI Studio",
+          "url": "https://aistudio.google.com/learn/build-custom-text-to-speech-app",
+          "mdUrl": "https://aistudio.google.com/learn/build-custom-text-to-speech-app.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Create customizable, lifelike AI voices using text to speech in Google AI Studio, powered by the Gemini API."
+        },
+        {
+          "title": "How to build a custom website in 10 minutes",
+          "url": "https://aistudio.google.com/learn/build-website-vibe-code",
+          "mdUrl": "https://aistudio.google.com/learn/build-website-vibe-code.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Turn a mood board into a live website in less than 10 minutes. Use Google AI Studio to vibe-code your vision into a functional site without writing a single line of code."
+        },
+        {
+          "title": "Build with Gemini 4 Argon",
+          "url": "https://aistudio.google.com/learn/build-with-gemini-4-argon",
+          "mdUrl": "https://aistudio.google.com/learn/build-with-gemini-4-argon.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Turn rough ideas, photos, and messy files into working apps, playable 3D worlds, and polished projects with Gemini 4 Argon in Google AI Studio."
+        },
+        {
+          "title": "Build with Google Maps at the speed of thought",
+          "url": "https://aistudio.google.com/learn/build-with-google-maps",
+          "mdUrl": "https://aistudio.google.com/learn/build-with-google-maps.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Build interactive Google Maps apps at the speed of thought. Provision a free-tier Google Maps API key in one click inside AI Studio - zero Cloud Console toil, zero credit card required."
+        },
+        {
+          "title": "Building 3D Games and Procedural Worlds with Gemini 4 Argon",
+          "url": "https://aistudio.google.com/learn/building-3d-games-and-worlds-with-gemini-4-argon",
+          "mdUrl": "https://aistudio.google.com/learn/building-3d-games-and-worlds-with-gemini-4-argon.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Practical workflow guide for building complex Three.js games, WebGPU shaders, and Headless Blender pipelines with Gemini 4 Argon using /grill-me, /goal, subagents, and adversarial critics."
+        },
+        {
+          "title": "Claim monthly Gemini API credits directly in Google AI Studio",
+          "url": "https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio",
+          "mdUrl": "https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Google AI Pro and Ultra plans include monthly Gemini API credits. Claim and link them in one guided flow inside AI Studio, with nothing to set up elsewhere."
+        },
+        {
+          "title": "How to use Deep Research with the Gemini API",
+          "url": "https://aistudio.google.com/learn/deep-research-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/deep-research-developer-guide.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Learn how to use the Gemini Deep Research Agent to plan, search, and synthesize long-horizon research tasks."
+        },
+        {
+          "title": "Gemini 3.5 Flash Developer Guide",
+          "url": "https://aistudio.google.com/learn/developer-guide-gemini-3-5-flash",
+          "mdUrl": "https://aistudio.google.com/learn/developer-guide-gemini-3-5-flash.md",
+          "section": "Learn — Developer & model guides",
+          "description": "A developer guide covering improvements, API changes, and migration guidance for Gemini 3.5 Flash - our most intelligent Flash model for agentic execution, coding, and long-horizon tasks at scale."
+        },
+        {
+          "title": "Dynamic tool retrieval in the Gemini API",
+          "url": "https://aistudio.google.com/learn/dynamic-tool-retrieval-gemini-api",
+          "mdUrl": "https://aistudio.google.com/learn/dynamic-tool-retrieval-gemini-api.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Load tool parameter schemas on demand in the Gemini API using built-in defer_loading or a custom client-side registry powered by Gemini Decision 2."
+        },
+        {
+          "title": "How Garry Tan runs an autonomous software factory with Gemini 4",
+          "url": "https://aistudio.google.com/learn/garry-tan-autonomous-software-factory-gemini-4",
+          "mdUrl": "https://aistudio.google.com/learn/garry-tan-autonomous-software-factory-gemini-4.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Garry Tan uses Gemini 4 Neon and Gemini 4 Carbon to run an autonomous software factory that ships hundreds of pull requests a week across 12 codebases, with AI models that write, review, and audit each other's code."
+        },
+        {
+          "title": "Gemini 3.5 Transcribe: Developer Guide",
+          "url": "https://aistudio.google.com/learn/gemini-3-5-transcribe-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-3-5-transcribe-developer-guide.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Gemini 3.5 Transcribe brings precise, intelligent speech-to-text for voice-first applications."
+        },
+        {
+          "title": "Gemini 3.7 Flash: Developer Guide",
+          "url": "https://aistudio.google.com/learn/gemini-3-7-flash-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-3-7-flash-developer-guide.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Built for developers, Gemini 3.7 Flash is our most intelligent workhorse model yet for coding and agents."
+        },
+        {
+          "title": "Gemini 3.8 Flash TTS: Developer Guide",
+          "url": "https://aistudio.google.com/learn/gemini-3-8-flash-tts-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-3-8-flash-tts-developer-guide.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Learn how to direct speech with Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS using voice design, inline vocal tags, emotions, and two-speaker dialogue."
+        },
+        {
+          "title": "Gemini 4 Argon: Developer Guide",
+          "url": "https://aistudio.google.com/learn/gemini-4-argon-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-4-argon-developer-guide.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Developer guide for our frontier model, Gemini 4 Argon. What is new and tips and tricks to get the most out of the model."
+        },
+        {
+          "title": "Gemini 4 Argon Builders Showcase",
+          "url": "https://aistudio.google.com/learn/gemini-4-argon-showcase",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-4-argon-showcase.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Play and remix 14 interactive 3D games, GPU physics simulations, and Gemini Managed Agent starter apps built with Gemini 4 Argon in Google AI Studio."
+        },
+        {
+          "title": "Gemini 4 Carbon: Developer Guide",
+          "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Developer guide for Gemini 4 Carbon: choosing a Gemini 4 model, API updates, Managed Agents, and practical workflow tips."
+        },
+        {
+          "title": "Explore apps built with Gemini 4 Carbon",
+          "url": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-showcase.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Play and customize games, spatial simulations, and agents built with Gemini 4 Carbon in Google AI Studio."
+        },
+        {
+          "title": "Using Gemini API skills with coding agents",
+          "url": "https://aistudio.google.com/learn/gemini-api-skills",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-api-skills.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Gemini API skills are reusable directory bundles that give coding agents current SDK instructions, migration guides, and executable helper scripts."
+        },
+        {
+          "title": "How to prompt Gemini 3.1's text to speech model",
+          "url": "https://aistudio.google.com/learn/gemini-tts-prompt-guide-with-tags",
+          "mdUrl": "https://aistudio.google.com/learn/gemini-tts-prompt-guide-with-tags.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Learn how to prompt Gemini 3.1's new text to speech model for precise audio performance."
+        },
+        {
+          "title": "Getting started with Computer Use in Gemini",
+          "url": "https://aistudio.google.com/learn/getting-started-with-computer-use",
+          "mdUrl": "https://aistudio.google.com/learn/getting-started-with-computer-use.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Learn how Computer Use in the Gemini API works, launch your first browser or Android agent, and explore supported Gemini models."
+        },
+        {
+          "title": "Getting started with the Gemini Decisions API",
+          "url": "https://aistudio.google.com/learn/getting-started-with-gemini-decisions-api",
+          "mdUrl": "https://aistudio.google.com/learn/getting-started-with-gemini-decisions-api.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Fast, calibrated yes/no, choice, and rubric scoring over text, images, audio, video, and PDFs with zero output tokens."
+        },
+        {
+          "title": "Get Started with OpenClaw and Gemini",
+          "url": "https://aistudio.google.com/learn/getting-started-with-open-claw-and-gemini",
+          "mdUrl": "https://aistudio.google.com/learn/getting-started-with-open-claw-and-gemini.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Five commands to install OpenClaw 2.0, connect Google Gemini, and start chatting with built-in Google Search grounding in under 60 seconds."
+        },
+        {
+          "title": "Introducing the Gemini API CLI",
+          "url": "https://aistudio.google.com/learn/introducing-the-gemini-api-cli",
+          "mdUrl": "https://aistudio.google.com/learn/introducing-the-gemini-api-cli.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "A fast terminal playground for developers and deterministic execution rails for coding agents."
+        },
+        {
+          "title": "Gemini API Managed Agents Update",
+          "url": "https://aistudio.google.com/learn/managed-agents-updated-harness-files-credentials",
+          "mdUrl": "https://aistudio.google.com/learn/managed-agents-updated-harness-files-credentials.md",
+          "section": "Learn — Developer & model guides",
+          "description": "antigravity-preview-09-2026 brings the Antigravity Coding Agent's tools and behavior to the Gemini API, alongside a new Files API and Credentials API."
+        },
+        {
+          "title": "Multimodal RAG with the Gemini API File Search Tool",
+          "url": "https://aistudio.google.com/learn/multimodal-rag-file-search",
+          "mdUrl": "https://aistudio.google.com/learn/multimodal-rag-file-search.md",
+          "section": "Learn — Developer & model guides",
+          "description": "A developer guide to creating stores, uploading documents and images, querying with grounded generation, and retrieving image citations using the Gemini API File Search tool."
+        },
+        {
+          "title": "Nano Banana 3: Developer guide",
+          "url": "https://aistudio.google.com/learn/nano-banana-3-developer-guide",
+          "mdUrl": "https://aistudio.google.com/learn/nano-banana-3-developer-guide.md",
+          "section": "Learn — Developer & model guides",
+          "description": "Generate native RGBA transparency, pixel-registered layers, editable SVG, 8K imagery, pixel-locked hard masks, and dense visual perception from one API."
+        },
+        {
+          "title": "Computer use with Gemini and Cua Driver",
+          "url": "https://aistudio.google.com/learn/partner-cua-computer-use-gemini",
+          "mdUrl": "https://aistudio.google.com/learn/partner-cua-computer-use-gemini.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Build a Gemini agent that operates real desktop apps in the background while you keep typing, using Antigravity MCP or the Interactions API."
+        },
+        {
+          "title": "Using LiteLLM with the Gemini API",
+          "url": "https://aistudio.google.com/learn/partner-litellm-gemini-api",
+          "mdUrl": "https://aistudio.google.com/learn/partner-litellm-gemini-api.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Run every app you build on Gemini through one LiteLLM gateway. Give each app its own key and budget, track spend, and scale smoothly as your traffic grows."
+        },
+        {
+          "title": "Rebuilding the Gemini API docs for agents",
+          "url": "https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents",
+          "mdUrl": "https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "How we rebuilt the Gemini API docs in Google AI Studio for coding agents, what live traffic taught us about how agents read documentation, and what to consider for your own site."
+        },
+        {
+          "title": "How to remix a starter template in Google AI Studio",
+          "url": "https://aistudio.google.com/learn/starter-templates",
+          "mdUrl": "https://aistudio.google.com/learn/starter-templates.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Learn how to pick a working template in Google AI Studio, customize it with a prompt, and make it your own."
+        },
+        {
+          "title": "Sync your AI Studio apps with GitHub",
+          "url": "https://aistudio.google.com/learn/sync-your-ai-studio-apps-with-github",
+          "mdUrl": "https://aistudio.google.com/learn/sync-your-ai-studio-apps-with-github.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Connect a GitHub repository to Google AI Studio and push or pull commits to keep your app and repository in sync."
+        },
+        {
+          "title": "Build a beautiful personal blog",
+          "url": "https://aistudio.google.com/learn/templates-personal-blog",
+          "mdUrl": "https://aistudio.google.com/learn/templates-personal-blog.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Transform an elegant template into your own creative space with article views, custom galleries, and your chosen typography."
+        },
+        {
+          "title": "Text to Speech AI Voice Generator",
+          "url": "https://aistudio.google.com/learn/text-to-speech",
+          "mdUrl": "https://aistudio.google.com/learn/text-to-speech.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Generate text to speech with Google AI Studio. Create expressive voiceovers with 2,000+ voices in 130 languages, powered by the Gemini API."
+        },
+        {
+          "title": "Chat with any PDF document using Gemini in Google AI Studio",
+          "url": "https://aistudio.google.com/learn/unlock-pdf-insights-gemini",
+          "mdUrl": "https://aistudio.google.com/learn/unlock-pdf-insights-gemini.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Upload PDFs up to 1,000 pages or 50 MB in Google AI Studio to summarize reports, query charts and tables with native vision, and extract clean JSON."
+        },
+        {
+          "title": "Use Your Google AI Plan Credits in AI Studio",
+          "url": "https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio",
+          "mdUrl": "https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Google AI Pro and Ultra subscriptions include monthly Google Cloud credits you can spend on the Gemini API. See what your plan includes and connect it in AI Studio."
+        },
+        {
+          "title": "Start building with Google AI Ultra in your coding agent",
+          "url": "https://aistudio.google.com/learn/use-google-ai-ultra-in-coding-tools",
+          "mdUrl": "https://aistudio.google.com/learn/use-google-ai-ultra-in-coding-tools.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Connect your personal Google AI Ultra plan to try Gemini 4 models directly inside eligible coding tools and agents during this fixed 30-day pilot."
+        },
+        {
+          "title": "Promptable Visual Perception with Nano Banana 3",
+          "url": "https://aistudio.google.com/learn/visual-perception-with-nano-banana-3",
+          "mdUrl": "https://aistudio.google.com/learn/visual-perception-with-nano-banana-3.md",
+          "section": "Learn — Developer & model guides",
+          "description": "How unifying image generation and computer vision inside a single multimodal model unlocks natural-language control over segmentation, depth prediction, and 3D surface normals estimation."
+        },
+        {
+          "title": "What is the Gemini API CLI? (and when to use it)",
+          "url": "https://aistudio.google.com/learn/what-is-the-gemini-api-cli",
+          "mdUrl": "https://aistudio.google.com/learn/what-is-the-gemini-api-cli.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "Discover why the Gemini API CLI is not another coding agent, but an essential media tool for agents that saves 85% of tokens and executes 2x faster."
+        },
+        {
+          "title": "What is vibe coding?",
+          "url": "https://aistudio.google.com/learn/what-is-vibe-coding",
+          "mdUrl": "https://aistudio.google.com/learn/what-is-vibe-coding.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "What is vibe coding? Learn how to turn natural-language prompts into real React and TypeScript apps, websites, and games in Google AI Studio at no cost."
+        },
+        {
+          "title": "XR Blocks in AI Studio: Turn Ideas into Extended Reality (XR) with Gemini",
+          "url": "https://aistudio.google.com/learn/xr-blocks-in-ai-studio",
+          "mdUrl": "https://aistudio.google.com/learn/xr-blocks-in-ai-studio.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Design 3D scenes, imagine spatial interactions, and create physics-aware Android XR experiences from a single prompt with the latest Gemini models."
+        },
+        {
+          "title": "Explore interactive XR apps built in Google AI Studio",
+          "url": "https://aistudio.google.com/learn/xr-blocks-showcase",
+          "mdUrl": "https://aistudio.google.com/learn/xr-blocks-showcase.md",
+          "section": "Learn — Interactive showcases & templates",
+          "description": "Play and customize all eight XR Blocks spatial 3D, hand-tracking, and hologram apps built in Google AI Studio."
+        },
+        {
+          "title": "YC x Google DeepMind Startups Day: Building for the AGI Era",
+          "url": "https://aistudio.google.com/learn/yc-gdm-startups-day-building-agi-era",
+          "mdUrl": "https://aistudio.google.com/learn/yc-gdm-startups-day-building-agi-era.md",
+          "section": "Learn — Agents, CLI & ecosystem",
+          "description": "YC x Google DeepMind Startups Day: Building in the AGI Era."
+        },
+        {
+          "title": "Summarize YouTube videos with AI in Google AI Studio",
+          "url": "https://aistudio.google.com/learn/youtube-video-summarizer",
+          "mdUrl": "https://aistudio.google.com/learn/youtube-video-summarizer.md",
+          "section": "Learn — Using Google AI Studio",
+          "description": "Summarize public YouTube videos in Google AI Studio or with the Gemini API. Extract key takeaways, chapter outlines, and inspect on-screen slides and code."
+        },
+        {
           "title": "Full documentation corpus (llms-full.txt)",
           "url": "https://aistudio.google.com/llms-full.txt",
           "mdUrl": "https://aistudio.google.com/llms-full.txt",
@@ -13435,6 +13799,28 @@
         }
       ],
       "recentReleases": [
+        {
+          "id": "release:googleapis/js-genai:v3.12.0",
+          "providerId": "google-gemini",
+          "providerName": "Google Gemini",
+          "repo": "googleapis/js-genai",
+          "tag": "v3.12.0",
+          "title": "js-genai v3.12.0",
+          "url": "https://github.com/googleapis/js-genai/releases/tag/v3.12.0",
+          "publishedAt": "2026-12-18T16:29:44Z",
+          "summary": "## [3.12.0](https://github.com/googleapis/js-genai/compare/v3.11.1...v3.12.0) (2026-12-18) ### Features * **interactions:** update sdk model enum ([a2f143d](https://github.com/g..."
+        },
+        {
+          "id": "release:googleapis/python-genai:v3.12.0",
+          "providerId": "google-gemini",
+          "providerName": "Google Gemini",
+          "repo": "googleapis/python-genai",
+          "tag": "v3.12.0",
+          "title": "python-genai v3.12.0",
+          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.12.0",
+          "publishedAt": "2026-12-18T16:29:31Z",
+          "summary": "## [3.12.0](https://github.com/googleapis/python-genai/compare/v3.11.1...v3.12.0) (2026-12-18) ### Features * **interactions:** Update sdk model enum ([63b31ea](https://github.c..."
+        },
         {
           "id": "release:googleapis/js-genai:v3.11.1",
           "providerId": "google-gemini",
@@ -13478,28 +13864,6 @@
           "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
           "publishedAt": "2026-12-16T17:06:52Z",
           "summary": "## [3.11.0](https://github.com/googleapis/python-genai/compare/v3.10.0...v3.11.0) (2026-12-16) ### Features * Expose \"auto\" video processing mode in Interactions API SDKs ([db47..."
-        },
-        {
-          "id": "release:googleapis/js-genai:v3.10.0",
-          "providerId": "google-gemini",
-          "providerName": "Google Gemini",
-          "repo": "googleapis/js-genai",
-          "tag": "v3.10.0",
-          "title": "js-genai v3.10.0",
-          "url": "https://github.com/googleapis/js-genai/releases/tag/v3.10.0",
-          "publishedAt": "2026-12-15T20:20:24Z",
-          "summary": "## [3.10.0](https://github.com/googleapis/js-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * add MediaProcessing.AUTO enum value for video processing ([d8639c0](http..."
-        },
-        {
-          "id": "release:googleapis/python-genai:v3.10.0",
-          "providerId": "google-gemini",
-          "providerName": "Google Gemini",
-          "repo": "googleapis/python-genai",
-          "tag": "v3.10.0",
-          "title": "python-genai v3.10.0",
-          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.10.0",
-          "publishedAt": "2026-12-15T20:16:26Z",
-          "summary": "## [3.10.0](https://github.com/googleapis/python-genai/compare/v3.9.0...v3.10.0) (2026-12-15) ### Features * Add MediaProcessing.AUTO enum value for video processing ([db47898](..."
         }
       ]
     },
@@ -13611,7 +13975,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -13720,7 +14084,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -13909,8 +14273,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
-      "indexedDocCount": 612,
+      "syncedAt": "2026-12-18T17:09:25.374Z",
+      "indexedDocCount": 615,
       "docs": [
         {
           "title": "API catalog",
@@ -14125,6 +14489,13 @@
           "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/jev.md",
           "section": "Agent SDK",
           "description": "Use typed Jev decisions to filter findings, route pull requests, and gate review actions."
+        },
+        {
+          "title": "Linear",
+          "url": "https://docs.grok.com/build/agents-window/agent-sdk/guides/linear",
+          "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md",
+          "section": "Agent SDK",
+          "description": "Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it."
         },
         {
           "title": "Host MCP OAuth",
@@ -14625,9 +14996,21 @@
           "section": "Grok Build — Cloud and APIs"
         },
         {
+          "title": "Cloud Agents — Environment setup — macOS Cloud Agents",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/macos",
+          "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/macos.md",
+          "section": "Grok Build — Cloud and APIs"
+        },
+        {
           "title": "Cloud Agents — Capabilities — Agent metadata",
           "url": "https://docs.grok.com/build/agents-window/cloud-agent/metadata",
           "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/metadata.md",
+          "section": "Grok Build — Cloud and APIs"
+        },
+        {
+          "title": "Cloud Agents — Overview — Mobile development guide",
+          "url": "https://docs.grok.com/build/agents-window/cloud-agent/mobile-development",
+          "mdUrl": "https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md",
           "section": "Grok Build — Cloud and APIs"
         },
         {
@@ -17844,8 +18227,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
-      "indexedDocCount": 816,
+      "syncedAt": "2026-12-18T17:09:25.374Z",
+      "indexedDocCount": 834,
       "docs": [
         {
           "title": "API reference",
@@ -20512,6 +20895,27 @@
           "section": "Resources"
         },
         {
+          "title": "Spending limits in the Admin Panel",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-11-12-spending-limits-in-admin-panel",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-11-12-spending-limits-in-admin-panel/llms.txt",
+          "section": "Resources",
+          "description": "2026-11-12 · What's new · Major release, Studio, API"
+        },
+        {
+          "title": "Responses API in Public Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-11-13-responses-api-public-preview",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-11-13-responses-api-public-preview/llms.txt",
+          "section": "Resources",
+          "description": "2026-11-13 · What's new · Major release, API"
+        },
+        {
+          "title": "Unified Search in Vibe Work",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-11-17-unified-search-in-vibe-work",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-11-17-unified-search-in-vibe-work/llms.txt",
+          "section": "Resources",
+          "description": "2026-11-17 · What's new · Major release, Vibe Work"
+        },
+        {
           "title": "Vibe Desktop: Work and Code in one app",
           "url": "https://docs.mistral.ai/resources/release-notes/2026-11-17-vibe-desktop",
           "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-11-17-vibe-desktop/llms.txt",
@@ -20519,11 +20923,116 @@
           "description": "2026-11-17 · What's new · Vibe Work, Vibe Code"
         },
         {
+          "title": "DataSync in Private Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-11-30-datasync-private-preview",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-11-30-datasync-private-preview/llms.txt",
+          "section": "Resources",
+          "description": "2026-11-30 · What's new · Studio"
+        },
+        {
+          "title": "Mistral Multimodal Embed (Clipstral) released",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-11-30-mistral-multimodal-embed-clipstral-release",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-11-30-mistral-multimodal-embed-clipstral-release/llms.txt",
+          "section": "Resources",
+          "description": "2026-11-30 · What's new · Major release, Models"
+        },
+        {
+          "title": "Output marking and Content Credentials",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-02-output-marking-and-content-credentials",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-02-output-marking-and-content-credentials/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-02 · What's new · Major release, API, Studio, Vibe Work"
+        },
+        {
+          "title": "Z.ai GLM 5.4 available on Mistral Cloud and the API",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-02-zai-glm-5-4-release",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-02-zai-glm-5-4-release/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-02 · What's new · Major release, Models, API"
+        },
+        {
+          "title": "Mistral Crash Dynamics (Crashtral) early preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-03-mistral-crash-dynamics-crashtral-early-preview",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-03-mistral-crash-dynamics-crashtral-early-preview/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-03 · What's new · Major release, Models"
+        },
+        {
           "title": "Workflows SDK v4",
           "url": "https://docs.mistral.ai/resources/release-notes/2026-12-03-workflows-sdk-v4",
           "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-03-workflows-sdk-v4/llms.txt",
           "section": "Resources",
           "description": "2026-12-03 · What's new · Studio"
+        },
+        {
+          "title": "Knowledge in Studio",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-07-knowledge-in-studio-public-preview",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-07-knowledge-in-studio-public-preview/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-07 · What's new · Major release, Studio"
+        },
+        {
+          "title": "Vibe CLI 3.1.4 to 3.2.1",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-07-vibe-cli-3-2-updates",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-07-vibe-cli-3-2-updates/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-07 · Improvement · Vibe Code"
+        },
+        {
+          "title": "Search Toolkit: workflow-based ingestion",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-08-search-toolkit-workflow-ingestion",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-08-search-toolkit-workflow-ingestion/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-08 · Improvement · Studio"
+        },
+        {
+          "title": "Agents SDK v1.2",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-09-agents-sdk-v1-2",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-09-agents-sdk-v1-2/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-09 · Improvement · Studio, API"
+        },
+        {
+          "title": "Vibe Desktop on Linux",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-10-vibe-desktop-on-linux",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-10-vibe-desktop-on-linux/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-10 · What's new · Major release, Vibe Work, Vibe Code"
+        },
+        {
+          "title": "Connectors: workspace scoping rollout and Marketplace submissions",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-14-connectors-workspace-scoping-and-marketplace",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-14-connectors-workspace-scoping-and-marketplace/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-14 · Improvement · Studio, Vibe Work"
+        },
+        {
+          "title": "Vibe security plugin for Vibe Desktop",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-15-vibe-security-plugin-for-vibe-desktop",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-15-vibe-security-plugin-for-vibe-desktop/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-15 · What's new · Vibe Code"
+        },
+        {
+          "title": "Evaluation SDK updates (0.11.3 to 0.12.0)",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-16-evaluation-sdk-0-12-0",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-16-evaluation-sdk-0-12-0/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-16 · Improvement · Studio"
+        },
+        {
+          "title": "Triggers: signal running workflows and pause or resume triggers",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-16-triggers-signaling-and-activation",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-16-triggers-signaling-and-activation/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-16 · Improvement · Studio"
+        },
+        {
+          "title": "Mistral 5 Nano and Mistral 5 Flash in Public Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-17 · What's new · Major release, Models, API"
         },
         {
           "title": "Release notes",
@@ -23741,7 +24250,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -26311,7 +26820,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 241,
       "docs": [
         {
@@ -27656,7 +28165,7 @@
           "url": "https://code.claude.com/docs/en/pr-steward-troubleshooting",
           "mdUrl": "https://code.claude.com/docs/en/pr-steward-troubleshooting.md",
           "section": "Getting started › Overview",
-          "description": "Fix a PR Steward that didn't start, stopped, or paused on a GitHub pull request, and resolve the messages that an Owner sees while setting it up"
+          "description": "Fix a PR Steward that didn't start, stopped, or paused on a GitHub pull request, and resolve the messages that you see while setting it up"
         },
         {
           "title": "PR Steward",
@@ -28095,8 +28604,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.179.0",
-          "latestReleaseAt": "2026-12-17T22:51:58Z"
+          "latestVersion": "rust-v0.180.0-alpha.5",
+          "latestReleaseAt": "2026-12-18T04:19:12Z"
         },
         {
           "language": "TypeScript",
@@ -28190,7 +28699,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 221,
       "docs": [
         {
@@ -29740,6 +30249,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.5",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.5",
+          "title": "codex 0.180.0-alpha.5",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+          "publishedAt": "2026-12-18T04:19:12Z",
+          "summary": "Release 0.180.0-alpha.5"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.4",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.4",
+          "title": "codex 0.180.0-alpha.4",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+          "publishedAt": "2026-12-18T04:07:15Z",
+          "summary": "Release 0.180.0-alpha.4"
+        },
+        {
           "id": "release:openai/codex:rust-v0.179.0",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -29782,28 +30313,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
           "publishedAt": "2026-12-17T02:05:13Z",
           "summary": "Release 0.179.0-alpha.5.1"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.2",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.2",
-          "title": "codex 0.180.0-alpha.2",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
-          "publishedAt": "2026-12-16T04:53:59Z",
-          "summary": "Release 0.180.0-alpha.2"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.179.0-alpha.5",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.179.0-alpha.5",
-          "title": "codex 0.179.0-alpha.5",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
-          "publishedAt": "2026-12-16T02:26:00Z",
-          "summary": "Release 0.179.0-alpha.5"
         }
       ]
     },
@@ -29937,7 +30446,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 563,
       "docs": [
         {
@@ -34044,7 +34553,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -34155,7 +34664,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 469,
       "docs": [
         {
@@ -37536,8 +38045,8 @@
           "releaseTagPrefix": "1.",
           "docsUrl": "https://docs.langchain.com/oss/python/langgraph/quickstart",
           "preferredApi": "StateGraph / @entrypoint + @task Functional API",
-          "latestVersion": "1.3.4",
-          "latestReleaseAt": "2026-12-16T17:53:02Z"
+          "latestVersion": "1.3.5",
+          "latestReleaseAt": "2026-12-18T16:12:26Z"
         },
         {
           "language": "TypeScript",
@@ -37635,7 +38144,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -37899,6 +38408,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:langchain-ai/langgraph:1.3.5",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraph",
+          "tag": "1.3.5",
+          "title": "langgraph langgraph==1.3.5",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+          "publishedAt": "2026-12-18T16:12:26Z",
+          "summary": "Changes since 1.3.4 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)"
+        },
+        {
+          "id": "release:langchain-ai/langgraph:prebuilt==1.2.0",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraph",
+          "tag": "prebuilt==1.2.0",
+          "title": "langgraph langgraph-prebuilt==1.2.0",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+          "publishedAt": "2026-12-18T16:06:58Z",
+          "summary": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * releas..."
+        },
+        {
           "id": "release:langchain-ai/langgraph:1.3.4",
           "providerId": "langgraph",
           "providerName": "LangGraph",
@@ -37941,28 +38472,6 @@
           "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.2",
           "publishedAt": "2026-12-15T02:03:54Z",
           "summary": "### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-api@1..."
-        },
-        {
-          "id": "release:langchain-ai/langgraphjs:@langchain/react@2.1.1",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraphjs",
-          "tag": "@langchain/react@2.1.1",
-          "title": "langgraphjs @langchain/react@2.1.1",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.1.1",
-          "publishedAt": "2026-12-15T02:03:51Z",
-          "summary": "### Patch Changes - Updated dependencies [[`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdcfb0c63d6b)]: - @langchain/langgraph-sdk@1..."
-        },
-        {
-          "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-api@1.10.2",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraphjs",
-          "tag": "@langchain/langgraph-api@1.10.2",
-          "title": "langgraphjs @langchain/langgraph-api@1.10.2",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-api%401.10.2",
-          "publishedAt": "2026-12-15T02:03:48Z",
-          "summary": "### Patch Changes - [#3602](https://github.com/langchain-ai/langgraphjs/pull/3602) [`cf5894b`](https://github.com/langchain-ai/langgraphjs/commit/cf5894b7ce658891f83fb0ca9ecacdc..."
         }
       ]
     },
@@ -38076,7 +38585,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 409,
       "docs": [
         {
@@ -40999,7 +41508,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-18T03:20:08.836Z",
+      "syncedAt": "2026-12-18T17:09:25.374Z",
       "indexedDocCount": 148,
       "docs": [
         {

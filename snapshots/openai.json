@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-18T03:20:08.836Z",
+  "syncedAt": "2026-12-18T17:09:25.374Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -1020,7 +1020,7 @@
       "url": "https://developers.openai.com/api/docs/guides/live",
       "mdUrl": "https://developers.openai.com/api/docs/guides/live.md",
       "section": "Guides",
-      "description": "Build with GPT-Live, choose a backend, and connect your first browser voice session."
+      "description": "Connect GPT-Live to a microphone and camera, then delegate tasks to your backend."
     },
     {
       "title": "Migrate to the Responses API",
@@ -2067,6 +2067,50 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-python:v3.74.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.74.0",
+      "title": "openai-python v3.74.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+      "publishedAt": "2026-12-18T17:09:18Z",
+      "summary": "## [3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ..."
+    },
+    {
+      "id": "release:openai/openai-agents-python:v0.28.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.28.0",
+      "title": "openai-agents-python v0.28.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "publishedAt": "2026-12-18T17:02:54Z",
+      "summary": "## [0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18) ### Features * add an optional typed A2A client for Python agents ([#6725](htt..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.78.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.78.0",
+      "title": "openai-node v7.78.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
+      "publishedAt": "2026-12-18T03:39:36Z",
+      "summary": "## [7.78.0](https://github.com/openai/openai-node/compare/v7.77.0...v7.78.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#3325](https://github..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.73.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.73.0",
+      "title": "openai-python v3.73.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
+      "publishedAt": "2026-12-18T03:37:56Z",
+      "summary": "## [3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#4461](https://gith..."
+    },
+    {
       "id": "release:openai/openai-python:v3.72.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2408,17 +2452,6 @@
       "summary": "## [7.67.0](https://github.com/openai/openai-node/compare/v7.66.0...v7.67.0) (2026-12-01) ### Features * **api:** add health alert rules and notification retrieval ([#3216](http..."
     },
     {
-      "id": "release:openai/openai-python:v3.62.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.62.0",
-      "title": "openai-python v3.62.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.0",
-      "publishedAt": "2026-12-01T22:57:00Z",
-      "summary": "## [3.62.0](https://github.com/openai/openai-python/compare/v3.61.0...v3.62.0) (2026-12-01) ### Features * **api:** add health alert rules and notification retrieval ([#4355](ht..."
-    },
-    {
       "id": "release:openai/openai-agents-python:v0.26.2",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2428,17 +2461,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
       "publishedAt": "2026-12-01T18:40:44Z",
       "summary": "## Special thanks Thanks to **Luca Franco** for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. [Original report](h..."
-    },
-    {
-      "id": "release:openai/openai-python:v3.61.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.61.0",
-      "title": "openai-python v3.61.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
-      "publishedAt": "2026-11-30T21:21:41Z",
-      "summary": "## [3.61.0](https://github.com/openai/openai-python/compare/v3.60.0...v3.61.0) (2026-11-30) ### Features * **api:** deprecate Evals and saved prompt references ([#4351](https://..."
     },
     {
       "id": "release:openai/openai-node:v7.66.0",
@@ -2472,17 +2494,6 @@
       "url": "https://github.com/openai/openai-node/releases/tag/v7.65.0",
       "publishedAt": "2026-11-26T07:09:43Z",
       "summary": "## [7.65.0](https://github.com/openai/openai-node/compare/v7.64.0...v7.65.0) (2026-11-26) ### Features * **api:** add spend alerts and response compaction fields ([#3196](https:..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.64.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.64.0",
-      "title": "openai-node v7.64.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.64.0",
-      "publishedAt": "2026-11-24T19:18:54Z",
-      "summary": "## [7.64.0](https://github.com/openai/openai-node/compare/v7.63.0...v7.64.0) (2026-11-24) ### Features * **api:** add healthcare model IDs for Responses ([#3188](https://github...."
     },
     {
       "id": "release:openai/openai-agents-python:v0.26.0",
@@ -2549,17 +2560,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7",
       "publishedAt": "2026-11-08T07:05:11Z",
       "summary": "# Agents SDK v0.24.0-alpha.7 ## Highlights - **Use Classic workflows alongside native execution.** Import the retained v0 runtime through `agents.classic`. This alpha also chang..."
-    },
-    {
-      "id": "release:openai/openai-agents-python:v0.24.0-alpha.6",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-agents-python",
-      "tag": "v0.24.0-alpha.6",
-      "title": "openai-agents-python Agents SDK v0.24.0-alpha.6",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.6",
-      "publishedAt": "2026-11-03T16:44:27Z",
-      "summary": "# Install the preview Use standard CPython 3.10–3.14 in a virtual environment. These wheels include the native runtime; no Rust toolchain or source build is needed. This preview..."
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-18T17:09:25.374Z",
+  "syncedAt": "2026-12-19T03:13:47.380Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
     "https://developers.openai.com/api/docs/llms.txt"
   ],
-  "docCount": 295,
+  "docCount": 298,
   "docs": [
     {
       "title": "OpenAI Developers",
@@ -322,6 +322,27 @@
       "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/overview.md",
       "section": "Guides",
       "description": "Build durable cloud agents with a managed Codex harness."
+    },
+    {
+      "title": "CI diagnosis agent",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis.md",
+      "section": "Guides",
+      "description": "Find the cause of a failed GitHub Actions run and decide what to check next."
+    },
+    {
+      "title": "Code review agent",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review.md",
+      "section": "Guides",
+      "description": "Catch regressions in a pull request before you merge."
+    },
+    {
+      "title": "Security review agent",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review.md",
+      "section": "Guides",
+      "description": "Find security regressions introduced or exposed by a pull request."
     },
     {
       "title": "Agents API quickstart",
@@ -2067,6 +2088,28 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-python:v3.74.1",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.74.1",
+      "title": "openai-python v3.74.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+      "publishedAt": "2026-12-18T21:48:54Z",
+      "summary": "## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18) ### Performance Improvements * avoid copying growing text while draining Responses st..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.79.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.79.0",
+      "title": "openai-node v7.79.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
+      "publishedAt": "2026-12-18T17:14:03Z",
+      "summary": "## [7.79.0](https://github.com/openai/openai-node/compare/v7.78.0...v7.79.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ([..."
+    },
+    {
       "id": "release:openai/openai-python:v3.74.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2430,17 +2473,6 @@
       "summary": "## [7.68.0](https://github.com/openai/openai-node/compare/v7.67.0...v7.68.0) (2026-12-02) ### Features * **api:** allow disabling noise reduction in Realtime sessions ([#3222](h..."
     },
     {
-      "id": "release:openai/openai-python:v3.62.1",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.62.1",
-      "title": "openai-python v3.62.1",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.1",
-      "publishedAt": "2026-12-02T01:22:18Z",
-      "summary": "## [3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02) ### Chores * upgrade ty to 1.0.0 ([#4356](https://github.com/openai/openai-python/iss..."
-    },
-    {
       "id": "release:openai/openai-node:v7.67.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2483,17 +2515,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
       "publishedAt": "2026-11-30T18:53:08Z",
       "summary": "## [0.26.1](https://github.com/openai/openai-agents-python/compare/v0.26.0...v0.26.1) (2026-11-30) ### Bug Fixes * **deps:** update httpx2 requirement from >=2.16.0 to >=2.16.2 ..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.65.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.65.0",
-      "title": "openai-node v7.65.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.65.0",
-      "publishedAt": "2026-11-26T07:09:43Z",
-      "summary": "## [7.65.0](https://github.com/openai/openai-node/compare/v7.64.0...v7.65.0) (2026-11-26) ### Features * **api:** add spend alerts and response compaction fields ([#3196](https:..."
     },
     {
       "id": "release:openai/openai-agents-python:v0.26.0",

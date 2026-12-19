@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-18T17:09:25.374Z",
+  "syncedAt": "2026-12-19T03:13:47.380Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1246,
+  "docCount": 1257,
   "docs": [
     {
       "title": "Additional resources",
@@ -5510,10 +5510,67 @@
       "description": "Streaming messages"
     },
     {
-      "title": "Structured outputs",
+      "title": "Overview",
       "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md",
-      "section": "English › Messages"
+      "section": "English › Messages",
+      "description": "Structured outputs"
+    },
+    {
+      "title": "Classify content",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classify-content",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/classify-content.md",
+      "section": "English › Messages",
+      "description": "Classifying content with structured outputs"
+    },
+    {
+      "title": "With strict tool use",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md",
+      "section": "English › Messages",
+      "description": "Combining JSON outputs and strict tool use"
+    },
+    {
+      "title": "Extract data",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/extract-data.md",
+      "section": "English › Messages",
+      "description": "Extracting data with structured outputs"
+    },
+    {
+      "title": "Format API responses",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses.md",
+      "section": "English › Messages",
+      "description": "Formatting API responses with structured outputs"
+    },
+    {
+      "title": "Raw JSON schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema.md",
+      "section": "English › Messages",
+      "description": "Using a raw JSON schema for structured outputs"
+    },
+    {
+      "title": "Schema rules",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/schema-rules.md",
+      "section": "English › Messages",
+      "description": "Structured outputs schema rules"
+    },
+    {
+      "title": "SDK helpers",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/sdk-helpers.md",
+      "section": "English › Messages",
+      "description": "Structured outputs SDK helpers"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Troubleshooting structured outputs"
     },
     {
       "title": "Task budgets (beta)",
@@ -6368,6 +6425,27 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/ip-allowlist.md",
       "section": "English › Admin",
       "description": "IP allowlisting"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts.md",
+      "section": "English › Admin",
+      "description": "Linked cloud accounts"
+    },
+    {
+      "title": "Setup",
+      "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/setup.md",
+      "section": "English › Admin",
+      "description": "Link a cloud account"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/linked-cloud-accounts/troubleshooting.md",
+      "section": "English › Admin",
+      "description": "Linked cloud accounts troubleshooting"
     },
     {
       "title": "Microsoft Foundry data handling",
@@ -7821,17 +7899,39 @@
     }
   ],
   "sdkVersions": {
-    "python": "2.22.0",
-    "typescript": "1.22.0",
-    "go": "2.24.0",
-    "java": "3.24.0",
-    "ruby": "2.22.0",
-    "csharp": "13.22.0",
-    "php": "1.22.0",
-    "rust": "0.2.0",
-    "cli": "2.21.0"
+    "python": "2.23.0",
+    "typescript": "1.23.0",
+    "go": "2.25.0",
+    "java": "3.25.0",
+    "ruby": "2.23.0",
+    "csharp": "13.23.0",
+    "php": "1.23.0",
+    "rust": "0.3.0",
+    "cli": "2.22.0"
   },
   "releases": [
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.23.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "sdk-v1.23.0",
+      "title": "anthropic-sdk-typescript sdk-v1.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
+      "publishedAt": "2026-12-18T18:43:18Z",
+      "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.23.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.23.0",
+      "title": "anthropic-sdk-python v2.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "publishedAt": "2026-12-18T18:43:12Z",
+      "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api..."
+    },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.2",
       "providerId": "anthropic",
@@ -8020,17 +8120,6 @@
       "summary": "### Features * support importing package.json from each package"
     },
     {
-      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.19.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "sdk-v1.19.0",
-      "title": "anthropic-sdk-typescript sdk-v1.19.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.19.0",
-      "publishedAt": "2026-12-09T18:49:25Z",
-      "summary": "### Features * **api:** add async tools and Managed Agents custom tool policies Adds `status` on tool results, the `wait_20261101` tool and `capabilities.async_tools`. Managed A..."
-    },
-    {
       "id": "release:anthropics/anthropic-sdk-python:v2.19.0",
       "providerId": "anthropic",
       "providerName": "Anthropic",
@@ -8150,17 +8239,6 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0",
       "publishedAt": "2026-11-16T16:47:17Z",
       "summary": "### Features * **api:** add source and error codes to the RBAC Role read endpoints * **api:** add Update Bundle, which sets a Claude Tag Bundle's instructions, and return instru..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-python:v2.8.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "tag": "v2.8.0",
-      "title": "anthropic-sdk-python v2.8.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
-      "publishedAt": "2026-11-10T16:32:58Z",
-      "summary": "### Features * **api:** add Claude Tag metrics to the analytics summaries and users reports * **api:** add reply_mode to Claude Tag Slack channel settings ### Bug Fixes * **bedr..."
     }
   ]
 }

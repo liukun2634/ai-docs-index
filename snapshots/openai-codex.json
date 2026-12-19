@@ -1,7 +1,7 @@
 {
   "providerId": "openai-codex",
   "providerName": "OpenAI Codex",
-  "syncedAt": "2026-12-18T17:09:25.374Z",
+  "syncedAt": "2026-12-19T03:13:47.380Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/codex/llms.txt"
@@ -797,7 +797,7 @@
       "url": "https://learn.chatgpt.com/docs/features/skydive",
       "mdUrl": "https://learn.chatgpt.com/docs/features/skydive.md",
       "section": "Features",
-      "description": "Control your Mac by voice and steer ChatGPT as it works."
+      "description": "Control your Mac or Windows PC by voice and steer ChatGPT as it works."
     },
     {
       "title": "ChatGPT Voice",
@@ -1555,6 +1555,28 @@
   ],
   "releases": [
     {
+      "id": "release:openai/codex:rust-v0.180.0-alpha.8",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.180.0-alpha.8",
+      "title": "codex 0.180.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "publishedAt": "2026-12-18T22:17:00Z",
+      "summary": "Release 0.180.0-alpha.8"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.180.0-alpha.7",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.180.0-alpha.7",
+      "title": "codex 0.180.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "publishedAt": "2026-12-18T17:34:19Z",
+      "summary": "Release 0.180.0-alpha.7"
+    },
+    {
       "id": "release:openai/codex:rust-v0.180.0-alpha.5",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
@@ -1676,17 +1698,6 @@
       "summary": "Release 0.179.0-alpha.3"
     },
     {
-      "id": "release:openai/codex:rust-v0.178.0-alpha.5.2",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.178.0-alpha.5.2",
-      "title": "codex 0.178.0-alpha.5.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
-      "publishedAt": "2026-12-15T03:44:50Z",
-      "summary": "Release 0.178.0-alpha.5.2"
-    },
-    {
       "id": "release:openai/codex:rust-v0.179.0-alpha.2",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
@@ -1707,17 +1718,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
       "publishedAt": "2026-12-14T20:04:22Z",
       "summary": "Release 0.178.0-alpha.7"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.178.0-alpha.6",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.178.0-alpha.6",
-      "title": "codex 0.178.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
-      "publishedAt": "2026-12-14T17:36:06Z",
-      "summary": "Release 0.178.0-alpha.6"
     }
   ]
 }

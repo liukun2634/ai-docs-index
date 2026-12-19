@@ -1,85 +1,85 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-18T17:09:25.374Z",
+  "syncedAt": "2026-12-19T03:13:47.380Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
   ],
-  "docCount": 241,
+  "docCount": 249,
   "docs": [
     {
-      "title": "German (230 pages)",
+      "title": "German (238 pages)",
       "url": "https://code.claude.com/docs/_llms/de.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Erste Schritte, Mit Claude Code entwickeln, Plugins, Administration, Konfiguration, Referenz, Agent SDK, Ressourcen."
     },
     {
-      "title": "Spanish (230 pages)",
+      "title": "Spanish (238 pages)",
       "url": "https://code.claude.com/docs/_llms/es.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Primeros pasos, Crea con Claude Code, Plugins, Administración, Configuración, Referencia, Agent SDK, Recursos."
     },
     {
-      "title": "French (230 pages)",
+      "title": "French (238 pages)",
       "url": "https://code.claude.com/docs/_llms/fr.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Premiers pas, Développer avec Claude Code, Plugins, Administration, Configuration, Référence, SDK Agent, Ressources."
     },
     {
-      "title": "Indonesian (230 pages)",
+      "title": "Indonesian (238 pages)",
       "url": "https://code.claude.com/docs/_llms/id.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Memulai, Membangun dengan Claude Code, Plugin, Administrasi, Konfigurasi, Referensi, Agent SDK, Sumber Daya."
     },
     {
-      "title": "Italian (230 pages)",
+      "title": "Italian (238 pages)",
       "url": "https://code.claude.com/docs/_llms/it.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Per iniziare, Crea con Claude Code, Plugin, Amministrazione, Configurazione, Riferimento, Agent SDK, Risorse."
     },
     {
-      "title": "Japanese (230 pages)",
+      "title": "Japanese (238 pages)",
       "url": "https://code.claude.com/docs/_llms/jp.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "はじめに, Claude Code で構築, プラグイン, 管理, 設定, リファレンス, Agent SDK, リソース."
     },
     {
-      "title": "Korean (230 pages)",
+      "title": "Korean (238 pages)",
       "url": "https://code.claude.com/docs/_llms/ko.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "시작하기, Claude Code로 만들기, 플러그인, 관리, 구성, 레퍼런스, Agent SDK, 리소스."
     },
     {
-      "title": "Brazilian Portuguese (230 pages)",
+      "title": "Brazilian Portuguese (238 pages)",
       "url": "https://code.claude.com/docs/_llms/pt-br.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos."
     },
     {
-      "title": "Russian (230 pages)",
+      "title": "Russian (238 pages)",
       "url": "https://code.claude.com/docs/_llms/ru.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы."
     },
     {
-      "title": "Simplified Chinese (230 pages)",
+      "title": "Simplified Chinese (238 pages)",
       "url": "https://code.claude.com/docs/_llms/zh-cn.txt",
       "mdUrl": null,
       "section": "Indexes",
       "description": "快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源."
     },
     {
-      "title": "Traditional Chinese (230 pages)",
+      "title": "Traditional Chinese (238 pages)",
       "url": "https://code.claude.com/docs/_llms/zh-tw.txt",
       "mdUrl": null,
       "section": "Indexes",
@@ -1458,6 +1458,62 @@
       "description": "Learn about Claude Code's security safeguards and best practices for safe usage."
     },
     {
+      "title": "Credentials for the self-hosted Agent Proxy",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md",
+      "section": "Configuration › Settings",
+      "description": "Keep credential values on the self-hosted Agent Proxy's side with secret references, and give the proxy its own AWS or Google Cloud identity."
+    },
+    {
+      "title": "What the self-hosted Agent Proxy sends to Anthropic",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-data",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-data.md",
+      "section": "Configuration › Settings",
+      "description": "See what a self-hosted Agent Proxy sends to Anthropic: request checks, API calls, and relayed GitHub traffic, and how to keep values out."
+    },
+    {
+      "title": "Deploy the self-hosted Agent Proxy to production",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md",
+      "section": "Configuration › Settings",
+      "description": "Check how runners register through the self-hosted Agent Proxy, plan for open paths and GitHub limits, and run the proxy in a Kubernetes pod."
+    },
+    {
+      "title": "Request hooks and redaction for the self-hosted Agent Proxy",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks.md",
+      "section": "Configuration › Settings",
+      "description": "Write a request hook for the self-hosted Agent Proxy, redact header and query values in the proxy's checks, or strip headers from requests."
+    },
+    {
+      "title": "Self-hosted Agent Proxy reference",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-reference.md",
+      "section": "Configuration › Settings",
+      "description": "Reference for the self-hosted Agent Proxy: settings, files, service setup, ports, and network."
+    },
+    {
+      "title": "Set up the self-hosted Agent Proxy",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md",
+      "section": "Configuration › Settings",
+      "description": "Set up a self-hosted Agent Proxy on a Linux VM, place its key, and point your self-hosted runners at it."
+    },
+    {
+      "title": "Update and troubleshoot the self-hosted Agent Proxy",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md",
+      "section": "Configuration › Settings",
+      "description": "Update or roll back the self-hosted Agent Proxy, respond to a leaked key or exposed machine, and look up the errors the proxy shows."
+    },
+    {
+      "title": "Self-hosted Agent Proxy",
+      "url": "https://code.claude.com/docs/en/self-hosted-agent-proxy",
+      "mdUrl": "https://code.claude.com/docs/en/self-hosted-agent-proxy.md",
+      "section": "Configuration › Settings",
+      "description": "Understand the self-hosted Agent Proxy for self-hosted sessions: how requests flow through it, where credentials come from, and its main limits."
+    },
+    {
       "title": "Customize sessions in self-hosted environments",
       "url": "https://code.claude.com/docs/en/self-hosted-environments-configuration",
       "mdUrl": "https://code.claude.com/docs/en/self-hosted-environments-configuration.md",
@@ -1698,6 +1754,17 @@
   ],
   "releases": [
     {
+      "id": "release:anthropics/claude-code:v2.1.353",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.353",
+      "title": "claude-code v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "publishedAt": "2026-12-18T20:34:55Z",
+      "summary": "## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when backgro..."
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.352",
       "providerId": "claude-code",
       "providerName": "Claude Code",
@@ -1850,17 +1917,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
       "publishedAt": "2026-12-03T00:17:36Z",
       "summary": "## What's changed - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans - Added Tab completion for `/model`, `/eff..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.334",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.334",
-      "title": "claude-code v2.1.334",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "publishedAt": "2026-12-01T22:12:28Z",
-      "summary": "## What's changed - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#9..."
     }
   ]
 }

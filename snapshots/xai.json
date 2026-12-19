@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-18T17:09:25.374Z",
+  "syncedAt": "2026-12-19T03:13:47.380Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 615,
+  "docCount": 625,
   "docs": [
     {
       "title": "API catalog",
@@ -1901,6 +1901,66 @@
       "title": "Origin — Browse",
       "url": "https://docs.grok.com/build/agents-window/origin/browse",
       "mdUrl": "https://docs.grok.com/build/agents-window/origin/browse.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Caching and outputs",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/caching-and-outputs",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/caching-and-outputs.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Choosing jobs",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/choosing-jobs",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/choosing-jobs.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Config reference",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/config-reference",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/config-reference.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Get started",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/getting-started",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/getting-started.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Inside a job",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/job-environment",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/job-environment.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Limits",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/limits",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/limits.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Network access",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/network-access",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/network-access.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Cloud credentials (OIDC)",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/oidc",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/oidc.md",
+      "section": "Grok Build — Cloud and APIs"
+    },
+    {
+      "title": "Origin — CI — Results and reruns",
+      "url": "https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns",
+      "mdUrl": "https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns.md",
       "section": "Grok Build — Cloud and APIs"
     },
     {

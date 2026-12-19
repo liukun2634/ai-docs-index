@@ -1,7 +1,7 @@
 {
   "providerId": "mcp",
   "providerName": "Model Context Protocol (MCP)",
-  "syncedAt": "2026-12-18T17:09:25.374Z",
+  "syncedAt": "2026-12-19T03:13:47.380Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://modelcontextprotocol.io/llms.txt"
@@ -2390,6 +2390,17 @@
   ],
   "releases": [
     {
+      "id": "release:modelcontextprotocol/python-sdk:v2.4.0",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.4.0",
+      "title": "python-sdk v2.4.0",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "publishedAt": "2026-12-18T23:33:21Z",
+      "summary": "Version 2.4.0 adds four major features: - **A new OAuth client.** Pass `auth=` to `Client`, and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, backg..."
+    },
+    {
       "id": "release:modelcontextprotocol/typescript-sdk:v2.6.0",
       "providerId": "mcp",
       "providerName": "Model Context Protocol (MCP)",
@@ -2707,17 +2718,6 @@
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0a3",
       "publishedAt": "2026-06-26T08:42:18Z",
       "summary": "Third v2 alpha. Pre-releases are opt-in only; `pip install mcp` still resolves to the stable 1.x line. ```bash pip install mcp==2.0.0a3 # or uv add \"mcp==2.0.0a3\" ``` See the [m..."
-    },
-    {
-      "id": "release:modelcontextprotocol/python-sdk:v2.0.0a2",
-      "providerId": "mcp",
-      "providerName": "Model Context Protocol (MCP)",
-      "repo": "modelcontextprotocol/python-sdk",
-      "tag": "v2.0.0a2",
-      "title": "python-sdk v2.0.0a2",
-      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0a2",
-      "publishedAt": "2026-06-16T21:55:31Z",
-      "summary": "Second v2 alpha. Pre-releases are opt-in only; `pip install mcp` still resolves to the stable 1.x line. ```bash pip install mcp==2.0.0a2 # or uv add \"mcp==2.0.0a2\" ``` See the [..."
     }
   ]
 }

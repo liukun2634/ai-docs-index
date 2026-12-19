@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T03:13:47.380Z",
+  "generatedAt": "2026-12-19T16:17:36.307Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5955,
+    "totalIndexedDocs": 5961,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 126,
-    "releases30d": 220
+    "releases7d": 125,
+    "releases30d": 221
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 298,
       "docs": [
         {
@@ -2484,7 +2484,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 1257,
       "sdkVersions": {
         "python": "2.23.0",
@@ -10584,7 +10584,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 473,
       "docs": [
         {
@@ -14074,7 +14074,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14183,7 +14183,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -14372,7 +14372,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 625,
       "docs": [
         {
@@ -18386,7 +18386,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 834,
       "docs": [
         {
@@ -24409,7 +24409,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -26799,10 +26799,10 @@
           "providerName": "Model Context Protocol (MCP)",
           "repo": "modelcontextprotocol/python-sdk",
           "tag": "v2.4.0",
-          "title": "python-sdk v2.4.0",
+          "title": "python-sdk v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
           "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
           "publishedAt": "2026-12-18T23:33:21Z",
-          "summary": "Version 2.4.0 adds four major features: - **A new OAuth client.** Pass `auth=` to `Client`, and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, backg..."
+          "summary": "## 🔐 New OAuth client, Skills, extensions API, and middleware `mcp` 2.4.0 introduces a batteries-included OAuth client (`mcp.client.oauth`), provisional Agent Skills support, p..."
         },
         {
           "id": "release:modelcontextprotocol/typescript-sdk:v2.6.0",
@@ -26979,7 +26979,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -28914,7 +28914,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 221,
       "docs": [
         {
@@ -30661,8 +30661,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
-      "indexedDocCount": 563,
+      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "indexedDocCount": 564,
       "docs": [
         {
           "title": "Extension Host",
@@ -31218,7 +31218,7 @@
           "description": "Find, adapt, and create Agent Skills in VS Code for reusable workflows with supported agents."
         },
         {
-          "title": "Auto Model Selection and Routing",
+          "title": "Automatic Model Selection and Routing",
           "url": "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection",
           "mdUrl": "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection.md",
           "section": "Documentation › AI in VS Code",
@@ -31253,11 +31253,11 @@
           "description": "Reuse and configure agent hooks for personal and shared workflows in VS Code."
         },
         {
-          "title": "Choose and Configure Models",
+          "title": "Change and Configure Models",
           "url": "https://code.visualstudio.com/docs/agent-customization/language-models",
           "mdUrl": "https://code.visualstudio.com/docs/agent-customization/language-models.md",
           "section": "Documentation › AI in VS Code",
-          "description": "Choose and configure language models for chat, inline editing, and utility tasks in VS Code."
+          "description": "Configure language models for chat, inline editing, and utility tasks in VS Code."
         },
         {
           "title": "Add and Use MCP Servers",
@@ -31428,11 +31428,11 @@
           "description": "Validate a web app with AI browser tools in VS Code, reproduce a defect, and verify the fix."
         },
         {
-          "title": "Compare and Choose Models",
+          "title": "Choose a Model for Your Task",
           "url": "https://code.visualstudio.com/docs/agents/guides/choose-a-model",
           "mdUrl": "https://code.visualstudio.com/docs/agents/guides/choose-a-model.md",
           "section": "Documentation › AI in VS Code",
-          "description": "Decide when to use Copilot Fusion, Auto, or an individual model, and compare models on coding tasks to balance quality, time, and cost."
+          "description": "Choose an AI model for coding tasks in VS Code. Balance quality, speed, and AI credit usage."
         },
         {
           "title": "Context Engineering Workflow",
@@ -31453,7 +31453,7 @@
           "url": "https://code.visualstudio.com/docs/agents/guides/explore-a-codebase",
           "mdUrl": "https://code.visualstudio.com/docs/agents/guides/explore-a-codebase.md",
           "section": "Documentation › AI in VS Code",
-          "description": "Explore a codebase with an agent in VS Code, inspect how a feature works, and evaluate trade-offs before editing code."
+          "description": "Explore a codebase with an agent in VS Code, trace a feature, and evaluate trade-offs before editing code."
         },
         {
           "title": "Debug and Fix a Bug",
@@ -31495,7 +31495,7 @@
           "url": "https://code.visualstudio.com/docs/agents/guides/overview",
           "mdUrl": "https://code.visualstudio.com/docs/agents/guides/overview.md",
           "section": "Documentation › AI in VS Code",
-          "description": "Find agent tutorials, guides, and answers to common AI workflow questions for VS Code, from a first app to testing and project tasks."
+          "description": "Find agent tutorials, guides, and answers to common AI workflow questions in VS Code."
         },
         {
           "title": "Run Parallel Tasks",
@@ -31538,6 +31538,13 @@
           "mdUrl": "https://code.visualstudio.com/docs/agents/guides/test-driven-development-guide.md",
           "section": "Documentation › AI in VS Code",
           "description": "Practice test-driven development with AI in VS Code, using failing tests and review checkpoints."
+        },
+        {
+          "title": "Work with AI in a Large Codebase",
+          "url": "https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases",
+          "mdUrl": "https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases.md",
+          "section": "Documentation › AI in VS Code",
+          "description": "Prepare a large codebase for AI in VS Code, then scope, implement, and validate focused changes."
         },
         {
           "title": "Overview",
@@ -34768,7 +34775,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -34879,7 +34886,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 469,
       "docs": [
         {
@@ -38359,7 +38366,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -38715,8 +38722,8 @@
           "releaseTagPrefix": "v",
           "docsUrl": "https://pydantic.dev/docs/ai",
           "preferredApi": "Agent('provider:model', deps_type=..., output_type=...)",
-          "latestVersion": "v2.82.0",
-          "latestReleaseAt": "2026-12-16T21:33:34Z"
+          "latestVersion": "v2.83.0",
+          "latestReleaseAt": "2026-12-19T13:25:09Z"
         },
         {
           "language": "Python",
@@ -38726,8 +38733,8 @@
           "releaseTagPrefix": "v",
           "docsUrl": "https://pydantic.dev/docs/ai/evals/evals",
           "preferredApi": "Dataset(cases=[...]).evaluate_sync(task_fn)",
-          "latestVersion": "v2.82.0",
-          "latestReleaseAt": "2026-12-16T21:33:34Z"
+          "latestVersion": "v2.83.0",
+          "latestReleaseAt": "2026-12-19T13:25:09Z"
         }
       ],
       "deprecatedTraps": [
@@ -38800,8 +38807,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
-      "indexedDocCount": 409,
+      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "indexedDocCount": 414,
       "docs": [
         {
           "title": "anthropic",
@@ -38837,6 +38844,12 @@
           "title": "cerebras",
           "url": "https://pydantic.dev/docs/ai/api/models/cerebras",
           "mdUrl": "https://pydantic.dev/docs/ai/api/models/cerebras/index.md",
+          "section": "API Reference › pydantic_ai"
+        },
+        {
+          "title": "claude_agent",
+          "url": "https://pydantic.dev/docs/ai/api/models/claude_agent",
+          "mdUrl": "https://pydantic.dev/docs/ai/api/models/claude_agent/index.md",
           "section": "API Reference › pydantic_ai"
         },
         {
@@ -39302,6 +39315,12 @@
           "section": "API Reference › pydantic_ai"
         },
         {
+          "title": "transcription",
+          "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/transcription",
+          "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/transcription/index.md",
+          "section": "API Reference › pydantic_ai"
+        },
+        {
           "title": "usage",
           "url": "https://pydantic.dev/docs/ai/api/pydantic-ai/usage",
           "mdUrl": "https://pydantic.dev/docs/ai/api/pydantic-ai/usage/index.md",
@@ -39428,13 +39447,6 @@
           "description": "Which Pydantic AI capabilities and run features each durable execution engine supports, as checked by the durable engine conformance suite."
         },
         {
-          "title": "DBOS",
-          "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos",
-          "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos/index.md",
-          "section": "Production › Durable Execution",
-          "description": "Make Pydantic AI agents durable with DBOS, checkpointing model requests and MCP calls to Postgres or SQLite so a workflow resumes from its last completed step."
-        },
-        {
           "title": "Hatchet",
           "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/hatchet",
           "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/hatchet/index.md",
@@ -39449,25 +39461,11 @@
           "description": "Add durable execution to Pydantic AI agents so runs survive crashes, restarts and API failures, using Temporal, DBOS, Prefect, Restate, Hatchet or another engine."
         },
         {
-          "title": "Prefect",
-          "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect",
-          "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect/index.md",
-          "section": "Production › Durable Execution",
-          "description": "Make Pydantic AI agents durable with Prefect, running model requests and tool calls as cached, retryable tasks in a flow you can deploy and run on a schedule."
-        },
-        {
           "title": "Restate",
           "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/restate",
           "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/restate/index.md",
           "section": "Production › Durable Execution",
           "description": "Make Pydantic AI agents durable with Restate, journaling model calls and tool steps so a crashed agent replays and resumes, via the Restate SDK's RestateAgent."
-        },
-        {
-          "title": "Temporal",
-          "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal",
-          "mdUrl": "https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal/index.md",
-          "section": "Production › Durable Execution",
-          "description": "Make Pydantic AI agents durable with Temporal, running model requests and tool calls as activities so agents recover from crashes and resume long-running work."
         },
         {
           "title": "File Understanding",
@@ -40264,6 +40262,13 @@
           "description": "Unit test Pydantic AI agents with pytest by swapping in TestModel or FunctionModel via Agent.override, for fast, deterministic tests with no real LLM calls."
         },
         {
+          "title": "Transcription",
+          "url": "https://pydantic.dev/docs/ai/guides/transcription",
+          "mdUrl": "https://pydantic.dev/docs/ai/guides/transcription/index.md",
+          "section": "Models & Providers",
+          "description": "Transcribe recorded speech to text with Pydantic AI's Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, and OpenAI-compatible providers."
+        },
+        {
           "title": "Web Chat UI",
           "url": "https://pydantic.dev/docs/ai/guides/web",
           "mdUrl": "https://pydantic.dev/docs/ai/guides/web/index.md",
@@ -40297,6 +40302,13 @@
           "mdUrl": "https://pydantic.dev/docs/ai/harness/advisor/index.md",
           "section": "Capabilities › Reasoning, Planning & Delegation",
           "description": "Let a Pydantic AI agent consult a second, often stronger model mid-run, via the provider-native advisor tool on Anthropic or OpenRouter, or a local fallback."
+        },
+        {
+          "title": "Agent37 Sandbox",
+          "url": "https://pydantic.dev/docs/ai/harness/agent37-sandbox",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/agent37-sandbox/index.md",
+          "section": "Capabilities › Workspaces",
+          "description": "Run a Pydantic AI agent's shell commands and file operations in a persistent Agent37 instance."
         },
         {
           "title": "Announce Current Time",
@@ -40465,6 +40477,13 @@
           "mdUrl": "https://pydantic.dev/docs/ai/harness/daytona-sandbox/index.md",
           "section": "Capabilities › Workspaces",
           "description": "Run a Pydantic AI agent's commands and file edits in an isolated Daytona cloud sandbox instead of on your machine."
+        },
+        {
+          "title": "DBOS",
+          "url": "https://pydantic.dev/docs/ai/harness/dbos",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/dbos/index.md",
+          "section": "Production › Durable Execution",
+          "description": "Make Pydantic AI agents durable with DBOS, checkpointing model requests and MCP calls to Postgres or SQLite so a workflow resumes from its last completed step."
         },
         {
           "title": "Deny Unanswered",
@@ -40768,6 +40787,13 @@
           "description": "Connect a Pydantic AI agent to PostHog's hosted MCP server to query product analytics and manage feature flags, experiments, and dashboards."
         },
         {
+          "title": "Prefect",
+          "url": "https://pydantic.dev/docs/ai/harness/prefect",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/prefect/index.md",
+          "section": "Production › Durable Execution",
+          "description": "Make Pydantic AI agents durable with Prefect, running model requests and tool calls as cached, retryable tasks in a flow you can deploy and run on a schedule."
+        },
+        {
           "title": "Prompt Injection Defender",
           "url": "https://pydantic.dev/docs/ai/harness/prompt-injection-defender",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/prompt-injection-defender/index.md",
@@ -40943,6 +40969,13 @@
           "description": "Re-inject reminders into a long Pydantic AI agent run on a cadence or condition to counter instruction fade, without breaking the prompt cache."
         },
         {
+          "title": "Temporal",
+          "url": "https://pydantic.dev/docs/ai/harness/temporal",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/temporal/index.md",
+          "section": "Production › Durable Execution",
+          "description": "Make Pydantic AI agents durable with Temporal, running model requests and tool calls as activities so agents recover from crashes and resume long-running work."
+        },
+        {
           "title": "Timers",
           "url": "https://pydantic.dev/docs/ai/harness/timers",
           "mdUrl": "https://pydantic.dev/docs/ai/harness/timers/index.md",
@@ -41095,6 +41128,13 @@
           "mdUrl": "https://pydantic.dev/docs/ai/models/cerebras/index.md",
           "section": "Models & Providers",
           "description": "Use models hosted on Cerebras with Pydantic AI: install the cerebras optional group, set your API key, and configure the Cerebras provider for your agents."
+        },
+        {
+          "title": "Claude Agent",
+          "url": "https://pydantic.dev/docs/ai/models/claude-agent",
+          "mdUrl": "https://pydantic.dev/docs/ai/models/claude-agent/index.md",
+          "section": "Models & Providers",
+          "description": "Use your logged-in Claude account, on any Claude subscription that includes Claude Code, with Pydantic AI through the Claude Agent SDK, instead of a pay-per-token API key."
         },
         {
           "title": "Cloudflare Workers AI",
@@ -41553,6 +41593,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:pydantic/pydantic-ai:v2.83.0",
+          "providerId": "pydantic-ai",
+          "providerName": "PydanticAI",
+          "repo": "pydantic/pydantic-ai",
+          "tag": "v2.83.0",
+          "title": "pydantic-ai v2.83.0 (2026-12-19)",
+          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+          "publishedAt": "2026-12-19T13:25:09Z",
+          "summary": "## What's Changed ### 🚀 Features * Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in https://github.com/pydantic/pydant..."
+        },
+        {
           "id": "release:pydantic/pydantic-ai:v2.82.0",
           "providerId": "pydantic-ai",
           "providerName": "PydanticAI",
@@ -41606,17 +41657,6 @@
           "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
           "publishedAt": "2026-12-04T21:37:44Z",
           "summary": "## What's Changed ### 🚀 Features * Add `FileSystem(max_media_bytes=)` to set the largest image, PDF or video `read_file` returns as the file itself by @DouweM in https://github..."
-        },
-        {
-          "id": "release:pydantic/pydantic-ai:v2.78.0",
-          "providerId": "pydantic-ai",
-          "providerName": "PydanticAI",
-          "repo": "pydantic/pydantic-ai",
-          "tag": "v2.78.0",
-          "title": "pydantic-ai v2.78.0 (2026-12-02)",
-          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0",
-          "publishedAt": "2026-12-02T16:07:21Z",
-          "summary": "## What's Changed ### ⚠️ Compatibility Notes * Attach a workspace a capability function supplies before `for_run`, so `for_run` can read `ctx.workspace` by @DouweM in https://gi..."
         }
       ]
     },
@@ -41723,7 +41763,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T03:13:47.380Z",
+      "syncedAt": "2026-12-19T16:17:36.307Z",
       "indexedDocCount": 148,
       "docs": [
         {

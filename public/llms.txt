@@ -1,10 +1,10 @@
 # ai-docs-index
 
-> Zero-backend directory indexing 5,955 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
+> Zero-backend directory indexing 5,961 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
 
 ## Machine-Readable Feeds & Portable Agent Skill
 
-- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,955 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
+- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,961 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
 - [12-Hour Doc Diffs & SDK Releases (changes.json)](https://liukun2634.github.io/ai-docs-index/changes.json): Deterministic 7d/30d documentation diff events and canonical GitHub SDK releases.
 - [Atom / RSS Feed (feed.xml)](https://liukun2634.github.io/ai-docs-index/feed.xml): Subscribe to newly added/updated official AI engineering docs and SDK releases.
 - [Portable Agent Skill (SKILL.md)](https://raw.githubusercontent.com/liukun2634/ai-docs-index/main/skills/ai-docs-index/SKILL.md): Install via `npx skills add liukun2634/ai-docs-index` for Claude Code, GitHub Copilot, Cursor, and OpenAI Codex.
@@ -23,12 +23,12 @@
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/llms.txt): Open standard for connecting AI hosts and agents to tools, resources, prompts, elicitation, and OAuth 2.1 servers. (366 synced .md pages)
 - [Claude Code](https://code.claude.com/docs/llms.txt): Anthropic's agentic coding CLI, IDE & cloud harness with CLAUDE.md memory, Skills, subagents, hooks, and Agent SDK. (249 synced .md pages)
 - [OpenAI Codex](https://developers.openai.com/codex/llms.txt): Open-source Rust CLI, Codex SDK, IDE & cloud coding agent with AGENTS.md, sandbox rules, Skills, and subagents. (221 synced .md pages)
-- [GitHub Copilot](https://docs.github.com/llms.txt): GitHub & VS Code agentic coding harness with Copilot CLI, cloud coding agent, custom .agent.md subagents, Skills, and MCP. (563 synced .md pages)
+- [GitHub Copilot](https://docs.github.com/llms.txt): GitHub & VS Code agentic coding harness with Copilot CLI, cloud coding agent, custom .agent.md subagents, Skills, and MCP. (564 synced .md pages)
   - [GitHub Copilot Companion llms.txt](https://code.visualstudio.com/llms.txt): Secondary official Markdown index.
 - [Cursor](https://cursor.com/docs): AI-first code editor & background cloud agents with .cursor/rules/*.mdc, @Docs indexing, and MCP tools. (curated official specs)
 - [Vercel AI SDK](https://ai-sdk.dev/llms.txt): Unified TypeScript toolkit (ai) for generateText, streamText, structured Output, ToolLoopAgent, and MCP clients. (469 synced .md pages)
 - [LangGraph](https://langchain-ai.github.io/langgraph/llms.txt): Stateful Pregel graph & Functional API runtime for durable agents, human-in-the-loop interrupts, checkpointers, and subgraphs. (43 synced .md pages)
-- [PydanticAI](https://ai.pydantic.dev/llms.txt): Type-safe Python agent framework by the Pydantic team with model-agnostic tools, dependency injection, MCP, and Pydantic Evals. (409 synced .md pages)
+- [PydanticAI](https://ai.pydantic.dev/llms.txt): Type-safe Python agent framework by the Pydantic team with model-agnostic tools, dependency injection, MCP, and Pydantic Evals. (414 synced .md pages)
 - [Cloudflare Agents](https://developers.cloudflare.com/agents/llms.txt): Stateful edge agent SDK on Durable Objects with built-in SQLite state, hibernating WebSockets, McpAgent, and Code Mode. (148 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.mcp.cloudflare.com/mcp)
 
 ## Canonical SDKs & Preferred Entrypoints
@@ -61,8 +61,8 @@
 - [Vercel AI SDK — ai (TypeScript)](https://ai-sdk.dev/docs/introduction): Install via `npm install ai zod @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google` (ai@6.0.351) — Preferred API: `generateText / streamText / ToolLoopAgent`
 - [LangGraph — langgraph (Python)](https://docs.langchain.com/oss/python/langgraph/quickstart): Install via `pip install -U langgraph` (1.3.5) — Preferred API: `StateGraph / @entrypoint + @task Functional API`
 - [LangGraph — @langchain/langgraph (TypeScript)](https://docs.langchain.com/oss/python/langgraph/overview): Install via `npm install @langchain/langgraph @langchain/core` (@langchain/langgraph@1.8.1) — Preferred API: `new StateGraph(StateAnnotation)`
-- [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.82.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`
-- [PydanticAI — pydantic-evals (Python)](https://pydantic.dev/docs/ai/evals/evals): Install via `uv add pydantic-evals` (v2.82.0) — Preferred API: `Dataset(cases=[...]).evaluate_sync(task_fn)`
+- [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.83.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`
+- [PydanticAI — pydantic-evals (Python)](https://pydantic.dev/docs/ai/evals/evals): Install via `uv add pydantic-evals` (v2.83.0) — Preferred API: `Dataset(cases=[...]).evaluate_sync(task_fn)`
 - [Cloudflare Agents — agents (TypeScript)](https://developers.cloudflare.com/agents/): Install via `npm install agents` (agents@0.37.1) — Preferred API: `Agent Durable Object class + McpAgent + Code Mode`
 
 ## Critical Deprecated-Package & Hallucination Traps to Avoid

@@ -1,7 +1,7 @@
 {
   "providerId": "mistral",
   "providerName": "Mistral AI",
-  "syncedAt": "2026-12-19T03:13:47.380Z",
+  "syncedAt": "2026-12-19T16:17:36.307Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.mistral.ai/llms.txt"

@@ -1,7 +1,7 @@
 {
   "providerId": "mcp",
   "providerName": "Model Context Protocol (MCP)",
-  "syncedAt": "2026-12-19T03:13:47.380Z",
+  "syncedAt": "2026-12-19T16:17:36.307Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://modelcontextprotocol.io/llms.txt"
@@ -2395,10 +2395,10 @@
       "providerName": "Model Context Protocol (MCP)",
       "repo": "modelcontextprotocol/python-sdk",
       "tag": "v2.4.0",
-      "title": "python-sdk v2.4.0",
+      "title": "python-sdk v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedAt": "2026-12-18T23:33:21Z",
-      "summary": "Version 2.4.0 adds four major features: - **A new OAuth client.** Pass `auth=` to `Client`, and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, backg..."
+      "summary": "## 🔐 New OAuth client, Skills, extensions API, and middleware `mcp` 2.4.0 introduces a batteries-included OAuth client (`mcp.client.oauth`), provisional Agent Skills support, p..."
     },
     {
       "id": "release:modelcontextprotocol/typescript-sdk:v2.6.0",

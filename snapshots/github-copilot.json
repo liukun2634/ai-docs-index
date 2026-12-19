@@ -1,13 +1,13 @@
 {
   "providerId": "github-copilot",
   "providerName": "GitHub Copilot",
-  "syncedAt": "2026-12-19T03:13:47.380Z",
+  "syncedAt": "2026-12-19T16:17:36.307Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.github.com/llms.txt",
     "https://code.visualstudio.com/llms.txt"
   ],
-  "docCount": 563,
+  "docCount": 564,
   "docs": [
     {
       "title": "Extension Host",
@@ -563,7 +563,7 @@
       "description": "Find, adapt, and create Agent Skills in VS Code for reusable workflows with supported agents."
     },
     {
-      "title": "Auto Model Selection and Routing",
+      "title": "Automatic Model Selection and Routing",
       "url": "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection",
       "mdUrl": "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection.md",
       "section": "Documentation › AI in VS Code",
@@ -598,11 +598,11 @@
       "description": "Reuse and configure agent hooks for personal and shared workflows in VS Code."
     },
     {
-      "title": "Choose and Configure Models",
+      "title": "Change and Configure Models",
       "url": "https://code.visualstudio.com/docs/agent-customization/language-models",
       "mdUrl": "https://code.visualstudio.com/docs/agent-customization/language-models.md",
       "section": "Documentation › AI in VS Code",
-      "description": "Choose and configure language models for chat, inline editing, and utility tasks in VS Code."
+      "description": "Configure language models for chat, inline editing, and utility tasks in VS Code."
     },
     {
       "title": "Add and Use MCP Servers",
@@ -773,11 +773,11 @@
       "description": "Validate a web app with AI browser tools in VS Code, reproduce a defect, and verify the fix."
     },
     {
-      "title": "Compare and Choose Models",
+      "title": "Choose a Model for Your Task",
       "url": "https://code.visualstudio.com/docs/agents/guides/choose-a-model",
       "mdUrl": "https://code.visualstudio.com/docs/agents/guides/choose-a-model.md",
       "section": "Documentation › AI in VS Code",
-      "description": "Decide when to use Copilot Fusion, Auto, or an individual model, and compare models on coding tasks to balance quality, time, and cost."
+      "description": "Choose an AI model for coding tasks in VS Code. Balance quality, speed, and AI credit usage."
     },
     {
       "title": "Context Engineering Workflow",
@@ -798,7 +798,7 @@
       "url": "https://code.visualstudio.com/docs/agents/guides/explore-a-codebase",
       "mdUrl": "https://code.visualstudio.com/docs/agents/guides/explore-a-codebase.md",
       "section": "Documentation › AI in VS Code",
-      "description": "Explore a codebase with an agent in VS Code, inspect how a feature works, and evaluate trade-offs before editing code."
+      "description": "Explore a codebase with an agent in VS Code, trace a feature, and evaluate trade-offs before editing code."
     },
     {
       "title": "Debug and Fix a Bug",
@@ -840,7 +840,7 @@
       "url": "https://code.visualstudio.com/docs/agents/guides/overview",
       "mdUrl": "https://code.visualstudio.com/docs/agents/guides/overview.md",
       "section": "Documentation › AI in VS Code",
-      "description": "Find agent tutorials, guides, and answers to common AI workflow questions for VS Code, from a first app to testing and project tasks."
+      "description": "Find agent tutorials, guides, and answers to common AI workflow questions in VS Code."
     },
     {
       "title": "Run Parallel Tasks",
@@ -883,6 +883,13 @@
       "mdUrl": "https://code.visualstudio.com/docs/agents/guides/test-driven-development-guide.md",
       "section": "Documentation › AI in VS Code",
       "description": "Practice test-driven development with AI in VS Code, using failing tests and review checkpoints."
+    },
+    {
+      "title": "Work with AI in a Large Codebase",
+      "url": "https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases",
+      "mdUrl": "https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases.md",
+      "section": "Documentation › AI in VS Code",
+      "description": "Prepare a large codebase for AI in VS Code, then scope, implement, and validate focused changes."
     },
     {
       "title": "Overview",

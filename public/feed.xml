@@ -5,7 +5,151 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-19T03:13:47.380Z</updated>
+  <updated>2026-12-19T16:17:36.307Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agent-customization/automatic-model-selection.md:2026-12-19</id>
+    <title>[GitHub Copilot · Updated Doc] Automatic Model Selection and Routing</title>
+    <link href="https://code.visualstudio.com/docs/agent-customization/automatic-model-selection" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Documentation › AI in VS Code): Configure Auto model selection, Copilot Fusion, and model routers to choose language models automatically in VS Code. (Raw Markdown: https://code.visualstudio.com/docs/agent-customization/automatic-model-selection.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agent-customization/language-models.md:2026-12-19</id>
+    <title>[GitHub Copilot · Updated Doc] Change and Configure Models</title>
+    <link href="https://code.visualstudio.com/docs/agent-customization/language-models" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Documentation › AI in VS Code): Configure language models for chat, inline editing, and utility tasks in VS Code. (Raw Markdown: https://code.visualstudio.com/docs/agent-customization/language-models.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agents/guides/choose-a-model.md:2026-12-19</id>
+    <title>[GitHub Copilot · Updated Doc] Choose a Model for Your Task</title>
+    <link href="https://code.visualstudio.com/docs/agents/guides/choose-a-model" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Documentation › AI in VS Code): Choose an AI model for coding tasks in VS Code. Balance quality, speed, and AI credit usage. (Raw Markdown: https://code.visualstudio.com/docs/agents/guides/choose-a-model.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agents/guides/explore-a-codebase.md:2026-12-19</id>
+    <title>[GitHub Copilot · Updated Doc] Explore a Codebase</title>
+    <link href="https://code.visualstudio.com/docs/agents/guides/explore-a-codebase" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Documentation › AI in VS Code): Explore a codebase with an agent in VS Code, trace a feature, and evaluate trade-offs before editing code. (Raw Markdown: https://code.visualstudio.com/docs/agents/guides/explore-a-codebase.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agents/guides/overview.md:2026-12-19</id>
+    <title>[GitHub Copilot · Updated Doc] Find a Guide</title>
+    <link href="https://code.visualstudio.com/docs/agents/guides/overview" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Documentation › AI in VS Code): Find agent tutorials, guides, and answers to common AI workflow questions in VS Code. (Raw Markdown: https://code.visualstudio.com/docs/agents/guides/overview.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases.md:2026-12-19</id>
+    <title>[GitHub Copilot · New Doc] Work with AI in a Large Codebase</title>
+    <link href="https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Documentation › AI in VS Code: Prepare a large codebase for AI in VS Code, then scope, implement, and validate focused changes. (Raw Markdown: https://code.visualstudio.com/docs/agents/guides/work-with-large-codebases.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/api/models/claude_agent/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] claude_agent</title>
+    <link href="https://pydantic.dev/docs/ai/api/models/claude_agent" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to PydanticAI (API Reference › pydantic_ai). (Raw Markdown: https://pydantic.dev/docs/ai/api/models/claude_agent/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/api/pydantic-ai/transcription/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] transcription</title>
+    <link href="https://pydantic.dev/docs/ai/api/pydantic-ai/transcription" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to PydanticAI (API Reference › pydantic_ai). (Raw Markdown: https://pydantic.dev/docs/ai/api/pydantic-ai/transcription/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/guides/transcription/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] Transcription</title>
+    <link href="https://pydantic.dev/docs/ai/guides/transcription" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models &amp; Providers: Transcribe recorded speech to text with Pydantic AI&apos;s Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, and OpenAI-compatible providers. (Raw Markdown: https://pydantic.dev/docs/ai/guides/transcription/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/agent37-sandbox/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] Agent37 Sandbox</title>
+    <link href="https://pydantic.dev/docs/ai/harness/agent37-sandbox" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Capabilities › Workspaces: Run a Pydantic AI agent&apos;s shell commands and file operations in a persistent Agent37 instance. (Raw Markdown: https://pydantic.dev/docs/ai/harness/agent37-sandbox/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/dbos/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] DBOS</title>
+    <link href="https://pydantic.dev/docs/ai/harness/dbos" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Production › Durable Execution: Make Pydantic AI agents durable with DBOS, checkpointing model requests and MCP calls to Postgres or SQLite so a workflow resumes from its last completed step. (Raw Markdown: https://pydantic.dev/docs/ai/harness/dbos/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/prefect/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] Prefect</title>
+    <link href="https://pydantic.dev/docs/ai/harness/prefect" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Production › Durable Execution: Make Pydantic AI agents durable with Prefect, running model requests and tool calls as cached, retryable tasks in a flow you can deploy and run on a schedule. (Raw Markdown: https://pydantic.dev/docs/ai/harness/prefect/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/temporal/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] Temporal</title>
+    <link href="https://pydantic.dev/docs/ai/harness/temporal" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Production › Durable Execution: Make Pydantic AI agents durable with Temporal, running model requests and tool calls as activities so agents recover from crashes and resume long-running work. (Raw Markdown: https://pydantic.dev/docs/ai/harness/temporal/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/models/claude-agent/index.md:2026-12-19</id>
+    <title>[PydanticAI · New Doc] Claude Agent</title>
+    <link href="https://pydantic.dev/docs/ai/models/claude-agent" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models &amp; Providers: Use your logged-in Claude account, on any Claude subscription that includes Claude Code, with Pydantic AI through the Claude Agent SDK, instead of a pay-per-token API key. (Raw Markdown: https://pydantic.dev/docs/ai/models/claude-agent/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:pydantic-ai:https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos/index.md:2026-12-19</id>
+    <title>[PydanticAI · Removed Doc] DBOS</title>
+    <link href="https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from PydanticAI llms.txt (Production › Durable Execution). (Raw Markdown: https://pydantic.dev/docs/ai/capabilities/durable_execution/dbos/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:pydantic-ai:https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect/index.md:2026-12-19</id>
+    <title>[PydanticAI · Removed Doc] Prefect</title>
+    <link href="https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from PydanticAI llms.txt (Production › Durable Execution). (Raw Markdown: https://pydantic.dev/docs/ai/capabilities/durable_execution/prefect/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:pydantic-ai:https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal/index.md:2026-12-19</id>
+    <title>[PydanticAI · Removed Doc] Temporal</title>
+    <link href="https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal" rel="alternate" />
+    <updated>2026-12-19T16:17:36.307Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from PydanticAI llms.txt (Production › Durable Execution). (Raw Markdown: https://pydantic.dev/docs/ai/capabilities/durable_execution/temporal/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:pydantic/pydantic-ai:v2.83.0</id>
+    <title>[PydanticAI · SDK Release] pydantic-ai v2.83.0 (2026-12-19)</title>
+    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0" rel="alternate" />
+    <updated>2026-12-19T13:25:09Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s Changed ### 🚀 Features * Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in https://github.com/pydantic/pydant...</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs.md:2026-12-19</id>
     <title>[Anthropic · Updated Doc] Overview</title>
@@ -341,149 +485,5 @@
     <updated>2026-12-19T03:13:47.380Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Configuration › Settings: Set up a self-hosted Agent Proxy on a Linux VM, place its key, and point your self-hosted runners at it. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Update and troubleshoot the self-hosted Agent Proxy</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Update or roll back the self-hosted Agent Proxy, respond to a leaked key or exposed machine, and look up the errors the proxy shows. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Self-hosted Agent Proxy</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Understand the self-hosted Agent Proxy for self-hosted sessions: how requests flow through it, where credentials come from, and its main limits. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:openai-codex:https://learn.chatgpt.com/docs/features/skydive.md:2026-12-19</id>
-    <title>[OpenAI Codex · Updated Doc] Skydive</title>
-    <link href="https://learn.chatgpt.com/docs/features/skydive" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Features): Control your Mac or Windows PC by voice and steer ChatGPT as it works. (Raw Markdown: https://learn.chatgpt.com/docs/features/skydive.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:modelcontextprotocol/python-sdk:v2.4.0</id>
-    <title>[Model Context Protocol (MCP) · SDK Release] python-sdk v2.4.0</title>
-    <link href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0" rel="alternate" />
-    <updated>2026-12-18T23:33:21Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Version 2.4.0 adds four major features: - **A new OAuth client.** Pass `auth=` to `Client`, and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, backg...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.8</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.180.0-alpha.8</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8" rel="alternate" />
-    <updated>2026-12-18T22:17:00Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.180.0-alpha.8</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.74.1</id>
-    <title>[OpenAI · SDK Release] openai-python v3.74.1</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.74.1" rel="alternate" />
-    <updated>2026-12-18T21:48:54Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18) ### Performance Improvements * avoid copying growing text while draining Responses st...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.351</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.351</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.351" rel="alternate" />
-    <updated>2026-12-18T20:57:47Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - Updated dependencies [3782c36] - Updated dependencies [b2e6b41] - @ai-sdk/gateway@3.0.256</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.353</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.353</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" rel="alternate" />
-    <updated>2026-12-18T20:34:55Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## What&apos;s changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when backgro...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:sdk-v1.23.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript sdk-v1.23.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0" rel="alternate" />
-    <updated>2026-12-18T18:43:18Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-python:v2.23.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-python v2.23.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0" rel="alternate" />
-    <updated>2026-12-18T18:43:12Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.15</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.15</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.15" rel="alternate" />
-    <updated>2026-12-18T17:38:05Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - 824f1f5: feat(ai): add `ai/ui` subpath export for client-side UI utilities and transports - bb46f0c: chore(ai): deprecate `getTextFromDataUrl` and clarify th...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.7</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.180.0-alpha.7</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7" rel="alternate" />
-    <updated>2026-12-18T17:34:19Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.180.0-alpha.7</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.79.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.79.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.79.0" rel="alternate" />
-    <updated>2026-12-18T17:14:03Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [7.79.0](https://github.com/openai/openai-node/compare/v7.78.0...v7.79.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ([...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md:2026-12-18</id>
-    <title>[xAI (Grok) · New Doc] Linear</title>
-    <link href="https://docs.grok.com/build/agents-window/agent-sdk/guides/linear" rel="alternate" />
-    <updated>2026-12-18T17:09:25.374Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Agent SDK: Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it. (Raw Markdown: https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/cloud-agent/macos.md:2026-12-18</id>
-    <title>[xAI (Grok) · New Doc] Cloud Agents — Environment setup — macOS Cloud Agents</title>
-    <link href="https://docs.grok.com/build/agents-window/cloud-agent/macos" rel="alternate" />
-    <updated>2026-12-18T17:09:25.374Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to xAI (Grok) (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/cloud-agent/macos.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md:2026-12-18</id>
-    <title>[xAI (Grok) · New Doc] Cloud Agents — Overview — Mobile development guide</title>
-    <link href="https://docs.grok.com/build/agents-window/cloud-agent/mobile-development" rel="alternate" />
-    <updated>2026-12-18T17:09:25.374Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to xAI (Grok) (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/learn.md:2026-12-18</id>
-    <title>[Google Gemini · New Doc] Learn with Google AI Studio</title>
-    <link href="https://aistudio.google.com/learn" rel="alternate" />
-    <updated>2026-12-18T17:09:25.374Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Learn: Learn by building with Google AI Studio and the Gemini API. Hands-on guides, prompt tips, and working apps you can open and remix. (Raw Markdown: https://aistudio.google.com/learn.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/learn/agentic-video-understanding-with-gemini.md:2026-12-18</id>
-    <title>[Google Gemini · New Doc] Agentic video understanding in Gemini: Developer Guide</title>
-    <link href="https://aistudio.google.com/learn/agentic-video-understanding-with-gemini" rel="alternate" />
-    <updated>2026-12-18T17:09:25.374Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Learn — Developer &amp; model guides: Analyzing long-form video in multimodal LLMs with Agentic video understanding in Gemini 3.7 Flash. (Raw Markdown: https://aistudio.google.com/learn/agentic-video-understanding-with-gemini.md)</summary>
   </entry>
 </feed>

@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-19T16:17:36.307Z",
+  "syncedAt": "2026-12-20T02:56:21.053Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1257,
+  "docCount": 1261,
   "docs": [
     {
       "title": "Additional resources",
@@ -1425,6 +1425,24 @@
       "section": "English › API Reference"
     },
     {
+      "title": "Academy (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/academy",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/academy.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Enrollments (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "List Academy Enrollments (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list.md",
+      "section": "English › API Reference"
+    },
+    {
       "title": "Analytics (Beta)",
       "url": "https://platform.claude.com/docs/en/api/beta/organization/analytics",
       "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/analytics.md",
@@ -1614,12 +1632,6 @@
       "title": "API Keys (Beta)",
       "url": "https://platform.claude.com/docs/en/api/beta/organization/api_keys",
       "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/api_keys.md",
-      "section": "English › API Reference"
-    },
-    {
-      "title": "Delete Admin API Key (Beta)",
-      "url": "https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete",
-      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete.md",
       "section": "English › API Reference"
     },
     {
@@ -4136,6 +4148,24 @@
       "section": "English › API Reference"
     },
     {
+      "title": "Academy",
+      "url": "https://platform.claude.com/docs/en/api/organization/academy",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/academy.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Enrollments",
+      "url": "https://platform.claude.com/docs/en/api/organization/academy/enrollments",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/academy/enrollments.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "List Academy Enrollments",
+      "url": "https://platform.claude.com/docs/en/api/organization/academy/enrollments/list",
+      "mdUrl": "https://platform.claude.com/docs/en/api/organization/academy/enrollments/list.md",
+      "section": "English › API Reference"
+    },
+    {
       "title": "Analytics",
       "url": "https://platform.claude.com/docs/en/api/organization/analytics",
       "mdUrl": "https://platform.claude.com/docs/en/api/organization/analytics.md",
@@ -4241,12 +4271,6 @@
       "title": "API Keys",
       "url": "https://platform.claude.com/docs/en/api/organization/api_keys",
       "mdUrl": "https://platform.claude.com/docs/en/api/organization/api_keys.md",
-      "section": "English › API Reference"
-    },
-    {
-      "title": "Delete Admin API Key",
-      "url": "https://platform.claude.com/docs/en/api/organization/api_keys/delete",
-      "mdUrl": "https://platform.claude.com/docs/en/api/organization/api_keys/delete.md",
       "section": "English › API Reference"
     },
     {

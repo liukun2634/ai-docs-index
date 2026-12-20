@@ -1,10 +1,10 @@
 # ai-docs-index
 
-> Zero-backend directory indexing 5,961 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
+> Zero-backend directory indexing 5,965 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
 
 ## Machine-Readable Feeds & Portable Agent Skill
 
-- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,961 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
+- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 5,965 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
 - [12-Hour Doc Diffs & SDK Releases (changes.json)](https://liukun2634.github.io/ai-docs-index/changes.json): Deterministic 7d/30d documentation diff events and canonical GitHub SDK releases.
 - [Atom / RSS Feed (feed.xml)](https://liukun2634.github.io/ai-docs-index/feed.xml): Subscribe to newly added/updated official AI engineering docs and SDK releases.
 - [Portable Agent Skill (SKILL.md)](https://raw.githubusercontent.com/liukun2634/ai-docs-index/main/skills/ai-docs-index/SKILL.md): Install via `npx skills add liukun2634/ai-docs-index` for Claude Code, GitHub Copilot, Cursor, and OpenAI Codex.
@@ -14,7 +14,7 @@
 
 - [OpenAI](https://developers.openai.com/llms.txt): Responses API, Agents SDK & API, server-side compaction, and native MCP connectors. (298 synced .md pages)
   - [OpenAI Companion llms.txt](https://developers.openai.com/api/docs/llms.txt): Secondary official Markdown index.
-- [Anthropic](https://platform.claude.com/docs/llms.txt): Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP. (1,257 synced .md pages | Official Docs MCP (Streamable HTTP): https://platform.claude.com/docs/mcp)
+- [Anthropic](https://platform.claude.com/docs/llms.txt): Claude Messages API, Extended Thinking, threshold/background compaction, and official Docs MCP. (1,261 synced .md pages | Official Docs MCP (Streamable HTTP): https://platform.claude.com/docs/mcp)
 - [Google Gemini](https://aistudio.google.com/llms.txt): Gemini API & AI Studio via unified Google GenAI SDKs, Interactions API, and 95% implicit caching. (473 synced .md pages | Official Docs MCP (Streamable HTTP): https://gemini-api-docs-mcp.dev)
 - [DeepSeek](https://api-docs.deepseek.com/): OpenAI- and Anthropic-compatible reasoning & chat APIs with automatic disk-backed KV prefix caching. (curated official specs)
 - [Qwen (Alibaba)](https://qwen.readthedocs.io/en/latest/): Qwen3 open-weight & DashScope cloud models, hybrid thinking mode, and Qwen-Agent MCP framework. (curated official specs)
@@ -34,7 +34,7 @@
 ## Canonical SDKs & Preferred Entrypoints
 
 - [OpenAI — openai (Python)](https://developers.openai.com/api/docs/quickstart): Install via `pip install openai` (v3.74.1) — Preferred API: `client.responses.create(...)`
-- [OpenAI — openai (TypeScript)](https://developers.openai.com/api/docs/quickstart): Install via `npm install openai` (v7.79.0) — Preferred API: `client.responses.create(...)`
+- [OpenAI — openai (TypeScript)](https://developers.openai.com/api/docs/quickstart): Install via `npm install openai` (v7.80.0) — Preferred API: `client.responses.create(...)`
 - [OpenAI — openai-agents (Python)](https://developers.openai.com/api/docs/guides/agents): Install via `pip install openai-agents` (v0.28.0) — Preferred API: `Agent / Runner.run(...)`
 - [Anthropic — anthropic (Python)](https://platform.claude.com/docs/en/api/client-sdks): Install via `pip install anthropic` (v2.23.0) — Preferred API: `client.messages.create(...)`
 - [Anthropic — @anthropic-ai/sdk (TypeScript)](https://platform.claude.com/docs/en/api/client-sdks): Install via `npm install @anthropic-ai/sdk` (sdk-v1.23.0) — Preferred API: `client.messages.create(...)`

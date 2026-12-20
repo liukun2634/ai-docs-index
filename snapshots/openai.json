@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-19T16:17:36.307Z",
+  "syncedAt": "2026-12-20T02:56:21.053Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -2088,6 +2088,17 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-node:v7.80.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.80.0",
+      "title": "openai-node v7.80.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
+      "publishedAt": "2026-12-19T19:55:28Z",
+      "summary": "## [7.80.0](https://github.com/openai/openai-node/compare/v7.79.0...v7.80.0) (2026-12-19) ### Features * **api:** support tool changes in Responses configuration updates ([#3336..."
+    },
+    {
       "id": "release:openai/openai-python:v3.74.1",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2493,17 +2504,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
       "publishedAt": "2026-12-01T18:40:44Z",
       "summary": "## Special thanks Thanks to **Luca Franco** for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. [Original report](h..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.66.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.66.0",
-      "title": "openai-node v7.66.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.66.0",
-      "publishedAt": "2026-11-30T21:21:06Z",
-      "summary": "## [7.66.0](https://github.com/openai/openai-node/compare/v7.65.0...v7.66.0) (2026-11-30) ### Features * **api:** deprecate Evals and saved prompt references ([#3210](https://gi..."
     },
     {
       "id": "release:openai/openai-agents-python:v0.26.1",

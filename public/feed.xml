@@ -5,7 +5,79 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-19T16:17:36.307Z</updated>
+  <updated>2026-12-20T02:56:21.053Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/academy.md:2026-12-20</id>
+    <title>[Anthropic · New Doc] Academy (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/academy" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/academy.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments.md:2026-12-20</id>
+    <title>[Anthropic · New Doc] Enrollments (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list.md:2026-12-20</id>
+    <title>[Anthropic · New Doc] List Academy Enrollments (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/organization/academy.md:2026-12-20</id>
+    <title>[Anthropic · New Doc] Academy</title>
+    <link href="https://platform.claude.com/docs/en/api/organization/academy" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/organization/academy.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/organization/academy/enrollments.md:2026-12-20</id>
+    <title>[Anthropic · New Doc] Enrollments</title>
+    <link href="https://platform.claude.com/docs/en/api/organization/academy/enrollments" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/organization/academy/enrollments.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/organization/academy/enrollments/list.md:2026-12-20</id>
+    <title>[Anthropic · New Doc] List Academy Enrollments</title>
+    <link href="https://platform.claude.com/docs/en/api/organization/academy/enrollments/list" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/organization/academy/enrollments/list.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete.md:2026-12-20</id>
+    <title>[Anthropic · Removed Doc] Delete Admin API Key (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Anthropic llms.txt (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/api/organization/api_keys/delete.md:2026-12-20</id>
+    <title>[Anthropic · Removed Doc] Delete Admin API Key</title>
+    <link href="https://platform.claude.com/docs/en/api/organization/api_keys/delete" rel="alternate" />
+    <updated>2026-12-20T02:56:21.053Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Anthropic llms.txt (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/organization/api_keys/delete.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-node:v7.80.0</id>
+    <title>[OpenAI · SDK Release] openai-node v7.80.0</title>
+    <link href="https://github.com/openai/openai-node/releases/tag/v7.80.0" rel="alternate" />
+    <updated>2026-12-19T19:55:28Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [7.80.0](https://github.com/openai/openai-node/compare/v7.79.0...v7.80.0) (2026-12-19) ### Features * **api:** support tool changes in Responses configuration updates ([#3336...</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_updated:github-copilot:https://code.visualstudio.com/docs/agent-customization/automatic-model-selection.md:2026-12-19</id>
     <title>[GitHub Copilot · Updated Doc] Automatic Model Selection and Routing</title>
@@ -413,77 +485,5 @@
     <updated>2026-12-19T03:13:47.380Z</updated>
     <category term="doc_updated" label="Updated Doc" />
     <summary>Updated index metadata (Indexes): Primeiros passos, Desenvolva com Claude Code, Plugins, Administração, Configuração, Referência, Agent SDK, Recursos.</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/ru.txt:2026-12-19</id>
-    <title>[Claude Code · Updated Doc] Russian (238 pages)</title>
-    <link href="https://code.claude.com/docs/_llms/ru.txt" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Indexes): Начало работы, Разработка с Claude Code, Плагины, Администрирование, Конфигурация, Справочник, Agent SDK, Ресурсы.</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/zh-cn.txt:2026-12-19</id>
-    <title>[Claude Code · Updated Doc] Simplified Chinese (238 pages)</title>
-    <link href="https://code.claude.com/docs/_llms/zh-cn.txt" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Indexes): 快速入门, 使用 Claude Code 构建, 插件, 管理, 配置, 参考, Agent SDK, 资源.</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/_llms/zh-tw.txt:2026-12-19</id>
-    <title>[Claude Code · Updated Doc] Traditional Chinese (238 pages)</title>
-    <link href="https://code.claude.com/docs/_llms/zh-tw.txt" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Indexes): 快速入門, 使用 Claude Code 打造, 外掛, 管理, 設定, 參考資料, Agent SDK, 資源.</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Credentials for the self-hosted Agent Proxy</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Keep credential values on the self-hosted Agent Proxy&apos;s side with secret references, and give the proxy its own AWS or Google Cloud identity. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-data.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] What the self-hosted Agent Proxy sends to Anthropic</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-data" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: See what a self-hosted Agent Proxy sends to Anthropic: request checks, API calls, and relayed GitHub traffic, and how to keep values out. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-data.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Deploy the self-hosted Agent Proxy to production</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Check how runners register through the self-hosted Agent Proxy, plan for open paths and GitHub limits, and run the proxy in a Kubernetes pod. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Request hooks and redaction for the self-hosted Agent Proxy</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Write a request hook for the self-hosted Agent Proxy, redact header and query values in the proxy&apos;s checks, or strip headers from requests. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-hooks.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-reference.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Self-hosted Agent Proxy reference</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-reference" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Reference for the self-hosted Agent Proxy: settings, files, service setup, ports, and network. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-reference.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:claude-code:https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md:2026-12-19</id>
-    <title>[Claude Code · New Doc] Set up the self-hosted Agent Proxy</title>
-    <link href="https://code.claude.com/docs/en/self-hosted-agent-proxy-setup" rel="alternate" />
-    <updated>2026-12-19T03:13:47.380Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Configuration › Settings: Set up a self-hosted Agent Proxy on a Linux VM, place its key, and point your self-hosted runners at it. (Raw Markdown: https://code.claude.com/docs/en/self-hosted-agent-proxy-setup.md)</summary>
   </entry>
 </feed>

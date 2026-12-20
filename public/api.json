@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T16:17:36.307Z",
+  "generatedAt": "2026-12-20T02:56:21.053Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5961,
+    "totalIndexedDocs": 5965,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 125,
-    "releases30d": 221
+    "releases7d": 126,
+    "releases30d": 220
   },
   "capabilityColumns": [
     {
@@ -102,8 +102,8 @@
           "repo": "openai/openai-node",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v7.79.0",
-          "latestReleaseAt": "2026-12-18T17:14:03Z"
+          "latestVersion": "v7.80.0",
+          "latestReleaseAt": "2026-12-19T19:55:28Z"
         },
         {
           "language": "Python",
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 298,
       "docs": [
         {
@@ -2289,6 +2289,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/openai-node:v7.80.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.80.0",
+          "title": "openai-node v7.80.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
+          "publishedAt": "2026-12-19T19:55:28Z",
+          "summary": "## [7.80.0](https://github.com/openai/openai-node/compare/v7.79.0...v7.80.0) (2026-12-19) ### Features * **api:** support tool changes in Responses configuration updates ([#3336..."
+        },
+        {
           "id": "release:openai/openai-python:v3.74.1",
           "providerId": "openai",
           "providerName": "OpenAI",
@@ -2342,17 +2353,6 @@
           "url": "https://github.com/openai/openai-node/releases/tag/v7.78.0",
           "publishedAt": "2026-12-18T03:39:36Z",
           "summary": "## [7.78.0](https://github.com/openai/openai-node/compare/v7.77.0...v7.78.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#3325](https://github..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.73.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.73.0",
-          "title": "openai-python v3.73.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.73.0",
-          "publishedAt": "2026-12-18T03:37:56Z",
-          "summary": "## [3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18) ### Features * **api:** support audio in Responses tool results ([#4461](https://gith..."
         }
       ]
     },
@@ -2484,8 +2484,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
-      "indexedDocCount": 1257,
+      "syncedAt": "2026-12-20T02:56:21.053Z",
+      "indexedDocCount": 1261,
       "sdkVersions": {
         "python": "2.23.0",
         "typescript": "1.23.0",
@@ -3915,6 +3915,24 @@
           "section": "English › API Reference"
         },
         {
+          "title": "Academy (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/academy",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/academy.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Enrollments (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "List Academy Enrollments (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/academy/enrollments/list.md",
+          "section": "English › API Reference"
+        },
+        {
           "title": "Analytics (Beta)",
           "url": "https://platform.claude.com/docs/en/api/beta/organization/analytics",
           "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/analytics.md",
@@ -4104,12 +4122,6 @@
           "title": "API Keys (Beta)",
           "url": "https://platform.claude.com/docs/en/api/beta/organization/api_keys",
           "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/api_keys.md",
-          "section": "English › API Reference"
-        },
-        {
-          "title": "Delete Admin API Key (Beta)",
-          "url": "https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete",
-          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/api_keys/delete.md",
           "section": "English › API Reference"
         },
         {
@@ -6626,6 +6638,24 @@
           "section": "English › API Reference"
         },
         {
+          "title": "Academy",
+          "url": "https://platform.claude.com/docs/en/api/organization/academy",
+          "mdUrl": "https://platform.claude.com/docs/en/api/organization/academy.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Enrollments",
+          "url": "https://platform.claude.com/docs/en/api/organization/academy/enrollments",
+          "mdUrl": "https://platform.claude.com/docs/en/api/organization/academy/enrollments.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "List Academy Enrollments",
+          "url": "https://platform.claude.com/docs/en/api/organization/academy/enrollments/list",
+          "mdUrl": "https://platform.claude.com/docs/en/api/organization/academy/enrollments/list.md",
+          "section": "English › API Reference"
+        },
+        {
           "title": "Analytics",
           "url": "https://platform.claude.com/docs/en/api/organization/analytics",
           "mdUrl": "https://platform.claude.com/docs/en/api/organization/analytics.md",
@@ -6731,12 +6761,6 @@
           "title": "API Keys",
           "url": "https://platform.claude.com/docs/en/api/organization/api_keys",
           "mdUrl": "https://platform.claude.com/docs/en/api/organization/api_keys.md",
-          "section": "English › API Reference"
-        },
-        {
-          "title": "Delete Admin API Key",
-          "url": "https://platform.claude.com/docs/en/api/organization/api_keys/delete",
-          "mdUrl": "https://platform.claude.com/docs/en/api/organization/api_keys/delete.md",
           "section": "English › API Reference"
         },
         {
@@ -10584,7 +10608,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 473,
       "docs": [
         {
@@ -14074,7 +14098,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14183,7 +14207,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -14372,7 +14396,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 625,
       "docs": [
         {
@@ -18386,7 +18410,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 834,
       "docs": [
         {
@@ -24409,7 +24433,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -26979,7 +27003,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -28914,7 +28938,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 221,
       "docs": [
         {
@@ -30661,7 +30685,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -34775,7 +34799,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -34886,7 +34910,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 469,
       "docs": [
         {
@@ -38366,7 +38390,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -38807,7 +38831,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 414,
       "docs": [
         {
@@ -41763,7 +41787,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-19T16:17:36.307Z",
+      "syncedAt": "2026-12-20T02:56:21.053Z",
       "indexedDocCount": 148,
       "docs": [
         {

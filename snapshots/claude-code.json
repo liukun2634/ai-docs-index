@@ -1,7 +1,7 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-20T02:56:21.053Z",
+  "syncedAt": "2026-12-20T16:34:14.718Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"

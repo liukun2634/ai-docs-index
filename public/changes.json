@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T02:56:21.053Z",
+  "generatedAt": "2026-12-20T16:34:14.718Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
     "releases7d": 126,
-    "releases30d": 220,
+    "releases30d": 219,
     "totalEvents7d": 426,
-    "totalEvents30d": 520
+    "totalEvents30d": 519
   },
   "velocityByProvider": [
     {
@@ -18,9 +18,9 @@
       "docChanges7d": 109,
       "docChanges30d": 109,
       "releases7d": 16,
-      "releases30d": 27,
+      "releases30d": 26,
       "total7d": 125,
-      "total30d": 136,
+      "total30d": 135,
       "latestActivityAt": "2026-12-20T02:56:21.053Z"
     },
     {

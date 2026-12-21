@@ -1,7 +1,7 @@
 {
   "providerId": "mcp",
   "providerName": "Model Context Protocol (MCP)",
-  "syncedAt": "2026-12-20T16:34:14.718Z",
+  "syncedAt": "2026-12-21T03:15:52.496Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://modelcontextprotocol.io/llms.txt"

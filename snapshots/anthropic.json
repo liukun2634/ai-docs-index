@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-20T16:34:14.718Z",
+  "syncedAt": "2026-12-21T03:15:52.496Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1261,
+  "docCount": 1304,
   "docs": [
     {
       "title": "Additional resources",
@@ -5339,17 +5339,59 @@
       "section": "English › Messages"
     },
     {
-      "title": "Extended thinking (legacy)",
+      "title": "Overview",
       "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking.md",
       "section": "English › Messages",
       "description": "Extended thinking"
     },
     {
-      "title": "Fallback credit",
+      "title": "Migration",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration.md",
+      "section": "English › Messages",
+      "description": "Extended thinking migration"
+    },
+    {
+      "title": "Extended thinking reference",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/reference",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/reference.md",
+      "section": "English › Messages"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Extended thinking troubleshooting"
+    },
+    {
+      "title": "Overview",
       "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit.md",
-      "section": "English › Messages"
+      "section": "English › Messages",
+      "description": "Fallback credit"
+    },
+    {
+      "title": "Pricing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing.md",
+      "section": "English › Messages",
+      "description": "Fallback credit pricing"
+    },
+    {
+      "title": "Credit redemption",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption.md",
+      "section": "English › Messages",
+      "description": "Fallback credit redemption"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Fallback credit troubleshooting"
     },
     {
       "title": "Fast mode",
@@ -5508,10 +5550,150 @@
       "section": "English › Best practices"
     },
     {
-      "title": "Refusals and fallback",
+      "title": "Overview",
       "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.md",
+      "section": "English › Messages",
+      "description": "Refusals and fallback"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback.md",
+      "section": "English › Messages",
+      "description": "Client-side fallback"
+    },
+    {
+      "title": "Client-side fallback",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference.md",
+      "section": "English › Messages",
+      "description": "Client-side fallback reference"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Client-side fallback troubleshooting"
+    },
+    {
+      "title": "All examples",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples.md",
+      "section": "English › Messages",
+      "description": "Refusals and fallback examples"
+    },
+    {
+      "title": "Recover a rejected retry",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry.md",
+      "section": "English › Messages",
+      "description": "Recovering from a rejected fallback credit retry"
+    },
+    {
+      "title": "Retry on another model",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model.md",
+      "section": "English › Messages",
+      "description": "Retrying a refused request on another model"
+    },
+    {
+      "title": "Retry batch requests",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests.md",
+      "section": "English › Messages",
+      "description": "Retrying refused batch requests"
+    },
+    {
+      "title": "Stream with fallback",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback.md",
+      "section": "English › Messages",
+      "description": "Streaming a response with server-side fallback"
+    },
+    {
+      "title": "Pricing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing.md",
+      "section": "English › Messages",
+      "description": "Refusals and fallback pricing"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference.md",
+      "section": "English › Messages",
+      "description": "Refusals and fallback reference"
+    },
+    {
+      "title": "Categories",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories.md",
+      "section": "English › Messages",
+      "description": "Refusal categories"
+    },
+    {
+      "title": "Fallback models",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models.md",
       "section": "English › Messages"
+    },
+    {
+      "title": "Fast mode",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode.md",
+      "section": "English › Messages",
+      "description": "Fallback with fast mode"
+    },
+    {
+      "title": "Responses",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses.md",
+      "section": "English › Messages",
+      "description": "Refusal responses"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback.md",
+      "section": "English › Messages",
+      "description": "Server-side fallback"
+    },
+    {
+      "title": "Pricing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing.md",
+      "section": "English › Messages",
+      "description": "Server-side fallback pricing"
+    },
+    {
+      "title": "Server-side requests",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests.md",
+      "section": "English › Messages",
+      "description": "Server-side fallback requests"
+    },
+    {
+      "title": "Server-side responses",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses.md",
+      "section": "English › Messages",
+      "description": "Server-side fallback responses"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Server-side fallback troubleshooting"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Refusals and fallback troubleshooting"
     },
     {
       "title": "Search results",
@@ -5610,25 +5792,11 @@
       "section": "English › Messages"
     },
     {
-      "title": "Steering and cost control",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking-steering-and-cost",
-      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking-steering-and-cost.md",
-      "section": "English › Messages",
-      "description": "Steering thinking"
-    },
-    {
-      "title": "Tool and multi-turn workflows",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking-tool-workflows",
-      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking-tool-workflows.md",
-      "section": "English › Messages",
-      "description": "Thinking in tool and multi-turn workflows"
-    },
-    {
       "title": "Troubleshooting",
       "url": "https://platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting.md",
       "section": "English › Messages",
-      "description": "Troubleshooting thinking"
+      "description": "Thinking troubleshooting"
     },
     {
       "title": "Overview",
@@ -5636,6 +5804,135 @@
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking.md",
       "section": "English › Messages",
       "description": "Thinking"
+    },
+    {
+      "title": "Adaptive thinking",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive.md",
+      "section": "English › Messages"
+    },
+    {
+      "title": "All examples",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples.md",
+      "section": "English › Messages",
+      "description": "Thinking examples"
+    },
+    {
+      "title": "Compare effort levels",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels.md",
+      "section": "English › Messages",
+      "description": "Comparing effort levels"
+    },
+    {
+      "title": "Read a tool loop",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop.md",
+      "section": "English › Messages",
+      "description": "Reading the requests of a Messages API tool loop"
+    },
+    {
+      "title": "Remind a quiet agent",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates.md",
+      "section": "English › Messages",
+      "description": "Reminding a quiet agent to send progress updates"
+    },
+    {
+      "title": "Stream summaries",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries.md",
+      "section": "English › Messages",
+      "description": "Streaming thinking summaries"
+    },
+    {
+      "title": "Think across tool calls",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns.md",
+      "section": "English › Messages",
+      "description": "Build an agent that thinks across tool calls"
+    },
+    {
+      "title": "FAQ",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/faq",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/faq.md",
+      "section": "English › Messages",
+      "description": "Thinking FAQ"
+    },
+    {
+      "title": "Interleaved thinking",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/interleaved",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/interleaved.md",
+      "section": "English › Messages"
+    },
+    {
+      "title": "Pricing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/pricing",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/pricing.md",
+      "section": "English › Messages",
+      "description": "Thinking pricing"
+    },
+    {
+      "title": "Progress updates",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates.md",
+      "section": "English › Messages"
+    },
+    {
+      "title": "Progress updates reference",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference.md",
+      "section": "English › Messages"
+    },
+    {
+      "title": "All reference pages",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference.md",
+      "section": "English › Messages",
+      "description": "Thinking reference"
+    },
+    {
+      "title": "Blocks",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks.md",
+      "section": "English › Messages",
+      "description": "Thinking blocks"
+    },
+    {
+      "title": "Configuration",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+      "section": "English › Messages",
+      "description": "Thinking configuration"
+    },
+    {
+      "title": "Context and caching",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching.md",
+      "section": "English › Messages",
+      "description": "Thinking context and caching"
+    },
+    {
+      "title": "With tool use",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use.md",
+      "section": "English › Messages",
+      "description": "Thinking with tool use"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off.md",
+      "section": "English › Messages",
+      "description": "Turn off thinking"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Turn off thinking troubleshooting"
     },
     {
       "title": "Token counting",
@@ -7887,8 +8184,7 @@
       "title": "Streaming refusals",
       "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals",
       "mdUrl": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals.md",
-      "section": "English › Messages",
-      "description": "Handle streaming refusals"
+      "section": "English › Messages"
     },
     {
       "title": "Increase output consistency",

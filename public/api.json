@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T16:34:14.718Z",
+  "generatedAt": "2026-12-21T03:15:52.496Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,7 +11,7 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 5965,
+    "totalIndexedDocs": 6015,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
@@ -19,7 +19,7 @@
     "changes7d": 300,
     "changes30d": 300,
     "releases7d": 126,
-    "releases30d": 219
+    "releases30d": 218
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 298,
       "docs": [
         {
@@ -2484,8 +2484,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
-      "indexedDocCount": 1261,
+      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "indexedDocCount": 1304,
       "sdkVersions": {
         "python": "2.23.0",
         "typescript": "1.23.0",
@@ -7829,17 +7829,59 @@
           "section": "English › Messages"
         },
         {
-          "title": "Extended thinking (legacy)",
+          "title": "Overview",
           "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking.md",
           "section": "English › Messages",
           "description": "Extended thinking"
         },
         {
-          "title": "Fallback credit",
+          "title": "Migration",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/migration.md",
+          "section": "English › Messages",
+          "description": "Extended thinking migration"
+        },
+        {
+          "title": "Extended thinking reference",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/reference",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/reference.md",
+          "section": "English › Messages"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking/troubleshooting.md",
+          "section": "English › Messages",
+          "description": "Extended thinking troubleshooting"
+        },
+        {
+          "title": "Overview",
           "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit.md",
-          "section": "English › Messages"
+          "section": "English › Messages",
+          "description": "Fallback credit"
+        },
+        {
+          "title": "Pricing",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/pricing.md",
+          "section": "English › Messages",
+          "description": "Fallback credit pricing"
+        },
+        {
+          "title": "Credit redemption",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/redemption.md",
+          "section": "English › Messages",
+          "description": "Fallback credit redemption"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/fallback-credit/troubleshooting.md",
+          "section": "English › Messages",
+          "description": "Fallback credit troubleshooting"
         },
         {
           "title": "Fast mode",
@@ -7998,10 +8040,150 @@
           "section": "English › Best practices"
         },
         {
-          "title": "Refusals and fallback",
+          "title": "Overview",
           "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback.md",
+          "section": "English › Messages",
+          "description": "Refusals and fallback"
+        },
+        {
+          "title": "Overview",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback.md",
+          "section": "English › Messages",
+          "description": "Client-side fallback"
+        },
+        {
+          "title": "Client-side fallback",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/reference.md",
+          "section": "English › Messages",
+          "description": "Client-side fallback reference"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/client-side-fallback/troubleshooting.md",
+          "section": "English › Messages",
+          "description": "Client-side fallback troubleshooting"
+        },
+        {
+          "title": "All examples",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples.md",
+          "section": "English › Messages",
+          "description": "Refusals and fallback examples"
+        },
+        {
+          "title": "Recover a rejected retry",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/recovering-from-a-rejected-fallback-credit-retry.md",
+          "section": "English › Messages",
+          "description": "Recovering from a rejected fallback credit retry"
+        },
+        {
+          "title": "Retry on another model",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-a-refused-request-on-another-model.md",
+          "section": "English › Messages",
+          "description": "Retrying a refused request on another model"
+        },
+        {
+          "title": "Retry batch requests",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/retrying-refused-batch-requests.md",
+          "section": "English › Messages",
+          "description": "Retrying refused batch requests"
+        },
+        {
+          "title": "Stream with fallback",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/examples/streaming-a-response-with-server-side-fallback.md",
+          "section": "English › Messages",
+          "description": "Streaming a response with server-side fallback"
+        },
+        {
+          "title": "Pricing",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/pricing.md",
+          "section": "English › Messages",
+          "description": "Refusals and fallback pricing"
+        },
+        {
+          "title": "Overview",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference.md",
+          "section": "English › Messages",
+          "description": "Refusals and fallback reference"
+        },
+        {
+          "title": "Categories",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories.md",
+          "section": "English › Messages",
+          "description": "Refusal categories"
+        },
+        {
+          "title": "Fallback models",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fallback-models.md",
           "section": "English › Messages"
+        },
+        {
+          "title": "Fast mode",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/fast-mode.md",
+          "section": "English › Messages",
+          "description": "Fallback with fast mode"
+        },
+        {
+          "title": "Responses",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/responses.md",
+          "section": "English › Messages",
+          "description": "Refusal responses"
+        },
+        {
+          "title": "Overview",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback.md",
+          "section": "English › Messages",
+          "description": "Server-side fallback"
+        },
+        {
+          "title": "Pricing",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/pricing.md",
+          "section": "English › Messages",
+          "description": "Server-side fallback pricing"
+        },
+        {
+          "title": "Server-side requests",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/requests.md",
+          "section": "English › Messages",
+          "description": "Server-side fallback requests"
+        },
+        {
+          "title": "Server-side responses",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/responses.md",
+          "section": "English › Messages",
+          "description": "Server-side fallback responses"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/server-side-fallback/troubleshooting.md",
+          "section": "English › Messages",
+          "description": "Server-side fallback troubleshooting"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting.md",
+          "section": "English › Messages",
+          "description": "Refusals and fallback troubleshooting"
         },
         {
           "title": "Search results",
@@ -8100,25 +8282,11 @@
           "section": "English › Messages"
         },
         {
-          "title": "Steering and cost control",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking-steering-and-cost",
-          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking-steering-and-cost.md",
-          "section": "English › Messages",
-          "description": "Steering thinking"
-        },
-        {
-          "title": "Tool and multi-turn workflows",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking-tool-workflows",
-          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking-tool-workflows.md",
-          "section": "English › Messages",
-          "description": "Thinking in tool and multi-turn workflows"
-        },
-        {
           "title": "Troubleshooting",
           "url": "https://platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking-troubleshooting.md",
           "section": "English › Messages",
-          "description": "Troubleshooting thinking"
+          "description": "Thinking troubleshooting"
         },
         {
           "title": "Overview",
@@ -8126,6 +8294,135 @@
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking.md",
           "section": "English › Messages",
           "description": "Thinking"
+        },
+        {
+          "title": "Adaptive thinking",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive.md",
+          "section": "English › Messages"
+        },
+        {
+          "title": "All examples",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples.md",
+          "section": "English › Messages",
+          "description": "Thinking examples"
+        },
+        {
+          "title": "Compare effort levels",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/comparing-effort-levels.md",
+          "section": "English › Messages",
+          "description": "Comparing effort levels"
+        },
+        {
+          "title": "Read a tool loop",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reading-the-requests-of-a-tool-loop.md",
+          "section": "English › Messages",
+          "description": "Reading the requests of a Messages API tool loop"
+        },
+        {
+          "title": "Remind a quiet agent",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/reminding-a-quiet-agent-to-send-progress-updates.md",
+          "section": "English › Messages",
+          "description": "Reminding a quiet agent to send progress updates"
+        },
+        {
+          "title": "Stream summaries",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/streaming-thinking-summaries.md",
+          "section": "English › Messages",
+          "description": "Streaming thinking summaries"
+        },
+        {
+          "title": "Think across tool calls",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/examples/think-with-tools-across-turns.md",
+          "section": "English › Messages",
+          "description": "Build an agent that thinks across tool calls"
+        },
+        {
+          "title": "FAQ",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/faq",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/faq.md",
+          "section": "English › Messages",
+          "description": "Thinking FAQ"
+        },
+        {
+          "title": "Interleaved thinking",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/interleaved",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/interleaved.md",
+          "section": "English › Messages"
+        },
+        {
+          "title": "Pricing",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/pricing",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/pricing.md",
+          "section": "English › Messages",
+          "description": "Thinking pricing"
+        },
+        {
+          "title": "Progress updates",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates.md",
+          "section": "English › Messages"
+        },
+        {
+          "title": "Progress updates reference",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/progress-updates/reference.md",
+          "section": "English › Messages"
+        },
+        {
+          "title": "All reference pages",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference.md",
+          "section": "English › Messages",
+          "description": "Thinking reference"
+        },
+        {
+          "title": "Blocks",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks.md",
+          "section": "English › Messages",
+          "description": "Thinking blocks"
+        },
+        {
+          "title": "Configuration",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+          "section": "English › Messages",
+          "description": "Thinking configuration"
+        },
+        {
+          "title": "Context and caching",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/context-and-caching.md",
+          "section": "English › Messages",
+          "description": "Thinking context and caching"
+        },
+        {
+          "title": "With tool use",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use.md",
+          "section": "English › Messages",
+          "description": "Thinking with tool use"
+        },
+        {
+          "title": "Overview",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off.md",
+          "section": "English › Messages",
+          "description": "Turn off thinking"
+        },
+        {
+          "title": "Troubleshooting",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/turn-off/troubleshooting.md",
+          "section": "English › Messages",
+          "description": "Turn off thinking troubleshooting"
         },
         {
           "title": "Token counting",
@@ -10377,8 +10674,7 @@
           "title": "Streaming refusals",
           "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals",
           "mdUrl": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals.md",
-          "section": "English › Messages",
-          "description": "Handle streaming refusals"
+          "section": "English › Messages"
         },
         {
           "title": "Increase output consistency",
@@ -10608,7 +10904,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 473,
       "docs": [
         {
@@ -14098,7 +14394,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14207,7 +14503,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -14396,7 +14692,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 625,
       "docs": [
         {
@@ -18410,7 +18706,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 834,
       "docs": [
         {
@@ -24433,7 +24729,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -27003,7 +27299,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -28843,8 +29139,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.180.0-alpha.8",
-          "latestReleaseAt": "2026-12-18T22:17:00Z"
+          "latestVersion": "rust-v0.180.0-alpha.13",
+          "latestReleaseAt": "2026-12-21T00:37:03Z"
         },
         {
           "language": "TypeScript",
@@ -28938,7 +29234,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 221,
       "docs": [
         {
@@ -30488,6 +30784,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.13",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.13",
+          "title": "codex 0.180.0-alpha.13",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+          "publishedAt": "2026-12-21T00:37:03Z",
+          "summary": "Release 0.180.0-alpha.13"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.12",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.12",
+          "title": "codex 0.180.0-alpha.12",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+          "publishedAt": "2026-12-20T22:30:07Z",
+          "summary": "Release 0.180.0-alpha.12"
+        },
+        {
           "id": "release:openai/codex:rust-v0.180.0-alpha.8",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -30530,28 +30848,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
           "publishedAt": "2026-12-18T04:07:15Z",
           "summary": "Release 0.180.0-alpha.4"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.179.0",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.179.0",
-          "title": "codex 0.179.0",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-          "publishedAt": "2026-12-17T22:51:58Z",
-          "summary": "## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text..."
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.3",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.3",
-          "title": "codex 0.180.0-alpha.3",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-          "publishedAt": "2026-12-17T21:39:44Z",
-          "summary": "Release 0.180.0-alpha.3"
         }
       ]
     },
@@ -30685,7 +30981,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -34799,7 +35095,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -34829,8 +35125,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@6.0.351",
-          "latestReleaseAt": "2026-12-18T20:57:47Z"
+          "latestVersion": "ai@7.1.16",
+          "latestReleaseAt": "2026-12-20T23:38:20Z"
         }
       ],
       "deprecatedTraps": [
@@ -34910,8 +35206,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
-      "indexedDocCount": 469,
+      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "indexedDocCount": 476,
       "docs": [
         {
           "title": "Guides",
@@ -37637,6 +37933,13 @@
           "description": "Learn how to write a custom provider for the AI SDK"
         },
         {
+          "title": "deAPI",
+          "url": "https://ai-sdk.dev/providers/community-providers/deapi",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Learn how to use the deAPI provider for the AI SDK."
+        },
+        {
           "title": "Dify",
           "url": "https://ai-sdk.dev/providers/community-providers/dify",
           "mdUrl": null,
@@ -37747,6 +38050,13 @@
           "mdUrl": null,
           "section": "providers",
           "description": "Learn how to use the Mem0 AI SDK provider for the AI SDK."
+        },
+        {
+          "title": "Membase",
+          "url": "https://ai-sdk.dev/providers/community-providers/membase",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Learn how to use Membase long-term memory with the AI SDK."
         },
         {
           "title": "MiniMax",
@@ -38120,6 +38430,13 @@
           "description": "Use OpenAI compatible providers with the AI SDK."
         },
         {
+          "title": "Architect Inference",
+          "url": "https://ai-sdk.dev/providers/openai-compatible-providers/architect-inference",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Use the Architect Inference OpenAI compatible API with the AI SDK."
+        },
+        {
           "title": "Cheaper Inference",
           "url": "https://ai-sdk.dev/providers/openai-compatible-providers/cheaper-inference",
           "mdUrl": null,
@@ -38139,6 +38456,13 @@
           "mdUrl": null,
           "section": "providers",
           "description": "Create a custom provider package for an OpenAI-compatible provider leveraging the AI SDK OpenAI Compatible package."
+        },
+        {
+          "title": "EmpirioLabs AI",
+          "url": "https://ai-sdk.dev/providers/openai-compatible-providers/empiriolabs",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Use EmpirioLabs AI with the OpenAI-compatible provider in the AI SDK."
         },
         {
           "title": "Heroku",
@@ -38162,6 +38486,13 @@
           "description": "Use Meta Muse models with the AI SDK through the Responses and Chat Completions APIs."
         },
         {
+          "title": "ModAPI",
+          "url": "https://ai-sdk.dev/providers/openai-compatible-providers/modapi",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Use the ModAPI OpenAI compatible API with the AI SDK."
+        },
+        {
           "title": "ModelRush",
           "url": "https://ai-sdk.dev/providers/openai-compatible-providers/modelrush",
           "mdUrl": null,
@@ -38183,6 +38514,20 @@
           "description": "Use NVIDIA NIM OpenAI compatible API with the AI SDK."
         },
         {
+          "title": "Oathbreaker",
+          "url": "https://ai-sdk.dev/providers/openai-compatible-providers/oathbreaker",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Use the Oathbreaker OpenAI compatible API with the AI SDK."
+        },
+        {
+          "title": "OpenLux",
+          "url": "https://ai-sdk.dev/providers/openai-compatible-providers/openlux",
+          "mdUrl": null,
+          "section": "providers",
+          "description": "Use the OpenLux OpenAI compatible API with the AI SDK."
+        },
+        {
           "title": "Synthorai",
           "url": "https://ai-sdk.dev/providers/openai-compatible-providers/synthorai",
           "mdUrl": null,
@@ -38199,70 +38544,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@3.0.351",
+          "id": "release:vercel/ai:@ai-sdk/zai@3.0.74",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@3.0.351",
-          "title": "ai @ai-sdk/vue@3.0.351",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.351",
-          "publishedAt": "2026-12-18T20:58:22Z",
-          "summary": "### Patch Changes - ai@6.0.351"
+          "tag": "@ai-sdk/zai@3.0.74",
+          "title": "ai @ai-sdk/zai@3.0.74",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.74",
+          "publishedAt": "2026-12-20T23:42:44Z",
+          "summary": "### Patch Changes - Updated dependencies [645ac88] - Updated dependencies [e281018] - @ai-sdk/provider-utils@5.0.97 - @ai-sdk/openai-compatible@3.0.110"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/svelte@4.0.351",
+          "id": "release:vercel/ai:@ai-sdk/xai@5.0.68",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/svelte@4.0.351",
-          "title": "ai @ai-sdk/svelte@4.0.351",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/svelte%404.0.351",
-          "publishedAt": "2026-12-18T20:58:19Z",
-          "summary": "### Patch Changes - ai@6.0.351"
+          "tag": "@ai-sdk/xai@5.0.68",
+          "title": "ai @ai-sdk/xai@5.0.68",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.68",
+          "publishedAt": "2026-12-20T23:42:41Z",
+          "summary": "### Patch Changes - Updated dependencies [645ac88] - Updated dependencies [e281018] - @ai-sdk/provider-utils@5.0.97"
         },
         {
-          "id": "release:vercel/ai:ai@6.0.351",
+          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.221",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "ai@6.0.351",
-          "title": "ai ai@6.0.351",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.351",
-          "publishedAt": "2026-12-18T20:57:47Z",
-          "summary": "### Patch Changes - Updated dependencies [3782c36] - Updated dependencies [b2e6b41] - @ai-sdk/gateway@3.0.256"
+          "tag": "@ai-sdk/workflow-harness@1.0.221",
+          "title": "ai @ai-sdk/workflow-harness@1.0.221",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.221",
+          "publishedAt": "2026-12-20T23:42:38Z",
+          "summary": "### Patch Changes - Updated dependencies [714111f] - Updated dependencies [b3496db] - @ai-sdk/harness@2.0.9"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.220",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.138",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.220",
-          "title": "ai @ai-sdk/workflow-harness@1.0.220",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.220",
-          "publishedAt": "2026-12-18T20:46:01Z",
-          "summary": "### Patch Changes - Updated dependencies [8dd6b7c] - @ai-sdk/harness@2.0.8"
+          "tag": "@ai-sdk/workflow@2.0.138",
+          "title": "ai @ai-sdk/workflow@2.0.138",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.138",
+          "publishedAt": "2026-12-20T23:42:35Z",
+          "summary": "### Patch Changes - 7a83415: fix(workflow): forward custom `data-*` parts in `createModelCallToUIChunkTransform` instead of failing the stream - Updated dependencies [ea8c63b] -..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/subquadratic@3.0.12",
+          "id": "release:vercel/ai:@ai-sdk/vue@4.0.206",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/subquadratic@3.0.12",
-          "title": "ai @ai-sdk/subquadratic@3.0.12",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/subquadratic%403.0.12",
-          "publishedAt": "2026-12-18T20:45:58Z",
-          "summary": "### Patch Changes - 36252ae: feat(subquadratic): expose decision usage, including image token counts, in `providerMetadata.subquadratic.usage`"
+          "tag": "@ai-sdk/vue@4.0.206",
+          "title": "ai @ai-sdk/vue@4.0.206",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.206",
+          "publishedAt": "2026-12-20T23:42:32Z",
+          "summary": "### Patch Changes - Updated dependencies [ea8c63b] - Updated dependencies [94bffe0] - Updated dependencies [ce6307f] - Updated dependencies [0d9be52] - Updated dependencies [645..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/sandbox-vercel@1.0.220",
+          "id": "release:vercel/ai:@ai-sdk/voyage@2.0.99",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/sandbox-vercel@1.0.220",
-          "title": "ai @ai-sdk/sandbox-vercel@1.0.220",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/sandbox-vercel%401.0.220",
-          "publishedAt": "2026-12-18T20:45:55Z",
-          "summary": "### Patch Changes - Updated dependencies [8dd6b7c] - @ai-sdk/harness@2.0.8"
+          "tag": "@ai-sdk/voyage@2.0.99",
+          "title": "ai @ai-sdk/voyage@2.0.99",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/voyage%402.0.99",
+          "publishedAt": "2026-12-20T23:42:29Z",
+          "summary": "### Patch Changes - Updated dependencies [645ac88] - Updated dependencies [e281018] - @ai-sdk/provider-utils@5.0.97"
         }
       ]
     },
@@ -38390,7 +38735,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -38831,7 +39176,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 414,
       "docs": [
         {
@@ -41787,7 +42132,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-20T16:34:14.718Z",
+      "syncedAt": "2026-12-21T03:15:52.496Z",
       "indexedDocCount": 148,
       "docs": [
         {

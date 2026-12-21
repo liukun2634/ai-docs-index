@@ -1,13 +1,13 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-21T03:15:52.496Z",
+  "syncedAt": "2026-12-21T20:37:48.745Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
     "https://developers.openai.com/api/docs/llms.txt"
   ],
-  "docCount": 298,
+  "docCount": 303,
   "docs": [
     {
       "title": "OpenAI Developers",
@@ -93,11 +93,11 @@
       "section": "Bots"
     },
     {
-      "title": "API changelog",
+      "title": "Changelog",
       "url": "https://developers.openai.com/api/docs/changelog",
       "mdUrl": "https://developers.openai.com/api/docs/changelog.md",
       "section": "Changelog",
-      "description": "Customer-visible changes to the OpenAI API and models."
+      "description": "See the latest OpenAI API releases, code examples, and complete release history."
     },
     {
       "title": "Key concepts",
@@ -1181,6 +1181,41 @@
       "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-codex.md",
       "section": "Guides",
       "description": "Evaluate AI applications with Promptfoo. Run a sample eval in the CLI or set one up with Codex."
+    },
+    {
+      "title": "Set up OpenAI-hosted Promptfoo",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-enterprise",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-enterprise.md",
+      "section": "Guides",
+      "description": "Set up project access and billing, connect the Promptfoo CLI, and control which results you share with your team."
+    },
+    {
+      "title": "Run and compare Promptfoo evals",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-evals.md",
+      "section": "Guides",
+      "description": "Build an eval, run it locally, upload results to OpenAI-hosted Promptfoo, and review failures, scores, traces, and human grades with your team."
+    },
+    {
+      "title": "Run a red team scan with Promptfoo",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-red-teaming",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-red-teaming.md",
+      "section": "Guides",
+      "description": "Create policies and scan templates in OpenAI-hosted Promptfoo, choose plugins and strategies, and run a red team scan from your network."
+    },
+    {
+      "title": "Review Promptfoo findings and verify fixes",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-reports",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-reports.md",
+      "section": "Guides",
+      "description": "Investigate red team scans in OpenAI-hosted Promptfoo, review grades, track vulnerabilities, export reports, and measure changes across runs."
+    },
+    {
+      "title": "Connect a target to Promptfoo",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-targets",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-targets.md",
+      "section": "Guides",
+      "description": "Configure a model, HTTP endpoint, agent, or custom provider as a target in OpenAI-hosted Promptfoo. Validate the connection and reuse it in evals and red team scans."
     },
     {
       "title": "Prompting",

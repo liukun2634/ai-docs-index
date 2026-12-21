@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-21T03:15:52.496Z",
+  "syncedAt": "2026-12-21T20:37:48.745Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1304,
+  "docCount": 1316,
   "docs": [
     {
       "title": "Additional resources",
@@ -5532,6 +5532,12 @@
       "section": "English › Best practices"
     },
     {
+      "title": "Prompting Claude Opus 5.6",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6.md",
+      "section": "English › Best practices"
+    },
+    {
       "title": "Prompting Claude Opus 5",
       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5.md",
@@ -5541,6 +5547,12 @@
       "title": "Prompting Claude Sonnet 5.5",
       "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5.md",
+      "section": "English › Best practices"
+    },
+    {
+      "title": "Prompting Claude Sonnet 5.6",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6.md",
       "section": "English › Best practices"
     },
     {
@@ -5751,6 +5763,20 @@
       "description": "Formatting API responses with structured outputs"
     },
     {
+      "title": "Later models",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md",
+      "section": "English › Messages",
+      "description": "Structured outputs on later models"
+    },
+    {
+      "title": "Output that never matches",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md",
+      "section": "English › Messages",
+      "description": "Handling output that never matches a schema"
+    },
+    {
       "title": "Raw JSON schema",
       "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema",
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema.md",
@@ -5919,6 +5945,12 @@
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use.md",
       "section": "English › Messages",
       "description": "Thinking with tool use"
+    },
+    {
+      "title": "Thinking titles",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/titles",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/titles.md",
+      "section": "English › Messages"
     },
     {
       "title": "Overview",
@@ -6135,6 +6167,20 @@
       "url": "https://platform.claude.com/docs/en/home",
       "mdUrl": "https://platform.claude.com/docs/en/home.md",
       "section": "English › Docs home"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments.md",
+      "section": "English › Admin",
+      "description": "Read Claude Academy enrollments with the Admin API"
+    },
+    {
+      "title": "Fields and rules",
+      "url": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules.md",
+      "section": "English › Admin",
+      "description": "Claude Academy enrollment fields and rules"
     },
     {
       "title": "Transparency log (beta)",
@@ -7082,6 +7128,13 @@
       "section": "English › Admin"
     },
     {
+      "title": "Offer zero data retention",
+      "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention.md",
+      "section": "English › Admin",
+      "description": "Offer zero data retention to your end customers"
+    },
+    {
       "title": "Cloud platforms",
       "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms.md",
@@ -7929,24 +7982,30 @@
       "section": "English › Models & pricing"
     },
     {
-      "title": "Migration guide",
-      "url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide",
-      "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide.md",
-      "section": "English › Models & pricing",
-      "description": "Claude Opus 5.5 migration guide"
-    },
-    {
       "title": "Claude Opus 5.5",
       "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
       "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-5/overview.md",
       "section": "English › Models & pricing"
     },
     {
-      "title": "What's new",
-      "url": "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5",
-      "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5.md",
+      "title": "Migration guide",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+      "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md",
       "section": "English › Models & pricing",
-      "description": "What's new in Claude Opus 5.5"
+      "description": "Claude Opus 5.6 migration guide"
+    },
+    {
+      "title": "Claude Opus 5.6",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md",
+      "section": "English › Models & pricing"
+    },
+    {
+      "title": "What's new",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+      "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6.md",
+      "section": "English › Models & pricing",
+      "description": "What's new in Claude Opus 5.6"
     },
     {
       "title": "Claude Opus 5",
@@ -7967,24 +8026,30 @@
       "section": "English › Models & pricing"
     },
     {
-      "title": "Migration guide",
-      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide",
-      "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide.md",
-      "section": "English › Models & pricing",
-      "description": "Claude Sonnet 5.5 migration guide"
-    },
-    {
       "title": "Claude Sonnet 5.5",
       "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
       "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview.md",
       "section": "English › Models & pricing"
     },
     {
-      "title": "What's new",
-      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5",
-      "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5.md",
+      "title": "Migration guide",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide",
+      "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md",
       "section": "English › Models & pricing",
-      "description": "What's new in Claude Sonnet 5.5"
+      "description": "Claude Sonnet 5.6 migration guide"
+    },
+    {
+      "title": "Claude Sonnet 5.6",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md",
+      "section": "English › Models & pricing"
+    },
+    {
+      "title": "What's new",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6",
+      "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6.md",
+      "section": "English › Models & pricing",
+      "description": "What's new in Claude Sonnet 5.6"
     },
     {
       "title": "Claude Sonnet 5",
@@ -8105,6 +8170,13 @@
       "description": "Claude Opus 5.5 system prompts"
     },
     {
+      "title": "Claude Opus 5.6",
+      "url": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6",
+      "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6.md",
+      "section": "English › Models & pricing",
+      "description": "Claude Opus 5.6 system prompts"
+    },
+    {
       "title": "Claude Opus 5",
       "url": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5",
       "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5.md",
@@ -8152,6 +8224,13 @@
       "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-5.md",
       "section": "English › Models & pricing",
       "description": "Claude Sonnet 5.5 system prompts"
+    },
+    {
+      "title": "Claude Sonnet 5.6",
+      "url": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6",
+      "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6.md",
+      "section": "English › Models & pricing",
+      "description": "Claude Sonnet 5.6 system prompts"
     },
     {
       "title": "Claude Sonnet 5",
@@ -8219,17 +8298,61 @@
     }
   ],
   "sdkVersions": {
-    "python": "2.23.0",
-    "typescript": "1.23.0",
-    "go": "2.25.0",
-    "java": "3.25.0",
-    "ruby": "2.23.0",
-    "csharp": "13.23.0",
-    "php": "1.23.0",
-    "rust": "0.3.0",
-    "cli": "2.22.0"
+    "python": "2.24.0",
+    "typescript": "1.24.0",
+    "go": "2.26.0",
+    "java": "3.26.0",
+    "ruby": "2.24.0",
+    "csharp": "13.24.0",
+    "php": "1.24.0",
+    "rust": "0.4.0",
+    "cli": "2.23.0"
   },
   "releases": [
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.3",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "aws-sdk-v1.2.3",
+      "title": "anthropic-sdk-typescript aws-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
+      "publishedAt": "2026-12-21T19:31:54Z",
+      "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.1",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "bedrock-sdk-v1.4.1",
+      "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.1",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
+      "publishedAt": "2026-12-21T19:31:50Z",
+      "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.24.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "sdk-v1.24.0",
+      "title": "anthropic-sdk-typescript sdk-v1.24.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
+      "publishedAt": "2026-12-21T19:31:46Z",
+      "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to ..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.24.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.24.0",
+      "title": "anthropic-sdk-python v2.24.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "publishedAt": "2026-12-21T19:31:37Z",
+      "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to ..."
+    },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.23.0",
       "providerId": "anthropic",
@@ -8341,17 +8464,6 @@
       "summary": "### Chores * **internal:** tidy tests and tool configs"
     },
     {
-      "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.1",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "aws-sdk-v1.2.1",
-      "title": "anthropic-sdk-typescript aws-sdk-v1.2.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.1",
-      "publishedAt": "2026-12-14T20:13:05Z",
-      "summary": "### Chores * **internal:** tidy tests and tool configs"
-    },
-    {
       "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.1",
       "providerId": "anthropic",
       "providerName": "Anthropic",
@@ -8407,17 +8519,6 @@
       "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
     },
     {
-      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.20.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "sdk-v1.20.0",
-      "title": "anthropic-sdk-typescript sdk-v1.20.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.20.0",
-      "publishedAt": "2026-12-10T18:11:12Z",
-      "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:*..."
-    },
-    {
       "id": "release:anthropics/anthropic-sdk-python:v2.20.0",
       "providerId": "anthropic",
       "providerName": "Anthropic",
@@ -8427,17 +8528,6 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
       "publishedAt": "2026-12-10T18:10:09Z",
       "summary": "### Features * **api:** add claude.ai Project filtering and grouping to the usage and cost reports * **api:** add delivery_health.traces to beta telemetry destinations * **api:*..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "vertex-sdk-v1.2.0",
-      "title": "anthropic-sdk-typescript vertex-sdk-v1.2.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.0",
-      "publishedAt": "2026-12-09T18:49:29Z",
-      "summary": "### Features * support importing package.json from each package"
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.19.0",
@@ -8548,17 +8638,6 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
       "publishedAt": "2026-11-17T18:28:13Z",
       "summary": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes f..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-python:v2.9.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "tag": "v2.9.0",
-      "title": "anthropic-sdk-python v2.9.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.9.0",
-      "publishedAt": "2026-11-16T16:47:17Z",
-      "summary": "### Features * **api:** add source and error codes to the RBAC Role read endpoints * **api:** add Update Bundle, which sets a Claude Tag Bundle's instructions, and return instru..."
     }
   ]
 }

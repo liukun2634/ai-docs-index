@@ -1,12 +1,12 @@
 {
   "providerId": "mistral",
   "providerName": "Mistral AI",
-  "syncedAt": "2026-12-21T03:15:52.496Z",
+  "syncedAt": "2026-12-21T20:37:48.745Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.mistral.ai/llms.txt"
   ],
-  "docCount": 834,
+  "docCount": 841,
   "docs": [
     {
       "title": "API reference",
@@ -1101,6 +1101,13 @@
       "description": "Explore model serving, model choice, request behavior, and inference-related API concepts."
     },
     {
+      "title": "Model features and specifications",
+      "url": "https://docs.mistral.ai/inference/model-features",
+      "mdUrl": "https://docs.mistral.ai/llms/inference/model-features/llms.txt",
+      "section": "Models and inference",
+      "description": "See which Mistral models support each feature, from function calling and structured outputs to OCR, audio, and batch processing, and compare their key specifications."
+    },
+    {
       "title": "Model lifecycle policy",
       "url": "https://docs.mistral.ai/inference/model-lifecycle",
       "mdUrl": "https://docs.mistral.ai/llms/inference/model-lifecycle/llms.txt",
@@ -1752,6 +1759,13 @@
       "description": "Efficient, low-latency speech transcription model. Supports multilingual transcription, diarization and context biasing in over 50 languages."
     },
     {
+      "title": "Voxtral Mini Transcribe 3.1",
+      "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-3-1/llms.txt",
+      "section": "Models",
+      "description": "Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages."
+    },
+    {
       "title": "Voxtral Mini Transcribe Realtime",
       "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
       "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-26-02/llms.txt",
@@ -1766,11 +1780,25 @@
       "description": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages."
     },
     {
+      "title": "Voxtral Mini Transcribe Realtime 3.1",
+      "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt",
+      "section": "Models",
+      "description": "Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across 46 languages and ..."
+    },
+    {
       "title": "Voxtral Mini TTS 3",
       "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-0",
       "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-0/llms.txt",
       "section": "Models",
       "description": "State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects"
+    },
+    {
+      "title": "Voxtral Mini TTS 3.1",
+      "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-1/llms.txt",
+      "section": "Models",
+      "description": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, an..."
     },
     {
       "title": "Voxtral Small",
@@ -1785,6 +1813,13 @@
       "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-0/llms.txt",
       "section": "Models",
       "description": "Highest accuracy speech transcription model. State-of-the-art multilingual transcription and diarization, with support for over 50 languages and context biasing."
+    },
+    {
+      "title": "Voxtral Small Transcribe 3.1",
+      "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-1/llms.txt",
+      "section": "Models",
+      "description": "Highest-accuracy speech transcription model. Supports multilingual transcription, diarization, speaker references, multi-language forcing, context biasing, and long audio across 54 languages."
     },
     {
       "title": "Voxtral TTS",
@@ -2811,6 +2846,20 @@
       "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/llms.txt",
       "section": "Resources",
       "description": "2026-12-17 · What's new · Major release, Models, API"
+    },
+    {
+      "title": "Voxtral 3.1 audio model family in Public Preview",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/llms.txt",
+      "section": "Resources",
+      "description": "2026-12-21 · What's new · Major release, Models, API"
+    },
+    {
+      "title": "Vibe and Vibe Studio: one unified platform",
+      "url": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform",
+      "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform/llms.txt",
+      "section": "Resources",
+      "description": "2027-02-02 · What's new · Major release, Studio, Vibe Work, Vibe Code"
     },
     {
       "title": "Release notes",

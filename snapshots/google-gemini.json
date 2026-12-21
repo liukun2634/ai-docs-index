@@ -1,12 +1,12 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-21T03:15:52.496Z",
+  "syncedAt": "2026-12-21T20:37:48.745Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
   ],
-  "docCount": 473,
+  "docCount": 476,
   "docs": [
     {
       "title": "Overview",
@@ -1770,14 +1770,14 @@
       "url": "https://aistudio.google.com/docs/long-decode",
       "mdUrl": "https://aistudio.google.com/docs/long-decode.md",
       "section": "Core capabilities",
-      "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execution or client-si..."
+      "description": "Use long decode with Gemini 4 models (gemini-helium, gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background executi..."
     },
     {
       "title": "Long decode (generateContent)",
       "url": "https://aistudio.google.com/docs/long-decode?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
       "section": "Core capabilities",
-      "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across continuation hops."
+      "description": "Use long decode with Gemini 4 models (gemini-helium, gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across con..."
     },
     {
       "title": "Lyria 4 — Lyria prompt guide",
@@ -2130,14 +2130,14 @@
       "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon."
     },
     {
-      "title": "Gemini 4 Carbon specs",
+      "title": "Gemini Carbon specs",
       "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-carbon.md",
       "section": "Models",
       "description": "Explore Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model for coding, reasoning, science, and agents, featuring a 1M context window and long decode."
     },
     {
-      "title": "Gemini 4 Hydrogen specs",
+      "title": "Gemini Hydrogen specs",
       "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-hydrogen.md",
       "section": "Models",
@@ -2158,7 +2158,7 @@
       "description": "Learn about Gemini 4 Live, our real-time multimodal audio model with configurable thinking levels, over 2,000 preset voices, and Proactive Video."
     },
     {
-      "title": "Gemini 4 Neon specs",
+      "title": "Gemini Neon specs",
       "url": "https://aistudio.google.com/docs/models/gemini-4-neon",
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-neon.md",
       "section": "Models",
@@ -2198,6 +2198,13 @@
       "mdUrl": "https://aistudio.google.com/docs/models/gemini-embedding-2.md",
       "section": "Models",
       "description": "Learn about the Gemini Embedding 2 model from Google"
+    },
+    {
+      "title": "Gemini Helium specs",
+      "url": "https://aistudio.google.com/docs/models/gemini-helium",
+      "mdUrl": "https://aistudio.google.com/docs/models/gemini-helium.md",
+      "section": "Models",
+      "description": "Explore Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
     },
     {
       "title": "Gemini Live 1",
@@ -2884,46 +2891,60 @@
       "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details."
     },
     {
-      "title": "Gemini 4 Carbon",
+      "title": "Gemini Carbon",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md",
       "section": "Models",
       "description": "Learn what's new in Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance."
     },
     {
-      "title": "Gemini 4 Carbon (generateContent)",
+      "title": "Gemini Carbon (generateContent)",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true",
       "section": "Models",
       "description": "Learn what's new in Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance."
     },
     {
-      "title": "Gemini 4 Hydrogen",
+      "title": "What's new in Gemini Hydrogen",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md",
       "section": "Models",
       "description": "Learn what's new in Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows."
     },
     {
-      "title": "Gemini 4 Hydrogen (generateContent)",
+      "title": "What's new in Gemini Hydrogen (generateContent)",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true",
       "section": "Models",
       "description": "Learn what's new in Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows."
     },
     {
-      "title": "Gemini 4 Neon",
+      "title": "Gemini Neon",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md",
       "section": "Models",
       "description": "Learn what's new in Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows."
     },
     {
-      "title": "Gemini 4 Neon (generateContent)",
+      "title": "Gemini Neon (generateContent)",
       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon?generate-content=true",
       "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true",
       "section": "Models",
       "description": "Learn what's new in Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows."
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+      "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-helium.md",
+      "section": "Models",
+      "description": "Learn what's new in Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
+    },
+    {
+      "title": "Gemini Helium (generateContent)",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium?generate-content=true",
+      "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true",
+      "section": "Models",
+      "description": "Learn what's new in Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
     },
     {
       "title": "Plans and access — Google Workspace access",
@@ -3101,14 +3122,14 @@
       "description": "Play and remix 14 interactive 3D games, GPU physics simulations, and Gemini Managed Agent starter apps built with Gemini 4 Argon in Google AI Studio."
     },
     {
-      "title": "Gemini 4 Carbon: Developer Guide",
+      "title": "Gemini Carbon: Developer Guide",
       "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
       "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md",
       "section": "Learn — Interactive showcases & templates",
       "description": "Developer guide for Gemini 4 Carbon: choosing a Gemini 4 model, API updates, Managed Agents, and practical workflow tips."
     },
     {
-      "title": "Explore apps built with Gemini 4 Carbon",
+      "title": "Explore apps built with Gemini Carbon",
       "url": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
       "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-showcase.md",
       "section": "Learn — Interactive showcases & templates",

@@ -1,7 +1,7 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-21T03:15:52.496Z",
+  "syncedAt": "2026-12-21T20:37:48.745Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
@@ -335,7 +335,7 @@
       "url": "https://code.claude.com/docs/en/agent-teams",
       "mdUrl": "https://code.claude.com/docs/en/agent-teams.md",
       "section": "Build with Claude Code › Agents and parallel work",
-      "description": "Coordinate multiple Claude Code instances working together as a team, with shared tasks, inter-agent messaging, and centralized management."
+      "description": "Coordinate multiple Claude Code instances working together as a team, with inter-agent messaging and centralized management."
     },
     {
       "title": "Manage multiple agents with agent view",
@@ -678,7 +678,7 @@
       "url": "https://code.claude.com/docs/en/computer-use",
       "mdUrl": "https://code.claude.com/docs/en/computer-use.md",
       "section": "Getting started › Overview",
-      "description": "Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. Test native apps, debug visual issues, and automate GUI-only tools without leaving your terminal."
+      "description": "Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS."
     },
     {
       "title": "Explore the context window",
@@ -1210,7 +1210,7 @@
       "url": "https://code.claude.com/docs/en/plugins/measure",
       "mdUrl": "https://code.claude.com/docs/en/plugins/measure.md",
       "section": "Plugins › Plugins",
-      "description": "Measure a Claude Code plugin's token cost, find out whether people still use it, and pick the telemetry events for organization-wide plugin questions."
+      "description": "Measure a Claude Code plugin's token cost, find where its usage shows up, and pick the telemetry events for organization-wide plugin questions."
     },
     {
       "title": "Manage mods for your organization",
@@ -1754,6 +1754,17 @@
   ],
   "releases": [
     {
+      "id": "release:anthropics/claude-code:v2.1.354",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.354",
+      "title": "claude-code v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "publishedAt": "2026-12-21T19:35:06Z",
+      "summary": "## What's changed - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok - Added Claude Sonnet 5.6 (`c..."
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.353",
       "providerId": "claude-code",
       "providerName": "Claude Code",
@@ -1906,17 +1917,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
       "publishedAt": "2026-12-03T20:16:11Z",
       "summary": "## What's changed - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks ..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.335",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.335",
-      "title": "claude-code v2.1.335",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "publishedAt": "2026-12-03T00:17:36Z",
-      "summary": "## What's changed - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans - Added Tab completion for `/model`, `/eff..."
     }
   ]
 }

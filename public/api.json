@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-21T03:15:52.496Z",
+  "generatedAt": "2026-12-21T20:37:48.745Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6015,
+    "totalIndexedDocs": 6043,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 126,
-    "releases30d": 218
+    "releases7d": 114,
+    "releases30d": 221
   },
   "capabilityColumns": [
     {
@@ -207,8 +207,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
-      "indexedDocCount": 298,
+      "syncedAt": "2026-12-21T20:37:48.745Z",
+      "indexedDocCount": 303,
       "docs": [
         {
           "title": "OpenAI Developers",
@@ -294,11 +294,11 @@
           "section": "Bots"
         },
         {
-          "title": "API changelog",
+          "title": "Changelog",
           "url": "https://developers.openai.com/api/docs/changelog",
           "mdUrl": "https://developers.openai.com/api/docs/changelog.md",
           "section": "Changelog",
-          "description": "Customer-visible changes to the OpenAI API and models."
+          "description": "See the latest OpenAI API releases, code examples, and complete release history."
         },
         {
           "title": "Key concepts",
@@ -1384,6 +1384,41 @@
           "description": "Evaluate AI applications with Promptfoo. Run a sample eval in the CLI or set one up with Codex."
         },
         {
+          "title": "Set up OpenAI-hosted Promptfoo",
+          "url": "https://developers.openai.com/api/docs/guides/promptfoo-enterprise",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-enterprise.md",
+          "section": "Guides",
+          "description": "Set up project access and billing, connect the Promptfoo CLI, and control which results you share with your team."
+        },
+        {
+          "title": "Run and compare Promptfoo evals",
+          "url": "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-evals.md",
+          "section": "Guides",
+          "description": "Build an eval, run it locally, upload results to OpenAI-hosted Promptfoo, and review failures, scores, traces, and human grades with your team."
+        },
+        {
+          "title": "Run a red team scan with Promptfoo",
+          "url": "https://developers.openai.com/api/docs/guides/promptfoo-red-teaming",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-red-teaming.md",
+          "section": "Guides",
+          "description": "Create policies and scan templates in OpenAI-hosted Promptfoo, choose plugins and strategies, and run a red team scan from your network."
+        },
+        {
+          "title": "Review Promptfoo findings and verify fixes",
+          "url": "https://developers.openai.com/api/docs/guides/promptfoo-reports",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-reports.md",
+          "section": "Guides",
+          "description": "Investigate red team scans in OpenAI-hosted Promptfoo, review grades, track vulnerabilities, export reports, and measure changes across runs."
+        },
+        {
+          "title": "Connect a target to Promptfoo",
+          "url": "https://developers.openai.com/api/docs/guides/promptfoo-targets",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/promptfoo-targets.md",
+          "section": "Guides",
+          "description": "Configure a model, HTTP endpoint, agent, or custom provider as a target in OpenAI-hosted Promptfoo. Validate the connection and reuse it in evals and red team scans."
+        },
+        {
           "title": "Prompting",
           "url": "https://developers.openai.com/api/docs/guides/prompting",
           "mdUrl": "https://developers.openai.com/api/docs/guides/prompting.md",
@@ -2385,8 +2420,8 @@
           "repo": "anthropics/anthropic-sdk-python",
           "docsUrl": "https://platform.claude.com/docs/en/api/client-sdks",
           "preferredApi": "client.messages.create(...)",
-          "latestVersion": "v2.23.0",
-          "latestReleaseAt": "2026-12-18T18:43:12Z"
+          "latestVersion": "v2.24.0",
+          "latestReleaseAt": "2026-12-21T19:31:37Z"
         },
         {
           "language": "TypeScript",
@@ -2396,8 +2431,8 @@
           "releaseTagPrefix": "sdk-v",
           "docsUrl": "https://platform.claude.com/docs/en/api/client-sdks",
           "preferredApi": "client.messages.create(...)",
-          "latestVersion": "sdk-v1.23.0",
-          "latestReleaseAt": "2026-12-18T18:43:18Z"
+          "latestVersion": "sdk-v1.24.0",
+          "latestReleaseAt": "2026-12-21T19:31:46Z"
         }
       ],
       "deprecatedTraps": [
@@ -2484,18 +2519,18 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
-      "indexedDocCount": 1304,
+      "syncedAt": "2026-12-21T20:37:48.745Z",
+      "indexedDocCount": 1316,
       "sdkVersions": {
-        "python": "2.23.0",
-        "typescript": "1.23.0",
-        "go": "2.25.0",
-        "java": "3.25.0",
-        "ruby": "2.23.0",
-        "csharp": "13.23.0",
-        "php": "1.23.0",
-        "rust": "0.3.0",
-        "cli": "2.22.0"
+        "python": "2.24.0",
+        "typescript": "1.24.0",
+        "go": "2.26.0",
+        "java": "3.26.0",
+        "ruby": "2.24.0",
+        "csharp": "13.24.0",
+        "php": "1.24.0",
+        "rust": "0.4.0",
+        "cli": "2.23.0"
       },
       "docs": [
         {
@@ -8022,6 +8057,12 @@
           "section": "English › Best practices"
         },
         {
+          "title": "Prompting Claude Opus 5.6",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6.md",
+          "section": "English › Best practices"
+        },
+        {
           "title": "Prompting Claude Opus 5",
           "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5.md",
@@ -8031,6 +8072,12 @@
           "title": "Prompting Claude Sonnet 5.5",
           "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5.md",
+          "section": "English › Best practices"
+        },
+        {
+          "title": "Prompting Claude Sonnet 5.6",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6.md",
           "section": "English › Best practices"
         },
         {
@@ -8241,6 +8288,20 @@
           "description": "Formatting API responses with structured outputs"
         },
         {
+          "title": "Later models",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md",
+          "section": "English › Messages",
+          "description": "Structured outputs on later models"
+        },
+        {
+          "title": "Output that never matches",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md",
+          "section": "English › Messages",
+          "description": "Handling output that never matches a schema"
+        },
+        {
           "title": "Raw JSON schema",
           "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema",
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/raw-json-schema.md",
@@ -8409,6 +8470,12 @@
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/tool-use.md",
           "section": "English › Messages",
           "description": "Thinking with tool use"
+        },
+        {
+          "title": "Thinking titles",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/titles",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/titles.md",
+          "section": "English › Messages"
         },
         {
           "title": "Overview",
@@ -8625,6 +8692,20 @@
           "url": "https://platform.claude.com/docs/en/home",
           "mdUrl": "https://platform.claude.com/docs/en/home.md",
           "section": "English › Docs home"
+        },
+        {
+          "title": "Overview",
+          "url": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments.md",
+          "section": "English › Admin",
+          "description": "Read Claude Academy enrollments with the Admin API"
+        },
+        {
+          "title": "Fields and rules",
+          "url": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules.md",
+          "section": "English › Admin",
+          "description": "Claude Academy enrollment fields and rules"
         },
         {
           "title": "Transparency log (beta)",
@@ -9572,6 +9653,13 @@
           "section": "English › Admin"
         },
         {
+          "title": "Offer zero data retention",
+          "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention.md",
+          "section": "English › Admin",
+          "description": "Offer zero data retention to your end customers"
+        },
+        {
           "title": "Cloud platforms",
           "url": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms",
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/user-profiles/platforms.md",
@@ -10419,24 +10507,30 @@
           "section": "English › Models & pricing"
         },
         {
-          "title": "Migration guide",
-          "url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide",
-          "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide.md",
-          "section": "English › Models & pricing",
-          "description": "Claude Opus 5.5 migration guide"
-        },
-        {
           "title": "Claude Opus 5.5",
           "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
           "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-5/overview.md",
           "section": "English › Models & pricing"
         },
         {
-          "title": "What's new",
-          "url": "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5",
-          "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5.md",
+          "title": "Migration guide",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+          "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md",
           "section": "English › Models & pricing",
-          "description": "What's new in Claude Opus 5.5"
+          "description": "Claude Opus 5.6 migration guide"
+        },
+        {
+          "title": "Claude Opus 5.6",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+          "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md",
+          "section": "English › Models & pricing"
+        },
+        {
+          "title": "What's new",
+          "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+          "mdUrl": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6.md",
+          "section": "English › Models & pricing",
+          "description": "What's new in Claude Opus 5.6"
         },
         {
           "title": "Claude Opus 5",
@@ -10457,24 +10551,30 @@
           "section": "English › Models & pricing"
         },
         {
-          "title": "Migration guide",
-          "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide",
-          "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide.md",
-          "section": "English › Models & pricing",
-          "description": "Claude Sonnet 5.5 migration guide"
-        },
-        {
           "title": "Claude Sonnet 5.5",
           "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
           "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview.md",
           "section": "English › Models & pricing"
         },
         {
-          "title": "What's new",
-          "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5",
-          "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5.md",
+          "title": "Migration guide",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide",
+          "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md",
           "section": "English › Models & pricing",
-          "description": "What's new in Claude Sonnet 5.5"
+          "description": "Claude Sonnet 5.6 migration guide"
+        },
+        {
+          "title": "Claude Sonnet 5.6",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+          "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md",
+          "section": "English › Models & pricing"
+        },
+        {
+          "title": "What's new",
+          "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6",
+          "mdUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6.md",
+          "section": "English › Models & pricing",
+          "description": "What's new in Claude Sonnet 5.6"
         },
         {
           "title": "Claude Sonnet 5",
@@ -10595,6 +10695,13 @@
           "description": "Claude Opus 5.5 system prompts"
         },
         {
+          "title": "Claude Opus 5.6",
+          "url": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6",
+          "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6.md",
+          "section": "English › Models & pricing",
+          "description": "Claude Opus 5.6 system prompts"
+        },
+        {
           "title": "Claude Opus 5",
           "url": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5",
           "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5.md",
@@ -10642,6 +10749,13 @@
           "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-5.md",
           "section": "English › Models & pricing",
           "description": "Claude Sonnet 5.5 system prompts"
+        },
+        {
+          "title": "Claude Sonnet 5.6",
+          "url": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6",
+          "mdUrl": "https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6.md",
+          "section": "English › Models & pricing",
+          "description": "Claude Sonnet 5.6 system prompts"
         },
         {
           "title": "Claude Sonnet 5",
@@ -10710,6 +10824,50 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.3",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "aws-sdk-v1.2.3",
+          "title": "anthropic-sdk-typescript aws-sdk-v1.2.3",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
+          "publishedAt": "2026-12-21T19:31:54Z",
+          "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients"
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.1",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "bedrock-sdk-v1.4.1",
+          "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.1",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
+          "publishedAt": "2026-12-21T19:31:50Z",
+          "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients"
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.24.0",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "sdk-v1.24.0",
+          "title": "anthropic-sdk-typescript sdk-v1.24.0",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
+          "publishedAt": "2026-12-21T19:31:46Z",
+          "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to ..."
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-python:v2.24.0",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-python",
+          "tag": "v2.24.0",
+          "title": "anthropic-sdk-python v2.24.0",
+          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+          "publishedAt": "2026-12-21T19:31:37Z",
+          "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to ..."
+        },
+        {
           "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.23.0",
           "providerId": "anthropic",
           "providerName": "Anthropic",
@@ -10730,50 +10888,6 @@
           "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
           "publishedAt": "2026-12-18T18:43:12Z",
           "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api..."
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.2",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "google-cloud-sdk-v1.2.2",
-          "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.2",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.2",
-          "publishedAt": "2026-12-16T16:44:10Z",
-          "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies"
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.2",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "aws-sdk-v1.2.2",
-          "title": "anthropic-sdk-typescript aws-sdk-v1.2.2",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.2",
-          "publishedAt": "2026-12-16T16:44:06Z",
-          "summary": "### Bug Fixes * **aws:** don't reuse fallback credentials in place of a named profile's * **aws:** reuse temporary AWS credentials across requests `AnthropicAws` looked up AWS c..."
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.2",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "foundry-sdk-v1.2.2",
-          "title": "anthropic-sdk-typescript foundry-sdk-v1.2.2",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.2",
-          "publishedAt": "2026-12-16T16:44:02Z",
-          "summary": "### Chores * **internal:** generate the clients for other platforms * **internal:** remove unused dev dependencies"
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.0",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "bedrock-sdk-v1.4.0",
-          "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.0",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.0",
-          "publishedAt": "2026-12-16T16:43:59Z",
-          "summary": "### Features * **bedrock:** support token counting on the Bedrock client ### Bug Fixes * **bedrock:** reuse temporary AWS credentials across requests `AnthropicBedrock` and `Ant..."
         }
       ]
     },
@@ -10904,8 +11018,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
-      "indexedDocCount": 473,
+      "syncedAt": "2026-12-21T20:37:48.745Z",
+      "indexedDocCount": 476,
       "docs": [
         {
           "title": "Overview",
@@ -12669,14 +12783,14 @@
           "url": "https://aistudio.google.com/docs/long-decode",
           "mdUrl": "https://aistudio.google.com/docs/long-decode.md",
           "section": "Core capabilities",
-          "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background execution or client-si..."
+          "description": "Use long decode with Gemini 4 models (gemini-helium, gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background executi..."
         },
         {
           "title": "Long decode (generateContent)",
           "url": "https://aistudio.google.com/docs/long-decode?generate-content=true",
           "mdUrl": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
           "section": "Core capabilities",
-          "description": "Use long decode with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across continuation hops."
+          "description": "Use long decode with Gemini 4 models (gemini-helium, gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across con..."
         },
         {
           "title": "Lyria 4 — Lyria prompt guide",
@@ -13029,14 +13143,14 @@
           "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon."
         },
         {
-          "title": "Gemini 4 Carbon specs",
+          "title": "Gemini Carbon specs",
           "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
           "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-carbon.md",
           "section": "Models",
           "description": "Explore Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model for coding, reasoning, science, and agents, featuring a 1M context window and long decode."
         },
         {
-          "title": "Gemini 4 Hydrogen specs",
+          "title": "Gemini Hydrogen specs",
           "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
           "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-hydrogen.md",
           "section": "Models",
@@ -13057,7 +13171,7 @@
           "description": "Learn about Gemini 4 Live, our real-time multimodal audio model with configurable thinking levels, over 2,000 preset voices, and Proactive Video."
         },
         {
-          "title": "Gemini 4 Neon specs",
+          "title": "Gemini Neon specs",
           "url": "https://aistudio.google.com/docs/models/gemini-4-neon",
           "mdUrl": "https://aistudio.google.com/docs/models/gemini-4-neon.md",
           "section": "Models",
@@ -13097,6 +13211,13 @@
           "mdUrl": "https://aistudio.google.com/docs/models/gemini-embedding-2.md",
           "section": "Models",
           "description": "Learn about the Gemini Embedding 2 model from Google"
+        },
+        {
+          "title": "Gemini Helium specs",
+          "url": "https://aistudio.google.com/docs/models/gemini-helium",
+          "mdUrl": "https://aistudio.google.com/docs/models/gemini-helium.md",
+          "section": "Models",
+          "description": "Explore Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
         },
         {
           "title": "Gemini Live 1",
@@ -13783,46 +13904,60 @@
           "description": "Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini 4 Carbon. Covers the 1M shared context window, long decode, and API details."
         },
         {
-          "title": "Gemini 4 Carbon",
+          "title": "Gemini Carbon",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md",
           "section": "Models",
           "description": "Learn what's new in Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance."
         },
         {
-          "title": "Gemini 4 Carbon (generateContent)",
+          "title": "Gemini Carbon (generateContent)",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon?generate-content=true",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true",
           "section": "Models",
           "description": "Learn what's new in Gemini 4 Carbon (gemini-4-carbon), Google's latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance."
         },
         {
-          "title": "Gemini 4 Hydrogen",
+          "title": "What's new in Gemini Hydrogen",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md",
           "section": "Models",
           "description": "Learn what's new in Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows."
         },
         {
-          "title": "Gemini 4 Hydrogen (generateContent)",
+          "title": "What's new in Gemini Hydrogen (generateContent)",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen?generate-content=true",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true",
           "section": "Models",
           "description": "Learn what's new in Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows."
         },
         {
-          "title": "Gemini 4 Neon",
+          "title": "Gemini Neon",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md",
           "section": "Models",
           "description": "Learn what's new in Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows."
         },
         {
-          "title": "Gemini 4 Neon (generateContent)",
+          "title": "Gemini Neon (generateContent)",
           "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon?generate-content=true",
           "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true",
           "section": "Models",
           "description": "Learn what's new in Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows."
+        },
+        {
+          "title": "Gemini Helium",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+          "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-helium.md",
+          "section": "Models",
+          "description": "Learn what's new in Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
+        },
+        {
+          "title": "Gemini Helium (generateContent)",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium?generate-content=true",
+          "mdUrl": "https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true",
+          "section": "Models",
+          "description": "Learn what's new in Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks."
         },
         {
           "title": "Plans and access — Google Workspace access",
@@ -14000,14 +14135,14 @@
           "description": "Play and remix 14 interactive 3D games, GPU physics simulations, and Gemini Managed Agent starter apps built with Gemini 4 Argon in Google AI Studio."
         },
         {
-          "title": "Gemini 4 Carbon: Developer Guide",
+          "title": "Gemini Carbon: Developer Guide",
           "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
           "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md",
           "section": "Learn — Interactive showcases & templates",
           "description": "Developer guide for Gemini 4 Carbon: choosing a Gemini 4 model, API updates, Managed Agents, and practical workflow tips."
         },
         {
-          "title": "Explore apps built with Gemini 4 Carbon",
+          "title": "Explore apps built with Gemini Carbon",
           "url": "https://aistudio.google.com/learn/gemini-4-carbon-showcase",
           "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-showcase.md",
           "section": "Learn — Interactive showcases & templates",
@@ -14394,7 +14529,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14503,7 +14638,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -14692,8 +14827,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
-      "indexedDocCount": 625,
+      "syncedAt": "2026-12-21T20:37:48.745Z",
+      "indexedDocCount": 626,
       "docs": [
         {
           "title": "API catalog",
@@ -15071,6 +15206,13 @@
           "description": "Run code after session events for audit logs, metrics, and transcript mirrors."
         },
         {
+          "title": "Hosted route results",
+          "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results",
+          "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results.md",
+          "section": "Agent SDK",
+          "description": "Read the session a hosted custom route started: the 202 fields, the events route, shared session keys, status values, and limits."
+        },
+        {
           "title": "HTTP API",
           "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api",
           "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api.md",
@@ -15096,7 +15238,7 @@
           "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/memory",
           "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/memory.md",
           "section": "Agent SDK",
-          "description": "Journal every turn so later sessions can read what earlier ones did."
+          "description": "Save every turn so later sessions can recall it, per user, per channel, or in one shared journal."
         },
         {
           "title": "Playground",
@@ -16483,15 +16625,15 @@
           "section": "Grok Build — Admin & plans"
         },
         {
-          "title": "Models and pricing — Claude Opus 5.5",
-          "url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5",
-          "mdUrl": "https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md",
+          "title": "Models and pricing — Claude Opus 5.6",
+          "url": "https://docs.grok.com/build/agents-window/models/claude-opus-5-6",
+          "mdUrl": "https://docs.grok.com/build/agents-window/models/claude-opus-5-6.md",
           "section": "Grok Build — Admin & plans"
         },
         {
-          "title": "Models and pricing — Claude Sonnet 5.5",
-          "url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5",
-          "mdUrl": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5.md",
+          "title": "Models and pricing — Claude Sonnet 5.6",
+          "url": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6",
+          "mdUrl": "https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6.md",
           "section": "Grok Build — Admin & plans"
         },
         {
@@ -18706,8 +18848,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
-      "indexedDocCount": 834,
+      "syncedAt": "2026-12-21T20:37:48.745Z",
+      "indexedDocCount": 841,
       "docs": [
         {
           "title": "API reference",
@@ -19802,6 +19944,13 @@
           "description": "Explore model serving, model choice, request behavior, and inference-related API concepts."
         },
         {
+          "title": "Model features and specifications",
+          "url": "https://docs.mistral.ai/inference/model-features",
+          "mdUrl": "https://docs.mistral.ai/llms/inference/model-features/llms.txt",
+          "section": "Models and inference",
+          "description": "See which Mistral models support each feature, from function calling and structured outputs to OCR, audio, and batch processing, and compare their key specifications."
+        },
+        {
           "title": "Model lifecycle policy",
           "url": "https://docs.mistral.ai/inference/model-lifecycle",
           "mdUrl": "https://docs.mistral.ai/llms/inference/model-lifecycle/llms.txt",
@@ -20453,6 +20602,13 @@
           "description": "Efficient, low-latency speech transcription model. Supports multilingual transcription, diarization and context biasing in over 50 languages."
         },
         {
+          "title": "Voxtral Mini Transcribe 3.1",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+          "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-3-1/llms.txt",
+          "section": "Models",
+          "description": "Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages."
+        },
+        {
           "title": "Voxtral Mini Transcribe Realtime",
           "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-26-02",
           "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-26-02/llms.txt",
@@ -20467,11 +20623,25 @@
           "description": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages."
         },
         {
+          "title": "Voxtral Mini Transcribe Realtime 3.1",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+          "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt",
+          "section": "Models",
+          "description": "Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across 46 languages and ..."
+        },
+        {
           "title": "Voxtral Mini TTS 3",
           "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-0",
           "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-0/llms.txt",
           "section": "Models",
           "description": "State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects"
+        },
+        {
+          "title": "Voxtral Mini TTS 3.1",
+          "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+          "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-1/llms.txt",
+          "section": "Models",
+          "description": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, an..."
         },
         {
           "title": "Voxtral Small",
@@ -20486,6 +20656,13 @@
           "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-0/llms.txt",
           "section": "Models",
           "description": "Highest accuracy speech transcription model. State-of-the-art multilingual transcription and diarization, with support for over 50 languages and context biasing."
+        },
+        {
+          "title": "Voxtral Small Transcribe 3.1",
+          "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+          "mdUrl": "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-1/llms.txt",
+          "section": "Models",
+          "description": "Highest-accuracy speech transcription model. Supports multilingual transcription, diarization, speaker references, multi-language forcing, context biasing, and long audio across 54 languages."
         },
         {
           "title": "Voxtral TTS",
@@ -21512,6 +21689,20 @@
           "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/llms.txt",
           "section": "Resources",
           "description": "2026-12-17 · What's new · Major release, Models, API"
+        },
+        {
+          "title": "Voxtral 3.1 audio model family in Public Preview",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/llms.txt",
+          "section": "Resources",
+          "description": "2026-12-21 · What's new · Major release, Models, API"
+        },
+        {
+          "title": "Vibe and Vibe Studio: one unified platform",
+          "url": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform",
+          "mdUrl": "https://docs.mistral.ai/llms/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform/llms.txt",
+          "section": "Resources",
+          "description": "2027-02-02 · What's new · Major release, Studio, Vibe Work, Vibe Code"
         },
         {
           "title": "Release notes",
@@ -24641,8 +24832,8 @@
           "repo": "modelcontextprotocol/python-sdk",
           "docsUrl": "https://modelcontextprotocol.io/docs/develop/build-server",
           "preferredApi": "FastMCP(\"server-name\")",
-          "latestVersion": "v2.4.0",
-          "latestReleaseAt": "2026-12-18T23:33:21Z"
+          "latestVersion": "v2.4.1",
+          "latestReleaseAt": "2026-12-21T13:12:47Z"
         }
       ],
       "deprecatedTraps": [
@@ -24729,7 +24920,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -27114,6 +27305,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:modelcontextprotocol/python-sdk:v2.4.1",
+          "providerId": "mcp",
+          "providerName": "Model Context Protocol (MCP)",
+          "repo": "modelcontextprotocol/python-sdk",
+          "tag": "v2.4.1",
+          "title": "python-sdk v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
+          "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+          "publishedAt": "2026-12-21T13:12:47Z",
+          "summary": "## ⚡ Bounded JSON decoding, elicitation lists, and Rich logging `mcp` 2.4.1 tightens request parsing and logging bounds on the `2.x` line and refreshes the getting-started docum..."
+        },
+        {
+          "id": "release:modelcontextprotocol/python-sdk:v1.30.1",
+          "providerId": "mcp",
+          "providerName": "Model Context Protocol (MCP)",
+          "repo": "modelcontextprotocol/python-sdk",
+          "tag": "v1.30.1",
+          "title": "python-sdk v1.30.1 - Validation, OAuth, logging, and error handling fixes",
+          "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
+          "publishedAt": "2026-12-21T13:05:29Z",
+          "summary": "## ⚡ Maintenance fixes for validation, OAuth, logging, and error handling `mcp` 1.30.1 is a maintenance release of the `1.x` line (`2.x` is the current stable line; `1.x` docs l..."
+        },
+        {
           "id": "release:modelcontextprotocol/python-sdk:v2.4.0",
           "providerId": "mcp",
           "providerName": "Model Context Protocol (MCP)",
@@ -27156,28 +27369,6 @@
           "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/codemod%402.6.0",
           "publishedAt": "2026-12-17T18:51:07Z",
           "summary": "Official SDK release published on GitHub."
-        },
-        {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/express@2.0.3",
-          "providerId": "mcp",
-          "providerName": "Model Context Protocol (MCP)",
-          "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/express@2.0.3",
-          "title": "typescript-sdk @modelcontextprotocol/express@2.0.3",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/express%402.0.3",
-          "publishedAt": "2026-12-17T18:51:04Z",
-          "summary": "### Patch Changes - [#3355](https://github.com/modelcontextprotocol/typescript-sdk/pull/3355) [`e22ae49`](https://github.com/modelcontextprotocol/typescript-sdk/commit/e22ae4975..."
-        },
-        {
-          "id": "release:modelcontextprotocol/typescript-sdk:@modelcontextprotocol/core@2.6.0",
-          "providerId": "mcp",
-          "providerName": "Model Context Protocol (MCP)",
-          "repo": "modelcontextprotocol/typescript-sdk",
-          "tag": "@modelcontextprotocol/core@2.6.0",
-          "title": "typescript-sdk @modelcontextprotocol/core@2.6.0",
-          "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/core%402.6.0",
-          "publishedAt": "2026-12-17T18:51:01Z",
-          "summary": "### Minor Changes - [#3209](https://github.com/modelcontextprotocol/typescript-sdk/pull/3209) [`abf757e`](https://github.com/modelcontextprotocol/typescript-sdk/commit/abf757e99..."
         }
       ]
     },
@@ -27204,8 +27395,8 @@
           "repo": "anthropics/claude-code",
           "docsUrl": "https://code.claude.com/docs/en/overview",
           "preferredApi": "claude / claude -p \"...\" --output-format stream-json",
-          "latestVersion": "v2.1.353",
-          "latestReleaseAt": "2026-12-18T20:34:55Z"
+          "latestVersion": "v2.1.354",
+          "latestReleaseAt": "2026-12-21T19:35:06Z"
         },
         {
           "language": "TypeScript",
@@ -27299,7 +27490,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -27629,7 +27820,7 @@
           "url": "https://code.claude.com/docs/en/agent-teams",
           "mdUrl": "https://code.claude.com/docs/en/agent-teams.md",
           "section": "Build with Claude Code › Agents and parallel work",
-          "description": "Coordinate multiple Claude Code instances working together as a team, with shared tasks, inter-agent messaging, and centralized management."
+          "description": "Coordinate multiple Claude Code instances working together as a team, with inter-agent messaging and centralized management."
         },
         {
           "title": "Manage multiple agents with agent view",
@@ -27972,7 +28163,7 @@
           "url": "https://code.claude.com/docs/en/computer-use",
           "mdUrl": "https://code.claude.com/docs/en/computer-use.md",
           "section": "Getting started › Overview",
-          "description": "Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. Test native apps, debug visual issues, and automate GUI-only tools without leaving your terminal."
+          "description": "Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS."
         },
         {
           "title": "Explore the context window",
@@ -28504,7 +28695,7 @@
           "url": "https://code.claude.com/docs/en/plugins/measure",
           "mdUrl": "https://code.claude.com/docs/en/plugins/measure.md",
           "section": "Plugins › Plugins",
-          "description": "Measure a Claude Code plugin's token cost, find out whether people still use it, and pick the telemetry events for organization-wide plugin questions."
+          "description": "Measure a Claude Code plugin's token cost, find where its usage shows up, and pick the telemetry events for organization-wide plugin questions."
         },
         {
           "title": "Manage mods for your organization",
@@ -29048,6 +29239,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/claude-code:v2.1.354",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.354",
+          "title": "claude-code v2.1.354",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+          "publishedAt": "2026-12-21T19:35:06Z",
+          "summary": "## What's changed - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok - Added Claude Sonnet 5.6 (`c..."
+        },
+        {
           "id": "release:anthropics/claude-code:v2.1.353",
           "providerId": "claude-code",
           "providerName": "Claude Code",
@@ -29101,17 +29303,6 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
           "publishedAt": "2026-12-16T18:15:07Z",
           "summary": "## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://gith..."
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.348",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.348",
-          "title": "claude-code v2.1.348",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-          "publishedAt": "2026-12-15T20:07:02Z",
-          "summary": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to ..."
         }
       ]
     },
@@ -29139,8 +29330,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.180.0-alpha.13",
-          "latestReleaseAt": "2026-12-21T00:37:03Z"
+          "latestVersion": "rust-v0.180.0-alpha.18",
+          "latestReleaseAt": "2026-12-21T18:02:07Z"
         },
         {
           "language": "TypeScript",
@@ -29234,7 +29425,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 221,
       "docs": [
         {
@@ -30784,6 +30975,50 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.18",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.18",
+          "title": "codex 0.180.0-alpha.18",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18",
+          "publishedAt": "2026-12-21T18:02:07Z",
+          "summary": "Release 0.180.0-alpha.18"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.16",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.16",
+          "title": "codex 0.180.0-alpha.16",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
+          "publishedAt": "2026-12-21T10:23:41Z",
+          "summary": "Release 0.180.0-alpha.16"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.15",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.15",
+          "title": "codex 0.180.0-alpha.15",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+          "publishedAt": "2026-12-21T06:34:25Z",
+          "summary": "Release 0.180.0-alpha.15"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.180.0-alpha.14",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.180.0-alpha.14",
+          "title": "codex 0.180.0-alpha.14",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+          "publishedAt": "2026-12-21T05:00:42Z",
+          "summary": "Release 0.180.0-alpha.14"
+        },
+        {
           "id": "release:openai/codex:rust-v0.180.0-alpha.13",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -30804,50 +31039,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
           "publishedAt": "2026-12-20T22:30:07Z",
           "summary": "Release 0.180.0-alpha.12"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.8",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.8",
-          "title": "codex 0.180.0-alpha.8",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
-          "publishedAt": "2026-12-18T22:17:00Z",
-          "summary": "Release 0.180.0-alpha.8"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.7",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.7",
-          "title": "codex 0.180.0-alpha.7",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
-          "publishedAt": "2026-12-18T17:34:19Z",
-          "summary": "Release 0.180.0-alpha.7"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.5",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.5",
-          "title": "codex 0.180.0-alpha.5",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
-          "publishedAt": "2026-12-18T04:19:12Z",
-          "summary": "Release 0.180.0-alpha.5"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.4",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.4",
-          "title": "codex 0.180.0-alpha.4",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
-          "publishedAt": "2026-12-18T04:07:15Z",
-          "summary": "Release 0.180.0-alpha.4"
         }
       ]
     },
@@ -30981,7 +31172,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -35095,7 +35286,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -35125,8 +35316,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@7.1.16",
-          "latestReleaseAt": "2026-12-20T23:38:20Z"
+          "latestVersion": "ai@7.1.17",
+          "latestReleaseAt": "2026-12-21T20:17:59Z"
         }
       ],
       "deprecatedTraps": [
@@ -35206,7 +35397,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -38544,70 +38735,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/zai@3.0.74",
+          "id": "release:vercel/ai:@ai-sdk/zai@3.0.75",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/zai@3.0.74",
-          "title": "ai @ai-sdk/zai@3.0.74",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.74",
-          "publishedAt": "2026-12-20T23:42:44Z",
-          "summary": "### Patch Changes - Updated dependencies [645ac88] - Updated dependencies [e281018] - @ai-sdk/provider-utils@5.0.97 - @ai-sdk/openai-compatible@3.0.110"
+          "tag": "@ai-sdk/zai@3.0.75",
+          "title": "ai @ai-sdk/zai@3.0.75",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.75",
+          "publishedAt": "2026-12-21T20:22:23Z",
+          "summary": "### Patch Changes - Updated dependencies [9bd9af3] - Updated dependencies [07cec96] - @ai-sdk/provider-utils@5.0.98 - @ai-sdk/openai-compatible@3.0.111"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/xai@5.0.68",
+          "id": "release:vercel/ai:@ai-sdk/xai@5.0.69",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/xai@5.0.68",
-          "title": "ai @ai-sdk/xai@5.0.68",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.68",
-          "publishedAt": "2026-12-20T23:42:41Z",
-          "summary": "### Patch Changes - Updated dependencies [645ac88] - Updated dependencies [e281018] - @ai-sdk/provider-utils@5.0.97"
+          "tag": "@ai-sdk/xai@5.0.69",
+          "title": "ai @ai-sdk/xai@5.0.69",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.69",
+          "publishedAt": "2026-12-21T20:22:20Z",
+          "summary": "### Patch Changes - Updated dependencies [9bd9af3] - Updated dependencies [07cec96] - @ai-sdk/provider-utils@5.0.98"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.221",
+          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.222",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.221",
-          "title": "ai @ai-sdk/workflow-harness@1.0.221",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.221",
-          "publishedAt": "2026-12-20T23:42:38Z",
-          "summary": "### Patch Changes - Updated dependencies [714111f] - Updated dependencies [b3496db] - @ai-sdk/harness@2.0.9"
+          "tag": "@ai-sdk/workflow-harness@1.0.222",
+          "title": "ai @ai-sdk/workflow-harness@1.0.222",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.222",
+          "publishedAt": "2026-12-21T20:22:17Z",
+          "summary": "### Patch Changes - 379a107: feat(workflow-harness): add `abortSignal` option to `runHarnessAgentStep` - Updated dependencies [03e8ce9] - Updated dependencies [0bf00e9] - Update..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.138",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.139",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.138",
-          "title": "ai @ai-sdk/workflow@2.0.138",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.138",
-          "publishedAt": "2026-12-20T23:42:35Z",
-          "summary": "### Patch Changes - 7a83415: fix(workflow): forward custom `data-*` parts in `createModelCallToUIChunkTransform` instead of failing the stream - Updated dependencies [ea8c63b] -..."
+          "tag": "@ai-sdk/workflow@2.0.139",
+          "title": "ai @ai-sdk/workflow@2.0.139",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.139",
+          "publishedAt": "2026-12-21T20:22:14Z",
+          "summary": "### Patch Changes - a6c12c7: Reject non-boolean `providerExecuted` values when `WorkflowAgent` resumes tool approvals so routing and approval policies agree on where a tool runs..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@4.0.206",
+          "id": "release:vercel/ai:@ai-sdk/vue@4.0.207",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@4.0.206",
-          "title": "ai @ai-sdk/vue@4.0.206",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.206",
-          "publishedAt": "2026-12-20T23:42:32Z",
-          "summary": "### Patch Changes - Updated dependencies [ea8c63b] - Updated dependencies [94bffe0] - Updated dependencies [ce6307f] - Updated dependencies [0d9be52] - Updated dependencies [645..."
+          "tag": "@ai-sdk/vue@4.0.207",
+          "title": "ai @ai-sdk/vue@4.0.207",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.207",
+          "publishedAt": "2026-12-21T20:22:11Z",
+          "summary": "### Patch Changes - Updated dependencies [14e5a14] - Updated dependencies [1e1b321] - Updated dependencies [dd0b991] - Updated dependencies [3297dfe] - Updated dependencies [fdc..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/voyage@2.0.99",
+          "id": "release:vercel/ai:@ai-sdk/voyage@2.0.100",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/voyage@2.0.99",
-          "title": "ai @ai-sdk/voyage@2.0.99",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/voyage%402.0.99",
-          "publishedAt": "2026-12-20T23:42:29Z",
-          "summary": "### Patch Changes - Updated dependencies [645ac88] - Updated dependencies [e281018] - @ai-sdk/provider-utils@5.0.97"
+          "tag": "@ai-sdk/voyage@2.0.100",
+          "title": "ai @ai-sdk/voyage@2.0.100",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/voyage%402.0.100",
+          "publishedAt": "2026-12-21T20:22:08Z",
+          "summary": "### Patch Changes - Updated dependencies [9bd9af3] - Updated dependencies [07cec96] - @ai-sdk/provider-utils@5.0.98"
         }
       ]
     },
@@ -38735,7 +38926,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -39176,7 +39367,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 414,
       "docs": [
         {
@@ -42132,7 +42323,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-21T03:15:52.496Z",
+      "syncedAt": "2026-12-21T20:37:48.745Z",
       "indexedDocCount": 148,
       "docs": [
         {

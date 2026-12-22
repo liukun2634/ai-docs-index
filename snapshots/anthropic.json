@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-21T20:37:48.745Z",
+  "syncedAt": "2026-12-22T04:56:49.965Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1316,
+  "docCount": 1330,
   "docs": [
     {
       "title": "Additional resources",
@@ -342,28 +342,29 @@
       "title": "Architecture and components",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/concepts",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/concepts.md",
-      "section": "English › Messages"
+      "section": "English › Messages",
+      "description": "MCP tunnel architecture on Claude Platform"
     },
     {
       "title": "Manage in the Console",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/console",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/console.md",
       "section": "English › Messages",
-      "description": "Manage tunnels in the Claude Console"
+      "description": "Manage MCP tunnels on Claude Platform"
     },
     {
       "title": "Deploy with Docker Compose",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-compose",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-compose.md",
       "section": "English › Messages",
-      "description": "Deploy MCP tunnels with Docker Compose"
+      "description": "Deploy MCP tunnels for Claude Platform with Docker Compose"
     },
     {
       "title": "Deploy with Helm",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-helm",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-helm.md",
       "section": "English › Messages",
-      "description": "Deploy MCP tunnels with Helm"
+      "description": "Deploy MCP tunnels for Claude Platform with Helm"
     },
     {
       "title": "Overview",
@@ -377,28 +378,28 @@
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/quickstart",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/quickstart.md",
       "section": "English › Messages",
-      "description": "MCP tunnels quickstart"
+      "description": "MCP tunnels quickstart for Claude Platform"
     },
     {
       "title": "Reference",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/reference",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/reference.md",
       "section": "English › Messages",
-      "description": "MCP tunnels reference"
+      "description": "MCP tunnels reference for Claude Platform"
     },
     {
       "title": "Security",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/security",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/security.md",
       "section": "English › Messages",
-      "description": "MCP tunnels security"
+      "description": "MCP tunnels security on Claude Platform"
     },
     {
       "title": "Troubleshooting",
       "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting",
       "mdUrl": "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting.md",
       "section": "English › Messages",
-      "description": "Troubleshoot MCP tunnels"
+      "description": "Troubleshoot MCP tunnels on Claude Platform"
     },
     {
       "title": "Remote MCP servers",
@@ -6262,14 +6263,112 @@
       "description": "Claude Tag API"
     },
     {
-      "title": "Bundle plugins",
+      "title": "Activity Feed events",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events.md",
+      "section": "English › Admin",
+      "description": "Claude Tag Activity Feed events"
+    },
+    {
+      "title": "Audit settings",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit.md",
+      "section": "English › Admin",
+      "description": "Audit Claude Tag settings"
+    },
+    {
+      "title": "Bundle rules and limits",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits.md",
+      "section": "English › Admin",
+      "description": "Claude Tag Bundle rules and limits"
+    },
+    {
+      "title": "Bundles",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles.md",
+      "section": "English › Admin",
+      "description": "Claude Tag Bundles"
+    },
+    {
+      "title": "Channel and workspace rules",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules.md",
+      "section": "English › Admin",
+      "description": "Claude Tag channel and workspace rules"
+    },
+    {
+      "title": "Read-only mode rules",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules.md",
+      "section": "English › Admin",
+      "description": "Claude Tag read-only mode rules"
+    },
+    {
+      "title": "Read-only mode",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode.md",
+      "section": "English › Admin",
+      "description": "Claude Tag read-only mode"
+    },
+    {
+      "title": "Remove a channel",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel.md",
+      "section": "English › Admin",
+      "description": "Remove a channel from Claude Tag"
+    },
+    {
+      "title": "Rules and limits",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits.md",
+      "section": "English › Admin",
+      "description": "Claude Tag API rules and limits"
+    },
+    {
+      "title": "Setting values",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values.md",
+      "section": "English › Admin",
+      "description": "Claude Tag setting values and inheritance"
+    },
+    {
+      "title": "Change settings",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings.md",
+      "section": "English › Admin",
+      "description": "Change Claude Tag settings"
+    },
+    {
+      "title": "Terraform rules",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules.md",
+      "section": "English › Admin",
+      "description": "Claude Tag Terraform rules"
+    },
+    {
+      "title": "Terraform",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform.md",
+      "section": "English › Admin",
+      "description": "Manage Claude Tag with Terraform"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting.md",
+      "section": "English › Admin",
+      "description": "Claude Tag API troubleshooting"
+    },
+    {
+      "title": "Plugins",
       "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md",
       "section": "English › Admin",
       "description": "Manage a Claude Tag Bundle's plugins"
     },
     {
-      "title": "Bundle repositories",
+      "title": "Repositories",
       "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md",
       "section": "English › Admin",

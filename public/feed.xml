@@ -5,485 +5,485 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-21T20:37:48.745Z</updated>
+  <updated>2026-12-22T04:56:49.965Z</updated>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Prompting Claude Opus 5.6</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › Best practices). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Prompting Claude Sonnet 5.6</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › Best practices). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Later models</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Structured outputs on later models (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Output that never matches</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Handling output that never matches a schema (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/thinking/titles.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Thinking titles</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/thinking/titles" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/thinking/titles.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/academy-enrollments.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Overview</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/academy-enrollments" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Read Claude Academy enrollments with the Admin API (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/academy-enrollments.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Fields and rules</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Claude Academy enrollment fields and rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/academy-enrollments/fields-and-rules.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Offer zero data retention</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Offer zero data retention to your end customers (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/user-profiles/offer-zero-data-retention.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Migration guide</title>
-    <link href="https://platform.claude.com/docs/en/models/opus-5-6/migration-guide" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Models &amp; pricing: Claude Opus 5.6 migration guide (Raw Markdown: https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/models/opus-5-6/overview.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Claude Opus 5.6</title>
-    <link href="https://platform.claude.com/docs/en/models/opus-5-6/overview" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › Models &amp; pricing). (Raw Markdown: https://platform.claude.com/docs/en/models/opus-5-6/overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] What&apos;s new</title>
-    <link href="https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Models &amp; pricing: What&apos;s new in Claude Opus 5.6 (Raw Markdown: https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Migration guide</title>
-    <link href="https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Models &amp; pricing: Claude Sonnet 5.6 migration guide (Raw Markdown: https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Claude Sonnet 5.6</title>
-    <link href="https://platform.claude.com/docs/en/models/sonnet-5-6/overview" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › Models &amp; pricing). (Raw Markdown: https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] What&apos;s new</title>
-    <link href="https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Models &amp; pricing: What&apos;s new in Claude Sonnet 5.6 (Raw Markdown: https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Claude Opus 5.6</title>
-    <link href="https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Models &amp; pricing: Claude Opus 5.6 system prompts (Raw Markdown: https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6.md:2026-12-21</id>
-    <title>[Anthropic · New Doc] Claude Sonnet 5.6</title>
-    <link href="https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Models &amp; pricing: Claude Sonnet 5.6 system prompts (Raw Markdown: https://platform.claude.com/docs/en/release-notes/system-prompts/claude-sonnet-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/models/opus-5-5/migration-guide.md:2026-12-21</id>
-    <title>[Anthropic · Removed Doc] Migration guide</title>
-    <link href="https://platform.claude.com/docs/en/models/opus-5-5/migration-guide" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Models &amp; pricing). (Raw Markdown: https://platform.claude.com/docs/en/models/opus-5-5/migration-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5.md:2026-12-21</id>
-    <title>[Anthropic · Removed Doc] What&apos;s new</title>
-    <link href="https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Models &amp; pricing). (Raw Markdown: https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide.md:2026-12-21</id>
-    <title>[Anthropic · Removed Doc] Migration guide</title>
-    <link href="https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Models &amp; pricing). (Raw Markdown: https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5.md:2026-12-21</id>
-    <title>[Anthropic · Removed Doc] What&apos;s new</title>
-    <link href="https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Models &amp; pricing). (Raw Markdown: https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:openai:https://developers.openai.com/api/docs/changelog.md:2026-12-21</id>
-    <title>[OpenAI · Updated Doc] Changelog</title>
-    <link href="https://developers.openai.com/api/docs/changelog" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/concepts.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Architecture and components</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/concepts" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Changelog): See the latest OpenAI API releases, code examples, and complete release history. (Raw Markdown: https://developers.openai.com/api/docs/changelog.md)</summary>
+    <summary>Updated index metadata (English › Messages): MCP tunnel architecture on Claude Platform (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/concepts.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/promptfoo-enterprise.md:2026-12-21</id>
-    <title>[OpenAI · New Doc] Set up OpenAI-hosted Promptfoo</title>
-    <link href="https://developers.openai.com/api/docs/guides/promptfoo-enterprise" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Guides: Set up project access and billing, connect the Promptfoo CLI, and control which results you share with your team. (Raw Markdown: https://developers.openai.com/api/docs/guides/promptfoo-enterprise.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/promptfoo-evals.md:2026-12-21</id>
-    <title>[OpenAI · New Doc] Run and compare Promptfoo evals</title>
-    <link href="https://developers.openai.com/api/docs/guides/promptfoo-evals" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Guides: Build an eval, run it locally, upload results to OpenAI-hosted Promptfoo, and review failures, scores, traces, and human grades with your team. (Raw Markdown: https://developers.openai.com/api/docs/guides/promptfoo-evals.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/promptfoo-red-teaming.md:2026-12-21</id>
-    <title>[OpenAI · New Doc] Run a red team scan with Promptfoo</title>
-    <link href="https://developers.openai.com/api/docs/guides/promptfoo-red-teaming" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Guides: Create policies and scan templates in OpenAI-hosted Promptfoo, choose plugins and strategies, and run a red team scan from your network. (Raw Markdown: https://developers.openai.com/api/docs/guides/promptfoo-red-teaming.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/promptfoo-reports.md:2026-12-21</id>
-    <title>[OpenAI · New Doc] Review Promptfoo findings and verify fixes</title>
-    <link href="https://developers.openai.com/api/docs/guides/promptfoo-reports" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Guides: Investigate red team scans in OpenAI-hosted Promptfoo, review grades, track vulnerabilities, export reports, and measure changes across runs. (Raw Markdown: https://developers.openai.com/api/docs/guides/promptfoo-reports.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/promptfoo-targets.md:2026-12-21</id>
-    <title>[OpenAI · New Doc] Connect a target to Promptfoo</title>
-    <link href="https://developers.openai.com/api/docs/guides/promptfoo-targets" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Guides: Configure a model, HTTP endpoint, agent, or custom provider as a target in OpenAI-hosted Promptfoo. Validate the connection and reuse it in evals and red team scans. (Raw Markdown: https://developers.openai.com/api/docs/guides/promptfoo-targets.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/long-decode.md:2026-12-21</id>
-    <title>[Google Gemini · Updated Doc] Long decode</title>
-    <link href="https://aistudio.google.com/docs/long-decode" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/console.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Manage in the Console</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/console" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Core capabilities): Use long decode with Gemini 4 models (gemini-helium, gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) on the Interactions API to generate past 64K tokens up to the 1M-token context window with background executi... (Raw Markdown: https://aistudio.google.com/docs/long-decode.md)</summary>
+    <summary>Updated index metadata (English › Messages): Manage MCP tunnels on Claude Platform (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/console.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/long-decode.md?generate-content=true:2026-12-21</id>
-    <title>[Google Gemini · Updated Doc] Long decode (generateContent)</title>
-    <link href="https://aistudio.google.com/docs/long-decode?generate-content=true" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-compose.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Deploy with Docker Compose</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-compose" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Core capabilities): Use long decode with Gemini 4 models (gemini-helium, gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in generateContent and streamGenerateContent to generate up to the 1M-token unified context window across con... (Raw Markdown: https://aistudio.google.com/docs/long-decode.md?generate-content=true)</summary>
+    <summary>Updated index metadata (English › Messages): Deploy MCP tunnels for Claude Platform with Docker Compose (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-compose.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-carbon.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-helm.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Deploy with Helm</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-helm" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Messages): Deploy MCP tunnels for Claude Platform with Helm (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/deploy-helm.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/quickstart.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Quickstart</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/quickstart" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Messages): MCP tunnels quickstart for Claude Platform (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/quickstart.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/reference.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Reference</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/reference" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Messages): MCP tunnels reference for Claude Platform (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/reference.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/security.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Security</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/security" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Messages): MCP tunnels security on Claude Platform (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/security.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Troubleshooting</title>
+    <link href="https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Messages): Troubleshoot MCP tunnels on Claude Platform (Raw Markdown: https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/troubleshooting.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Activity Feed events</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag Activity Feed events (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/activity-feed-events.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Audit settings</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Audit Claude Tag settings (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/audit.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Bundle rules and limits</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag Bundle rules and limits (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundle-rules-and-limits.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Bundles</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag Bundles (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/bundles.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Channel and workspace rules</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag channel and workspace rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Read-only mode rules</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag read-only mode rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Read-only mode</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag read-only mode (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/read-only-mode.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Remove a channel</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Remove a channel from Claude Tag (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/remove-a-channel.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Rules and limits</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag API rules and limits (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/rules-and-limits.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Setting values</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag setting values and inheritance (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/setting-values.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Change settings</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Change Claude Tag settings (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/settings.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Terraform rules</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag Terraform rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Terraform</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Manage Claude Tag with Terraform (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/terraform.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting.md:2026-12-22</id>
+    <title>[Anthropic · New Doc] Troubleshooting</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag API troubleshooting (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/troubleshooting.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Plugins</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Admin): Manage a Claude Tag Bundle&apos;s plugins (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md:2026-12-22</id>
+    <title>[Anthropic · Updated Doc] Repositories</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (English › Admin): Manage a Claude Tag Bundle&apos;s repositories (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-argon.md:2026-12-22</id>
+    <title>[Google Gemini · Updated Doc] Gemini 4 Argon</title>
+    <link href="https://aistudio.google.com/docs/models/gemini-4-argon" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini Carbon. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-argon.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-carbon.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Carbon specs</title>
     <link href="https://aistudio.google.com/docs/models/gemini-4-carbon" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Explore Gemini 4 Carbon (gemini-4-carbon), Google&apos;s latest Gemini 4 model for coding, reasoning, science, and agents, featuring a 1M context window and long decode. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-carbon.md)</summary>
+    <summary>Updated index metadata (Models): Explore Gemini Carbon (gemini-4-carbon), Google&apos;s latest Gemini 4 model for coding, reasoning, science, and agents, featuring a 1M context window and long decode. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-carbon.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-hydrogen.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-hydrogen.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Hydrogen specs</title>
     <link href="https://aistudio.google.com/docs/models/gemini-4-hydrogen" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Explore Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-hydrogen.md)</summary>
+    <summary>Updated index metadata (Models): Explore Gemini Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-hydrogen.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-neon.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/models/gemini-4-neon.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Neon specs</title>
     <link href="https://aistudio.google.com/docs/models/gemini-4-neon" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Explore Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-neon.md)</summary>
+    <summary>Updated index metadata (Models): Explore Gemini Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-4-neon.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/models/gemini-helium.md:2026-12-21</id>
-    <title>[Google Gemini · New Doc] Gemini Helium specs</title>
-    <link href="https://aistudio.google.com/docs/models/gemini-helium" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Explore Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. (Raw Markdown: https://aistudio.google.com/docs/models/gemini-helium.md)</summary>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-argon.md:2026-12-22</id>
+    <title>[Google Gemini · Updated Doc] What&apos;s new in Gemini 4 Argon</title>
+    <link href="https://aistudio.google.com/docs/whats-new-gemini-4-argon" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini Carbon. Covers the 1M shared context window, long decode, and API details. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-argon.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true:2026-12-22</id>
+    <title>[Google Gemini · Updated Doc] What&apos;s new in Gemini 4 Argon (generateContent)</title>
+    <link href="https://aistudio.google.com/docs/whats-new-gemini-4-argon?generate-content=true" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models): Reference for Gemini 4 Argon (gemini-4-argon), a deprecated Gemini 4 frontier reasoning model that automatically routes to Gemini Carbon. Covers the 1M shared context window, long decode, and API details. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-argon.md?generate-content=true)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Carbon</title>
     <link href="https://aistudio.google.com/docs/whats-new-gemini-4-carbon" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini 4 Carbon (gemini-4-carbon), Google&apos;s latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md)</summary>
+    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini Carbon (gemini-4-carbon), Google&apos;s latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Carbon (generateContent)</title>
     <link href="https://aistudio.google.com/docs/whats-new-gemini-4-carbon?generate-content=true" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini 4 Carbon (gemini-4-carbon), Google&apos;s latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true)</summary>
+    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini Carbon (gemini-4-carbon), Google&apos;s latest Gemini 4 model featuring a 1M shared context window, long decode, pricing, and API migration guidance. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-carbon.md?generate-content=true)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] What&apos;s new in Gemini Hydrogen</title>
     <link href="https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md)</summary>
+    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] What&apos;s new in Gemini Hydrogen (generateContent)</title>
     <link href="https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen?generate-content=true" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true)</summary>
+    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen.md?generate-content=true)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-neon.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-neon.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Neon</title>
     <link href="https://aistudio.google.com/docs/whats-new-gemini-4-neon" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-neon.md)</summary>
+    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-neon.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Neon (generateContent)</title>
     <link href="https://aistudio.google.com/docs/whats-new-gemini-4-neon?generate-content=true" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true)</summary>
+    <summary>Updated index metadata (Models): Learn what&apos;s new in Gemini Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-helium.md:2026-12-21</id>
-    <title>[Google Gemini · New Doc] Gemini Helium</title>
-    <link href="https://aistudio.google.com/docs/whats-new-gemini-helium" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Learn what&apos;s new in Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-helium.md)</summary>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/learn/garry-tan-autonomous-software-factory-gemini-4.md:2026-12-22</id>
+    <title>[Google Gemini · Updated Doc] How Garry Tan runs an autonomous software factory with Gemini 4</title>
+    <link href="https://aistudio.google.com/learn/garry-tan-autonomous-software-factory-gemini-4" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Learn — Agents, CLI &amp; ecosystem): Garry Tan uses Gemini Neon and Gemini Carbon to run an autonomous software factory that ships hundreds of pull requests a week across 12 codebases, with AI models that write, review, and audit each other&apos;s code. (Raw Markdown: https://aistudio.google.com/learn/garry-tan-autonomous-software-factory-gemini-4.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true:2026-12-21</id>
-    <title>[Google Gemini · New Doc] Gemini Helium (generateContent)</title>
-    <link href="https://aistudio.google.com/docs/whats-new-gemini-helium?generate-content=true" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Learn what&apos;s new in Gemini Helium (gemini-helium): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. (Raw Markdown: https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Gemini Carbon: Developer Guide</title>
     <link href="https://aistudio.google.com/learn/gemini-4-carbon-developer-guide" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Learn — Interactive showcases &amp; templates): Developer guide for Gemini 4 Carbon: choosing a Gemini 4 model, API updates, Managed Agents, and practical workflow tips. (Raw Markdown: https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md)</summary>
+    <summary>Updated index metadata (Learn — Interactive showcases &amp; templates): Developer guide for Gemini Carbon: choosing a Gemini 4 model, API updates, Managed Agents, and practical workflow tips. (Raw Markdown: https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/learn/gemini-4-carbon-showcase.md:2026-12-21</id>
+    <id>urn:ai-docs-index:doc_updated:google-gemini:https://aistudio.google.com/learn/gemini-4-carbon-showcase.md:2026-12-22</id>
     <title>[Google Gemini · Updated Doc] Explore apps built with Gemini Carbon</title>
     <link href="https://aistudio.google.com/learn/gemini-4-carbon-showcase" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Learn — Interactive showcases &amp; templates): Play and customize games, spatial simulations, and agents built with Gemini 4 Carbon in Google AI Studio. (Raw Markdown: https://aistudio.google.com/learn/gemini-4-carbon-showcase.md)</summary>
+    <summary>Updated index metadata (Learn — Interactive showcases &amp; templates): Play and customize games, spatial simulations, and agents built with Gemini Carbon in Google AI Studio. (Raw Markdown: https://aistudio.google.com/learn/gemini-4-carbon-showcase.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/en/agent-teams.md:2026-12-21</id>
-    <title>[Claude Code · Updated Doc] Orchestrate teams of Claude Code sessions</title>
-    <link href="https://code.claude.com/docs/en/agent-teams" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Build with Claude Code › Agents and parallel work): Coordinate multiple Claude Code instances working together as a team, with inter-agent messaging and centralized management. (Raw Markdown: https://code.claude.com/docs/en/agent-teams.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/en/computer-use.md:2026-12-21</id>
-    <title>[Claude Code · Updated Doc] Let Claude use your computer from the CLI</title>
-    <link href="https://code.claude.com/docs/en/computer-use" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Getting started › Overview): Enable computer use in the Claude Code CLI so Claude can open apps, click, type, and see your screen on macOS. (Raw Markdown: https://code.claude.com/docs/en/computer-use.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:claude-code:https://code.claude.com/docs/en/plugins/measure.md:2026-12-21</id>
-    <title>[Claude Code · Updated Doc] Measure plugin cost and usage</title>
-    <link href="https://code.claude.com/docs/en/plugins/measure" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Plugins › Plugins): Measure a Claude Code plugin&apos;s token cost, find where its usage shows up, and pick the telemetry events for organization-wide plugin questions. (Raw Markdown: https://code.claude.com/docs/en/plugins/measure.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results.md:2026-12-21</id>
-    <title>[xAI (Grok) · New Doc] Hosted route results</title>
-    <link href="https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Agent SDK: Read the session a hosted custom route started: the 202 fields, the events route, shared session keys, status values, and limits. (Raw Markdown: https://docs.grok.com/build/agents-window/agent-sdk/reference/hosted-results.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_updated:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/memory.md:2026-12-21</id>
-    <title>[xAI (Grok) · Updated Doc] Memory</title>
-    <link href="https://docs.grok.com/build/agents-window/agent-sdk/reference/memory" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Agent SDK): Save every turn so later sessions can recall it, per user, per channel, or in one shared journal. (Raw Markdown: https://docs.grok.com/build/agents-window/agent-sdk/reference/memory.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/models/claude-opus-5-6.md:2026-12-21</id>
-    <title>[xAI (Grok) · New Doc] Models and pricing — Claude Opus 5.6</title>
-    <link href="https://docs.grok.com/build/agents-window/models/claude-opus-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to xAI (Grok) (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/models/claude-opus-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6.md:2026-12-21</id>
-    <title>[xAI (Grok) · New Doc] Models and pricing — Claude Sonnet 5.6</title>
-    <link href="https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to xAI (Grok) (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/models/claude-sonnet-5-6.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:xai:https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md:2026-12-21</id>
-    <title>[xAI (Grok) · Removed Doc] Models and pricing — Claude Opus 5.5</title>
-    <link href="https://docs.grok.com/build/agents-window/models/claude-opus-5-5" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/advanced-topics/extension-host.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Extension Host</title>
+    <link href="https://code.visualstudio.com/api/advanced-topics/extension-host" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from xAI (Grok) llms.txt (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md)</summary>
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Advanced Topics). (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/extension-host.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_removed:xai:https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5.md:2026-12-21</id>
-    <title>[xAI (Grok) · Removed Doc] Models and pricing — Claude Sonnet 5.5</title>
-    <link href="https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/advanced-topics/python-extension-template.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Python Extension Template</title>
+    <link href="https://code.visualstudio.com/api/advanced-topics/python-extension-template" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
     <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from xAI (Grok) llms.txt (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/models/claude-sonnet-5-5.md)</summary>
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Advanced Topics). (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/python-extension-template.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/inference/model-features/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Model features and specifications</title>
-    <link href="https://docs.mistral.ai/inference/model-features" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models and inference: See which Mistral models support each feature, from function calling and structured outputs to OCR, audio, and batch processing, and compare their key specifications. (Raw Markdown: https://docs.mistral.ai/llms/inference/model-features/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/advanced-topics/remote-extensions.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Remote Development and Codespaces</title>
+    <link href="https://code.visualstudio.com/api/advanced-topics/remote-extensions" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Advanced Topics). (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/remote-extensions.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-3-1/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Voxtral Mini Transcribe 3.1</title>
-    <link href="https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Fast, cost-effective speech transcription model with diarization, speaker references, multi-language forcing, context biasing, and long-audio support across 54 languages. (Raw Markdown: https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-3-1/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Migrate from TSLint to ESLint</title>
+    <link href="https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Advanced Topics). (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Voxtral Mini Transcribe Realtime 3.1</title>
-    <link href="https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Realtime streaming transcription model built for voice agents, delivering sub-500ms latency, end-of-turn detection, on-demand flush, diarization, speaker references, and multi-language forcing across 46 languages and ... (Raw Markdown: https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/advanced-topics/using-proposed-api.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Using Proposed API</title>
+    <link href="https://code.visualstudio.com/api/advanced-topics/using-proposed-api" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Advanced Topics). (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/using-proposed-api.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-1/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Voxtral Mini TTS 3.1</title>
-    <link href="https://docs.mistral.ai/models/voxtral-mini-tts-3-1" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, an... (Raw Markdown: https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-1/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-capabilities/common-capabilities.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Common Capabilities</title>
+    <link href="https://code.visualstudio.com/api/extension-capabilities/common-capabilities" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Capabilities). (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/common-capabilities.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-1/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Voxtral Small Transcribe 3.1</title>
-    <link href="https://docs.mistral.ai/models/voxtral-small-transcribe-3-1" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Models: Highest-accuracy speech transcription model. Supports multilingual transcription, diarization, speaker references, multi-language forcing, context biasing, and long audio across 54 languages. (Raw Markdown: https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-1/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-capabilities/extending-workbench.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Extending Workbench</title>
+    <link href="https://code.visualstudio.com/api/extension-capabilities/extending-workbench" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Capabilities). (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/extending-workbench.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Voxtral 3.1 audio model family in Public Preview</title>
-    <link href="https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Resources: 2026-12-21 · What&apos;s new · Major release, Models, API (Raw Markdown: https://docs.mistral.ai/llms/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-capabilities/overview.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Overview</title>
+    <link href="https://code.visualstudio.com/api/extension-capabilities/overview" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Capabilities). (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/overview.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform/llms.txt:2026-12-21</id>
-    <title>[Mistral AI · New Doc] Vibe and Vibe Studio: one unified platform</title>
-    <link href="https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform" rel="alternate" />
-    <updated>2026-12-21T20:37:48.745Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Resources: 2027-02-02 · What&apos;s new · Major release, Studio, Vibe Work, Vibe Code (Raw Markdown: https://docs.mistral.ai/llms/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform/llms.txt)</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-capabilities/theming.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Theming</title>
+    <link href="https://code.visualstudio.com/api/extension-capabilities/theming" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Capabilities). (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/theming.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/zai@3.0.75</id>
-    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/zai@3.0.75</title>
-    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.75" rel="alternate" />
-    <updated>2026-12-21T20:22:23Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - Updated dependencies [9bd9af3] - Updated dependencies [07cec96] - @ai-sdk/provider-utils@5.0.98 - @ai-sdk/openai-compatible@3.0.111</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] AI Extensibility</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.17</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.17</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.17" rel="alternate" />
-    <updated>2026-12-21T20:17:59Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - 14e5a14: perf(ai): avoid redundant stream consumption across result getters - 1e1b321: refactor(ai): deduplicate tool approval, step continuation, and deferr...</summary>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/chat-tutorial.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Code-Tutor Migration</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/chat-tutorial" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/chat-tutorial.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/chat.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Chat Participants (Deprecated)</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/chat" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/chat.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/language-model-chat-provider.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Language Model Chat Provider</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/language-model-chat-provider" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/language-model-chat-provider.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/language-model-tutorial.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Language Model Tutorial</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/language-model-tutorial" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/language-model-tutorial.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/language-model.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Language Model</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/language-model" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/language-model.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/mcp.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] MCP Integration</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/mcp" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/mcp.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/prompt-tsx.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Prompt TSX</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/prompt-tsx" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/prompt-tsx.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/tools.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Language Model Tool</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/ai/tools" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/tools.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/color-theme.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Color Theme</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/color-theme" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/color-theme.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/command.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Command</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/command" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/command.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:github-copilot:https://code.visualstudio.com/api/extension-guides/custom-data-extension.md:2026-12-22</id>
+    <title>[GitHub Copilot · Removed Doc] Custom Data Extension</title>
+    <link href="https://code.visualstudio.com/api/extension-guides/custom-data-extension" rel="alternate" />
+    <updated>2026-12-22T04:56:49.965Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from GitHub Copilot llms.txt (Extension API › Extension Guides). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/custom-data-extension.md)</summary>
   </entry>
 </feed>

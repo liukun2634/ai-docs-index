@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-21T20:37:48.745Z",
+  "syncedAt": "2026-12-22T04:56:49.965Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -2123,6 +2123,17 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-agents-python:v0.29.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.29.0",
+      "title": "openai-agents-python v0.29.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+      "publishedAt": "2026-12-21T21:11:58Z",
+      "summary": "## [0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21) ### Features * add an optional A2A Agent executor ([#6670](https://github.com/..."
+    },
+    {
       "id": "release:openai/openai-node:v7.80.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2605,17 +2616,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8",
       "publishedAt": "2026-11-16T04:39:19Z",
       "summary": "# Agents SDK v0.24.0-alpha.8 ## Highlights - **Approve Python tool calls before they run.** Review the arguments and approve or reject the call. You can remember a decision for ..."
-    },
-    {
-      "id": "release:openai/openai-agents-python:v0.24.0-alpha.7",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-agents-python",
-      "tag": "v0.24.0-alpha.7",
-      "title": "openai-agents-python Agents SDK v0.24.0-alpha.7",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7",
-      "publishedAt": "2026-11-08T07:05:11Z",
-      "summary": "# Agents SDK v0.24.0-alpha.7 ## Highlights - **Use Classic workflows alongside native execution.** Import the retained v0 runtime through `agents.classic`. This alpha also chang..."
     }
   ]
 }

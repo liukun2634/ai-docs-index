@@ -1,7 +1,7 @@
 {
   "providerId": "langgraph",
   "providerName": "LangGraph",
-  "syncedAt": "2026-12-22T04:56:49.965Z",
+  "syncedAt": "2026-12-22T18:32:59.838Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://langchain-ai.github.io/langgraph/llms.txt"
@@ -269,6 +269,50 @@
   ],
   "releases": [
     {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.3",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-cli@1.10.3",
+      "title": "langgraphjs @langchain/langgraph-cli@1.10.3",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.3",
+      "publishedAt": "2026-12-22T15:17:55Z",
+      "summary": "### Patch Changes - Updated dependencies [[`78c4244`](https://github.com/langchain-ai/langgraphjs/commit/78c4244e0bdfcaf2053f3a1247c62a084cee0808)]: - @langchain/langgraph-api@1..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-api@1.10.3",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-api@1.10.3",
+      "title": "langgraphjs @langchain/langgraph-api@1.10.3",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-api%401.10.3",
+      "publishedAt": "2026-12-22T15:17:51Z",
+      "summary": "### Patch Changes - [#3625](https://github.com/langchain-ai/langgraphjs/pull/3625) [`78c4244`](https://github.com/langchain-ai/langgraphjs/commit/78c4244e0bdfcaf2053f3a1247c62a0..."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.3",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph-ui@1.10.3",
+      "title": "langgraphjs @langchain/langgraph-ui@1.10.3",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.3",
+      "publishedAt": "2026-12-22T15:17:48Z",
+      "summary": "No changes in this release."
+    },
+    {
+      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph@1.8.2",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraphjs",
+      "tag": "@langchain/langgraph@1.8.2",
+      "title": "langgraphjs @langchain/langgraph@1.8.2",
+      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.2",
+      "publishedAt": "2026-12-22T15:17:46Z",
+      "summary": "### Patch Changes - [#3624](https://github.com/langchain-ai/langgraphjs/pull/3624) [`9ff353a`](https://github.com/langchain-ai/langgraphjs/commit/9ff353a70d87221e06647253495a50a..."
+    },
+    {
       "id": "release:langchain-ai/langgraph:1.3.5",
       "providerId": "langgraph",
       "providerName": "LangGraph",
@@ -434,17 +478,6 @@
       "summary": "### Patch Changes - [#3587](https://github.com/langchain-ai/langgraphjs/pull/3587) [`fee65d6`](https://github.com/langchain-ai/langgraphjs/commit/fee65d647ff5c03355413a63dbc201a..."
     },
     {
-      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.1",
-      "providerId": "langgraph",
-      "providerName": "LangGraph",
-      "repo": "langchain-ai/langgraphjs",
-      "tag": "@langchain/langgraph-cli@1.10.1",
-      "title": "langgraphjs @langchain/langgraph-cli@1.10.1",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-cli%401.10.1",
-      "publishedAt": "2026-12-12T00:58:24Z",
-      "summary": "### Patch Changes - Updated dependencies [[`1c0ec32`](https://github.com/langchain-ai/langgraphjs/commit/1c0ec32cf478483cf6380898cf80f586030b1b05)]: - @langchain/langgraph-api@1..."
-    },
-    {
       "id": "release:langchain-ai/langgraphjs:@langchain/vue@1.2.18",
       "providerId": "langgraph",
       "providerName": "LangGraph",
@@ -476,39 +509,6 @@
       "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/react%402.0.1",
       "publishedAt": "2026-12-12T00:58:12Z",
       "summary": "### Patch Changes - Updated dependencies [[`a7fd11b`](https://github.com/langchain-ai/langgraphjs/commit/a7fd11b091b33a6cba8bbfc42a3938dca060053c)]: - @langchain/langgraph-sdk@1..."
-    },
-    {
-      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph@1.8.0",
-      "providerId": "langgraph",
-      "providerName": "LangGraph",
-      "repo": "langchain-ai/langgraphjs",
-      "tag": "@langchain/langgraph@1.8.0",
-      "title": "langgraphjs @langchain/langgraph@1.8.0",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.0",
-      "publishedAt": "2026-12-12T00:58:06Z",
-      "summary": "### Minor Changes - [#3582](https://github.com/langchain-ai/langgraphjs/pull/3582) [`6e8ee41`](https://github.com/langchain-ai/langgraphjs/commit/6e8ee417cffc9ad38890e9b68d7c8c3..."
-    },
-    {
-      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-sdk@1.18.1",
-      "providerId": "langgraph",
-      "providerName": "LangGraph",
-      "repo": "langchain-ai/langgraphjs",
-      "tag": "@langchain/langgraph-sdk@1.18.1",
-      "title": "langgraphjs @langchain/langgraph-sdk@1.18.1",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-sdk%401.18.1",
-      "publishedAt": "2026-12-12T00:58:03Z",
-      "summary": "### Patch Changes - [#3583](https://github.com/langchain-ai/langgraphjs/pull/3583) [`a7fd11b`](https://github.com/langchain-ai/langgraphjs/commit/a7fd11b091b33a6cba8bbfc42a3938d..."
-    },
-    {
-      "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.1",
-      "providerId": "langgraph",
-      "providerName": "LangGraph",
-      "repo": "langchain-ai/langgraphjs",
-      "tag": "@langchain/langgraph-ui@1.10.1",
-      "title": "langgraphjs @langchain/langgraph-ui@1.10.1",
-      "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.1",
-      "publishedAt": "2026-12-12T00:58:00Z",
-      "summary": "No changes in this release."
     },
     {
       "id": "release:langchain-ai/langgraph:1.3.3",

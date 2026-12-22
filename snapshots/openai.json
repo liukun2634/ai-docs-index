@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-22T04:56:49.965Z",
+  "syncedAt": "2026-12-22T18:32:59.838Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -93,7 +93,7 @@
       "section": "Bots"
     },
     {
-      "title": "Changelog",
+      "title": "Updates",
       "url": "https://developers.openai.com/api/docs/changelog",
       "mdUrl": "https://developers.openai.com/api/docs/changelog.md",
       "section": "Changelog",

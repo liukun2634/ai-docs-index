@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-22T04:56:49.965Z",
+  "syncedAt": "2026-12-22T18:32:59.838Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1330,
+  "docCount": 1337,
   "docs": [
     {
       "title": "Additional resources",
@@ -5707,6 +5707,55 @@
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/troubleshooting.md",
       "section": "English › Messages",
       "description": "Refusals and fallback troubleshooting"
+    },
+    {
+      "title": "Pricing",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-pricing",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption-pricing.md",
+      "section": "English › Messages",
+      "description": "Resumable Messages pricing"
+    },
+    {
+      "title": "Resuming after a refusal",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-refusals",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption-refusals.md",
+      "section": "English › Messages",
+      "description": "Refusals and fallback with Resumable Messages"
+    },
+    {
+      "title": "Requests and limits",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-requests",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption-requests.md",
+      "section": "English › Messages",
+      "description": "Resumable Messages requests and limits"
+    },
+    {
+      "title": "Responses and streams",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-responses",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption-responses.md",
+      "section": "English › Messages",
+      "description": "Resumable Messages responses and streams"
+    },
+    {
+      "title": "Other features",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-special-cases",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption-special-cases.md",
+      "section": "English › Messages",
+      "description": "Resumable Messages with other features"
+    },
+    {
+      "title": "Troubleshooting",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting.md",
+      "section": "English › Messages",
+      "description": "Resumable Messages troubleshooting"
+    },
+    {
+      "title": "Overview",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/resumption.md",
+      "section": "English › Messages",
+      "description": "Resumable Messages"
     },
     {
       "title": "Search results",

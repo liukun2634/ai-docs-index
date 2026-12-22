@@ -1,7 +1,7 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-22T04:56:49.965Z",
+  "syncedAt": "2026-12-22T18:32:59.838Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"
@@ -2982,6 +2982,13 @@
       "description": "Go from idea to polished web app in minutes. Learn how to combine smart prompting with AI Studio’s built-in UI tools to create beautiful looking apps."
     },
     {
+      "title": "Audio understanding beyond transcription with Gemini",
+      "url": "https://aistudio.google.com/learn/audio-understanding-beyond-transcription",
+      "mdUrl": "https://aistudio.google.com/learn/audio-understanding-beyond-transcription.md",
+      "section": "Learn — Developer & model guides",
+      "description": "Analyze non-speech sounds, vocal delivery, and audience reactions directly from raw audio with Gemini Neon and Gemini Decision 2."
+    },
+    {
       "title": "Automate PDF processing with the Gemini API",
       "url": "https://aistudio.google.com/learn/automate-pdf-with-the-gemini-api",
       "mdUrl": "https://aistudio.google.com/learn/automate-pdf-with-the-gemini-api.md",
@@ -3125,7 +3132,7 @@
       "title": "Gemini Carbon: Developer Guide",
       "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
       "mdUrl": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide.md",
-      "section": "Learn — Interactive showcases & templates",
+      "section": "Learn — Developer & model guides",
       "description": "Developer guide for Gemini Carbon: choosing a Gemini 4 model, API updates, Managed Agents, and practical workflow tips."
     },
     {
@@ -3253,13 +3260,6 @@
       "mdUrl": "https://aistudio.google.com/learn/unlock-pdf-insights-gemini.md",
       "section": "Learn — Using Google AI Studio",
       "description": "Upload PDFs up to 1,000 pages or 50 MB in Google AI Studio to summarize reports, query charts and tables with native vision, and extract clean JSON."
-    },
-    {
-      "title": "Use Your Google AI Plan Credits in AI Studio",
-      "url": "https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio",
-      "mdUrl": "https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio.md",
-      "section": "Learn — Using Google AI Studio",
-      "description": "Google AI Pro and Ultra subscriptions include monthly Google Cloud credits you can spend on the Gemini API. See what your plan includes and connect it in AI Studio."
     },
     {
       "title": "Start building with Google AI Ultra in your coding agent",

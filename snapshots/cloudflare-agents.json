@@ -1,7 +1,7 @@
 {
   "providerId": "cloudflare-agents",
   "providerName": "Cloudflare Agents",
-  "syncedAt": "2026-12-22T04:56:49.965Z",
+  "syncedAt": "2026-12-22T18:32:59.838Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.cloudflare.com/agents/llms.txt"
@@ -1046,6 +1046,50 @@
   ],
   "releases": [
     {
+      "id": "release:cloudflare/agents:agents@0.38.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.38.1",
+      "title": "agents agents@0.38.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.38.1",
+      "publishedAt": "2026-12-22T17:05:15Z",
+      "summary": "### Patch Changes - [#4139](https://github.com/cloudflare/agents/pull/4139) [`4b8e9df`](https://github.com/cloudflare/agents/commit/4b8e9dff7357f40879674e0696b1f67ce26d140b) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.11",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/codemode@0.5.11",
+      "title": "agents @cloudflare/codemode@0.5.11",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.11",
+      "publishedAt": "2026-12-22T11:12:15Z",
+      "summary": "`DynamicWorkerExecutor` can now cap a sandbox's CPU time and subrequests: `new DynamicWorkerExecutor({ loader, limits: { cpuMs, subRequests } })`. Unlike `timeout`, `cpuMs` also..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/think@0.26.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/think@0.26.1",
+      "title": "agents @cloudflare/think@0.26.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.26.1",
+      "publishedAt": "2026-12-22T11:12:12Z",
+      "summary": "This release fixes what people see when a model call fails or stalls. If you override `onChatError` to hide provider errors, connected tabs now get your text when a call fails f..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.38.0",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.38.0",
+      "title": "agents agents@0.38.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.38.0",
+      "publishedAt": "2026-12-22T11:12:09Z",
+      "summary": "This release moves Pi support to Pi 1.11, and aborting a Pi session now hands back the queued messages it withdrew. If you don't use Pi (`PiHarness`, `agents/models/pi-ai` or Pi..."
+    },
+    {
       "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.10",
       "providerId": "cloudflare-agents",
       "providerName": "Cloudflare Agents",
@@ -1134,28 +1178,6 @@
       "summary": "### Patch Changes - [#4082](https://github.com/cloudflare/agents/pull/4082) [`69947b1`](https://github.com/cloudflare/agents/commit/69947b10deceed777b3224e80d73339d75148d0c) Tha..."
     },
     {
-      "id": "release:cloudflare/agents:@cloudflare/voice-deepgram@0.2.1",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/voice-deepgram@0.2.1",
-      "title": "agents @cloudflare/voice-deepgram@0.2.1",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-deepgram%400.2.1",
-      "publishedAt": "2026-12-14T15:17:01Z",
-      "summary": "### Patch Changes - [#3554](https://github.com/cloudflare/agents/pull/3554) [`af51d73`](https://github.com/cloudflare/agents/commit/af51d732d66a19959fb1c84710b1f758a401e7bf) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.9",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/codemode@0.5.9",
-      "title": "agents @cloudflare/codemode@0.5.9",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.9",
-      "publishedAt": "2026-12-14T15:16:58Z",
-      "summary": "### Patch Changes - [#2898](https://github.com/cloudflare/agents/pull/2898) [`8196f50`](https://github.com/cloudflare/agents/commit/8196f50e7e6ce9876b708503aa4a2835fa9d8865) Tha..."
-    },
-    {
       "id": "release:cloudflare/agents:@cloudflare/worker-bundler@0.2.8",
       "providerId": "cloudflare-agents",
       "providerName": "Cloudflare Agents",
@@ -1178,17 +1200,6 @@
       "summary": "### Patch Changes - [#2785](https://github.com/cloudflare/agents/pull/2785) [`d1508b2`](https://github.com/cloudflare/agents/commit/d1508b2d53bfa20396898c028703c1ebca39713b) Tha..."
     },
     {
-      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.8",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/codemode@0.5.8",
-      "title": "agents @cloudflare/codemode@0.5.8",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.8",
-      "publishedAt": "2026-12-14T12:00:18Z",
-      "summary": "### Patch Changes - [#4063](https://github.com/cloudflare/agents/pull/4063) [`3fae621`](https://github.com/cloudflare/agents/commit/3fae621177fdedaf94777f5e2c207686c5a43034) Tha..."
-    },
-    {
       "id": "release:cloudflare/agents:agents@0.36.1",
       "providerId": "cloudflare-agents",
       "providerName": "Cloudflare Agents",
@@ -1198,17 +1209,6 @@
       "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.1",
       "publishedAt": "2026-12-14T12:00:15Z",
       "summary": "### Patch Changes - [#4073](https://github.com/cloudflare/agents/pull/4073) [`aa82711`](https://github.com/cloudflare/agents/commit/aa82711f44ff27dede56e0ab59e370297109d866) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:agents@0.36.0",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "agents@0.36.0",
-      "title": "agents agents@0.36.0",
-      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.0",
-      "publishedAt": "2026-12-10T15:45:50Z",
-      "summary": "### Minor Changes - [#4042](https://github.com/cloudflare/agents/pull/4042) [`2479e92`](https://github.com/cloudflare/agents/commit/2479e9292d5bb3dced76e4d3404f254f1a7328ce) Tha..."
     }
   ]
 }

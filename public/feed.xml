@@ -5,485 +5,485 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-23T04:08:14.786Z</updated>
+  <updated>2026-12-23T18:27:34.164Z</updated>
   <entry>
-    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/sdk/background-commands.md:2026-12-23</id>
-    <title>[xAI (Grok) · New Doc] SDKs — Background commands</title>
-    <link href="https://docs.grok.com/build/agents-window/sdk/background-commands" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Admin overview</title>
+    <link href="https://docs.mistral.ai/admin" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to xAI (Grok) (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/sdk/background-commands.md)</summary>
+    <summary>New official doc indexed under Admin overview: Understand how the Admin Panel organizes your Organization, Workspaces, and members, and where to manage access, usage, and policies. (Raw Markdown: https://docs.mistral.ai/admin.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Create Bundle (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Admin API overview</title>
+    <link href="https://docs.mistral.ai/admin/admin-api" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create.md)</summary>
+    <summary>New official doc indexed under Admin overview: Manage your Organization programmatically: users, groups, Workspaces, API keys, limits, usage, and audit logs. (Raw Markdown: https://docs.mistral.ai/admin/admin-api.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Credentials (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/api-reference.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] API reference</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/api-reference" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials.md)</summary>
+    <summary>New official doc indexed under Admin overview: Admin API endpoint reference generated from the OpenAPI specification. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/api-reference.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Create Bundle Credential (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/authentication.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Authentication and Admin API keys</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/authentication" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create.md)</summary>
+    <summary>New official doc indexed under Admin overview: How Admin API keys work, where to create them, and how to authenticate requests. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/authentication.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Delete Bundle Credential (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/manage-groups-roles.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Manage groups and roles with the Admin API</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/manage-groups-roles" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete.md)</summary>
+    <summary>New official doc indexed under Admin overview: Create user groups, manage membership and Workspace assignments, and list roles with the Admin API. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/manage-groups-roles.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] List Bundle Credentials (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/manage-users.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Manage users with the Admin API</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/manage-users" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list.md)</summary>
+    <summary>New official doc indexed under Admin overview: List, create, update, invite, deactivate, reactivate, and remove Organization users with the Admin API. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/manage-users.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Get Bundle Credential (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/manage-workspaces.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Manage Workspaces with the Admin API</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/manage-workspaces" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve.md)</summary>
+    <summary>New official doc indexed under Admin overview: List, create, update, and delete Workspaces and manage their members with the Admin API. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/manage-workspaces.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Update Bundle Credential (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/usage-metrics.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Usage metrics with the Admin API</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/usage-metrics" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update.md)</summary>
+    <summary>New official doc indexed under Admin overview: Retrieve billing usage, spending and rate limits, le Chat activity, and Vibe Code analytics with the Admin API. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/usage-metrics.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Domains (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/admin-api/user-provisioning.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] User provisioning with the Admin API</title>
+    <link href="https://docs.mistral.ai/admin/admin-api/user-provisioning" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains.md)</summary>
+    <summary>New official doc indexed under Admin overview: Bulk-create or invite users, organize them into a user group, and grant the group access to a Workspace with the Admin API. (Raw Markdown: https://docs.mistral.ai/admin/admin-api/user-provisioning.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Create Bundle Domain (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Billing and usage</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create.md)</summary>
+    <summary>New official doc indexed under Admin overview: Review your plan, manage payment and credits, download invoices, track usage, and set spending limits for your Organization. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Delete Bundle Domain (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage/billing.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Billing</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/billing" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete.md)</summary>
+    <summary>New official doc indexed under Admin overview: Manage payment methods, billing information, prepaid credits, and invoices for your Organization. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage/billing.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] List Bundle Domains (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage/invoices.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Invoices</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/invoices" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list.md)</summary>
+    <summary>New official doc indexed under Admin overview: Find and download your invoices. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage/invoices.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Get Bundle Domain (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage/limits.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Limits</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/limits" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve.md)</summary>
+    <summary>New official doc indexed under Admin overview: Cap what your Organization, Workspaces, user groups, users, and API keys spend, and see what happens when a spending limit is reached. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage/limits.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Update Bundle Domain (Beta)</title>
-    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage/studio-pricing.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Studio Pricing</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/studio-pricing" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update.md)</summary>
+    <summary>New official doc indexed under Admin overview: Self-serve prices for Studio features on Mistral Cloud: per-execution Workflows rates, how executions are counted, and how usage draws on your monthly included budget. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage/studio-pricing.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Claude 5.5 and earlier</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage/subscriptions.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Subscription</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/subscriptions" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Structured outputs on Claude 5.5 and earlier (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md)</summary>
+    <summary>New official doc indexed under Admin overview: Review your Mistral plan, seats, included monthly usage, and pay-as-you-go settings across Vibe, Studio, and the API. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage/subscriptions.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Credential fields and rules</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/billing-usage/usage-limits.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Usage and rate limits</title>
+    <link href="https://docs.mistral.ai/admin/billing-usage/usage-limits" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Claude Tag credential fields and rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules.md)</summary>
+    <summary>New official doc indexed under Admin overview: Monitor Organization usage and review API rate limits. (Raw Markdown: https://docs.mistral.ai/admin/billing-usage/usage-limits.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Credentials</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Access and permissions</title>
+    <link href="https://docs.mistral.ai/admin/identity-access" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Manage a Claude Tag Bundle&apos;s credentials (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials.md)</summary>
+    <summary>New official doc indexed under Admin overview: Manage members, roles, groups, Connectors, API keys, and machine identities, and control who can do what in your Organization. (Raw Markdown: https://docs.mistral.ai/admin/identity-access.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Domain fields and rules</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/api-key-policy.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] API key expiration policy</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/api-key-policy" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Claude Tag domain fields and rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules.md)</summary>
+    <summary>New official doc indexed under Admin overview: Set a maximum validity period for new API keys, and see how Organization and Workspace limits interact with existing keys. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/api-key-policy.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains.md:2026-12-23</id>
-    <title>[Anthropic · New Doc] Domains</title>
-    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/api-keys.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] API keys</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/api-keys" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Admin: Manage a Claude Tag Bundle&apos;s domains (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains.md)</summary>
+    <summary>New official doc indexed under Admin overview: Create, review, rotate, and delete API keys across Workspaces, and understand API key types and scope. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/api-keys.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md:2026-12-23</id>
-    <title>[Anthropic · Removed Doc] With strict tool use</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md:2026-12-23</id>
-    <title>[Anthropic · Removed Doc] Later models</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md:2026-12-23</id>
-    <title>[Anthropic · Removed Doc] Output that never matches</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Anthropic llms.txt (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents/index.md:2026-12-23</id>
-    <title>[PydanticAI · New Doc] fishaudio_agents</title>
-    <link href="https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/connectors.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Connectors</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/connectors" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc added to PydanticAI (API Reference › pydantic_ai). (Raw Markdown: https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents/index.md)</summary>
+    <summary>New official doc indexed under Admin overview: Manage organization app connections and Connector tool access from Admin. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/connectors.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/core-concepts/authority/index.md:2026-12-23</id>
-    <title>[PydanticAI · New Doc] Provenance and Authority</title>
-    <link href="https://pydantic.dev/docs/ai/core-concepts/authority" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/groups.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] User groups</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/groups" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Core Concepts: Who wrote each piece of text a model reads, how much authority it carries (operator, user or none), and how Pydantic AI renders it in the system, user, data or tool voice. (Raw Markdown: https://pydantic.dev/docs/ai/core-concepts/authority/index.md)</summary>
+    <summary>New official doc indexed under Admin overview: Group users to manage Workspace access and roles at scale. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/groups.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/guides/transcription/index.md:2026-12-23</id>
-    <title>[PydanticAI · Updated Doc] Transcription</title>
-    <link href="https://pydantic.dev/docs/ai/guides/transcription" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Models &amp; Providers): Transcribe recorded speech to text with Pydantic AI&apos;s Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, Fish Audio, and OpenAI-compatible providers. (Raw Markdown: https://pydantic.dev/docs/ai/guides/transcription/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/freehand/index.md:2026-12-23</id>
-    <title>[PydanticAI · New Doc] Freehand</title>
-    <link href="https://pydantic.dev/docs/ai/harness/freehand" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/roles-permissions.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Roles and permissions (RBAC)</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/roles-permissions" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Harness SDK: Minimal coding-agent harness built on Pydantic AI: one shell tool, a short descriptive prompt, self-managed transcript.json, and a per-turn status meter. (Raw Markdown: https://pydantic.dev/docs/ai/harness/freehand/index.md)</summary>
+    <summary>New official doc indexed under Admin overview: Predefined Organization and Workspace roles, what each one grants, and how to assign them. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/roles-permissions.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/realtime/fishaudio/index.md:2026-12-23</id>
-    <title>[PydanticAI · New Doc] Fish Audio</title>
-    <link href="https://pydantic.dev/docs/ai/realtime/fishaudio" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/scim.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] SCIM provisioning</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/scim" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Realtime (speech-to-speech): Connect a Pydantic AI agent to Fish Audio Hosted Voice Agents over LiveKit WebRTC with FishAudioAgentsRealtimeModel. (Raw Markdown: https://pydantic.dev/docs/ai/realtime/fishaudio/index.md)</summary>
+    <summary>New official doc indexed under Admin overview: Automatically provision users and groups from your identity provider, manage their lifecycle, and reconcile access with manual sync. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/scim.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/realtime/overview/index.md:2026-12-23</id>
-    <title>[PydanticAI · Updated Doc] Overview</title>
-    <link href="https://pydantic.dev/docs/ai/realtime/overview" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Realtime (speech-to-speech)): Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, ElevenLabs, and Fish Audio, with your tools. (Raw Markdown: https://pydantic.dev/docs/ai/realtime/overview/index.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:openai-codex:https://learn.chatgpt.com/docs/dots/meetings.md:2026-12-23</id>
-    <title>[OpenAI Codex · New Doc] Take meeting notes with your dot</title>
-    <link href="https://learn.chatgpt.com/docs/dots/meetings" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Set up SCIM with Microsoft Entra ID</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Dots: Learn how to take meeting notes on your Mac, ask your dot questions privately, and find your notes afterward. (Raw Markdown: https://learn.chatgpt.com/docs/dots/meetings.md)</summary>
+    <summary>New official doc indexed under Admin overview: Configure Microsoft Entra ID to provision users and groups into Mistral with SCIM, protect against accidental deactivation, and verify the result. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:openai-codex:https://learn.chatgpt.com/docs/security/daybreak-red-team.md:2026-12-23</id>
-    <title>[OpenAI Codex · Updated Doc] Get started with Daybreak Red Team</title>
-    <link href="https://learn.chatgpt.com/docs/security/daybreak-red-team" rel="alternate" />
-    <updated>2026-12-23T04:08:14.786Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Security): Plan a hosted security assessment with Codex and verify a finding against a running application. (Raw Markdown: https://learn.chatgpt.com/docs/security/daybreak-red-team.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.76.1</id>
-    <title>[OpenAI · SDK Release] openai-python v3.76.1</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.76.1" rel="alternate" />
-    <updated>2026-12-23T03:12:19Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.4</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.4</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4" rel="alternate" />
-    <updated>2026-12-23T03:08:10Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.181.0-alpha.4</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.357</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.357</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.357" rel="alternate" />
-    <updated>2026-12-23T03:05:04Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## What&apos;s changed - Bug fixes and reliability improvements</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.82.1</id>
-    <title>[OpenAI · SDK Release] openai-node v7.82.1</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.82.1" rel="alternate" />
-    <updated>2026-12-23T02:50:24Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [7.82.1](https://github.com/openai/openai-node/compare/v7.82.0...v7.82.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#3354](https:/...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.180.0</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0" rel="alternate" />
-    <updated>2026-12-23T01:47:07Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #683...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:pydantic/pydantic-ai:v2.84.0</id>
-    <title>[PydanticAI · SDK Release] pydantic-ai v2.84.0 (2026-12-22)</title>
-    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0" rel="alternate" />
-    <updated>2026-12-22T23:46:34Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## What&apos;s Changed ### 🚀 Features * Record tools that leave a run in `ToolAvailabilityDeltaPart.tools_removed`, tell every model, refuse calls to them, and keep an unloaded capa...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.2</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.2</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2" rel="alternate" />
-    <updated>2026-12-22T22:29:22Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.181.0-alpha.2</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.5.1</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.180.0-alpha.5.1</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5.1" rel="alternate" />
-    <updated>2026-12-22T21:21:01Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.180.0-alpha.5.1</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-node:v7.81.0</id>
-    <title>[OpenAI · SDK Release] openai-node v7.81.0</title>
-    <link href="https://github.com/openai/openai-node/releases/tag/v7.81.0" rel="alternate" />
-    <updated>2026-12-22T19:29:44Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [7.81.0](https://github.com/openai/openai-node/compare/v7.80.0...v7.81.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#3307](https://g...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/openai-python:v3.75.0</id>
-    <title>[OpenAI · SDK Release] openai-python v3.75.0</title>
-    <link href="https://github.com/openai/openai-python/releases/tag/v3.75.0" rel="alternate" />
-    <updated>2026-12-22T19:29:29Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https:/...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:langchain-ai/langgraph:1.3.6</id>
-    <title>[LangGraph · SDK Release] langgraph langgraph==1.3.6</title>
-    <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.6" rel="alternate" />
-    <updated>2026-12-22T18:54:43Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): ke...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.356</id>
-    <title>[Claude Code · SDK Release] claude-code v2.1.356</title>
-    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356" rel="alternate" />
-    <updated>2026-12-22T18:45:18Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>## What&apos;s changed - Bug fixes and reliability improvements</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:langchain-ai/langgraph:checkpoint==4.4.2</id>
-    <title>[LangGraph · SDK Release] langgraph langgraph-checkpoint==4.4.2</title>
-    <link href="https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2" rel="alternate" />
-    <updated>2026-12-22T18:40:04Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.3</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript foundry-sdk-v1.2.3</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3" rel="alternate" />
-    <updated>2026-12-22T18:33:13Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:sdk-v1.25.0</id>
-    <title>[Anthropic · SDK Release] anthropic-sdk-typescript sdk-v1.25.0</title>
-    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0" rel="alternate" />
-    <updated>2026-12-22T18:33:12Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-pricing.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Pricing</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption-pricing" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/service-accounts.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Service accounts</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/service-accounts" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Resumable Messages pricing (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption-pricing.md)</summary>
+    <summary>New official doc indexed under Admin overview: Give a workload its own non-human identity in a workspace, with its own roles and its own credentials. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/service-accounts.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-refusals.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Resuming after a refusal</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption-refusals" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/user-management.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] User management</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/user-management" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Refusals and fallback with Resumable Messages (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption-refusals.md)</summary>
+    <summary>New official doc indexed under Admin overview: Manage members, invitations, Organization roles, seats, Workspaces, groups, and user API keys, and deactivate or remove members. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/user-management.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-requests.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Requests and limits</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption-requests" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/web-search-domain-filtering.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Web search domain filtering</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/web-search-domain-filtering" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Resumable Messages requests and limits (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption-requests.md)</summary>
+    <summary>New official doc indexed under Admin overview: Restrict which websites Mistral can reach for your Organization, using an allowlist or a blocklist. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/web-search-domain-filtering.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-responses.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Responses and streams</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption-responses" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/workload-identity.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Workload identity federation</title>
+    <link href="https://docs.mistral.ai/admin/identity-access/workload-identity" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Resumable Messages responses and streams (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption-responses.md)</summary>
+    <summary>New official doc indexed under Admin overview: Let a workload authenticate as a service account with short-lived tokens signed by your own cluster, instead of a stored secret. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/workload-identity.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-special-cases.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Other features</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption-special-cases" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Monitor and comply</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Resumable Messages with other features (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption-special-cases.md)</summary>
+    <summary>New official doc indexed under Admin overview: Track actions in your Organization with audit logs and control whether API inputs and outputs are retained with zero data retention. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Troubleshooting</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/audit-logs.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audit logs</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply/audit-logs" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Resumable Messages troubleshooting (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption-troubleshooting.md)</summary>
+    <summary>New official doc indexed under Admin overview: Track user activity, API key usage, and security events across Studio and Vibe with a chronological record of actions. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption.md:2026-12-22</id>
-    <title>[Anthropic · New Doc] Overview</title>
-    <link href="https://platform.claude.com/docs/en/build-with-claude/resumption" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/audit-logs/managed-deployments.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Managed deployments audit logs</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply/audit-logs/managed-deployments" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under English › Messages: Resumable Messages (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/resumption.md)</summary>
+    <summary>New official doc indexed under Admin overview: Which audit log events a managed deployment records, how to read them, and why a deploy produces several status changes. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs/managed-deployments.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_updated:openai:https://developers.openai.com/api/docs/changelog.md:2026-12-22</id>
-    <title>[OpenAI · Updated Doc] Updates</title>
-    <link href="https://developers.openai.com/api/docs/changelog" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_updated" label="Updated Doc" />
-    <summary>Updated index metadata (Changelog): See the latest OpenAI API releases, code examples, and complete release history. (Raw Markdown: https://developers.openai.com/api/docs/changelog.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:google-gemini:https://aistudio.google.com/learn/audio-understanding-beyond-transcription.md:2026-12-22</id>
-    <title>[Google Gemini · New Doc] Audio understanding beyond transcription with Gemini</title>
-    <link href="https://aistudio.google.com/learn/audio-understanding-beyond-transcription" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/audit-logs/reference.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audit logs reference</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply/audit-logs/reference" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Learn — Developer &amp; model guides: Analyze non-speech sounds, vocal delivery, and audience reactions directly from raw audio with Gemini Neon and Gemini Decision 2. (Raw Markdown: https://aistudio.google.com/learn/audio-understanding-beyond-transcription.md)</summary>
+    <summary>New official doc indexed under Admin overview: Audit log response fields, filters, actor types, target types, and event types. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs/reference.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_removed:google-gemini:https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio.md:2026-12-22</id>
-    <title>[Google Gemini · Removed Doc] Use Your Google AI Plan Credits in AI Studio</title>
-    <link href="https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_removed" label="Removed Doc" />
-    <summary>Removed or relocated from Google Gemini llms.txt (Learn — Using Google AI Studio). (Raw Markdown: https://aistudio.google.com/learn/use-google-ai-plan-credits-in-ai-studio.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/llms/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release/llms.txt:2026-12-22</id>
-    <title>[Mistral AI · New Doc] DeepSeek V4.1 Flash 1214 available on the Mistral API</title>
-    <link href="https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Workflows audit logs</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Resources: 2026-12-22 · What&apos;s new · Models, API (Raw Markdown: https://docs.mistral.ai/llms/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release/llms.txt)</summary>
+    <summary>New official doc indexed under Admin overview: Which audit log events Workflows records for executions, schedules, workers, and hardened deployments, how to read them, and why one action can record two entries. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/advanced-topics/extension-host.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Extension Host</title>
-    <link href="https://code.visualstudio.com/api/advanced-topics/extension-host" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/content-marking.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Content marking</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply/content-marking" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Advanced Topics: The Visual Studio Code Extension Host is responsible for managing extensions and ensuring the stability and performance of Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/extension-host.md)</summary>
+    <summary>New official doc indexed under Admin overview: Learn about the Organization content-marking setting, who can change it, and how to enable it for Studio. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/content-marking.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/advanced-topics/python-extension-template.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Python Extension Template</title>
-    <link href="https://code.visualstudio.com/api/advanced-topics/python-extension-template" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/zero-data-retention.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Zero data retention</title>
+    <link href="https://docs.mistral.ai/admin/monitor-comply/zero-data-retention" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Advanced Topics: Using the Python extension template and API to integrate linters, formatters, and language features into Visual Studio Code (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/python-extension-template.md)</summary>
+    <summary>New official doc indexed under Admin overview: Learn what zero data retention covers, which API endpoints are eligible, and how to request it for your Organization. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/zero-data-retention.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/advanced-topics/remote-extensions.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Remote Development and Codespaces</title>
-    <link href="https://code.visualstudio.com/api/advanced-topics/remote-extensions" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Set up your Organization</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Advanced Topics: Adapt extensions for Visual Studio Code Remote Development and GitHub Codespaces. (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/remote-extensions.md)</summary>
+    <summary>New official doc indexed under Admin overview: Create your Organization, understand Enterprise Accounts, verify your domain, and choose how members sign in. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization.md)</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Migrate from TSLint to ESLint</title>
-    <link href="https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/create-organization.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Create your Organization</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization/create-organization" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Advanced Topics: A guide to migrating extension projects from the TSLint linter to ESLint. (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration.md)</summary>
+    <summary>New official doc indexed under Admin overview: Create your Mistral Organization and add your first members. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/create-organization.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/enterprise-accounts.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Enterprise Accounts</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization/enterprise-accounts" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Understand how Enterprise Accounts fit above Organizations. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/enterprise-accounts.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/sign-in-method.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Choose a sign-in method</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization/sign-in-method" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Compare email domain authentication and SAML SSO to choose how members join and sign in to your Organization. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/sign-in-method.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/sign-in-method/email-domain-authentication.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Email domain authentication</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization/sign-in-method/email-domain-authentication" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Let users with an email address on a verified domain join your Organization, and enable or disable this setting. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/sign-in-method/email-domain-authentication.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Single sign-on (SSO)</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Configure SAML single sign-on so members of your Organization sign in with your corporate identity provider. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/verify-domain.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Verify your domain</title>
+    <link href="https://docs.mistral.ai/admin/set-up-organization/verify-domain" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Verify domain ownership with a DNS record. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/verify-domain.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Create your first Workspace</title>
+    <link href="https://docs.mistral.ai/admin/workspaces" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Understand what a Workspace is and create one inside your Organization. (Raw Markdown: https://docs.mistral.ai/admin/workspaces.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces/usage-limits.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Manage Workspace usage and limits</title>
+    <link href="https://docs.mistral.ai/admin/workspaces/usage-limits" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Monitor Workspace consumption, set Workspace spending limits, and understand rate limits. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/usage-limits.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces/workspaces-in-studio.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Workspaces in Studio</title>
+    <link href="https://docs.mistral.ai/admin/workspaces/workspaces-in-studio" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Understand what Workspaces change for Studio users and what admins can configure. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/workspaces-in-studio.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces/workspaces-in-vibe.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Workspaces in Vibe</title>
+    <link href="https://docs.mistral.ai/admin/workspaces/workspaces-in-vibe" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Admin overview: Understand what Workspaces change for Vibe users and what admins can configure. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/workspaces-in-vibe.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] API Reference</title>
+    <link href="https://docs.mistral.ai/api" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: Browse every endpoint of the Mistral API, with its parameters, request body, response, and code samples in TypeScript, Python, and curl. (Raw Markdown: https://docs.mistral.ai/api.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/agents.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Agents</title>
+    <link href="https://docs.mistral.ai/api/endpoint/agents" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: Agents API. (Raw Markdown: https://docs.mistral.ai/api/endpoint/agents.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/agents.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audio Agents</title>
+    <link href="https://docs.mistral.ai/api/endpoint/audio/agents" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: API for audio agents. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/agents.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/sessions.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audio Sessions</title>
+    <link href="https://docs.mistral.ai/api/endpoint/audio/sessions" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: API for real-time audio agent sessions. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/sessions.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/speech.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audio Speech</title>
+    <link href="https://docs.mistral.ai/api/endpoint/audio/speech" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: API for speech generation. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/speech.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/transcriptions.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audio Transcriptions</title>
+    <link href="https://docs.mistral.ai/api/endpoint/audio/transcriptions" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: API for audio transcription. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/transcriptions.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/voices.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Audio Voices</title>
+    <link href="https://docs.mistral.ai/api/endpoint/audio/voices" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: API for voice management. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/voices.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/batch.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Batch</title>
+    <link href="https://docs.mistral.ai/api/endpoint/batch" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: Batch API (Raw Markdown: https://docs.mistral.ai/api/endpoint/batch.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/api-keys.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Beta Admin API Keys</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/api-keys" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Admin API - manage API keys. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/api-keys.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/audit-logs.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Beta Admin Audit Logs</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/audit-logs" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Admin API - access audit logs. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/audit-logs.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/billing.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Beta Admin Billing</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/billing" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Admin API - manage spend limits, rate limits and roles. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/billing.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/scim.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Beta Admin SCIM</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/scim" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Admin - Scim API. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/scim.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/user-groups.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Beta Admin User Groups</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/user-groups" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Admin API - manage user groups. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/user-groups.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/users.md:2026-12-23</id>
+    <title>[Mistral AI · New Doc] Beta Admin Users</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/users" rel="alternate" />
+    <updated>2026-12-23T18:27:34.164Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Admin API - manage users. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/users.md)</summary>
   </entry>
 </feed>

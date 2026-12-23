@@ -57,7 +57,7 @@
     <!-- 2x2 KPI Grid -->
     <g transform="translate(0, 322)">
       <rect x="0" y="0" width="268" height="72" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-      <text x="18" y="33" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="22" font-weight="800" fill="#0d9488">6,086+</text>
+      <text x="18" y="33" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="22" font-weight="800" fill="#0d9488">6,248+</text>
       <text x="18" y="55" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'DejaVu Sans', sans-serif" font-size="13" font-weight="600" fill="#475569">Official .md Docs Indexed</text>
 
       <rect x="284" y="0" width="268" height="72" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
@@ -145,7 +145,7 @@
       <text x="185" y="20" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="700" fill="#0369a1">Lab</text>
       <text x="32" y="39" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="11" fill="#475569">mistralai v1+ · Agents · JSON</text>
       <rect x="334" y="13" width="78" height="24" rx="6" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
-      <text x="373" y="29" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#0f766e">842 .md</text>
+      <text x="373" y="29" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#0f766e">1,004 .md</text>
       <rect x="420" y="13" width="64" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <text x="452" y="29" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="600" fill="#334155">Copy .md</text>
     </g>

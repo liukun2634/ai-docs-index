@@ -1,7 +1,7 @@
 {
   "providerId": "mcp",
   "providerName": "Model Context Protocol (MCP)",
-  "syncedAt": "2026-12-23T04:08:14.786Z",
+  "syncedAt": "2026-12-23T18:27:34.164Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://modelcontextprotocol.io/llms.txt"
@@ -2401,17 +2401,6 @@
       "summary": "## ⚡ Bounded JSON decoding, elicitation lists, and Rich logging `mcp` 2.4.1 tightens request parsing and logging bounds on the `2.x` line and refreshes the getting-started docum..."
     },
     {
-      "id": "release:modelcontextprotocol/python-sdk:v1.30.1",
-      "providerId": "mcp",
-      "providerName": "Model Context Protocol (MCP)",
-      "repo": "modelcontextprotocol/python-sdk",
-      "tag": "v1.30.1",
-      "title": "python-sdk v1.30.1 - Validation, OAuth, logging, and error handling fixes",
-      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
-      "publishedAt": "2026-12-21T13:05:29Z",
-      "summary": "## ⚡ Maintenance fixes for validation, OAuth, logging, and error handling `mcp` 1.30.1 is a maintenance release of the `1.x` line (`2.x` is the current stable line; `1.x` docs l..."
-    },
-    {
       "id": "release:modelcontextprotocol/python-sdk:v2.4.0",
       "providerId": "mcp",
       "providerName": "Model Context Protocol (MCP)",
@@ -2718,6 +2707,17 @@
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0b1",
       "publishedAt": "2026-06-30T23:18:18Z",
       "summary": "First v2 beta, and the first release with full support for the [2026-07-28 MCP specification](https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/). Pre-rele..."
+    },
+    {
+      "id": "release:modelcontextprotocol/python-sdk:v2.0.0a3",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.0.0a3",
+      "title": "python-sdk v2.0.0a3",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0a3",
+      "publishedAt": "2026-06-26T08:42:18Z",
+      "summary": "Third v2 alpha. Pre-releases are opt-in only; `pip install mcp` still resolves to the stable 1.x line. ```bash pip install mcp==2.0.0a3 # or uv add \"mcp==2.0.0a3\" ``` See the [m..."
     }
   ]
 }

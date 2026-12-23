@@ -1,7 +1,7 @@
 {
   "providerId": "cloudflare-agents",
   "providerName": "Cloudflare Agents",
-  "syncedAt": "2026-12-23T04:08:14.786Z",
+  "syncedAt": "2026-12-23T18:27:34.164Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.cloudflare.com/agents/llms.txt"

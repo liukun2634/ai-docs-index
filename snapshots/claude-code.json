@@ -1,7 +1,7 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-22T18:32:59.838Z",
+  "syncedAt": "2026-12-23T04:08:14.786Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
@@ -1754,6 +1754,28 @@
   ],
   "releases": [
     {
+      "id": "release:anthropics/claude-code:v2.1.357",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.357",
+      "title": "claude-code v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "publishedAt": "2026-12-23T03:05:04Z",
+      "summary": "## What's changed - Bug fixes and reliability improvements"
+    },
+    {
+      "id": "release:anthropics/claude-code:v2.1.356",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.356",
+      "title": "claude-code v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "publishedAt": "2026-12-22T18:45:18Z",
+      "summary": "## What's changed - Bug fixes and reliability improvements"
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.355",
       "providerId": "claude-code",
       "providerName": "Claude Code",
@@ -1895,28 +1917,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "publishedAt": "2026-12-08T22:05:51Z",
       "summary": "## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organization..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.339",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.339",
-      "title": "claude-code v2.1.339",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "publishedAt": "2026-12-07T21:23:46Z",
-      "summary": "## What's changed - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry - Added a prompt in the terminal before a conversation continues on a different account or organiz..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.337",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.337",
-      "title": "claude-code v2.1.337",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "publishedAt": "2026-12-04T19:25:32Z",
-      "summary": "## What's changed - Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown - A..."
     }
   ]
 }

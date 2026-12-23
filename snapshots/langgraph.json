@@ -1,7 +1,7 @@
 {
   "providerId": "langgraph",
   "providerName": "LangGraph",
-  "syncedAt": "2026-12-22T18:32:59.838Z",
+  "syncedAt": "2026-12-23T04:08:14.786Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://langchain-ai.github.io/langgraph/llms.txt"
@@ -268,6 +268,28 @@
     }
   ],
   "releases": [
+    {
+      "id": "release:langchain-ai/langgraph:1.3.6",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "1.3.6",
+      "title": "langgraph langgraph==1.3.6",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+      "publishedAt": "2026-12-22T18:54:43Z",
+      "summary": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): ke..."
+    },
+    {
+      "id": "release:langchain-ai/langgraph:checkpoint==4.4.2",
+      "providerId": "langgraph",
+      "providerName": "LangGraph",
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpoint==4.4.2",
+      "title": "langgraph langgraph-checkpoint==4.4.2",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+      "publishedAt": "2026-12-22T18:40:04Z",
+      "summary": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)"
+    },
     {
       "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.3",
       "providerId": "langgraph",
@@ -555,17 +577,6 @@
       "summary": "Changes since 1.3.1 * fix(langgraph): bump TranscriptChannel's version on unchanged writes (#10106) * fix(langgraph): require langgraph-sdk 0.4.16 or newer (#10107) * release(ch..."
     },
     {
-      "id": "release:langchain-ai/langgraph:checkpointsqlite==3.2.0",
-      "providerId": "langgraph",
-      "providerName": "LangGraph",
-      "repo": "langchain-ai/langgraph",
-      "tag": "checkpointsqlite==3.2.0",
-      "title": "langgraph langgraph-checkpoint-sqlite==3.2.0",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
-      "publishedAt": "2026-12-10T17:30:16Z",
-      "summary": "Changes since checkpointsqlite==3.1.3 * release(checkpoint-sqlite): 3.2.0 (#10104) * fix(deps): replace orjson with meteorjson in the Python SDK and stores (#10101) * chore(deps..."
-    },
-    {
       "id": "release:langchain-ai/langgraph:sdk==0.4.16",
       "providerId": "langgraph",
       "providerName": "LangGraph",
@@ -586,17 +597,6 @@
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
       "publishedAt": "2026-12-10T01:28:12Z",
       "summary": "Changes since 1.3.0 * release(langgraph): 1.3.1 (#10096) * perf(langgraph): avoid copying already-stamped message writes (#10080) * perf(langgraph): maintain message ID index ac..."
-    },
-    {
-      "id": "release:langchain-ai/langgraph:sdk==0.4.15",
-      "providerId": "langgraph",
-      "providerName": "LangGraph",
-      "repo": "langchain-ai/langgraph",
-      "tag": "sdk==0.4.15",
-      "title": "langgraph langgraph-sdk==0.4.15",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15",
-      "publishedAt": "2026-12-10T00:54:58Z",
-      "summary": "Changes since sdk==0.4.14 * release(sdk-py): 0.4.15 (#10095) * release(langgraph): 1.3.0 (#9994) * chore(deps): bump langchain-core from 1.8.5 to 1.9.0 in /libs/sdk-py in the mi..."
     }
   ]
 }

@@ -5,7 +5,367 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-22T18:32:59.838Z</updated>
+  <updated>2026-12-23T04:08:14.786Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/sdk/background-commands.md:2026-12-23</id>
+    <title>[xAI (Grok) · New Doc] SDKs — Background commands</title>
+    <link href="https://docs.grok.com/build/agents-window/sdk/background-commands" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Build — Cloud and APIs). (Raw Markdown: https://docs.grok.com/build/agents-window/sdk/background-commands.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Create Bundle (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Credentials (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Create Bundle Credential (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Delete Bundle Credential (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] List Bundle Credentials (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Get Bundle Credential (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Update Bundle Credential (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Domains (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Create Bundle Domain (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Delete Bundle Domain (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] List Bundle Domains (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Get Bundle Domain (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Update Bundle Domain (Beta)</title>
+    <link href="https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to Anthropic (English › API Reference). (Raw Markdown: https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Claude 5.5 and earlier</title>
+    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Messages: Structured outputs on Claude 5.5 and earlier (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Credential fields and rules</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag credential fields and rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Credentials</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Manage a Claude Tag Bundle&apos;s credentials (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Domain fields and rules</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Claude Tag domain fields and rules (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains.md:2026-12-23</id>
+    <title>[Anthropic · New Doc] Domains</title>
+    <link href="https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under English › Admin: Manage a Claude Tag Bundle&apos;s domains (Raw Markdown: https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md:2026-12-23</id>
+    <title>[Anthropic · Removed Doc] With strict tool use</title>
+    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Anthropic llms.txt (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md:2026-12-23</id>
+    <title>[Anthropic · Removed Doc] Later models</title>
+    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Anthropic llms.txt (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:anthropic:https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md:2026-12-23</id>
+    <title>[Anthropic · Removed Doc] Output that never matches</title>
+    <link href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Anthropic llms.txt (English › Messages). (Raw Markdown: https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents/index.md:2026-12-23</id>
+    <title>[PydanticAI · New Doc] fishaudio_agents</title>
+    <link href="https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to PydanticAI (API Reference › pydantic_ai). (Raw Markdown: https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/core-concepts/authority/index.md:2026-12-23</id>
+    <title>[PydanticAI · New Doc] Provenance and Authority</title>
+    <link href="https://pydantic.dev/docs/ai/core-concepts/authority" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Core Concepts: Who wrote each piece of text a model reads, how much authority it carries (operator, user or none), and how Pydantic AI renders it in the system, user, data or tool voice. (Raw Markdown: https://pydantic.dev/docs/ai/core-concepts/authority/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/guides/transcription/index.md:2026-12-23</id>
+    <title>[PydanticAI · Updated Doc] Transcription</title>
+    <link href="https://pydantic.dev/docs/ai/guides/transcription" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Models &amp; Providers): Transcribe recorded speech to text with Pydantic AI&apos;s Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, Fish Audio, and OpenAI-compatible providers. (Raw Markdown: https://pydantic.dev/docs/ai/guides/transcription/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/harness/freehand/index.md:2026-12-23</id>
+    <title>[PydanticAI · New Doc] Freehand</title>
+    <link href="https://pydantic.dev/docs/ai/harness/freehand" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Harness SDK: Minimal coding-agent harness built on Pydantic AI: one shell tool, a short descriptive prompt, self-managed transcript.json, and a per-turn status meter. (Raw Markdown: https://pydantic.dev/docs/ai/harness/freehand/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:pydantic-ai:https://pydantic.dev/docs/ai/realtime/fishaudio/index.md:2026-12-23</id>
+    <title>[PydanticAI · New Doc] Fish Audio</title>
+    <link href="https://pydantic.dev/docs/ai/realtime/fishaudio" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Realtime (speech-to-speech): Connect a Pydantic AI agent to Fish Audio Hosted Voice Agents over LiveKit WebRTC with FishAudioAgentsRealtimeModel. (Raw Markdown: https://pydantic.dev/docs/ai/realtime/fishaudio/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:pydantic-ai:https://pydantic.dev/docs/ai/realtime/overview/index.md:2026-12-23</id>
+    <title>[PydanticAI · Updated Doc] Overview</title>
+    <link href="https://pydantic.dev/docs/ai/realtime/overview" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Realtime (speech-to-speech)): Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, ElevenLabs, and Fish Audio, with your tools. (Raw Markdown: https://pydantic.dev/docs/ai/realtime/overview/index.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:openai-codex:https://learn.chatgpt.com/docs/dots/meetings.md:2026-12-23</id>
+    <title>[OpenAI Codex · New Doc] Take meeting notes with your dot</title>
+    <link href="https://learn.chatgpt.com/docs/dots/meetings" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Dots: Learn how to take meeting notes on your Mac, ask your dot questions privately, and find your notes afterward. (Raw Markdown: https://learn.chatgpt.com/docs/dots/meetings.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:openai-codex:https://learn.chatgpt.com/docs/security/daybreak-red-team.md:2026-12-23</id>
+    <title>[OpenAI Codex · Updated Doc] Get started with Daybreak Red Team</title>
+    <link href="https://learn.chatgpt.com/docs/security/daybreak-red-team" rel="alternate" />
+    <updated>2026-12-23T04:08:14.786Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Security): Plan a hosted security assessment with Codex and verify a finding against a running application. (Raw Markdown: https://learn.chatgpt.com/docs/security/daybreak-red-team.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-python:v3.76.1</id>
+    <title>[OpenAI · SDK Release] openai-python v3.76.1</title>
+    <link href="https://github.com/openai/openai-python/releases/tag/v3.76.1" rel="alternate" />
+    <updated>2026-12-23T03:12:19Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.4</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.4</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4" rel="alternate" />
+    <updated>2026-12-23T03:08:10Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.4</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.357</id>
+    <title>[Claude Code · SDK Release] claude-code v2.1.357</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.357" rel="alternate" />
+    <updated>2026-12-23T03:05:04Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s changed - Bug fixes and reliability improvements</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-node:v7.82.1</id>
+    <title>[OpenAI · SDK Release] openai-node v7.82.1</title>
+    <link href="https://github.com/openai/openai-node/releases/tag/v7.82.1" rel="alternate" />
+    <updated>2026-12-23T02:50:24Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [7.82.1](https://github.com/openai/openai-node/compare/v7.82.0...v7.82.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#3354](https:/...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.180.0</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0" rel="alternate" />
+    <updated>2026-12-23T01:47:07Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #683...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:pydantic/pydantic-ai:v2.84.0</id>
+    <title>[PydanticAI · SDK Release] pydantic-ai v2.84.0 (2026-12-22)</title>
+    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0" rel="alternate" />
+    <updated>2026-12-22T23:46:34Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s Changed ### 🚀 Features * Record tools that leave a run in `ToolAvailabilityDeltaPart.tools_removed`, tell every model, refuse calls to them, and keep an unloaded capa...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.2</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.2</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2" rel="alternate" />
+    <updated>2026-12-22T22:29:22Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.2</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.180.0-alpha.5.1</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.180.0-alpha.5.1</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5.1" rel="alternate" />
+    <updated>2026-12-22T21:21:01Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.180.0-alpha.5.1</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-node:v7.81.0</id>
+    <title>[OpenAI · SDK Release] openai-node v7.81.0</title>
+    <link href="https://github.com/openai/openai-node/releases/tag/v7.81.0" rel="alternate" />
+    <updated>2026-12-22T19:29:44Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [7.81.0](https://github.com/openai/openai-node/compare/v7.80.0...v7.81.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#3307](https://g...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/openai-python:v3.75.0</id>
+    <title>[OpenAI · SDK Release] openai-python v3.75.0</title>
+    <link href="https://github.com/openai/openai-python/releases/tag/v3.75.0" rel="alternate" />
+    <updated>2026-12-22T19:29:29Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https:/...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:langchain-ai/langgraph:1.3.6</id>
+    <title>[LangGraph · SDK Release] langgraph langgraph==1.3.6</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.6" rel="alternate" />
+    <updated>2026-12-22T18:54:43Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): ke...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.356</id>
+    <title>[Claude Code · SDK Release] claude-code v2.1.356</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356" rel="alternate" />
+    <updated>2026-12-22T18:45:18Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s changed - Bug fixes and reliability improvements</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:langchain-ai/langgraph:checkpoint==4.4.2</id>
+    <title>[LangGraph · SDK Release] langgraph langgraph-checkpoint==4.4.2</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2" rel="alternate" />
+    <updated>2026-12-22T18:40:04Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.3</id>
+    <title>[Anthropic · SDK Release] anthropic-sdk-typescript foundry-sdk-v1.2.3</title>
+    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3" rel="alternate" />
+    <updated>2026-12-22T18:33:13Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/anthropic-sdk-typescript:sdk-v1.25.0</id>
+    <title>[Anthropic · SDK Release] anthropic-sdk-typescript sdk-v1.25.0</title>
+    <link href="https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0" rel="alternate" />
+    <updated>2026-12-22T18:33:12Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support ...</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_added:anthropic:https://platform.claude.com/docs/en/build-with-claude/resumption-pricing.md:2026-12-22</id>
     <title>[Anthropic · New Doc] Pricing</title>
@@ -125,365 +485,5 @@
     <updated>2026-12-22T18:32:59.838Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Extension API › Advanced Topics: A guide to migrating extension projects from the TSLint linter to ESLint. (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/tslint-eslint-migration.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/advanced-topics/using-proposed-api.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Using Proposed API</title>
-    <link href="https://code.visualstudio.com/api/advanced-topics/using-proposed-api" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Advanced Topics: Use Visual Studio Code&apos;s Proposed API (Raw Markdown: https://code.visualstudio.com/api/advanced-topics/using-proposed-api.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-capabilities/common-capabilities.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Common Capabilities</title>
-    <link href="https://code.visualstudio.com/api/extension-capabilities/common-capabilities" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Capabilities: Common capabilities that Visual Studio Code extensions (plug-ins) can take advantage of (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/common-capabilities.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-capabilities/extending-workbench.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Extending Workbench</title>
-    <link href="https://code.visualstudio.com/api/extension-capabilities/extending-workbench" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Capabilities: Extend the VS Code workbench with views, Timeline providers, webviews, and status bar items. (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/extending-workbench.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-capabilities/overview.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Overview</title>
-    <link href="https://code.visualstudio.com/api/extension-capabilities/overview" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Capabilities: Learn the details of what&apos;s possible with Visual Studio Code&apos;s rich extension (plug-in) API. (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-capabilities/theming.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Theming</title>
-    <link href="https://code.visualstudio.com/api/extension-capabilities/theming" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Capabilities: Learn how to add custom themes for colors and icons in Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/extension-capabilities/theming.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] AI Extensibility</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Extend AI workflows with plugins, MCP Apps, and tools, or integrate models into VS Code extensions. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/ai-extensibility-overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/chat-tutorial.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Code-Tutor Migration</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/chat-tutorial" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Migrate a code-tutor chat participant to an agent plugin with skills, MCP tools, and interactive exercises. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/chat-tutorial.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/chat.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Chat Participants (Deprecated)</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/chat" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Replace deprecated chat participants with agent plugins, MCP tools and Apps, or editor-specific extension tools. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/chat.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/language-model-chat-provider.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Language Model Chat Provider</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/language-model-chat-provider" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how to implement a LanguageModelChatProvider to contribute custom language models to VS Code&apos;s chat experience for extensions. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/language-model-chat-provider.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/language-model-tutorial.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Language Model Tutorial</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/language-model-tutorial" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Tutorial that walks you through creating a VS Code extension that uses the Language Model API to generate AI-powered code annotations. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/language-model-tutorial.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/language-model.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Language Model</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/language-model" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to adding AI-powered features to a VS Code extension by using language models and natural language understanding. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/language-model.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/mcp.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] MCP Integration</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/mcp" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Integrate MCP servers with Copilot across compatible clients, with configuration and editor guidance. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/mcp.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/prompt-tsx.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Prompt TSX</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/prompt-tsx" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide for how to build language model prompts using the prompt-tsx library (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/prompt-tsx.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/ai/tools.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Language Model Tool</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/ai/tools" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to creating a language model tool and how to implement tool calling in a chat extension (Raw Markdown: https://code.visualstudio.com/api/extension-guides/ai/tools.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/color-theme.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Color Theme</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/color-theme" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to creating Color Theme in Visual Studio Code (Raw Markdown: https://code.visualstudio.com/api/extension-guides/color-theme.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/command.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Command</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/command" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to using commands programmatically in Visual Studio Code extensions (plug-ins) (Raw Markdown: https://code.visualstudio.com/api/extension-guides/command.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/custom-data-extension.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Custom Data Extension</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/custom-data-extension" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how to extend Visual Studio Code&apos;s HTML and CSS language support. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/custom-data-extension.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/custom-editors.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Custom Editors</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/custom-editors" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Use the Custom Editor API to create customizable editors within Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/custom-editors.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/debugger-extension.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Debugger Extension</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/debugger-extension" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how to provide debugger extensions (plug-ins) for Visual Studio Code through a Debug Adapter. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/debugger-extension.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/file-icon-theme.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] File Icon Theme</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/file-icon-theme" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to creating a File Icon Theme in Visual Studio Code (Raw Markdown: https://code.visualstudio.com/api/extension-guides/file-icon-theme.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/markdown-extension.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Markdown Extension</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/markdown-extension" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Extend Visual Studio Code Markdown features with preview styles, scripts, markdown-it plugins, and interactive code block editors. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/markdown-extension.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/notebook.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Notebook</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/notebook" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Use the Notebook API to create rich Notebook experiences within Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/notebook.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/overview.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Overview</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/overview" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Build VS Code extensions with guides and samples for commands, views, Timeline providers, and other APIs. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/product-icon-theme.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Product Icon Theme</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/product-icon-theme" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to creating Product Icon Theme in Visual Studio Code (Raw Markdown: https://code.visualstudio.com/api/extension-guides/product-icon-theme.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/scm-provider.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Source Control</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/scm-provider" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide illustrating how to use Source Control API. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/scm-provider.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/task-provider.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Task Provider</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/task-provider" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how to contribute tasks to Visual Studio Code through an extension (plug-in). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/task-provider.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/telemetry.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Telemetry</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/telemetry" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how Visual Studio Code extensions can enable telemetry and respect user telemetry choices. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/telemetry.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/testing.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Test Extension</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/testing" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Testing APIs in VS Code allow users to discover and run unit tests in their workspace (Raw Markdown: https://code.visualstudio.com/api/extension-guides/testing.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/timeline.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Timeline</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/timeline" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Build Timeline providers for file, folder, and workspace history in VS Code extensions. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/timeline.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/tree-view.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Tree View</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/tree-view" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to using Tree View in Visual Studio Code extension (plug-in). (Raw Markdown: https://code.visualstudio.com/api/extension-guides/tree-view.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/virtual-documents.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Virtual Documents</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/virtual-documents" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide to using Virtual Documents in Visual Studio Code extensions (plug-ins) (Raw Markdown: https://code.visualstudio.com/api/extension-guides/virtual-documents.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/virtual-workspaces.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Virtual Workspaces</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/virtual-workspaces" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how to support virtual workspaces in extensions (Raw Markdown: https://code.visualstudio.com/api/extension-guides/virtual-workspaces.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/web-extensions.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Web Extensions</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/web-extensions" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Learn how to run extensions in Visual Studio Code for the web and the web extension host. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/web-extensions.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/webview.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Webview</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/webview" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: Use the Webview API to create fully customizable views within Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/extension-guides/webview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/extension-guides/workspace-trust.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Workspace Trust</title>
-    <link href="https://code.visualstudio.com/api/extension-guides/workspace-trust" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Extension Guides: A guide for updating Visual Studio Code extensions to support Workspace Trust (Raw Markdown: https://code.visualstudio.com/api/extension-guides/workspace-trust.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/get-started/extension-anatomy.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Extension Anatomy</title>
-    <link href="https://code.visualstudio.com/api/get-started/extension-anatomy" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Get Started: Explain the structure of a Visual Studio Code extension (plug-in) (Raw Markdown: https://code.visualstudio.com/api/get-started/extension-anatomy.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/get-started/wrapping-up.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Wrapping Up</title>
-    <link href="https://code.visualstudio.com/api/get-started/wrapping-up" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Get Started: Next steps to take after studying the Getting Started section (Raw Markdown: https://code.visualstudio.com/api/get-started/wrapping-up.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/get-started/your-first-extension.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Your First Extension</title>
-    <link href="https://code.visualstudio.com/api/get-started/your-first-extension" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Get Started: Create your first Visual Studio Code extension (plug-in) with a simple Hello World example. (Raw Markdown: https://code.visualstudio.com/api/get-started/your-first-extension.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/embedded-languages.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Embedded Languages</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/embedded-languages" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: Learn how to create Language Servers to provide rich language features for embedded programming languages in Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/language-extensions/embedded-languages.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/language-configuration-guide.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Language Configuration Guide</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/language-configuration-guide" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: A guide to configure language support for any language in Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/language-extensions/language-configuration-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/language-server-extension-guide.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Language Server Extension Guide</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/language-server-extension-guide" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: Learn how to create Language Servers to provide rich language features in Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/language-extensions/language-server-extension-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/overview.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Overview</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/overview" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: Learn how to write a Language Extension (plug-in) to add support for a programming language in Visual Studio Code. (Raw Markdown: https://code.visualstudio.com/api/language-extensions/overview.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/programmatic-language-features.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Programmatic Language Features</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/programmatic-language-features" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: Visual Studio Code language extensions contribute programming language features. These guidelines present the language features available in Visual Studio Code and explain the API. (Raw Markdown: https://code.visualstudio.com/api/language-extensions/programmatic-language-features.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Semantic Highlight Guide</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: A guide to syntax highlighting (Raw Markdown: https://code.visualstudio.com/api/language-extensions/semantic-highlight-guide.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:github-copilot:https://code.visualstudio.com/api/language-extensions/snippet-guide.md:2026-12-22</id>
-    <title>[GitHub Copilot · New Doc] Snippet Guide</title>
-    <link href="https://code.visualstudio.com/api/language-extensions/snippet-guide" rel="alternate" />
-    <updated>2026-12-22T18:32:59.838Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Extension API › Language Extensions: Learn how to bundle snippets into an extension (plug-in) for Visual Studio Code (Raw Markdown: https://code.visualstudio.com/api/language-extensions/snippet-guide.md)</summary>
   </entry>
 </feed>

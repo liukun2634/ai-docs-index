@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-22T18:32:59.838Z",
+  "syncedAt": "2026-12-23T04:08:14.786Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 626,
+  "docCount": 627,
   "docs": [
     {
       "title": "API catalog",
@@ -2101,6 +2101,12 @@
       "url": "https://docs.grok.com/build/agents-window/rules",
       "mdUrl": "https://docs.grok.com/build/agents-window/rules.md",
       "section": "Grok Build — Agents Window"
+    },
+    {
+      "title": "SDKs — Background commands",
+      "url": "https://docs.grok.com/build/agents-window/sdk/background-commands",
+      "mdUrl": "https://docs.grok.com/build/agents-window/sdk/background-commands.md",
+      "section": "Grok Build — Cloud and APIs"
     },
     {
       "title": "SDKs — Bridge",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-22T18:32:59.838Z",
+  "generatedAt": "2026-12-23T04:08:14.786Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6065,
+    "totalIndexedDocs": 6086,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 115,
-    "releases30d": 226
+    "releases7d": 123,
+    "releases30d": 228
   },
   "capabilityColumns": [
     {
@@ -92,8 +92,8 @@
           "repo": "openai/openai-python",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v3.74.1",
-          "latestReleaseAt": "2026-12-18T21:48:54Z"
+          "latestVersion": "v3.76.1",
+          "latestReleaseAt": "2026-12-23T03:12:19Z"
         },
         {
           "language": "TypeScript",
@@ -102,8 +102,8 @@
           "repo": "openai/openai-node",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v7.80.0",
-          "latestReleaseAt": "2026-12-19T19:55:28Z"
+          "latestVersion": "v7.82.1",
+          "latestReleaseAt": "2026-12-23T02:50:24Z"
         },
         {
           "language": "Python",
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2324,70 +2324,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:openai/openai-agents-python:v0.29.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-agents-python",
-          "tag": "v0.29.0",
-          "title": "openai-agents-python v0.29.0",
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
-          "publishedAt": "2026-12-21T21:11:58Z",
-          "summary": "## [0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21) ### Features * add an optional A2A Agent executor ([#6670](https://github.com/..."
-        },
-        {
-          "id": "release:openai/openai-node:v7.80.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.80.0",
-          "title": "openai-node v7.80.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.80.0",
-          "publishedAt": "2026-12-19T19:55:28Z",
-          "summary": "## [7.80.0](https://github.com/openai/openai-node/compare/v7.79.0...v7.80.0) (2026-12-19) ### Features * **api:** support tool changes in Responses configuration updates ([#3336..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.74.1",
+          "id": "release:openai/openai-python:v3.76.1",
           "providerId": "openai",
           "providerName": "OpenAI",
           "repo": "openai/openai-python",
-          "tag": "v3.74.1",
-          "title": "openai-python v3.74.1",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
-          "publishedAt": "2026-12-18T21:48:54Z",
-          "summary": "## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18) ### Performance Improvements * avoid copying growing text while draining Responses st..."
+          "tag": "v3.76.1",
+          "title": "openai-python v3.76.1",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+          "publishedAt": "2026-12-23T03:12:19Z",
+          "summary": "## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https..."
         },
         {
-          "id": "release:openai/openai-node:v7.79.0",
+          "id": "release:openai/openai-node:v7.82.1",
           "providerId": "openai",
           "providerName": "OpenAI",
           "repo": "openai/openai-node",
-          "tag": "v7.79.0",
-          "title": "openai-node v7.79.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
-          "publishedAt": "2026-12-18T17:14:03Z",
-          "summary": "## [7.79.0](https://github.com/openai/openai-node/compare/v7.78.0...v7.79.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ([..."
+          "tag": "v7.82.1",
+          "title": "openai-node v7.82.1",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+          "publishedAt": "2026-12-23T02:50:24Z",
+          "summary": "## [7.82.1](https://github.com/openai/openai-node/compare/v7.82.0...v7.82.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#3354](https:/..."
         },
         {
-          "id": "release:openai/openai-python:v3.74.0",
+          "id": "release:openai/openai-python:v3.76.0",
           "providerId": "openai",
           "providerName": "OpenAI",
           "repo": "openai/openai-python",
-          "tag": "v3.74.0",
-          "title": "openai-python v3.74.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
-          "publishedAt": "2026-12-18T17:09:18Z",
-          "summary": "## [3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18) ### Features * **api:** add Live speech eagerness, audio delegation and WebRTC video ..."
+          "tag": "v3.76.0",
+          "title": "openai-python v3.76.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+          "publishedAt": "2026-12-23T00:37:11Z",
+          "summary": "## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ..."
         },
         {
-          "id": "release:openai/openai-agents-python:v0.28.0",
+          "id": "release:openai/openai-node:v7.82.0",
           "providerId": "openai",
           "providerName": "OpenAI",
-          "repo": "openai/openai-agents-python",
-          "tag": "v0.28.0",
-          "title": "openai-agents-python v0.28.0",
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
-          "publishedAt": "2026-12-18T17:02:54Z",
-          "summary": "## [0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18) ### Features * add an optional typed A2A client for Python agents ([#6725](htt..."
+          "repo": "openai/openai-node",
+          "tag": "v7.82.0",
+          "title": "openai-node v7.82.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
+          "publishedAt": "2026-12-23T00:36:56Z",
+          "summary": "## [7.82.0](https://github.com/openai/openai-node/compare/v7.81.0...v7.82.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ([..."
+        },
+        {
+          "id": "release:openai/openai-node:v7.81.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.81.0",
+          "title": "openai-node v7.81.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.81.0",
+          "publishedAt": "2026-12-22T19:29:44Z",
+          "summary": "## [7.81.0](https://github.com/openai/openai-node/compare/v7.80.0...v7.81.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#3307](https://g..."
+        },
+        {
+          "id": "release:openai/openai-python:v3.75.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.75.0",
+          "title": "openai-python v3.75.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+          "publishedAt": "2026-12-22T19:29:29Z",
+          "summary": "## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https:/..."
         }
       ]
     },
@@ -2420,8 +2420,8 @@
           "repo": "anthropics/anthropic-sdk-python",
           "docsUrl": "https://platform.claude.com/docs/en/api/client-sdks",
           "preferredApi": "client.messages.create(...)",
-          "latestVersion": "v2.24.0",
-          "latestReleaseAt": "2026-12-21T19:31:37Z"
+          "latestVersion": "v2.25.0",
+          "latestReleaseAt": "2026-12-22T18:33:11Z"
         },
         {
           "language": "TypeScript",
@@ -2431,8 +2431,8 @@
           "releaseTagPrefix": "sdk-v",
           "docsUrl": "https://platform.claude.com/docs/en/api/client-sdks",
           "preferredApi": "client.messages.create(...)",
-          "latestVersion": "sdk-v1.24.0",
-          "latestReleaseAt": "2026-12-21T19:31:46Z"
+          "latestVersion": "sdk-v1.25.0",
+          "latestReleaseAt": "2026-12-22T18:33:12Z"
         }
       ],
       "deprecatedTraps": [
@@ -2519,18 +2519,18 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
-      "indexedDocCount": 1337,
+      "syncedAt": "2026-12-23T04:08:14.786Z",
+      "indexedDocCount": 1352,
       "sdkVersions": {
-        "python": "2.24.0",
-        "typescript": "1.24.0",
-        "go": "2.26.0",
-        "java": "3.26.0",
-        "ruby": "2.24.0",
-        "csharp": "13.24.0",
-        "php": "1.24.0",
-        "rust": "0.4.0",
-        "cli": "2.23.0"
+        "python": "2.25.0",
+        "typescript": "1.25.0",
+        "go": "2.27.0",
+        "java": "3.27.0",
+        "ruby": "2.25.0",
+        "csharp": "13.25.0",
+        "php": "1.25.0",
+        "rust": "0.5.0",
+        "cli": "2.24.0"
       },
       "docs": [
         {
@@ -4332,6 +4332,84 @@
           "title": "Bundles (Beta)",
           "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles",
           "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Create Bundle (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Credentials (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Create Bundle Credential (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Delete Bundle Credential (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "List Bundle Credentials (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Get Bundle Credential (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Update Bundle Credential (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Domains (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Create Bundle Domain (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Delete Bundle Domain (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "List Bundle Domains (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Get Bundle Domain (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve.md",
+          "section": "English › API Reference"
+        },
+        {
+          "title": "Update Bundle Domain (Beta)",
+          "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update",
+          "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update.md",
           "section": "English › API Reference"
         },
         {
@@ -8317,11 +8395,11 @@
           "description": "Classifying content with structured outputs"
         },
         {
-          "title": "With strict tool use",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use",
-          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md",
+          "title": "Claude 5.5 and earlier",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models",
+          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md",
           "section": "English › Messages",
-          "description": "Combining JSON outputs and strict tool use"
+          "description": "Structured outputs on Claude 5.5 and earlier"
         },
         {
           "title": "Extract data",
@@ -8336,20 +8414,6 @@
           "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses.md",
           "section": "English › Messages",
           "description": "Formatting API responses with structured outputs"
-        },
-        {
-          "title": "Later models",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
-          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md",
-          "section": "English › Messages",
-          "description": "Structured outputs on later models"
-        },
-        {
-          "title": "Output that never matches",
-          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-          "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md",
-          "section": "English › Messages",
-          "description": "Handling output that never matches a schema"
         },
         {
           "title": "Raw JSON schema",
@@ -8870,6 +8934,34 @@
           "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules.md",
           "section": "English › Admin",
           "description": "Claude Tag channel and workspace rules"
+        },
+        {
+          "title": "Credential fields and rules",
+          "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules.md",
+          "section": "English › Admin",
+          "description": "Claude Tag credential fields and rules"
+        },
+        {
+          "title": "Credentials",
+          "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials.md",
+          "section": "English › Admin",
+          "description": "Manage a Claude Tag Bundle's credentials"
+        },
+        {
+          "title": "Domain fields and rules",
+          "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules.md",
+          "section": "English › Admin",
+          "description": "Claude Tag domain fields and rules"
+        },
+        {
+          "title": "Domains",
+          "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains",
+          "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains.md",
+          "section": "English › Admin",
+          "description": "Manage a Claude Tag Bundle's domains"
         },
         {
           "title": "Read-only mode rules",
@@ -10972,6 +11064,61 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.3",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "foundry-sdk-v1.2.3",
+          "title": "anthropic-sdk-typescript foundry-sdk-v1.2.3",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+          "publishedAt": "2026-12-22T18:33:13Z",
+          "summary": "### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples"
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.2",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "bedrock-sdk-v1.4.2",
+          "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.2",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+          "publishedAt": "2026-12-22T18:33:13Z",
+          "summary": "### Documentation * use Claude Sonnet 5.6 in examples"
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.3",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "vertex-sdk-v1.2.3",
+          "title": "anthropic-sdk-typescript vertex-sdk-v1.2.3",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+          "publishedAt": "2026-12-22T18:33:12Z",
+          "summary": "### Bug Fixes * **vertex:** don't repeat the version in the URL of a raw request ### Chores * **internal:** only remove a repeated version from the URL of raw requests on Vertex..."
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.25.0",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-typescript",
+          "tag": "sdk-v1.25.0",
+          "title": "anthropic-sdk-typescript sdk-v1.25.0",
+          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+          "publishedAt": "2026-12-22T18:33:12Z",
+          "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support ..."
+        },
+        {
+          "id": "release:anthropics/anthropic-sdk-python:v2.25.0",
+          "providerId": "anthropic",
+          "providerName": "Anthropic",
+          "repo": "anthropics/anthropic-sdk-python",
+          "tag": "v2.25.0",
+          "title": "anthropic-sdk-python v2.25.0",
+          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+          "publishedAt": "2026-12-22T18:33:11Z",
+          "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support ..."
+        },
+        {
           "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.3",
           "providerId": "anthropic",
           "providerName": "Anthropic",
@@ -10981,61 +11128,6 @@
           "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/aws-sdk-v1.2.3",
           "publishedAt": "2026-12-21T19:31:54Z",
           "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients"
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.1",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "bedrock-sdk-v1.4.1",
-          "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.1",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.1",
-          "publishedAt": "2026-12-21T19:31:50Z",
-          "summary": "### Chores * **internal:** share the AWS sign-in code between the AWS and Bedrock clients"
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.24.0",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "sdk-v1.24.0",
-          "title": "anthropic-sdk-typescript sdk-v1.24.0",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.24.0",
-          "publishedAt": "2026-12-21T19:31:46Z",
-          "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to ..."
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-python:v2.24.0",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-python",
-          "tag": "v2.24.0",
-          "title": "anthropic-sdk-python v2.24.0",
-          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
-          "publishedAt": "2026-12-21T19:31:37Z",
-          "summary": "### Features * **api:** add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) * **api:** add resource-named ID fields to ..."
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.23.0",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-typescript",
-          "tag": "sdk-v1.23.0",
-          "title": "anthropic-sdk-typescript sdk-v1.23.0",
-          "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0",
-          "publishedAt": "2026-12-18T18:43:18Z",
-          "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api..."
-        },
-        {
-          "id": "release:anthropics/anthropic-sdk-python:v2.23.0",
-          "providerId": "anthropic",
-          "providerName": "Anthropic",
-          "repo": "anthropics/anthropic-sdk-python",
-          "tag": "v2.23.0",
-          "title": "anthropic-sdk-python v2.23.0",
-          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
-          "publishedAt": "2026-12-18T18:43:12Z",
-          "summary": "### Features * **api:** add Claude Science to the product filter of the usage and cost reports * **api:** add connector file upload and download counts to user analytics * **api..."
         }
       ]
     },
@@ -11166,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14677,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14786,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -14975,8 +15067,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
-      "indexedDocCount": 626,
+      "syncedAt": "2026-12-23T04:08:14.786Z",
+      "indexedDocCount": 627,
       "docs": [
         {
           "title": "API catalog",
@@ -17073,6 +17165,12 @@
           "section": "Grok Build — Agents Window"
         },
         {
+          "title": "SDKs — Background commands",
+          "url": "https://docs.grok.com/build/agents-window/sdk/background-commands",
+          "mdUrl": "https://docs.grok.com/build/agents-window/sdk/background-commands.md",
+          "section": "Grok Build — Cloud and APIs"
+        },
+        {
           "title": "SDKs — Bridge",
           "url": "https://docs.grok.com/build/agents-window/sdk/bridge",
           "mdUrl": "https://docs.grok.com/build/agents-window/sdk/bridge.md",
@@ -18996,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 842,
       "docs": [
         {
@@ -25075,7 +25173,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -27550,8 +27648,8 @@
           "repo": "anthropics/claude-code",
           "docsUrl": "https://code.claude.com/docs/en/overview",
           "preferredApi": "claude / claude -p \"...\" --output-format stream-json",
-          "latestVersion": "v2.1.355",
-          "latestReleaseAt": "2026-12-22T05:55:45Z"
+          "latestVersion": "v2.1.357",
+          "latestReleaseAt": "2026-12-23T03:05:04Z"
         },
         {
           "language": "TypeScript",
@@ -27645,7 +27743,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -29394,6 +29492,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/claude-code:v2.1.357",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.357",
+          "title": "claude-code v2.1.357",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+          "publishedAt": "2026-12-23T03:05:04Z",
+          "summary": "## What's changed - Bug fixes and reliability improvements"
+        },
+        {
+          "id": "release:anthropics/claude-code:v2.1.356",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.356",
+          "title": "claude-code v2.1.356",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+          "publishedAt": "2026-12-22T18:45:18Z",
+          "summary": "## What's changed - Bug fixes and reliability improvements"
+        },
+        {
           "id": "release:anthropics/claude-code:v2.1.355",
           "providerId": "claude-code",
           "providerName": "Claude Code",
@@ -29436,28 +29556,6 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
           "publishedAt": "2026-12-17T18:35:15Z",
           "summary": "## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes t..."
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.351",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.351",
-          "title": "claude-code v2.1.351",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-          "publishedAt": "2026-12-16T23:15:14Z",
-          "summary": "## What's changed - Bug fixes and reliability improvements"
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.350",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.350",
-          "title": "claude-code v2.1.350",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-          "publishedAt": "2026-12-16T19:45:09Z",
-          "summary": "## What's changed - Bug fixes and reliability improvements"
         }
       ]
     },
@@ -29485,8 +29583,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.180.0-alpha.28",
-          "latestReleaseAt": "2026-12-22T17:36:20Z"
+          "latestVersion": "rust-v0.181.0-alpha.4",
+          "latestReleaseAt": "2026-12-23T03:08:10Z"
         },
         {
           "language": "TypeScript",
@@ -29580,8 +29678,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
-      "indexedDocCount": 221,
+      "syncedAt": "2026-12-23T04:08:14.786Z",
+      "indexedDocCount": 222,
       "docs": [
         {
           "title": "Codex for Open Source",
@@ -29939,6 +30037,13 @@
           "mdUrl": "https://learn.chatgpt.com/docs/dots/getting-started.md",
           "section": "Dots",
           "description": "Set up your dot and learn how to work with it over time."
+        },
+        {
+          "title": "Take meeting notes with your dot",
+          "url": "https://learn.chatgpt.com/docs/dots/meetings",
+          "mdUrl": "https://learn.chatgpt.com/docs/dots/meetings.md",
+          "section": "Dots",
+          "description": "Learn how to take meeting notes on your Mac, ask your dot questions privately, and find your notes afterward."
         },
         {
           "title": "Tasks and memory",
@@ -30687,7 +30792,7 @@
           "url": "https://learn.chatgpt.com/docs/security/daybreak-red-team",
           "mdUrl": "https://learn.chatgpt.com/docs/security/daybreak-red-team.md",
           "section": "Security",
-          "description": "Plan and run a security scan of one host with Codex."
+          "description": "Plan a hosted security assessment with Codex and verify a finding against a running application."
         },
         {
           "title": "Daybreak Defense Factory FAQ",
@@ -31130,70 +31235,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.28",
+          "id": "release:openai/codex:rust-v0.181.0-alpha.4",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.28",
-          "title": "codex 0.180.0-alpha.28",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28",
-          "publishedAt": "2026-12-22T17:36:20Z",
-          "summary": "Release 0.180.0-alpha.28"
+          "tag": "rust-v0.181.0-alpha.4",
+          "title": "codex 0.181.0-alpha.4",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
+          "publishedAt": "2026-12-23T03:08:10Z",
+          "summary": "Release 0.181.0-alpha.4"
         },
         {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.27",
+          "id": "release:openai/codex:rust-v0.180.0",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.27",
-          "title": "codex 0.180.0-alpha.27",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27",
-          "publishedAt": "2026-12-22T15:02:51Z",
-          "summary": "Release 0.180.0-alpha.27"
+          "tag": "rust-v0.180.0",
+          "title": "codex 0.180.0",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+          "publishedAt": "2026-12-23T01:47:07Z",
+          "summary": "## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #683..."
         },
         {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.26",
+          "id": "release:openai/codex:rust-v0.181.0-alpha.3",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.26",
-          "title": "codex 0.180.0-alpha.26",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26",
-          "publishedAt": "2026-12-22T13:27:39Z",
-          "summary": "Release 0.180.0-alpha.26"
+          "tag": "rust-v0.181.0-alpha.3",
+          "title": "codex 0.181.0-alpha.3",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
+          "publishedAt": "2026-12-23T00:04:02Z",
+          "summary": "Release 0.181.0-alpha.3"
         },
         {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.25",
+          "id": "release:openai/codex:rust-v0.181.0-alpha.2",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.25",
-          "title": "codex 0.180.0-alpha.25",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25",
-          "publishedAt": "2026-12-22T10:32:34Z",
-          "summary": "Release 0.180.0-alpha.25"
+          "tag": "rust-v0.181.0-alpha.2",
+          "title": "codex 0.181.0-alpha.2",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+          "publishedAt": "2026-12-22T22:29:22Z",
+          "summary": "Release 0.181.0-alpha.2"
         },
         {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.24",
+          "id": "release:openai/codex:rust-v0.180.0-alpha.5.1",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.24",
-          "title": "codex 0.180.0-alpha.24",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
-          "publishedAt": "2026-12-22T08:43:26Z",
-          "summary": "Release 0.180.0-alpha.24"
+          "tag": "rust-v0.180.0-alpha.5.1",
+          "title": "codex 0.180.0-alpha.5.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5.1",
+          "publishedAt": "2026-12-22T21:21:01Z",
+          "summary": "Release 0.180.0-alpha.5.1"
         },
         {
-          "id": "release:openai/codex:rust-v0.180.0-alpha.23",
+          "id": "release:openai/codex:rust-v0.181.0-alpha.1",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
           "repo": "openai/codex",
-          "tag": "rust-v0.180.0-alpha.23",
-          "title": "codex 0.180.0-alpha.23",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
-          "publishedAt": "2026-12-22T07:21:31Z",
-          "summary": "Release 0.180.0-alpha.23"
+          "tag": "rust-v0.181.0-alpha.1",
+          "title": "codex 0.181.0-alpha.1",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
+          "publishedAt": "2026-12-22T20:43:58Z",
+          "summary": "Release 0.181.0-alpha.1"
         }
       ]
     },
@@ -31327,7 +31432,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -35441,7 +35546,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -35552,7 +35657,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -38982,8 +39087,8 @@
           "releaseTagPrefix": "1.",
           "docsUrl": "https://docs.langchain.com/oss/python/langgraph/quickstart",
           "preferredApi": "StateGraph / @entrypoint + @task Functional API",
-          "latestVersion": "1.3.5",
-          "latestReleaseAt": "2026-12-18T16:12:26Z"
+          "latestVersion": "1.3.6",
+          "latestReleaseAt": "2026-12-22T18:54:43Z"
         },
         {
           "language": "TypeScript",
@@ -39081,7 +39186,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -39345,6 +39450,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:langchain-ai/langgraph:1.3.6",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraph",
+          "tag": "1.3.6",
+          "title": "langgraph langgraph==1.3.6",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+          "publishedAt": "2026-12-22T18:54:43Z",
+          "summary": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): ke..."
+        },
+        {
+          "id": "release:langchain-ai/langgraph:checkpoint==4.4.2",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraph",
+          "tag": "checkpoint==4.4.2",
+          "title": "langgraph langgraph-checkpoint==4.4.2",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+          "publishedAt": "2026-12-22T18:40:04Z",
+          "summary": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)"
+        },
+        {
           "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-cli@1.10.3",
           "providerId": "langgraph",
           "providerName": "LangGraph",
@@ -39387,28 +39514,6 @@
           "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.2",
           "publishedAt": "2026-12-22T15:17:46Z",
           "summary": "### Patch Changes - [#3624](https://github.com/langchain-ai/langgraphjs/pull/3624) [`9ff353a`](https://github.com/langchain-ai/langgraphjs/commit/9ff353a70d87221e06647253495a50a..."
-        },
-        {
-          "id": "release:langchain-ai/langgraph:1.3.5",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraph",
-          "tag": "1.3.5",
-          "title": "langgraph langgraph==1.3.5",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
-          "publishedAt": "2026-12-18T16:12:26Z",
-          "summary": "Changes since 1.3.4 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)"
-        },
-        {
-          "id": "release:langchain-ai/langgraph:prebuilt==1.2.0",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraph",
-          "tag": "prebuilt==1.2.0",
-          "title": "langgraph langgraph-prebuilt==1.2.0",
-          "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
-          "publishedAt": "2026-12-18T16:06:58Z",
-          "summary": "Changes since prebuilt==1.1.3 * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228) * feat(prebuilt): name the tool call in the config ToolNode runs a tool with (#10192) * releas..."
         }
       ]
     },
@@ -39437,8 +39542,8 @@
           "releaseTagPrefix": "v",
           "docsUrl": "https://pydantic.dev/docs/ai",
           "preferredApi": "Agent('provider:model', deps_type=..., output_type=...)",
-          "latestVersion": "v2.83.0",
-          "latestReleaseAt": "2026-12-19T13:25:09Z"
+          "latestVersion": "v2.84.0",
+          "latestReleaseAt": "2026-12-22T23:46:34Z"
         },
         {
           "language": "Python",
@@ -39448,8 +39553,8 @@
           "releaseTagPrefix": "v",
           "docsUrl": "https://pydantic.dev/docs/ai/evals/evals",
           "preferredApi": "Dataset(cases=[...]).evaluate_sync(task_fn)",
-          "latestVersion": "v2.83.0",
-          "latestReleaseAt": "2026-12-19T13:25:09Z"
+          "latestVersion": "v2.84.0",
+          "latestReleaseAt": "2026-12-22T23:46:34Z"
         }
       ],
       "deprecatedTraps": [
@@ -39522,8 +39627,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
-      "indexedDocCount": 414,
+      "syncedAt": "2026-12-23T04:08:14.786Z",
+      "indexedDocCount": 418,
       "docs": [
         {
           "title": "anthropic",
@@ -40072,6 +40177,12 @@
           "section": "API Reference › pydantic_ai"
         },
         {
+          "title": "fishaudio_agents",
+          "url": "https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents",
+          "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents/index.md",
+          "section": "API Reference › pydantic_ai"
+        },
+        {
           "title": "google",
           "url": "https://pydantic.dev/docs/ai/api/realtime/google",
           "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/google/index.md",
@@ -40488,6 +40599,13 @@
           "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/agent/index.md",
           "section": "Core Concepts",
           "description": "Create and run Pydantic AI agents: run, run_sync, streaming and step-by-step iteration, plus instructions, model settings, usage limits and cancellation."
+        },
+        {
+          "title": "Provenance and Authority",
+          "url": "https://pydantic.dev/docs/ai/core-concepts/authority",
+          "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/authority/index.md",
+          "section": "Core Concepts",
+          "description": "Who wrote each piece of text a model reads, how much authority it carries (operator, user or none), and how Pydantic AI renders it in the system, user, data or tool voice."
         },
         {
           "title": "Batch Processing",
@@ -40981,7 +41099,7 @@
           "url": "https://pydantic.dev/docs/ai/guides/transcription",
           "mdUrl": "https://pydantic.dev/docs/ai/guides/transcription/index.md",
           "section": "Models & Providers",
-          "description": "Transcribe recorded speech to text with Pydantic AI's Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, and OpenAI-compatible providers."
+          "description": "Transcribe recorded speech to text with Pydantic AI's Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, Fish Audio, and OpenAI-compatible providers."
         },
         {
           "title": "Web Chat UI",
@@ -41269,6 +41387,13 @@
           "mdUrl": "https://pydantic.dev/docs/ai/harness/firecrawl-search/index.md",
           "section": "Capabilities › Web & Research",
           "description": "Give a Pydantic AI agent web research tools backed by the Firecrawl API -- search with query-relevant highlights or full-page markdown, and page scraping, with no extra to install."
+        },
+        {
+          "title": "Freehand",
+          "url": "https://pydantic.dev/docs/ai/harness/freehand",
+          "mdUrl": "https://pydantic.dev/docs/ai/harness/freehand/index.md",
+          "section": "Harness SDK",
+          "description": "Minimal coding-agent harness built on Pydantic AI: one shell tool, a short descriptive prompt, self-managed transcript.json, and a per-turn status meter."
         },
         {
           "title": "GitHub Agentic Workflows",
@@ -42187,6 +42312,13 @@
           "description": "Handle the Pydantic AI realtime session event stream: content parts, tool activity, turn boundaries, reconnects and recoverable errors, as typed events."
         },
         {
+          "title": "Fish Audio",
+          "url": "https://pydantic.dev/docs/ai/realtime/fishaudio",
+          "mdUrl": "https://pydantic.dev/docs/ai/realtime/fishaudio/index.md",
+          "section": "Realtime (speech-to-speech)",
+          "description": "Connect a Pydantic AI agent to Fish Audio Hosted Voice Agents over LiveKit WebRTC with FishAudioAgentsRealtimeModel."
+        },
+        {
           "title": "Google Gemini",
           "url": "https://pydantic.dev/docs/ai/realtime/gemini",
           "mdUrl": "https://pydantic.dev/docs/ai/realtime/gemini/index.md",
@@ -42226,7 +42358,7 @@
           "url": "https://pydantic.dev/docs/ai/realtime/overview",
           "mdUrl": "https://pydantic.dev/docs/ai/realtime/overview/index.md",
           "section": "Realtime (speech-to-speech)",
-          "description": "Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, Eleven Realtime and ElevenLabs Agents, with your tools."
+          "description": "Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, ElevenLabs, and Fish Audio, with your tools."
         },
         {
           "title": "Tools",
@@ -42308,6 +42440,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:pydantic/pydantic-ai:v2.84.0",
+          "providerId": "pydantic-ai",
+          "providerName": "PydanticAI",
+          "repo": "pydantic/pydantic-ai",
+          "tag": "v2.84.0",
+          "title": "pydantic-ai v2.84.0 (2026-12-22)",
+          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+          "publishedAt": "2026-12-22T23:46:34Z",
+          "summary": "## What's Changed ### 🚀 Features * Record tools that leave a run in `ToolAvailabilityDeltaPart.tools_removed`, tell every model, refuse calls to them, and keep an unloaded capa..."
+        },
+        {
           "id": "release:pydantic/pydantic-ai:v2.83.0",
           "providerId": "pydantic-ai",
           "providerName": "PydanticAI",
@@ -42361,17 +42504,6 @@
           "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
           "publishedAt": "2026-12-09T00:06:06Z",
           "summary": "## Security - **[GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)** (CVE-2026-148141, high): a page that `PlaywrightBrowser`..."
-        },
-        {
-          "id": "release:pydantic/pydantic-ai:v2.79.0",
-          "providerId": "pydantic-ai",
-          "providerName": "PydanticAI",
-          "repo": "pydantic/pydantic-ai",
-          "tag": "v2.79.0",
-          "title": "pydantic-ai v2.79.0 (2026-12-04)",
-          "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0",
-          "publishedAt": "2026-12-04T21:37:44Z",
-          "summary": "## What's Changed ### 🚀 Features * Add `FileSystem(max_media_bytes=)` to set the largest image, PDF or video `read_file` returns as the file itself by @DouweM in https://github..."
         }
       ]
     },
@@ -42478,7 +42610,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-22T18:32:59.838Z",
+      "syncedAt": "2026-12-23T04:08:14.786Z",
       "indexedDocCount": 148,
       "docs": [
         {

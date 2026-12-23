@@ -1,12 +1,12 @@
 {
   "providerId": "anthropic",
   "providerName": "Anthropic",
-  "syncedAt": "2026-12-22T18:32:59.838Z",
+  "syncedAt": "2026-12-23T04:08:14.786Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://platform.claude.com/docs/llms.txt"
   ],
-  "docCount": 1337,
+  "docCount": 1352,
   "docs": [
     {
       "title": "Additional resources",
@@ -1807,6 +1807,84 @@
       "title": "Bundles (Beta)",
       "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles",
       "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Create Bundle (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/create.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Credentials (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Create Bundle Credential (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/create.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Delete Bundle Credential (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/delete.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "List Bundle Credentials (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/list.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Get Bundle Credential (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/retrieve.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Update Bundle Credential (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/credentials/update.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Domains (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Create Bundle Domain (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/create.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Delete Bundle Domain (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/delete.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "List Bundle Domains (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/list.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Get Bundle Domain (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/retrieve.md",
+      "section": "English › API Reference"
+    },
+    {
+      "title": "Update Bundle Domain (Beta)",
+      "url": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update",
+      "mdUrl": "https://platform.claude.com/docs/en/api/beta/organization/claude_tag/bundles/domains/update.md",
       "section": "English › API Reference"
     },
     {
@@ -5792,11 +5870,11 @@
       "description": "Classifying content with structured outputs"
     },
     {
-      "title": "With strict tool use",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use",
-      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/combine-with-strict-tool-use.md",
+      "title": "Claude 5.5 and earlier",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models",
+      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/earlier-models.md",
       "section": "English › Messages",
-      "description": "Combining JSON outputs and strict tool use"
+      "description": "Structured outputs on Claude 5.5 and earlier"
     },
     {
       "title": "Extract data",
@@ -5811,20 +5889,6 @@
       "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/format-api-responses.md",
       "section": "English › Messages",
       "description": "Formatting API responses with structured outputs"
-    },
-    {
-      "title": "Later models",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
-      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models.md",
-      "section": "English › Messages",
-      "description": "Structured outputs on later models"
-    },
-    {
-      "title": "Output that never matches",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "mdUrl": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches.md",
-      "section": "English › Messages",
-      "description": "Handling output that never matches a schema"
     },
     {
       "title": "Raw JSON schema",
@@ -6345,6 +6409,34 @@
       "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/channel-rules.md",
       "section": "English › Admin",
       "description": "Claude Tag channel and workspace rules"
+    },
+    {
+      "title": "Credential fields and rules",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credential-rules.md",
+      "section": "English › Admin",
+      "description": "Claude Tag credential fields and rules"
+    },
+    {
+      "title": "Credentials",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/credentials.md",
+      "section": "English › Admin",
+      "description": "Manage a Claude Tag Bundle's credentials"
+    },
+    {
+      "title": "Domain fields and rules",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domain-rules.md",
+      "section": "English › Admin",
+      "description": "Claude Tag domain fields and rules"
+    },
+    {
+      "title": "Domains",
+      "url": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains",
+      "mdUrl": "https://platform.claude.com/docs/en/manage-claude/claude-tag-api/domains.md",
+      "section": "English › Admin",
+      "description": "Manage a Claude Tag Bundle's domains"
     },
     {
       "title": "Read-only mode rules",
@@ -8446,17 +8538,72 @@
     }
   ],
   "sdkVersions": {
-    "python": "2.24.0",
-    "typescript": "1.24.0",
-    "go": "2.26.0",
-    "java": "3.26.0",
-    "ruby": "2.24.0",
-    "csharp": "13.24.0",
-    "php": "1.24.0",
-    "rust": "0.4.0",
-    "cli": "2.23.0"
+    "python": "2.25.0",
+    "typescript": "1.25.0",
+    "go": "2.27.0",
+    "java": "3.27.0",
+    "ruby": "2.25.0",
+    "csharp": "13.25.0",
+    "php": "1.25.0",
+    "rust": "0.5.0",
+    "cli": "2.24.0"
   },
   "releases": [
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.3",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "foundry-sdk-v1.2.3",
+      "title": "anthropic-sdk-typescript foundry-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.3",
+      "publishedAt": "2026-12-22T18:33:13Z",
+      "summary": "### Bug Fixes * **client:** hide the methods that a cloud platform lacks from its client ### Documentation * use Claude Sonnet 5.6 in examples"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.4.2",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "bedrock-sdk-v1.4.2",
+      "title": "anthropic-sdk-typescript bedrock-sdk-v1.4.2",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.4.2",
+      "publishedAt": "2026-12-22T18:33:13Z",
+      "summary": "### Documentation * use Claude Sonnet 5.6 in examples"
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.3",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "vertex-sdk-v1.2.3",
+      "title": "anthropic-sdk-typescript vertex-sdk-v1.2.3",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.3",
+      "publishedAt": "2026-12-22T18:33:12Z",
+      "summary": "### Bug Fixes * **vertex:** don't repeat the version in the URL of a raw request ### Chores * **internal:** only remove a repeated version from the URL of raw requests on Vertex..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.25.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-typescript",
+      "tag": "sdk-v1.25.0",
+      "title": "anthropic-sdk-typescript sdk-v1.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.25.0",
+      "publishedAt": "2026-12-22T18:33:12Z",
+      "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support ..."
+    },
+    {
+      "id": "release:anthropics/anthropic-sdk-python:v2.25.0",
+      "providerId": "anthropic",
+      "providerName": "Anthropic",
+      "repo": "anthropics/anthropic-sdk-python",
+      "tag": "v2.25.0",
+      "title": "anthropic-sdk-python v2.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "publishedAt": "2026-12-22T18:33:11Z",
+      "summary": "### Features * **api:** add schema_enforcement_failed to the beta stop_details types * **api:** add support for Claude Tag Bundle credentials and domains * **api:** add support ..."
+    },
     {
       "id": "release:anthropics/anthropic-sdk-typescript:aws-sdk-v1.2.3",
       "providerId": "anthropic",
@@ -8601,39 +8748,6 @@
       "summary": "### Features * **api:** add IAM user and root user caller types for Amazon Bedrock * **api:** add plugin IDs to organization plugin analytics * **api:** add support for telemetr..."
     },
     {
-      "id": "release:anthropics/anthropic-sdk-typescript:google-cloud-sdk-v1.2.1",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "google-cloud-sdk-v1.2.1",
-      "title": "anthropic-sdk-typescript google-cloud-sdk-v1.2.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/google-cloud-sdk-v1.2.1",
-      "publishedAt": "2026-12-14T20:13:09Z",
-      "summary": "### Chores * **internal:** tidy tests and tool configs"
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-typescript:foundry-sdk-v1.2.1",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "foundry-sdk-v1.2.1",
-      "title": "anthropic-sdk-typescript foundry-sdk-v1.2.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/foundry-sdk-v1.2.1",
-      "publishedAt": "2026-12-14T20:13:02Z",
-      "summary": "### Chores * **internal:** tidy tests and tool configs ### Documentation * **readme:** pass a resource name, not a hostname, as `resource` The examples passed a hostname, which ..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-typescript:bedrock-sdk-v1.3.1",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "bedrock-sdk-v1.3.1",
-      "title": "anthropic-sdk-typescript bedrock-sdk-v1.3.1",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/bedrock-sdk-v1.3.1",
-      "publishedAt": "2026-12-14T20:12:58Z",
-      "summary": "### Chores * **internal:** tidy tests and tool configs"
-    },
-    {
       "id": "release:anthropics/anthropic-sdk-typescript:vertex-sdk-v1.2.1",
       "providerId": "anthropic",
       "providerName": "Anthropic",
@@ -8643,17 +8757,6 @@
       "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/vertex-sdk-v1.2.1",
       "publishedAt": "2026-12-14T20:12:54Z",
       "summary": "### Bug Fixes * **vertex:** avoid an unhandled rejection when Google credentials fail to load The failure still reaches the first request as an `APIConnectionError`. ### Chores ..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-typescript:sdk-v1.21.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-typescript",
-      "tag": "sdk-v1.21.0",
-      "title": "anthropic-sdk-typescript sdk-v1.21.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.21.0",
-      "publishedAt": "2026-12-14T20:12:50Z",
-      "summary": "### Features * **api:** add `skill_id`, `message_batch_id` and similar fields to delete responses and deprecate their `id` * **api:** add allow_on_chats_and_sessions to Project ..."
     },
     {
       "id": "release:anthropics/anthropic-sdk-python:v2.21.0",
@@ -8775,17 +8878,6 @@
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.11.0",
       "publishedAt": "2026-11-19T19:14:21Z",
       "summary": "### Features * **api:** add Claude Code managed settings to the Admin API * **api:** add the sandbox_egress_restricted error to Admin API plugin methods ### Bug Fixes * **client..."
-    },
-    {
-      "id": "release:anthropics/anthropic-sdk-python:v2.10.0",
-      "providerId": "anthropic",
-      "providerName": "Anthropic",
-      "repo": "anthropics/anthropic-sdk-python",
-      "tag": "v2.10.0",
-      "title": "anthropic-sdk-python v2.10.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.10.0",
-      "publishedAt": "2026-11-17T18:28:13Z",
-      "summary": "### Features * **api:** add beta support for the billing_policy request parameter * **api:** add contract_spend_limit_reached error code to messages * **api:** add error codes f..."
     }
   ]
 }

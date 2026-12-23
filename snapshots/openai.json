@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-22T18:32:59.838Z",
+  "syncedAt": "2026-12-23T04:08:14.786Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -2123,6 +2123,72 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-python:v3.76.1",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.76.1",
+      "title": "openai-python v3.76.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+      "publishedAt": "2026-12-23T03:12:19Z",
+      "summary": "## [3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#4549](https..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.82.1",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.82.1",
+      "title": "openai-node v7.82.1",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.82.1",
+      "publishedAt": "2026-12-23T02:50:24Z",
+      "summary": "## [7.82.1](https://github.com/openai/openai-node/compare/v7.82.0...v7.82.1) (2026-12-23) ### Bug Fixes * **api:** remove source fields from project rate limits ([#3354](https:/..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.76.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.76.0",
+      "title": "openai-python v3.76.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "publishedAt": "2026-12-23T00:37:11Z",
+      "summary": "## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.82.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.82.0",
+      "title": "openai-node v7.82.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
+      "publishedAt": "2026-12-23T00:36:56Z",
+      "summary": "## [7.82.0](https://github.com/openai/openai-node/compare/v7.81.0...v7.82.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ([..."
+    },
+    {
+      "id": "release:openai/openai-node:v7.81.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.81.0",
+      "title": "openai-node v7.81.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.81.0",
+      "publishedAt": "2026-12-22T19:29:44Z",
+      "summary": "## [7.81.0](https://github.com/openai/openai-node/compare/v7.80.0...v7.81.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#3307](https://g..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.75.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.75.0",
+      "title": "openai-python v3.75.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "publishedAt": "2026-12-22T19:29:29Z",
+      "summary": "## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https:/..."
+    },
+    {
       "id": "release:openai/openai-agents-python:v0.29.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2453,17 +2519,6 @@
       "summary": "## [7.70.0](https://github.com/openai/openai-node/compare/v7.69.0...v7.70.0) (2026-12-05) ### ⚠ BREAKING CHANGES * **api:** On external storage list, retrieve, and validate resu..."
     },
     {
-      "id": "release:openai/openai-python:v3.64.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.64.0",
-      "title": "openai-python v3.64.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
-      "publishedAt": "2026-12-05T02:59:33Z",
-      "summary": "## [3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05) ### ⚠ BREAKING CHANGES * **api:** Type checkers can flag direct `provider.region` acc..."
-    },
-    {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.4",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2475,28 +2530,6 @@
       "summary": "# OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place...."
     },
     {
-      "id": "release:openai/openai-node:v7.69.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.69.0",
-      "title": "openai-node v7.69.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.69.0",
-      "publishedAt": "2026-12-03T05:40:45Z",
-      "summary": "## [7.69.0](https://github.com/openai/openai-node/compare/v7.68.0...v7.69.0) (2026-12-03) ### Features * **api:** support monthly spend limits on project API keys ([#3227](https..."
-    },
-    {
-      "id": "release:openai/openai-python:v3.63.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.63.0",
-      "title": "openai-python v3.63.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-      "publishedAt": "2026-12-03T05:40:40Z",
-      "summary": "## [3.63.0](https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0) (2026-12-03) ### Features * **api:** support monthly spend limits on project API keys ([#4366](htt..."
-    },
-    {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.3",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2506,39 +2539,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
       "publishedAt": "2026-12-02T08:37:55Z",
       "summary": "# OpenAI Agents SDK v1.0.0-alpha.3 Build agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your applica..."
-    },
-    {
-      "id": "release:openai/openai-python:v3.62.2",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.62.2",
-      "title": "openai-python v3.62.2",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.62.2",
-      "publishedAt": "2026-12-02T02:35:18Z",
-      "summary": "## [3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02) ### Bug Fixes * **api:** support websockets 17 in the realtime extra ([#4359](https:/..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.68.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.68.0",
-      "title": "openai-node v7.68.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.68.0",
-      "publishedAt": "2026-12-02T02:35:13Z",
-      "summary": "## [7.68.0](https://github.com/openai/openai-node/compare/v7.67.0...v7.68.0) (2026-12-02) ### Features * **api:** allow disabling noise reduction in Realtime sessions ([#3222](h..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.67.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.67.0",
-      "title": "openai-node v7.67.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.67.0",
-      "publishedAt": "2026-12-01T22:57:38Z",
-      "summary": "## [7.67.0](https://github.com/openai/openai-node/compare/v7.66.0...v7.67.0) (2026-12-01) ### Features * **api:** add health alert rules and notification retrieval ([#3216](http..."
     },
     {
       "id": "release:openai/openai-agents-python:v0.26.2",

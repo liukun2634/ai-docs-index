@@ -1,12 +1,12 @@
 {
   "providerId": "pydantic-ai",
   "providerName": "PydanticAI",
-  "syncedAt": "2026-12-22T18:32:59.838Z",
+  "syncedAt": "2026-12-23T04:08:14.786Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai.pydantic.dev/llms.txt"
   ],
-  "docCount": 414,
+  "docCount": 418,
   "docs": [
     {
       "title": "anthropic",
@@ -555,6 +555,12 @@
       "section": "API Reference › pydantic_ai"
     },
     {
+      "title": "fishaudio_agents",
+      "url": "https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents",
+      "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/fishaudio_agents/index.md",
+      "section": "API Reference › pydantic_ai"
+    },
+    {
       "title": "google",
       "url": "https://pydantic.dev/docs/ai/api/realtime/google",
       "mdUrl": "https://pydantic.dev/docs/ai/api/realtime/google/index.md",
@@ -971,6 +977,13 @@
       "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/agent/index.md",
       "section": "Core Concepts",
       "description": "Create and run Pydantic AI agents: run, run_sync, streaming and step-by-step iteration, plus instructions, model settings, usage limits and cancellation."
+    },
+    {
+      "title": "Provenance and Authority",
+      "url": "https://pydantic.dev/docs/ai/core-concepts/authority",
+      "mdUrl": "https://pydantic.dev/docs/ai/core-concepts/authority/index.md",
+      "section": "Core Concepts",
+      "description": "Who wrote each piece of text a model reads, how much authority it carries (operator, user or none), and how Pydantic AI renders it in the system, user, data or tool voice."
     },
     {
       "title": "Batch Processing",
@@ -1464,7 +1477,7 @@
       "url": "https://pydantic.dev/docs/ai/guides/transcription",
       "mdUrl": "https://pydantic.dev/docs/ai/guides/transcription/index.md",
       "section": "Models & Providers",
-      "description": "Transcribe recorded speech to text with Pydantic AI's Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, and OpenAI-compatible providers."
+      "description": "Transcribe recorded speech to text with Pydantic AI's Transcriber API across OpenAI, Groq, ElevenLabs, Deepgram, Cohere, Fish Audio, and OpenAI-compatible providers."
     },
     {
       "title": "Web Chat UI",
@@ -1752,6 +1765,13 @@
       "mdUrl": "https://pydantic.dev/docs/ai/harness/firecrawl-search/index.md",
       "section": "Capabilities › Web & Research",
       "description": "Give a Pydantic AI agent web research tools backed by the Firecrawl API -- search with query-relevant highlights or full-page markdown, and page scraping, with no extra to install."
+    },
+    {
+      "title": "Freehand",
+      "url": "https://pydantic.dev/docs/ai/harness/freehand",
+      "mdUrl": "https://pydantic.dev/docs/ai/harness/freehand/index.md",
+      "section": "Harness SDK",
+      "description": "Minimal coding-agent harness built on Pydantic AI: one shell tool, a short descriptive prompt, self-managed transcript.json, and a per-turn status meter."
     },
     {
       "title": "GitHub Agentic Workflows",
@@ -2670,6 +2690,13 @@
       "description": "Handle the Pydantic AI realtime session event stream: content parts, tool activity, turn boundaries, reconnects and recoverable errors, as typed events."
     },
     {
+      "title": "Fish Audio",
+      "url": "https://pydantic.dev/docs/ai/realtime/fishaudio",
+      "mdUrl": "https://pydantic.dev/docs/ai/realtime/fishaudio/index.md",
+      "section": "Realtime (speech-to-speech)",
+      "description": "Connect a Pydantic AI agent to Fish Audio Hosted Voice Agents over LiveKit WebRTC with FishAudioAgentsRealtimeModel."
+    },
+    {
       "title": "Google Gemini",
       "url": "https://pydantic.dev/docs/ai/realtime/gemini",
       "mdUrl": "https://pydantic.dev/docs/ai/realtime/gemini/index.md",
@@ -2709,7 +2736,7 @@
       "url": "https://pydantic.dev/docs/ai/realtime/overview",
       "mdUrl": "https://pydantic.dev/docs/ai/realtime/overview/index.md",
       "section": "Realtime (speech-to-speech)",
-      "description": "Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, Eleven Realtime and ElevenLabs Agents, with your tools."
+      "description": "Build voice agents with Pydantic AI realtime: live speech-to-speech conversations over the OpenAI Realtime API, Gemini Live, xAI, Azure, ElevenLabs, and Fish Audio, with your tools."
     },
     {
       "title": "Tools",
@@ -2790,6 +2817,17 @@
     }
   ],
   "releases": [
+    {
+      "id": "release:pydantic/pydantic-ai:v2.84.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.84.0",
+      "title": "pydantic-ai v2.84.0 (2026-12-22)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+      "publishedAt": "2026-12-22T23:46:34Z",
+      "summary": "## What's Changed ### 🚀 Features * Record tools that leave a run in `ToolAvailabilityDeltaPart.tools_removed`, tell every model, refuse calls to them, and keep an unloaded capa..."
+    },
     {
       "id": "release:pydantic/pydantic-ai:v2.83.0",
       "providerId": "pydantic-ai",
@@ -2932,17 +2970,6 @@
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.73.0",
       "publishedAt": "2026-11-24T03:53:12Z",
       "summary": "## What's Changed ### ⚠️ Compatibility Notes * Warn with `DeprecatedModelWarning` when a request targets a model Anthropic or OpenAI has deprecated by @dsfaccini in https://gith..."
-    },
-    {
-      "id": "release:pydantic/pydantic-ai:v2.71.0",
-      "providerId": "pydantic-ai",
-      "providerName": "PydanticAI",
-      "repo": "pydantic/pydantic-ai",
-      "tag": "v2.71.0",
-      "title": "pydantic-ai v2.71.0 (2026-11-18)",
-      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0",
-      "publishedAt": "2026-11-19T02:13:05Z",
-      "summary": "## What's Changed ### ⚠️ Compatibility Notes * Let `Peers(network)` join an `InMemoryPeerNetwork` under the agent's `name`, and rename `PeerNetwork` to `PeerConnection` by @dsfa..."
     },
     {
       "id": "release:pydantic/pydantic-ai:clai2-bleeding",

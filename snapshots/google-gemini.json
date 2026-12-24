@@ -1,7 +1,7 @@
 {
   "providerId": "google-gemini",
   "providerName": "Google Gemini",
-  "syncedAt": "2026-12-23T18:27:34.164Z",
+  "syncedAt": "2026-12-24T04:14:44.187Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://aistudio.google.com/llms.txt"

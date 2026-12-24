@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T18:27:34.164Z",
+  "generatedAt": "2026-12-24T04:14:44.187Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 102,
-    "releases30d": 218,
-    "totalEvents7d": 402,
-    "totalEvents30d": 518
+    "releases7d": 96,
+    "releases30d": 214,
+    "totalEvents7d": 396,
+    "totalEvents30d": 514
   },
   "velocityByProvider": [
     {
@@ -30,10 +30,10 @@
       "indexedDocs": 303,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 16,
-      "releases30d": 42,
-      "total7d": 16,
-      "total30d": 42,
+      "releases7d": 14,
+      "releases30d": 40,
+      "total7d": 14,
+      "total30d": 40,
       "latestActivityAt": "2026-12-23T03:12:19.000Z"
     },
     {
@@ -57,9 +57,9 @@
       "docChanges7d": 0,
       "docChanges30d": 0,
       "releases7d": 11,
-      "releases30d": 28,
+      "releases30d": 27,
       "total7d": 11,
-      "total30d": 28,
+      "total30d": 27,
       "latestActivityAt": "2026-12-22T18:33:13.000Z"
     },
     {
@@ -86,7 +86,7 @@
       "releases30d": 15,
       "total7d": 15,
       "total30d": 15,
-      "latestActivityAt": "2026-12-22T15:44:47.000Z"
+      "latestActivityAt": "2026-12-23T22:17:34.000Z"
     },
     {
       "providerId": "claude-code",
@@ -95,11 +95,11 @@
       "indexedDocs": 249,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 8,
+      "releases7d": 7,
       "releases30d": 15,
-      "total7d": 8,
+      "total7d": 7,
       "total30d": 15,
-      "latestActivityAt": "2026-12-23T03:05:04.000Z"
+      "latestActivityAt": "2026-12-24T03:55:01.000Z"
     },
     {
       "providerId": "openai-codex",
@@ -112,7 +112,7 @@
       "releases30d": 15,
       "total7d": 15,
       "total30d": 15,
-      "latestActivityAt": "2026-12-23T16:11:26.000Z"
+      "latestActivityAt": "2026-12-24T03:31:42.000Z"
     },
     {
       "providerId": "cloudflare-agents",
@@ -134,9 +134,9 @@
       "indexedDocs": 476,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 4,
+      "releases7d": 2,
       "releases30d": 14,
-      "total7d": 4,
+      "total7d": 2,
       "total30d": 14,
       "latestActivityAt": "2026-12-18T16:29:44.000Z"
     },
@@ -147,10 +147,10 @@
       "indexedDocs": 418,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 3,
-      "releases30d": 14,
-      "total7d": 3,
-      "total30d": 14,
+      "releases7d": 2,
+      "releases30d": 13,
+      "total7d": 2,
+      "total30d": 13,
       "latestActivityAt": "2026-12-22T23:46:34.000Z"
     },
     {
@@ -220,6 +220,104 @@
     }
   ],
   "events": [
+    {
+      "id": "release:anthropics/claude-code:v2.1.358",
+      "kind": "sdk_release",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "providerCategory": "agent_harness",
+      "title": "claude-code v2.1.358",
+      "summary": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "mdUrl": null,
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.358",
+      "timestamp": "2026-12-24T03:55:01Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.15",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.15",
+      "summary": "Release 0.181.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.15",
+      "timestamp": "2026-12-24T03:31:42Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.14",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.14",
+      "summary": "Release 0.181.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.14",
+      "timestamp": "2026-12-24T01:39:17Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.13",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.13",
+      "summary": "Release 0.181.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.13",
+      "timestamp": "2026-12-23T23:41:55Z"
+    },
+    {
+      "id": "release:vercel/ai:ai@6.0.353",
+      "kind": "sdk_release",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "ai ai@6.0.353",
+      "summary": "### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.353",
+      "mdUrl": null,
+      "repo": "vercel/ai",
+      "tag": "ai@6.0.353",
+      "timestamp": "2026-12-23T22:16:52Z"
+    },
+    {
+      "id": "release:vercel/ai:ai@7.1.20",
+      "kind": "sdk_release",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "ai ai@7.1.20",
+      "summary": "### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.20",
+      "mdUrl": null,
+      "repo": "vercel/ai",
+      "tag": "ai@7.1.20",
+      "timestamp": "2026-12-23T22:08:43Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.12",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.12",
+      "summary": "Release 0.181.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.12",
+      "timestamp": "2026-12-23T21:14:24Z"
+    },
     {
       "id": "doc_added:mistral:https://docs.mistral.ai/admin.md:2026-12-23",
       "kind": "doc_added",
@@ -2206,97 +2304,6 @@
       "summary": "New official doc indexed under Models and inference: What embeddings are and how the Mistral Embeddings API turns text and code into vectors for retrieval, clustering and classification.",
       "url": "https://docs.mistral.ai/inference/embeddings",
       "mdUrl": "https://docs.mistral.ai/inference/embeddings.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/embeddings/code-embeddings.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Code Embeddings",
-      "summary": "New official doc indexed under Models and inference: Generate code embeddings with the Codestral Embed API, and set the output data type and dimension for retrieval and code search.",
-      "url": "https://docs.mistral.ai/inference/embeddings/code-embeddings",
-      "mdUrl": "https://docs.mistral.ai/inference/embeddings/code-embeddings.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/embeddings/text-embeddings.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Text Embeddings",
-      "summary": "New official doc indexed under Models and inference: Generate text embeddings with the Mistral Embed API and use them for semantic search, clustering and classification.",
-      "url": "https://docs.mistral.ai/inference/embeddings/text-embeddings",
-      "mdUrl": "https://docs.mistral.ai/inference/embeddings/text-embeddings.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/labs.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Labs",
-      "summary": "New official doc indexed under Models and inference: What Labs models are, how to identify them by their labs- prefix, and how to send feedback on these experimental, time-limited models.",
-      "url": "https://docs.mistral.ai/inference/labs",
-      "mdUrl": "https://docs.mistral.ai/inference/labs.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/model-features.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Model features and specifications",
-      "summary": "New official doc indexed under Models and inference: See which Mistral models support each feature, from function calling and structured outputs to OCR, audio, and batch processing, and compare their key specifications.",
-      "url": "https://docs.mistral.ai/inference/model-features",
-      "mdUrl": "https://docs.mistral.ai/inference/model-features.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/model-lifecycle.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Model lifecycle policy",
-      "summary": "New official doc indexed under Models and inference: Understand the Labs, Public Preview and General Availability stages, model naming, and the deprecation policy to plan migrations.",
-      "url": "https://docs.mistral.ai/inference/model-lifecycle",
-      "mdUrl": "https://docs.mistral.ai/inference/model-lifecycle.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/model-selection.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Compare models",
-      "summary": "New official doc indexed under Models and inference: Compare our models with each other to select the best one for your use case, from pricing to general performance, features, context size, and licensing.",
-      "url": "https://docs.mistral.ai/inference/model-selection",
-      "mdUrl": "https://docs.mistral.ai/inference/model-selection.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/pricing.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Pricing",
-      "summary": "New official doc indexed under Models and inference: Pricing for Mistral models, organized by family.",
-      "url": "https://docs.mistral.ai/inference/pricing",
-      "mdUrl": "https://docs.mistral.ai/inference/pricing.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

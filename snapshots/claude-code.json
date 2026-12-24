@@ -1,7 +1,7 @@
 {
   "providerId": "claude-code",
   "providerName": "Claude Code",
-  "syncedAt": "2026-12-23T18:27:34.164Z",
+  "syncedAt": "2026-12-24T04:14:44.187Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://code.claude.com/docs/llms.txt"
@@ -1754,6 +1754,17 @@
   ],
   "releases": [
     {
+      "id": "release:anthropics/claude-code:v2.1.358",
+      "providerId": "claude-code",
+      "providerName": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.358",
+      "title": "claude-code v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "publishedAt": "2026-12-24T03:55:01Z",
+      "summary": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.357",
       "providerId": "claude-code",
       "providerName": "Claude Code",
@@ -1906,17 +1917,6 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "publishedAt": "2026-12-09T20:25:55Z",
       "summary": "## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions st..."
-    },
-    {
-      "id": "release:anthropics/claude-code:v2.1.340",
-      "providerId": "claude-code",
-      "providerName": "Claude Code",
-      "repo": "anthropics/claude-code",
-      "tag": "v2.1.340",
-      "title": "claude-code v2.1.340",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "publishedAt": "2026-12-08T22:05:51Z",
-      "summary": "## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organization..."
     }
   ]
 }

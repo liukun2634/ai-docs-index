@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-23T18:27:34.164Z",
+  "generatedAt": "2026-12-24T04:14:44.187Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -18,8 +18,8 @@
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 102,
-    "releases30d": 218
+    "releases7d": 96,
+    "releases30d": 214
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19094,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 1004,
       "docs": [
         {
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -28623,8 +28623,8 @@
           "repo": "anthropics/claude-code",
           "docsUrl": "https://code.claude.com/docs/en/overview",
           "preferredApi": "claude / claude -p \"...\" --output-format stream-json",
-          "latestVersion": "v2.1.357",
-          "latestReleaseAt": "2026-12-23T03:05:04Z"
+          "latestVersion": "v2.1.358",
+          "latestReleaseAt": "2026-12-24T03:55:01Z"
         },
         {
           "language": "TypeScript",
@@ -28718,7 +28718,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30467,6 +30467,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:anthropics/claude-code:v2.1.358",
+          "providerId": "claude-code",
+          "providerName": "Claude Code",
+          "repo": "anthropics/claude-code",
+          "tag": "v2.1.358",
+          "title": "claude-code v2.1.358",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+          "publishedAt": "2026-12-24T03:55:01Z",
+          "summary": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+        },
+        {
           "id": "release:anthropics/claude-code:v2.1.357",
           "providerId": "claude-code",
           "providerName": "Claude Code",
@@ -30520,17 +30531,6 @@
           "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
           "publishedAt": "2026-12-18T20:34:55Z",
           "summary": "## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when backgro..."
-        },
-        {
-          "id": "release:anthropics/claude-code:v2.1.352",
-          "providerId": "claude-code",
-          "providerName": "Claude Code",
-          "repo": "anthropics/claude-code",
-          "tag": "v2.1.352",
-          "title": "claude-code v2.1.352",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-          "publishedAt": "2026-12-17T18:35:15Z",
-          "summary": "## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes t..."
         }
       ]
     },
@@ -30558,8 +30558,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.181.0-alpha.10",
-          "latestReleaseAt": "2026-12-23T16:11:26Z"
+          "latestVersion": "rust-v0.181.0-alpha.15",
+          "latestReleaseAt": "2026-12-24T03:31:42Z"
         },
         {
           "language": "TypeScript",
@@ -30653,7 +30653,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32210,6 +32210,61 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.15",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.15",
+          "title": "codex 0.181.0-alpha.15",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+          "publishedAt": "2026-12-24T03:31:42Z",
+          "summary": "Release 0.181.0-alpha.15"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.14",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.14",
+          "title": "codex 0.181.0-alpha.14",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+          "publishedAt": "2026-12-24T01:39:17Z",
+          "summary": "Release 0.181.0-alpha.14"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.13",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.13",
+          "title": "codex 0.181.0-alpha.13",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+          "publishedAt": "2026-12-23T23:41:55Z",
+          "summary": "Release 0.181.0-alpha.13"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.12",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.12",
+          "title": "codex 0.181.0-alpha.12",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+          "publishedAt": "2026-12-23T21:14:24Z",
+          "summary": "Release 0.181.0-alpha.12"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.11",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.11",
+          "title": "codex 0.181.0-alpha.11",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
+          "publishedAt": "2026-12-23T19:26:12Z",
+          "summary": "Release 0.181.0-alpha.11"
+        },
+        {
           "id": "release:openai/codex:rust-v0.181.0-alpha.10",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -32219,61 +32274,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10",
           "publishedAt": "2026-12-23T16:11:26Z",
           "summary": "Release 0.181.0-alpha.10"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.9",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.9",
-          "title": "codex 0.181.0-alpha.9",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9",
-          "publishedAt": "2026-12-23T13:02:14Z",
-          "summary": "Release 0.181.0-alpha.9"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.8",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.8",
-          "title": "codex 0.181.0-alpha.8",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
-          "publishedAt": "2026-12-23T11:08:25Z",
-          "summary": "Release 0.181.0-alpha.8"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.7",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.7",
-          "title": "codex 0.181.0-alpha.7",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
-          "publishedAt": "2026-12-23T09:14:45Z",
-          "summary": "Release 0.181.0-alpha.7"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.6",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.6",
-          "title": "codex 0.181.0-alpha.6",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
-          "publishedAt": "2026-12-23T06:26:44Z",
-          "summary": "Release 0.181.0-alpha.6"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.5",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.5",
-          "title": "codex 0.181.0-alpha.5",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
-          "publishedAt": "2026-12-23T04:45:28Z",
-          "summary": "Release 0.181.0-alpha.5"
         }
       ]
     },
@@ -32407,7 +32407,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36521,7 +36521,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36551,8 +36551,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@7.1.18",
-          "latestReleaseAt": "2026-12-22T15:43:05Z"
+          "latestVersion": "ai@6.0.353",
+          "latestReleaseAt": "2026-12-23T22:16:52Z"
         }
       ],
       "deprecatedTraps": [
@@ -36632,7 +36632,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -39970,70 +39970,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.224",
+          "id": "release:vercel/ai:@ai-sdk/vue@3.0.353",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.224",
-          "title": "ai @ai-sdk/workflow-harness@1.0.224",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.224",
-          "publishedAt": "2026-12-22T15:44:47Z",
-          "summary": "### Patch Changes - Updated dependencies [d2f44df] - Updated dependencies [c3e7b1f] - @ai-sdk/harness@2.0.12"
+          "tag": "@ai-sdk/vue@3.0.353",
+          "title": "ai @ai-sdk/vue@3.0.353",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.353",
+          "publishedAt": "2026-12-23T22:17:34Z",
+          "summary": "### Patch Changes - ai@6.0.353"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.140",
+          "id": "release:vercel/ai:ai@6.0.353",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.140",
-          "title": "ai @ai-sdk/workflow@2.0.140",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.140",
-          "publishedAt": "2026-12-22T15:44:44Z",
-          "summary": "### Patch Changes - Updated dependencies [b76cfed] - Updated dependencies [f1338f1] - Updated dependencies [c3e7b1f] - ai@7.1.18"
+          "tag": "ai@6.0.353",
+          "title": "ai ai@6.0.353",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.353",
+          "publishedAt": "2026-12-23T22:16:52Z",
+          "summary": "### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@4.0.208",
+          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.226",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@4.0.208",
-          "title": "ai @ai-sdk/vue@4.0.208",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.208",
-          "publishedAt": "2026-12-22T15:44:41Z",
-          "summary": "### Patch Changes - Updated dependencies [b76cfed] - Updated dependencies [f1338f1] - Updated dependencies [c3e7b1f] - ai@7.1.18"
+          "tag": "@ai-sdk/workflow-harness@1.0.226",
+          "title": "ai @ai-sdk/workflow-harness@1.0.226",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.226",
+          "publishedAt": "2026-12-23T22:10:16Z",
+          "summary": "### Patch Changes - Updated dependencies [60bb696] - @ai-sdk/harness@2.0.14"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/tui@1.0.209",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.142",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/tui@1.0.209",
-          "title": "ai @ai-sdk/tui@1.0.209",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.209",
-          "publishedAt": "2026-12-22T15:44:38Z",
-          "summary": "### Patch Changes - c3e7b1f: feat(tui): support `reset-step` stream part - Updated dependencies [b76cfed] - Updated dependencies [f1338f1] - Updated dependencies [c3e7b1f] - ai@..."
+          "tag": "@ai-sdk/workflow@2.0.142",
+          "title": "ai @ai-sdk/workflow@2.0.142",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.142",
+          "publishedAt": "2026-12-23T22:10:13Z",
+          "summary": "### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/tool-web-fetch@2.0.18",
+          "id": "release:vercel/ai:@ai-sdk/vue@4.0.210",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/tool-web-fetch@2.0.18",
-          "title": "ai @ai-sdk/tool-web-fetch@2.0.18",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tool-web-fetch%402.0.18",
-          "publishedAt": "2026-12-22T15:44:35Z",
-          "summary": "### Patch Changes - Updated dependencies [b76cfed] - Updated dependencies [f1338f1] - Updated dependencies [c3e7b1f] - ai@7.1.18"
+          "tag": "@ai-sdk/vue@4.0.210",
+          "title": "ai @ai-sdk/vue@4.0.210",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.210",
+          "publishedAt": "2026-12-23T22:10:10Z",
+          "summary": "### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/tool-bash@2.0.18",
+          "id": "release:vercel/ai:ai@7.1.20",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/tool-bash@2.0.18",
-          "title": "ai @ai-sdk/tool-bash@2.0.18",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tool-bash%402.0.18",
-          "publishedAt": "2026-12-22T15:44:32Z",
-          "summary": "### Patch Changes - Updated dependencies [b76cfed] - Updated dependencies [f1338f1] - Updated dependencies [c3e7b1f] - ai@7.1.18"
+          "tag": "ai@7.1.20",
+          "title": "ai ai@7.1.20",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.20",
+          "publishedAt": "2026-12-23T22:08:43Z",
+          "summary": "### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size"
         }
       ]
     },
@@ -40161,7 +40161,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40602,7 +40602,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43585,7 +43585,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-23T18:27:34.164Z",
+      "syncedAt": "2026-12-24T04:14:44.187Z",
       "indexedDocCount": 148,
       "docs": [
         {

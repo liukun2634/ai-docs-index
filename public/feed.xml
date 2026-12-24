@@ -5,7 +5,63 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-23T18:27:34.164Z</updated>
+  <updated>2026-12-24T03:55:01Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:release:anthropics/claude-code:v2.1.358</id>
+    <title>[Claude Code · SDK Release] claude-code v2.1.358</title>
+    <link href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358" rel="alternate" />
+    <updated>2026-12-24T03:55:01Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn&apos;t written out, such as `cd out &amp;&amp; rm -rf *`, instead of asking or refusing</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.15</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.15</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15" rel="alternate" />
+    <updated>2026-12-24T03:31:42Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.15</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.14</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.14</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14" rel="alternate" />
+    <updated>2026-12-24T01:39:17Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.14</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.13</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.13</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13" rel="alternate" />
+    <updated>2026-12-23T23:41:55Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.13</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.353</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.353</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.353" rel="alternate" />
+    <updated>2026-12-23T22:16:52Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.20</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.20</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.20" rel="alternate" />
+    <updated>2026-12-23T22:08:43Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.12</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.12</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12" rel="alternate" />
+    <updated>2026-12-23T21:14:24Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.12</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin.md:2026-12-23</id>
     <title>[Mistral AI · New Doc] Admin overview</title>
@@ -429,61 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under API Reference: API for voice management. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/voices.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/batch.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Batch</title>
-    <link href="https://docs.mistral.ai/api/endpoint/batch" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: Batch API (Raw Markdown: https://docs.mistral.ai/api/endpoint/batch.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/api-keys.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Beta Admin API Keys</title>
-    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/api-keys" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: (beta) Admin API - manage API keys. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/api-keys.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/audit-logs.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Beta Admin Audit Logs</title>
-    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/audit-logs" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: (beta) Admin API - access audit logs. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/audit-logs.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/billing.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Beta Admin Billing</title>
-    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/billing" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: (beta) Admin API - manage spend limits, rate limits and roles. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/billing.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/scim.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Beta Admin SCIM</title>
-    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/scim" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: (beta) Admin - Scim API. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/scim.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/user-groups.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Beta Admin User Groups</title>
-    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/user-groups" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: (beta) Admin API - manage user groups. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/user-groups.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/admin/users.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Beta Admin Users</title>
-    <link href="https://docs.mistral.ai/api/endpoint/beta/admin/users" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: (beta) Admin API - manage users. Requires an admin API key. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/admin/users.md)</summary>
   </entry>
 </feed>

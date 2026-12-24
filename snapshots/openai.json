@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-24T04:14:44.187Z",
+  "syncedAt": "2026-12-24T18:06:29.921Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -2123,6 +2123,17 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-agents-python:v0.30.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.30.0",
+      "title": "openai-agents-python v0.30.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "publishedAt": "2026-12-24T08:30:07Z",
+      "summary": "## [0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24) ### Features * configure the input format for initial guardrails ([#6951](http..."
+    },
+    {
       "id": "release:openai/openai-python:v3.76.1",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2605,17 +2616,6 @@
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0",
       "publishedAt": "2026-11-18T00:22:25Z",
       "summary": "## [0.25.0](https://github.com/openai/openai-agents-python/compare/v0.24.0...v0.25.0) (2026-11-17) ## Key Changes Version 0.25.0 removes the beta Runloop sandbox provider and ch..."
-    },
-    {
-      "id": "release:openai/openai-agents-python:v0.24.0-alpha.8",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-agents-python",
-      "tag": "v0.24.0-alpha.8",
-      "title": "openai-agents-python Agents SDK v0.24.0-alpha.8",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8",
-      "publishedAt": "2026-11-16T04:39:19Z",
-      "summary": "# Agents SDK v0.24.0-alpha.8 ## Highlights - **Approve Python tool calls before they run.** Review the arguments and approve or reject the call. You can remember a decision for ..."
     }
   ]
 }

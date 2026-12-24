@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T04:14:44.187Z",
+  "generatedAt": "2026-12-24T18:06:29.921Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -18,8 +18,8 @@
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 96,
-    "releases30d": 214
+    "releases7d": 94,
+    "releases30d": 213
   },
   "capabilityColumns": [
     {
@@ -112,8 +112,8 @@
           "repo": "openai/openai-agents-python",
           "docsUrl": "https://developers.openai.com/api/docs/guides/agents",
           "preferredApi": "Agent / Runner.run(...)",
-          "latestVersion": "v0.29.0",
-          "latestReleaseAt": "2026-12-21T21:11:58Z"
+          "latestVersion": "v0.30.0",
+          "latestReleaseAt": "2026-12-24T08:30:07Z"
         }
       ],
       "deprecatedTraps": [
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2324,6 +2324,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/openai-agents-python:v0.30.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-agents-python",
+          "tag": "v0.30.0",
+          "title": "openai-agents-python v0.30.0",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+          "publishedAt": "2026-12-24T08:30:07Z",
+          "summary": "## [0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24) ### Features * configure the input format for initial guardrails ([#6951](http..."
+        },
+        {
           "id": "release:openai/openai-python:v3.76.1",
           "providerId": "openai",
           "providerName": "OpenAI",
@@ -2377,17 +2388,6 @@
           "url": "https://github.com/openai/openai-node/releases/tag/v7.81.0",
           "publishedAt": "2026-12-22T19:29:44Z",
           "summary": "## [7.81.0](https://github.com/openai/openai-node/compare/v7.80.0...v7.81.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#3307](https://g..."
-        },
-        {
-          "id": "release:openai/openai-python:v3.75.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-python",
-          "tag": "v3.75.0",
-          "title": "openai-python v3.75.0",
-          "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
-          "publishedAt": "2026-12-22T19:29:29Z",
-          "summary": "## [3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#4434](https:/..."
         }
       ]
     },
@@ -2519,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19094,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 1004,
       "docs": [
         {
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 366,
       "docs": [
         {
@@ -28718,7 +28718,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30558,8 +30558,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.181.0-alpha.15",
-          "latestReleaseAt": "2026-12-24T03:31:42Z"
+          "latestVersion": "rust-v0.181.0-alpha.17",
+          "latestReleaseAt": "2026-12-24T16:28:08Z"
         },
         {
           "language": "TypeScript",
@@ -30653,7 +30653,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32210,6 +32210,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.17",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.17",
+          "title": "codex 0.181.0-alpha.17",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+          "publishedAt": "2026-12-24T16:28:08Z",
+          "summary": "Release 0.181.0-alpha.17"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.16",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.16",
+          "title": "codex 0.181.0-alpha.16",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+          "publishedAt": "2026-12-24T14:46:33Z",
+          "summary": "Release 0.181.0-alpha.16"
+        },
+        {
           "id": "release:openai/codex:rust-v0.181.0-alpha.15",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -32252,28 +32274,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
           "publishedAt": "2026-12-23T21:14:24Z",
           "summary": "Release 0.181.0-alpha.12"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.11",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.11",
-          "title": "codex 0.181.0-alpha.11",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
-          "publishedAt": "2026-12-23T19:26:12Z",
-          "summary": "Release 0.181.0-alpha.11"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.10",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.10",
-          "title": "codex 0.181.0-alpha.10",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10",
-          "publishedAt": "2026-12-23T16:11:26Z",
-          "summary": "Release 0.181.0-alpha.10"
         }
       ]
     },
@@ -32407,7 +32407,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36521,7 +36521,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36632,7 +36632,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40161,7 +40161,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40602,7 +40602,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43585,7 +43585,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-24T04:14:44.187Z",
+      "syncedAt": "2026-12-24T18:06:29.921Z",
       "indexedDocCount": 148,
       "docs": [
         {

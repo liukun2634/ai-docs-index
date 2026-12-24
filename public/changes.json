@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-24T04:14:44.187Z",
+  "generatedAt": "2026-12-24T18:06:29.921Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 96,
-    "releases30d": 214,
-    "totalEvents7d": 396,
-    "totalEvents30d": 514
+    "releases7d": 94,
+    "releases30d": 213,
+    "totalEvents7d": 394,
+    "totalEvents30d": 513
   },
   "velocityByProvider": [
     {
@@ -18,9 +18,9 @@
       "docChanges7d": 300,
       "docChanges30d": 300,
       "releases7d": 3,
-      "releases30d": 10,
+      "releases30d": 9,
       "total7d": 303,
-      "total30d": 310,
+      "total30d": 309,
       "latestActivityAt": "2026-12-23T18:27:34.164Z"
     },
     {
@@ -30,11 +30,11 @@
       "indexedDocs": 303,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 14,
-      "releases30d": 40,
-      "total7d": 14,
-      "total30d": 40,
-      "latestActivityAt": "2026-12-23T03:12:19.000Z"
+      "releases7d": 15,
+      "releases30d": 41,
+      "total7d": 15,
+      "total30d": 41,
+      "latestActivityAt": "2026-12-24T08:30:07.000Z"
     },
     {
       "providerId": "langgraph",
@@ -112,7 +112,7 @@
       "releases30d": 15,
       "total7d": 15,
       "total30d": 15,
-      "latestActivityAt": "2026-12-24T03:31:42.000Z"
+      "latestActivityAt": "2026-12-24T16:28:08.000Z"
     },
     {
       "providerId": "cloudflare-agents",
@@ -121,9 +121,9 @@
       "indexedDocs": 148,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 6,
+      "releases7d": 4,
       "releases30d": 15,
-      "total7d": 6,
+      "total7d": 4,
       "total30d": 15,
       "latestActivityAt": "2026-12-22T17:05:15.000Z"
     },
@@ -160,10 +160,10 @@
       "indexedDocs": 564,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 2,
-      "releases30d": 3,
-      "total7d": 2,
-      "total30d": 3,
+      "releases7d": 1,
+      "releases30d": 2,
+      "total7d": 1,
+      "total30d": 2,
       "latestActivityAt": "2026-12-22T14:34:40.000Z"
     },
     {
@@ -221,6 +221,48 @@
   ],
   "events": [
     {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.17",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.17",
+      "summary": "Release 0.181.0-alpha.17",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.17",
+      "timestamp": "2026-12-24T16:28:08Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.16",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.16",
+      "summary": "Release 0.181.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.16",
+      "timestamp": "2026-12-24T14:46:33Z"
+    },
+    {
+      "id": "release:openai/openai-agents-python:v0.30.0",
+      "kind": "sdk_release",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "providerCategory": "model_lab",
+      "title": "openai-agents-python v0.30.0",
+      "summary": "## [0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24) ### Features * configure the input format for initial guardrails ([#6951](http...",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "mdUrl": null,
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.30.0",
+      "timestamp": "2026-12-24T08:30:07Z"
+    },
+    {
       "id": "release:anthropics/claude-code:v2.1.358",
       "kind": "sdk_release",
       "providerId": "claude-code",
@@ -233,34 +275,6 @@
       "repo": "anthropics/claude-code",
       "tag": "v2.1.358",
       "timestamp": "2026-12-24T03:55:01Z"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.15",
-      "kind": "sdk_release",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "providerCategory": "agent_harness",
-      "title": "codex 0.181.0-alpha.15",
-      "summary": "Release 0.181.0-alpha.15",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
-      "mdUrl": null,
-      "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.15",
-      "timestamp": "2026-12-24T03:31:42Z"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.14",
-      "kind": "sdk_release",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "providerCategory": "agent_harness",
-      "title": "codex 0.181.0-alpha.14",
-      "summary": "Release 0.181.0-alpha.14",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
-      "mdUrl": null,
-      "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.14",
-      "timestamp": "2026-12-24T01:39:17Z"
     },
     {
       "id": "release:openai/codex:rust-v0.181.0-alpha.13",
@@ -2291,19 +2305,6 @@
       "summary": "New official doc indexed under Models and inference: Install vLLM and run Mistral models locally in offline or server mode, or deploy them with Docker using a Hugging Face token.",
       "url": "https://docs.mistral.ai/inference/deployment/local-deployment/vllm",
       "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/vllm.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/embeddings.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Embeddings",
-      "summary": "New official doc indexed under Models and inference: What embeddings are and how the Mistral Embeddings API turns text and code into vectors for retrieval, clustering and classification.",
-      "url": "https://docs.mistral.ai/inference/embeddings",
-      "mdUrl": "https://docs.mistral.ai/inference/embeddings.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

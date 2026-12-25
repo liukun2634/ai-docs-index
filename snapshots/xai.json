@@ -1,7 +1,7 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-25T03:56:50.360Z",
+  "syncedAt": "2026-12-25T18:07:18.291Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"

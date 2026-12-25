@@ -52,7 +52,7 @@
 - [Model Context Protocol (MCP) — mcp (Python)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `uv add "mcp[cli]"` (v2.4.1) — Preferred API: `FastMCP("server-name")`
 - [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.358) — Preferred API: `claude / claude -p "..." --output-format stream-json`
 - [Claude Code — @anthropic-ai/claude-agent-sdk (TypeScript)](https://code.claude.com/docs/en/features-overview): Install via `npm install @anthropic-ai/claude-agent-sdk` — Preferred API: `query({ prompt, options })`
-- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.181.0-alpha.21) — Preferred API: `codex / codex exec "..."`
+- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.181.0-alpha.22) — Preferred API: `codex / codex exec "..."`
 - [OpenAI Codex — @openai/codex-sdk (TypeScript)](https://learn.chatgpt.com/docs/codex-sdk): Install via `npm install @openai/codex-sdk` — Preferred API: `new Codex() -> startThread()`
 - [GitHub Copilot — @github/copilot (CLI)](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview): Install via `npm install -g @github/copilot` — Preferred API: `copilot -p "..." --allow-all-tools`
 - [GitHub Copilot — github/github-mcp-server (Go)](https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp): Install via `docker run -i --rm ghcr.io/github/github-mcp-server` (v2.4.2) — Preferred API: `Remote https://api.githubcopilot.com/mcp/ or local stdio container`

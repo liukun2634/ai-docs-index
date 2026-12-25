@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T03:56:50.360Z",
+  "generatedAt": "2026-12-25T18:07:18.291Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 82,
+    "releases7d": 75,
     "releases30d": 210,
-    "totalEvents7d": 382,
+    "totalEvents7d": 375,
     "totalEvents30d": 510
   },
   "velocityByProvider": [
@@ -30,9 +30,9 @@
       "indexedDocs": 303,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 13,
+      "releases7d": 10,
       "releases30d": 41,
-      "total7d": 13,
+      "total7d": 10,
       "total30d": 41,
       "latestActivityAt": "2026-12-24T08:30:07.000Z"
     },
@@ -43,9 +43,9 @@
       "indexedDocs": 43,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 8,
+      "releases7d": 6,
       "releases30d": 30,
-      "total7d": 8,
+      "total7d": 6,
       "total30d": 30,
       "latestActivityAt": "2026-12-22T18:54:43.000Z"
     },
@@ -112,7 +112,7 @@
       "releases30d": 15,
       "total7d": 15,
       "total30d": 15,
-      "latestActivityAt": "2026-12-25T01:41:49.000Z"
+      "latestActivityAt": "2026-12-25T04:29:15.000Z"
     },
     {
       "providerId": "cloudflare-agents",
@@ -134,9 +134,9 @@
       "indexedDocs": 476,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 2,
+      "releases7d": 0,
       "releases30d": 14,
-      "total7d": 2,
+      "total7d": 0,
       "total30d": 14,
       "latestActivityAt": "2026-12-18T16:29:44.000Z"
     },
@@ -220,6 +220,20 @@
     }
   ],
   "events": [
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.22",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.22",
+      "summary": "Release 0.181.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.22",
+      "timestamp": "2026-12-25T04:29:15Z"
+    },
     {
       "id": "release:openai/codex:rust-v0.181.0-alpha.21",
       "kind": "sdk_release",
@@ -2291,19 +2305,6 @@
       "summary": "New official doc indexed under Models and inference: Install vLLM and run Mistral models locally in offline or server mode, or deploy them with Docker using a Hugging Face token.",
       "url": "https://docs.mistral.ai/inference/deployment/local-deployment/vllm",
       "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/vllm.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/embeddings.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Embeddings",
-      "summary": "New official doc indexed under Models and inference: What embeddings are and how the Mistral Embeddings API turns text and code into vectors for retrieval, clustering and classification.",
-      "url": "https://docs.mistral.ai/inference/embeddings",
-      "mdUrl": "https://docs.mistral.ai/inference/embeddings.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

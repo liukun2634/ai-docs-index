@@ -1,7 +1,7 @@
 {
   "providerId": "openai-codex",
   "providerName": "OpenAI Codex",
-  "syncedAt": "2026-12-25T03:56:50.360Z",
+  "syncedAt": "2026-12-25T18:07:18.291Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/codex/llms.txt"
@@ -1562,6 +1562,17 @@
   ],
   "releases": [
     {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.22",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.22",
+      "title": "codex 0.181.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "publishedAt": "2026-12-25T04:29:15Z",
+      "summary": "Release 0.181.0-alpha.22"
+    },
+    {
       "id": "release:openai/codex:rust-v0.181.0-alpha.21",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
@@ -1703,17 +1714,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
       "publishedAt": "2026-12-23T04:45:28Z",
       "summary": "Release 0.181.0-alpha.5"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.4",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.4",
-      "title": "codex 0.181.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
-      "publishedAt": "2026-12-23T03:08:10Z",
-      "summary": "Release 0.181.0-alpha.4"
     },
     {
       "id": "release:openai/codex:rust-v0.180.0",

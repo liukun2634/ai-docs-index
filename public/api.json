@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T18:07:18.291Z",
+  "generatedAt": "2026-12-26T03:55:23.450Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6248,
+    "totalIndexedDocs": 6249,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 75,
-    "releases30d": 210
+    "releases7d": 70,
+    "releases30d": 209
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19094,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 1004,
       "docs": [
         {
@@ -26148,9 +26148,16 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
-      "indexedDocCount": 366,
+      "syncedAt": "2026-12-26T03:55:23.450Z",
+      "indexedDocCount": 367,
       "docs": [
+        {
+          "title": "AI Contribution Policy",
+          "url": "https://modelcontextprotocol.io/community/ai-policy",
+          "mdUrl": "https://modelcontextprotocol.io/community/ai-policy.md",
+          "section": "General",
+          "description": "How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed."
+        },
         {
           "title": "Antitrust Policy",
           "url": "https://modelcontextprotocol.io/community/antitrust",
@@ -28718,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30653,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32407,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36521,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36632,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40161,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40602,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43585,7 +43592,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-25T18:07:18.291Z",
+      "syncedAt": "2026-12-26T03:55:23.450Z",
       "indexedDocCount": 148,
       "docs": [
         {

@@ -1,10 +1,10 @@
 # ai-docs-index
 
-> Zero-backend directory indexing 6,248 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
+> Zero-backend directory indexing 6,249 official AI & Agent engineering Markdown docs across 16 ecosystems, with 12-hour llms.txt diff tracking, cross-vendor capability jump links, canonical SDK release versions, and anti-hallucination guardrails.
 
 ## Machine-Readable Feeds & Portable Agent Skill
 
-- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 6,248 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
+- [Static JSON Registry & Catalog (api.json)](https://liukun2634.github.io/ai-docs-index/api.json): Full machine-readable catalog of 16 providers, 6,249 indexed .md URLs, capability matrix links, canonical SDKs, and deprecated traps.
 - [12-Hour Doc Diffs & SDK Releases (changes.json)](https://liukun2634.github.io/ai-docs-index/changes.json): Deterministic 7d/30d documentation diff events and canonical GitHub SDK releases.
 - [Atom / RSS Feed (feed.xml)](https://liukun2634.github.io/ai-docs-index/feed.xml): Subscribe to newly added/updated official AI engineering docs and SDK releases.
 - [Portable Agent Skill (SKILL.md)](https://raw.githubusercontent.com/liukun2634/ai-docs-index/main/skills/ai-docs-index/SKILL.md): Install via `npx skills add liukun2634/ai-docs-index` for Claude Code, GitHub Copilot, Cursor, and OpenAI Codex.
@@ -20,7 +20,7 @@
 - [Qwen (Alibaba)](https://qwen.readthedocs.io/en/latest/): Qwen3 open-weight & DashScope cloud models, hybrid thinking mode, and Qwen-Agent MCP framework. (curated official specs)
 - [xAI (Grok)](https://docs.x.ai/llms.txt): Grok reasoning & multi-agent APIs, native web/X search tools, Remote MCP, and gRPC Python SDK. (627 synced .md pages | Official Docs MCP (Streamable HTTP): https://docs.grok.com/mcp)
 - [Mistral AI](https://docs.mistral.ai/llms.txt): Frontier open & commercial reasoning, coding (Codestral / Devstral), Conversations API, and Managed Agents platform. (1,004 synced .md pages)
-- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/llms.txt): Open standard for connecting AI hosts and agents to tools, resources, prompts, elicitation, and OAuth 2.1 servers. (366 synced .md pages)
+- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/llms.txt): Open standard for connecting AI hosts and agents to tools, resources, prompts, elicitation, and OAuth 2.1 servers. (367 synced .md pages)
 - [Claude Code](https://code.claude.com/docs/llms.txt): Anthropic's agentic coding CLI, IDE & cloud harness with CLAUDE.md memory, Skills, subagents, hooks, and Agent SDK. (249 synced .md pages)
 - [OpenAI Codex](https://developers.openai.com/codex/llms.txt): Open-source Rust CLI, Codex SDK, IDE & cloud coding agent with AGENTS.md, sandbox rules, Skills, and subagents. (222 synced .md pages)
 - [GitHub Copilot](https://docs.github.com/llms.txt): GitHub & VS Code agentic coding harness with Copilot CLI, cloud coding agent, custom .agent.md subagents, Skills, and MCP. (564 synced .md pages)

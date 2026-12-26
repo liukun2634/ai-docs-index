@@ -1,13 +1,20 @@
 {
   "providerId": "mcp",
   "providerName": "Model Context Protocol (MCP)",
-  "syncedAt": "2026-12-25T18:07:18.291Z",
+  "syncedAt": "2026-12-26T03:55:23.450Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://modelcontextprotocol.io/llms.txt"
   ],
-  "docCount": 366,
+  "docCount": 367,
   "docs": [
+    {
+      "title": "AI Contribution Policy",
+      "url": "https://modelcontextprotocol.io/community/ai-policy",
+      "mdUrl": "https://modelcontextprotocol.io/community/ai-policy.md",
+      "section": "General",
+      "description": "How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed."
+    },
     {
       "title": "Antitrust Policy",
       "url": "https://modelcontextprotocol.io/community/antitrust",

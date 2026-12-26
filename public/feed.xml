@@ -5,7 +5,15 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-25T04:29:15Z</updated>
+  <updated>2026-12-26T03:55:23.450Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mcp:https://modelcontextprotocol.io/community/ai-policy.md:2026-12-26</id>
+    <title>[Model Context Protocol (MCP) · New Doc] AI Contribution Policy</title>
+    <link href="https://modelcontextprotocol.io/community/ai-policy" rel="alternate" />
+    <updated>2026-12-26T03:55:23.450Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under General: How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed. (Raw Markdown: https://modelcontextprotocol.io/community/ai-policy.md)</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.22</id>
     <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.22</title>
@@ -477,13 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under API Reference: API for speech generation. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/speech.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/transcriptions.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Audio Transcriptions</title>
-    <link href="https://docs.mistral.ai/api/endpoint/audio/transcriptions" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: API for audio transcription. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/transcriptions.md)</summary>
   </entry>
 </feed>

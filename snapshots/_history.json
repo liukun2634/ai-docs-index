@@ -1,5 +1,18 @@
 [
   {
+    "id": "doc_added:mcp:https://modelcontextprotocol.io/community/ai-policy.md:2026-12-26",
+    "kind": "doc_added",
+    "providerId": "mcp",
+    "providerName": "Model Context Protocol (MCP)",
+    "providerCategory": "protocol",
+    "title": "AI Contribution Policy",
+    "summary": "New official doc indexed under General: How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed.",
+    "url": "https://modelcontextprotocol.io/community/ai-policy",
+    "mdUrl": "https://modelcontextprotocol.io/community/ai-policy.md",
+    "section": "General",
+    "timestamp": "2026-12-26T03:55:23.450Z"
+  },
+  {
     "id": "doc_added:mistral:https://docs.mistral.ai/admin.md:2026-12-23",
     "kind": "doc_added",
     "providerId": "mistral",
@@ -3883,19 +3896,6 @@
     "summary": "New official doc added to Mistral AI (Resources).",
     "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-hubspot_dynamic_multi_agent",
     "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-hubspot_dynamic_multi_agent.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-industrial_knowledge_agent.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "IndustrialKnowledgeAgent: The Smart Industrial Equipment Knowledge Agent",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-industrial_knowledge_agent",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-industrial_knowledge_agent.md",
     "section": "Resources",
     "timestamp": "2026-12-23T18:27:34.164Z"
   }

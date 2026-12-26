@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T18:07:18.291Z",
+  "generatedAt": "2026-12-26T03:55:23.450Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 75,
-    "releases30d": 210,
-    "totalEvents7d": 375,
-    "totalEvents30d": 510
+    "releases7d": 70,
+    "releases30d": 209,
+    "totalEvents7d": 370,
+    "totalEvents30d": 509
   },
   "velocityByProvider": [
     {
@@ -15,12 +15,12 @@
       "providerName": "Mistral AI",
       "category": "model_lab",
       "indexedDocs": 1004,
-      "docChanges7d": 300,
-      "docChanges30d": 300,
+      "docChanges7d": 299,
+      "docChanges30d": 299,
       "releases7d": 3,
       "releases30d": 9,
-      "total7d": 303,
-      "total30d": 309,
+      "total7d": 302,
+      "total30d": 308,
       "latestActivityAt": "2026-12-23T18:27:34.164Z"
     },
     {
@@ -30,9 +30,9 @@
       "indexedDocs": 303,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 10,
+      "releases7d": 9,
       "releases30d": 41,
-      "total7d": 10,
+      "total7d": 9,
       "total30d": 41,
       "latestActivityAt": "2026-12-24T08:30:07.000Z"
     },
@@ -56,9 +56,9 @@
       "indexedDocs": 1352,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 11,
+      "releases7d": 9,
       "releases30d": 26,
-      "total7d": 11,
+      "total7d": 9,
       "total30d": 26,
       "latestActivityAt": "2026-12-22T18:33:13.000Z"
     },
@@ -66,14 +66,14 @@
       "providerId": "mcp",
       "providerName": "Model Context Protocol (MCP)",
       "category": "protocol",
-      "indexedDocs": 366,
-      "docChanges7d": 0,
-      "docChanges30d": 0,
-      "releases7d": 2,
+      "indexedDocs": 367,
+      "docChanges7d": 1,
+      "docChanges30d": 1,
+      "releases7d": 1,
       "releases30d": 17,
       "total7d": 2,
-      "total30d": 17,
-      "latestActivityAt": "2026-12-21T13:12:47.000Z"
+      "total30d": 18,
+      "latestActivityAt": "2026-12-26T03:55:23.450Z"
     },
     {
       "providerId": "vercel-ai-sdk",
@@ -95,9 +95,9 @@
       "indexedDocs": 249,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 6,
+      "releases7d": 5,
       "releases30d": 15,
-      "total7d": 6,
+      "total7d": 5,
       "total30d": 15,
       "latestActivityAt": "2026-12-24T03:55:01.000Z"
     },
@@ -148,9 +148,9 @@
       "docChanges7d": 0,
       "docChanges30d": 0,
       "releases7d": 2,
-      "releases30d": 11,
+      "releases30d": 10,
       "total7d": 2,
-      "total30d": 11,
+      "total30d": 10,
       "latestActivityAt": "2026-12-22T23:46:34.000Z"
     },
     {
@@ -220,6 +220,19 @@
     }
   ],
   "events": [
+    {
+      "id": "doc_added:mcp:https://modelcontextprotocol.io/community/ai-policy.md:2026-12-26",
+      "kind": "doc_added",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "providerCategory": "protocol",
+      "title": "AI Contribution Policy",
+      "summary": "New official doc indexed under General: How AI assistance must be disclosed in contributions to the MCP project, and which uses of AI are not allowed.",
+      "url": "https://modelcontextprotocol.io/community/ai-policy",
+      "mdUrl": "https://modelcontextprotocol.io/community/ai-policy.md",
+      "section": "General",
+      "timestamp": "2026-12-26T03:55:23.450Z"
+    },
     {
       "id": "release:openai/codex:rust-v0.181.0-alpha.22",
       "kind": "sdk_release",
@@ -2292,19 +2305,6 @@
       "summary": "New official doc indexed under Models and inference: Build a TensorRT-LLM engine for a Mistral model and deploy it with the Triton inference server and its TensorRT-LLM backend.",
       "url": "https://docs.mistral.ai/inference/deployment/local-deployment/trt",
       "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/trt.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/deployment/local-deployment/vllm.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "vLLM",
-      "summary": "New official doc indexed under Models and inference: Install vLLM and run Mistral models locally in offline or server mode, or deploy them with Docker using a Hugging Face token.",
-      "url": "https://docs.mistral.ai/inference/deployment/local-deployment/vllm",
-      "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/vllm.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

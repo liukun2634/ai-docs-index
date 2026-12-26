@@ -1,5 +1,18 @@
 [
   {
+    "id": "doc_updated:mcp:https://modelcontextprotocol.io/community/charter-template.md:2026-12-26",
+    "kind": "doc_updated",
+    "providerId": "mcp",
+    "providerName": "Model Context Protocol (MCP)",
+    "providerCategory": "protocol",
+    "title": "Group Charter Template",
+    "summary": "Updated index metadata (General): How to submit a charter for an MCP working group or interest group, with a link to the template.",
+    "url": "https://modelcontextprotocol.io/community/charter-template",
+    "mdUrl": "https://modelcontextprotocol.io/community/charter-template.md",
+    "section": "General",
+    "timestamp": "2026-12-26T17:10:16.314Z"
+  },
+  {
     "id": "doc_added:mcp:https://modelcontextprotocol.io/community/ai-policy.md:2026-12-26",
     "kind": "doc_added",
     "providerId": "mcp",
@@ -3883,19 +3896,6 @@
     "summary": "New official doc added to Mistral AI (Resources).",
     "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-earnings_calls",
     "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-earnings_calls.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-hubspot_dynamic_multi_agent.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "HubSpot Dynamic Multi-Agent System with Magistral Reasoning",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-hubspot_dynamic_multi_agent",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-hubspot_dynamic_multi_agent.md",
     "section": "Resources",
     "timestamp": "2026-12-23T18:27:34.164Z"
   }

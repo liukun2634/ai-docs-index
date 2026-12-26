@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T03:55:23.450Z",
+  "generatedAt": "2026-12-26T17:10:16.314Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 70,
+    "releases7d": 69,
     "releases30d": 209,
-    "totalEvents7d": 370,
+    "totalEvents7d": 369,
     "totalEvents30d": 509
   },
   "velocityByProvider": [
@@ -15,12 +15,12 @@
       "providerName": "Mistral AI",
       "category": "model_lab",
       "indexedDocs": 1004,
-      "docChanges7d": 299,
-      "docChanges30d": 299,
+      "docChanges7d": 298,
+      "docChanges30d": 298,
       "releases7d": 3,
       "releases30d": 9,
-      "total7d": 302,
-      "total30d": 308,
+      "total7d": 301,
+      "total30d": 307,
       "latestActivityAt": "2026-12-23T18:27:34.164Z"
     },
     {
@@ -67,13 +67,13 @@
       "providerName": "Model Context Protocol (MCP)",
       "category": "protocol",
       "indexedDocs": 367,
-      "docChanges7d": 1,
-      "docChanges30d": 1,
+      "docChanges7d": 2,
+      "docChanges30d": 2,
       "releases7d": 1,
       "releases30d": 17,
-      "total7d": 2,
-      "total30d": 18,
-      "latestActivityAt": "2026-12-26T03:55:23.450Z"
+      "total7d": 3,
+      "total30d": 19,
+      "latestActivityAt": "2026-12-26T17:10:16.314Z"
     },
     {
       "providerId": "vercel-ai-sdk",
@@ -112,7 +112,7 @@
       "releases30d": 15,
       "total7d": 15,
       "total30d": 15,
-      "latestActivityAt": "2026-12-25T04:29:15.000Z"
+      "latestActivityAt": "2026-12-26T11:25:31.000Z"
     },
     {
       "providerId": "cloudflare-agents",
@@ -147,9 +147,9 @@
       "indexedDocs": 418,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 2,
+      "releases7d": 1,
       "releases30d": 10,
-      "total7d": 2,
+      "total7d": 1,
       "total30d": 10,
       "latestActivityAt": "2026-12-22T23:46:34.000Z"
     },
@@ -220,6 +220,33 @@
     }
   ],
   "events": [
+    {
+      "id": "doc_updated:mcp:https://modelcontextprotocol.io/community/charter-template.md:2026-12-26",
+      "kind": "doc_updated",
+      "providerId": "mcp",
+      "providerName": "Model Context Protocol (MCP)",
+      "providerCategory": "protocol",
+      "title": "Group Charter Template",
+      "summary": "Updated index metadata (General): How to submit a charter for an MCP working group or interest group, with a link to the template.",
+      "url": "https://modelcontextprotocol.io/community/charter-template",
+      "mdUrl": "https://modelcontextprotocol.io/community/charter-template.md",
+      "section": "General",
+      "timestamp": "2026-12-26T17:10:16.314Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.23",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.23",
+      "summary": "Release 0.181.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.23",
+      "timestamp": "2026-12-26T11:25:31Z"
+    },
     {
       "id": "doc_added:mcp:https://modelcontextprotocol.io/community/ai-policy.md:2026-12-26",
       "kind": "doc_added",
@@ -2279,32 +2306,6 @@
       "summary": "New official doc indexed under Models and inference: Write a SkyPilot configuration to deploy a Mistral inference server on any cloud with the pre-built Docker container, then test it.",
       "url": "https://docs.mistral.ai/inference/deployment/local-deployment/skypilot",
       "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/skypilot.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/deployment/local-deployment/tgi.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Text Generation Inference",
-      "summary": "New official doc indexed under Models and inference: Deploy Mistral models with the Text Generation Inference Docker container and query them through chat or generate endpoints.",
-      "url": "https://docs.mistral.ai/inference/deployment/local-deployment/tgi",
-      "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/tgi.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/deployment/local-deployment/trt.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "TensorRT",
-      "summary": "New official doc indexed under Models and inference: Build a TensorRT-LLM engine for a Mistral model and deploy it with the Triton inference server and its TensorRT-LLM backend.",
-      "url": "https://docs.mistral.ai/inference/deployment/local-deployment/trt",
-      "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/trt.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

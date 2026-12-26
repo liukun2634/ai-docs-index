@@ -5,7 +5,23 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-26T03:55:23.450Z</updated>
+  <updated>2026-12-26T17:10:16.314Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:mcp:https://modelcontextprotocol.io/community/charter-template.md:2026-12-26</id>
+    <title>[Model Context Protocol (MCP) · Updated Doc] Group Charter Template</title>
+    <link href="https://modelcontextprotocol.io/community/charter-template" rel="alternate" />
+    <updated>2026-12-26T17:10:16.314Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (General): How to submit a charter for an MCP working group or interest group, with a link to the template. (Raw Markdown: https://modelcontextprotocol.io/community/charter-template.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.23</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.23</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23" rel="alternate" />
+    <updated>2026-12-26T11:25:31Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.23</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_added:mcp:https://modelcontextprotocol.io/community/ai-policy.md:2026-12-26</id>
     <title>[Model Context Protocol (MCP) · New Doc] AI Contribution Policy</title>
@@ -469,21 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under API Reference: API for audio agents. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/agents.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/sessions.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Audio Sessions</title>
-    <link href="https://docs.mistral.ai/api/endpoint/audio/sessions" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: API for real-time audio agent sessions. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/sessions.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/audio/speech.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Audio Speech</title>
-    <link href="https://docs.mistral.ai/api/endpoint/audio/speech" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: API for speech generation. (Raw Markdown: https://docs.mistral.ai/api/endpoint/audio/speech.md)</summary>
   </entry>
 </feed>

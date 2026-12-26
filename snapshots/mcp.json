@@ -1,7 +1,7 @@
 {
   "providerId": "mcp",
   "providerName": "Model Context Protocol (MCP)",
-  "syncedAt": "2026-12-26T03:55:23.450Z",
+  "syncedAt": "2026-12-26T17:10:16.314Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://modelcontextprotocol.io/llms.txt"
@@ -27,7 +27,7 @@
       "url": "https://modelcontextprotocol.io/community/charter-template",
       "mdUrl": "https://modelcontextprotocol.io/community/charter-template.md",
       "section": "General",
-      "description": "The charter template for MCP working groups and interest groups, and how to submit a charter."
+      "description": "How to submit a charter for an MCP working group or interest group, with a link to the template."
     },
     {
       "title": "Communication",

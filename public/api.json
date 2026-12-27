@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T17:10:16.314Z",
+  "generatedAt": "2026-12-27T03:35:55.785Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -18,8 +18,8 @@
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 69,
-    "releases30d": 209
+    "releases7d": 68,
+    "releases30d": 208
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19094,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 1004,
       "docs": [
         {
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30565,8 +30565,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.181.0-alpha.23",
-          "latestReleaseAt": "2026-12-26T11:25:31Z"
+          "latestVersion": "rust-v0.181.0-alpha.25",
+          "latestReleaseAt": "2026-12-27T02:52:49Z"
         },
         {
           "language": "TypeScript",
@@ -30660,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32217,6 +32217,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.25",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.25",
+          "title": "codex 0.181.0-alpha.25",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+          "publishedAt": "2026-12-27T02:52:49Z",
+          "summary": "Release 0.181.0-alpha.25"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.24",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.24",
+          "title": "codex 0.181.0-alpha.24",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+          "publishedAt": "2026-12-27T01:07:08Z",
+          "summary": "Release 0.181.0-alpha.24"
+        },
+        {
           "id": "release:openai/codex:rust-v0.181.0-alpha.23",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -32259,28 +32281,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
           "publishedAt": "2026-12-24T23:52:51Z",
           "summary": "Release 0.181.0-alpha.20"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.19",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.19",
-          "title": "codex 0.181.0-alpha.19",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
-          "publishedAt": "2026-12-24T22:18:05Z",
-          "summary": "Release 0.181.0-alpha.19"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.18",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.18",
-          "title": "codex 0.181.0-alpha.18",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-          "publishedAt": "2026-12-24T18:09:07Z",
-          "summary": "Release 0.181.0-alpha.18"
         }
       ]
     },
@@ -32414,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36558,8 +36558,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@6.0.353",
-          "latestReleaseAt": "2026-12-23T22:16:52Z"
+          "latestVersion": "ai@6.0.354",
+          "latestReleaseAt": "2026-12-27T00:24:08Z"
         }
       ],
       "deprecatedTraps": [
@@ -36639,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -39977,70 +39977,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@3.0.353",
+          "id": "release:vercel/ai:@ai-sdk/vue@3.0.354",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@3.0.353",
-          "title": "ai @ai-sdk/vue@3.0.353",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.353",
-          "publishedAt": "2026-12-23T22:17:34Z",
-          "summary": "### Patch Changes - ai@6.0.353"
+          "tag": "@ai-sdk/vue@3.0.354",
+          "title": "ai @ai-sdk/vue@3.0.354",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.354",
+          "publishedAt": "2026-12-27T00:24:35Z",
+          "summary": "### Patch Changes - ai@6.0.354"
         },
         {
-          "id": "release:vercel/ai:ai@6.0.353",
+          "id": "release:vercel/ai:ai@6.0.354",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "ai@6.0.353",
-          "title": "ai ai@6.0.353",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.353",
-          "publishedAt": "2026-12-23T22:16:52Z",
-          "summary": "### Patch Changes - Updated dependencies [ec80eb2] - @ai-sdk/gateway@3.0.258"
+          "tag": "ai@6.0.354",
+          "title": "ai ai@6.0.354",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.354",
+          "publishedAt": "2026-12-27T00:24:08Z",
+          "summary": "### Patch Changes - Updated dependencies [40353e3] - Updated dependencies [a709691] - @ai-sdk/gateway@3.0.259"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.226",
+          "id": "release:vercel/ai:@ai-sdk/zai@1.0.15",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.226",
-          "title": "ai @ai-sdk/workflow-harness@1.0.226",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.226",
-          "publishedAt": "2026-12-23T22:10:16Z",
-          "summary": "### Patch Changes - Updated dependencies [60bb696] - @ai-sdk/harness@2.0.14"
+          "tag": "@ai-sdk/zai@1.0.15",
+          "title": "ai @ai-sdk/zai@1.0.15",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%401.0.15",
+          "publishedAt": "2026-12-27T00:23:59Z",
+          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.142",
+          "id": "release:vercel/ai:@ai-sdk/xai@2.0.107",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.142",
-          "title": "ai @ai-sdk/workflow@2.0.142",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.142",
-          "publishedAt": "2026-12-23T22:10:13Z",
-          "summary": "### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20"
+          "tag": "@ai-sdk/xai@2.0.107",
+          "title": "ai @ai-sdk/xai@2.0.107",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%402.0.107",
+          "publishedAt": "2026-12-27T00:23:56Z",
+          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@4.0.210",
+          "id": "release:vercel/ai:@ai-sdk/valibot@1.0.49",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@4.0.210",
-          "title": "ai @ai-sdk/vue@4.0.210",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.210",
-          "publishedAt": "2026-12-23T22:10:10Z",
-          "summary": "### Patch Changes - Updated dependencies [a49fdd1] - ai@7.1.20"
+          "tag": "@ai-sdk/valibot@1.0.49",
+          "title": "ai @ai-sdk/valibot@1.0.49",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/valibot%401.0.49",
+          "publishedAt": "2026-12-27T00:23:53Z",
+          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49"
         },
         {
-          "id": "release:vercel/ai:ai@7.1.20",
+          "id": "release:vercel/ai:@ai-sdk/vue@2.0.304",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "ai@7.1.20",
-          "title": "ai ai@7.1.20",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.20",
-          "publishedAt": "2026-12-23T22:08:43Z",
-          "summary": "### Patch Changes - a49fdd1: chore(ai): share tool part schemas in UI message validation to reduce bundle size"
+          "tag": "@ai-sdk/vue@2.0.304",
+          "title": "ai @ai-sdk/vue@2.0.304",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%402.0.304",
+          "publishedAt": "2026-12-27T00:23:50Z",
+          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - ai@5.0.304"
         }
       ]
     },
@@ -40168,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40609,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43592,7 +43592,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-26T17:10:16.314Z",
+      "syncedAt": "2026-12-27T03:35:55.785Z",
       "indexedDocCount": 148,
       "docs": [
         {

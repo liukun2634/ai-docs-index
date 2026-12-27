@@ -1,7 +1,7 @@
 {
   "providerId": "openai-codex",
   "providerName": "OpenAI Codex",
-  "syncedAt": "2026-12-26T17:10:16.314Z",
+  "syncedAt": "2026-12-27T03:35:55.785Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/codex/llms.txt"
@@ -1562,6 +1562,28 @@
   ],
   "releases": [
     {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.25",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.25",
+      "title": "codex 0.181.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+      "publishedAt": "2026-12-27T02:52:49Z",
+      "summary": "Release 0.181.0-alpha.25"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.24",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.24",
+      "title": "codex 0.181.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "publishedAt": "2026-12-27T01:07:08Z",
+      "summary": "Release 0.181.0-alpha.24"
+    },
+    {
       "id": "release:openai/codex:rust-v0.181.0-alpha.23",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
@@ -1692,28 +1714,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
       "publishedAt": "2026-12-23T11:08:25Z",
       "summary": "Release 0.181.0-alpha.8"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.7",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.7",
-      "title": "codex 0.181.0-alpha.7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
-      "publishedAt": "2026-12-23T09:14:45Z",
-      "summary": "Release 0.181.0-alpha.7"
-    },
-    {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.6",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.6",
-      "title": "codex 0.181.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
-      "publishedAt": "2026-12-23T06:26:44Z",
-      "summary": "Release 0.181.0-alpha.6"
     },
     {
       "id": "release:openai/codex:rust-v0.180.0",

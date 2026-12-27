@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T03:35:55.785Z",
+  "generatedAt": "2026-12-27T17:38:43.540Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
@@ -15,12 +15,12 @@
       "providerName": "Mistral AI",
       "category": "model_lab",
       "indexedDocs": 1004,
-      "docChanges7d": 298,
-      "docChanges30d": 298,
+      "docChanges7d": 295,
+      "docChanges30d": 295,
       "releases7d": 3,
       "releases30d": 9,
-      "total7d": 301,
-      "total30d": 307,
+      "total7d": 298,
+      "total30d": 304,
       "latestActivityAt": "2026-12-23T18:27:34.164Z"
     },
     {
@@ -80,13 +80,13 @@
       "providerName": "Vercel AI SDK",
       "category": "framework",
       "indexedDocs": 476,
-      "docChanges7d": 0,
-      "docChanges30d": 0,
+      "docChanges7d": 3,
+      "docChanges30d": 3,
       "releases7d": 15,
       "releases30d": 15,
-      "total7d": 15,
-      "total30d": 15,
-      "latestActivityAt": "2026-12-27T00:24:35.000Z"
+      "total7d": 18,
+      "total30d": 18,
+      "latestActivityAt": "2026-12-27T17:38:43.540Z"
     },
     {
       "providerId": "claude-code",
@@ -112,7 +112,7 @@
       "releases30d": 15,
       "total7d": 15,
       "total30d": 15,
-      "latestActivityAt": "2026-12-27T02:52:49.000Z"
+      "latestActivityAt": "2026-12-27T14:15:45.000Z"
     },
     {
       "providerId": "cloudflare-agents",
@@ -221,32 +221,71 @@
   ],
   "events": [
     {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.25",
-      "kind": "sdk_release",
-      "providerId": "openai-codex",
-      "providerName": "OpenAI Codex",
-      "providerCategory": "agent_harness",
-      "title": "codex 0.181.0-alpha.25",
-      "summary": "Release 0.181.0-alpha.25",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+      "id": "doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai:2026-12-27",
+      "kind": "doc_updated",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "AssemblyAI",
+      "summary": "Updated index metadata (providers): Learn how to use AssemblyAI with AI Gateway and the direct provider.",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai",
       "mdUrl": null,
-      "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.25",
-      "timestamp": "2026-12-27T02:52:49Z"
+      "section": "providers",
+      "timestamp": "2026-12-27T17:38:43.540Z"
     },
     {
-      "id": "release:openai/codex:rust-v0.181.0-alpha.24",
+      "id": "doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/deepgram:2026-12-27",
+      "kind": "doc_updated",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "Deepgram",
+      "summary": "Updated index metadata (providers): Learn how to use Deepgram with AI Gateway and the direct provider.",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepgram",
+      "mdUrl": null,
+      "section": "providers",
+      "timestamp": "2026-12-27T17:38:43.540Z"
+    },
+    {
+      "id": "doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs:2026-12-27",
+      "kind": "doc_updated",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "ElevenLabs",
+      "summary": "Updated index metadata (providers): Learn how to use ElevenLabs with AI Gateway and the direct provider.",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs",
+      "mdUrl": null,
+      "section": "providers",
+      "timestamp": "2026-12-27T17:38:43.540Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.30",
       "kind": "sdk_release",
       "providerId": "openai-codex",
       "providerName": "OpenAI Codex",
       "providerCategory": "agent_harness",
-      "title": "codex 0.181.0-alpha.24",
-      "summary": "Release 0.181.0-alpha.24",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "title": "codex 0.181.0-alpha.30",
+      "summary": "Release 0.181.0-alpha.30",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
       "mdUrl": null,
       "repo": "openai/codex",
-      "tag": "rust-v0.181.0-alpha.24",
-      "timestamp": "2026-12-27T01:07:08Z"
+      "tag": "rust-v0.181.0-alpha.30",
+      "timestamp": "2026-12-27T14:15:45Z"
+    },
+    {
+      "id": "release:openai/codex:rust-v0.181.0-alpha.29",
+      "kind": "sdk_release",
+      "providerId": "openai-codex",
+      "providerName": "OpenAI Codex",
+      "providerCategory": "agent_harness",
+      "title": "codex 0.181.0-alpha.29",
+      "summary": "Release 0.181.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+      "mdUrl": null,
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.29",
+      "timestamp": "2026-12-27T09:53:10Z"
     },
     {
       "id": "release:vercel/ai:ai@6.0.354",
@@ -2269,45 +2308,6 @@
       "summary": "New official doc indexed under Models and inference: Query Mistral models on Snowflake Cortex as serverless endpoints, using the COMPLETE function in SQL or Python with Snowpark ML.",
       "url": "https://docs.mistral.ai/inference/deployment/cloud-deployments/sfcortex",
       "mdUrl": "https://docs.mistral.ai/inference/deployment/cloud-deployments/sfcortex.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/deployment/cloud-deployments/vertex.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Vertex AI",
-      "summary": "New official doc indexed under Models and inference: Enable Mistral models on Google Cloud Vertex AI and query them as serverless endpoints for chat and fill-in-the-middle completion.",
-      "url": "https://docs.mistral.ai/inference/deployment/cloud-deployments/vertex",
-      "mdUrl": "https://docs.mistral.ai/inference/deployment/cloud-deployments/vertex.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/deployment/local-deployment.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Self-Deployment",
-      "summary": "New official doc indexed under Models and inference: Choose an inference engine or infrastructure tool, such as vLLM, TensorRT-LLM, TGI or SkyPilot, to self-deploy Mistral models.",
-      "url": "https://docs.mistral.ai/inference/deployment/local-deployment",
-      "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/deployment/local-deployment/cerebrium.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Deploy with Cerebrium",
-      "summary": "New official doc indexed under Models and inference: Set up a Cerebrium project, configure its environment and GPU hardware, and run a Mistral model on serverless GPUs.",
-      "url": "https://docs.mistral.ai/inference/deployment/local-deployment/cerebrium",
-      "mdUrl": "https://docs.mistral.ai/inference/deployment/local-deployment/cerebrium.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

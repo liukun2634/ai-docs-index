@@ -1,5 +1,44 @@
 [
   {
+    "id": "doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai:2026-12-27",
+    "kind": "doc_updated",
+    "providerId": "vercel-ai-sdk",
+    "providerName": "Vercel AI SDK",
+    "providerCategory": "framework",
+    "title": "AssemblyAI",
+    "summary": "Updated index metadata (providers): Learn how to use AssemblyAI with AI Gateway and the direct provider.",
+    "url": "https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai",
+    "mdUrl": null,
+    "section": "providers",
+    "timestamp": "2026-12-27T17:38:43.540Z"
+  },
+  {
+    "id": "doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/deepgram:2026-12-27",
+    "kind": "doc_updated",
+    "providerId": "vercel-ai-sdk",
+    "providerName": "Vercel AI SDK",
+    "providerCategory": "framework",
+    "title": "Deepgram",
+    "summary": "Updated index metadata (providers): Learn how to use Deepgram with AI Gateway and the direct provider.",
+    "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepgram",
+    "mdUrl": null,
+    "section": "providers",
+    "timestamp": "2026-12-27T17:38:43.540Z"
+  },
+  {
+    "id": "doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs:2026-12-27",
+    "kind": "doc_updated",
+    "providerId": "vercel-ai-sdk",
+    "providerName": "Vercel AI SDK",
+    "providerCategory": "framework",
+    "title": "ElevenLabs",
+    "summary": "Updated index metadata (providers): Learn how to use ElevenLabs with AI Gateway and the direct provider.",
+    "url": "https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs",
+    "mdUrl": null,
+    "section": "providers",
+    "timestamp": "2026-12-27T17:38:43.540Z"
+  },
+  {
     "id": "doc_updated:mcp:https://modelcontextprotocol.io/community/charter-template.md:2026-12-26",
     "kind": "doc_updated",
     "providerId": "mcp",
@@ -3857,45 +3896,6 @@
     "summary": "New official doc added to Mistral AI (Resources).",
     "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-investigation_agent",
     "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-investigation_agent.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-agentic_workflows-parallel_subtask_agentic_workflow.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Parallel Subtask Agent Workflow",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-agentic_workflows-parallel_subtask_agentic_workflow",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-agentic_workflows-parallel_subtask_agentic_workflow.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-agentic_workflows-serial_chain_agentic_workflow.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Serial Chain Agent Workflow - Content Repurposing",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-agentic_workflows-serial_chain_agentic_workflow",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-agentic_workflows-serial_chain_agentic_workflow.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-earnings_calls.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Multi-Agent Earnings Call Analysis System (MAECAS)",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-earnings_calls",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-non_framework-earnings_calls.md",
     "section": "Resources",
     "timestamp": "2026-12-23T18:27:34.164Z"
   }

@@ -1,7 +1,7 @@
 {
   "providerId": "vercel-ai-sdk",
   "providerName": "Vercel AI SDK",
-  "syncedAt": "2026-12-27T03:35:55.785Z",
+  "syncedAt": "2026-12-27T17:38:43.540Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai-sdk.dev/llms.txt"
@@ -2274,7 +2274,7 @@
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai",
       "mdUrl": null,
       "section": "providers",
-      "description": "Learn how to set up the AssemblyAI provider and check AI Gateway availability."
+      "description": "Learn how to use AssemblyAI with AI Gateway and the direct provider."
     },
     {
       "title": "Azure OpenAI",
@@ -2330,7 +2330,7 @@
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepgram",
       "mdUrl": null,
       "section": "providers",
-      "description": "Learn how to set up the Deepgram provider and check AI Gateway availability."
+      "description": "Learn how to use Deepgram with AI Gateway and the direct provider."
     },
     {
       "title": "DeepInfra",
@@ -2351,7 +2351,7 @@
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs",
       "mdUrl": null,
       "section": "providers",
-      "description": "Learn how to set up the ElevenLabs provider and check AI Gateway availability."
+      "description": "Learn how to use ElevenLabs with AI Gateway and the direct provider."
     },
     {
       "title": "Fal",

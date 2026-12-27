@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-27T03:35:55.785Z",
+  "generatedAt": "2026-12-27T17:38:43.540Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19094,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 1004,
       "docs": [
         {
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30565,8 +30565,8 @@
           "repo": "openai/codex",
           "docsUrl": "https://developers.openai.com/codex",
           "preferredApi": "codex / codex exec \"...\"",
-          "latestVersion": "rust-v0.181.0-alpha.25",
-          "latestReleaseAt": "2026-12-27T02:52:49Z"
+          "latestVersion": "rust-v0.181.0-alpha.30",
+          "latestReleaseAt": "2026-12-27T14:15:45Z"
         },
         {
           "language": "TypeScript",
@@ -30660,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32217,6 +32217,61 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.30",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.30",
+          "title": "codex 0.181.0-alpha.30",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+          "publishedAt": "2026-12-27T14:15:45Z",
+          "summary": "Release 0.181.0-alpha.30"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.29",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.29",
+          "title": "codex 0.181.0-alpha.29",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+          "publishedAt": "2026-12-27T09:53:10Z",
+          "summary": "Release 0.181.0-alpha.29"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.28",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.28",
+          "title": "codex 0.181.0-alpha.28",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+          "publishedAt": "2026-12-27T08:18:49Z",
+          "summary": "Release 0.181.0-alpha.28"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.27",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.27",
+          "title": "codex 0.181.0-alpha.27",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
+          "publishedAt": "2026-12-27T06:27:52Z",
+          "summary": "Release 0.181.0-alpha.27"
+        },
+        {
+          "id": "release:openai/codex:rust-v0.181.0-alpha.26",
+          "providerId": "openai-codex",
+          "providerName": "OpenAI Codex",
+          "repo": "openai/codex",
+          "tag": "rust-v0.181.0-alpha.26",
+          "title": "codex 0.181.0-alpha.26",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+          "publishedAt": "2026-12-27T04:49:32Z",
+          "summary": "Release 0.181.0-alpha.26"
+        },
+        {
           "id": "release:openai/codex:rust-v0.181.0-alpha.25",
           "providerId": "openai-codex",
           "providerName": "OpenAI Codex",
@@ -32226,61 +32281,6 @@
           "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
           "publishedAt": "2026-12-27T02:52:49Z",
           "summary": "Release 0.181.0-alpha.25"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.24",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.24",
-          "title": "codex 0.181.0-alpha.24",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
-          "publishedAt": "2026-12-27T01:07:08Z",
-          "summary": "Release 0.181.0-alpha.24"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.23",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.23",
-          "title": "codex 0.181.0-alpha.23",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
-          "publishedAt": "2026-12-26T11:25:31Z",
-          "summary": "Release 0.181.0-alpha.23"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.22",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.22",
-          "title": "codex 0.181.0-alpha.22",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
-          "publishedAt": "2026-12-25T04:29:15Z",
-          "summary": "Release 0.181.0-alpha.22"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.21",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.21",
-          "title": "codex 0.181.0-alpha.21",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
-          "publishedAt": "2026-12-25T01:41:49Z",
-          "summary": "Release 0.181.0-alpha.21"
-        },
-        {
-          "id": "release:openai/codex:rust-v0.181.0-alpha.20",
-          "providerId": "openai-codex",
-          "providerName": "OpenAI Codex",
-          "repo": "openai/codex",
-          "tag": "rust-v0.181.0-alpha.20",
-          "title": "codex 0.181.0-alpha.20",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
-          "publishedAt": "2026-12-24T23:52:51Z",
-          "summary": "Release 0.181.0-alpha.20"
         }
       ]
     },
@@ -32414,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36639,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -38908,7 +38908,7 @@
           "url": "https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai",
           "mdUrl": null,
           "section": "providers",
-          "description": "Learn how to set up the AssemblyAI provider and check AI Gateway availability."
+          "description": "Learn how to use AssemblyAI with AI Gateway and the direct provider."
         },
         {
           "title": "Azure OpenAI",
@@ -38964,7 +38964,7 @@
           "url": "https://ai-sdk.dev/providers/ai-sdk-providers/deepgram",
           "mdUrl": null,
           "section": "providers",
-          "description": "Learn how to set up the Deepgram provider and check AI Gateway availability."
+          "description": "Learn how to use Deepgram with AI Gateway and the direct provider."
         },
         {
           "title": "DeepInfra",
@@ -38985,7 +38985,7 @@
           "url": "https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs",
           "mdUrl": null,
           "section": "providers",
-          "description": "Learn how to set up the ElevenLabs provider and check AI Gateway availability."
+          "description": "Learn how to use ElevenLabs with AI Gateway and the direct provider."
         },
         {
           "title": "Fal",
@@ -40168,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40609,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43592,7 +43592,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-27T03:35:55.785Z",
+      "syncedAt": "2026-12-27T17:38:43.540Z",
       "indexedDocCount": 148,
       "docs": [
         {

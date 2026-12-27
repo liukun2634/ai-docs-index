@@ -5,22 +5,46 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-27T02:52:49Z</updated>
+  <updated>2026-12-27T17:38:43.540Z</updated>
   <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.25</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.25</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25" rel="alternate" />
-    <updated>2026-12-27T02:52:49Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.181.0-alpha.25</summary>
+    <id>urn:ai-docs-index:doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai:2026-12-27</id>
+    <title>[Vercel AI SDK · Updated Doc] AssemblyAI</title>
+    <link href="https://ai-sdk.dev/providers/ai-sdk-providers/assemblyai" rel="alternate" />
+    <updated>2026-12-27T17:38:43.540Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (providers): Learn how to use AssemblyAI with AI Gateway and the direct provider.</summary>
   </entry>
   <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.24</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.24</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24" rel="alternate" />
-    <updated>2026-12-27T01:07:08Z</updated>
+    <id>urn:ai-docs-index:doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/deepgram:2026-12-27</id>
+    <title>[Vercel AI SDK · Updated Doc] Deepgram</title>
+    <link href="https://ai-sdk.dev/providers/ai-sdk-providers/deepgram" rel="alternate" />
+    <updated>2026-12-27T17:38:43.540Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (providers): Learn how to use Deepgram with AI Gateway and the direct provider.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:vercel-ai-sdk:https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs:2026-12-27</id>
+    <title>[Vercel AI SDK · Updated Doc] ElevenLabs</title>
+    <link href="https://ai-sdk.dev/providers/ai-sdk-providers/elevenlabs" rel="alternate" />
+    <updated>2026-12-27T17:38:43.540Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (providers): Learn how to use ElevenLabs with AI Gateway and the direct provider.</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.30</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.30</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30" rel="alternate" />
+    <updated>2026-12-27T14:15:45Z</updated>
     <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.181.0-alpha.24</summary>
+    <summary>Release 0.181.0-alpha.30</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.29</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.29</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29" rel="alternate" />
+    <updated>2026-12-27T09:53:10Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.29</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.354</id>
@@ -461,29 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Admin overview: Monitor Workspace consumption, set Workspace spending limits, and understand rate limits. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/usage-limits.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces/workspaces-in-studio.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Workspaces in Studio</title>
-    <link href="https://docs.mistral.ai/admin/workspaces/workspaces-in-studio" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Understand what Workspaces change for Studio users and what admins can configure. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/workspaces-in-studio.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces/workspaces-in-vibe.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Workspaces in Vibe</title>
-    <link href="https://docs.mistral.ai/admin/workspaces/workspaces-in-vibe" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Understand what Workspaces change for Vibe users and what admins can configure. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/workspaces-in-vibe.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] API Reference</title>
-    <link href="https://docs.mistral.ai/api" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under API Reference: Browse every endpoint of the Mistral API, with its parameters, request body, response, and code samples in TypeScript, Python, and curl. (Raw Markdown: https://docs.mistral.ai/api.md)</summary>
   </entry>
 </feed>

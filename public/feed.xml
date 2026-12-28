@@ -5,7 +5,31 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-27T20:21:22Z</updated>
+  <updated>2026-12-28T17:39:14Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.34</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.34</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34" rel="alternate" />
+    <updated>2026-12-28T17:39:14Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.34</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:pydantic/pydantic-ai:v2.85.0</id>
+    <title>[PydanticAI · SDK Release] pydantic-ai v2.85.0 (2026-12-28)</title>
+    <link href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0" rel="alternate" />
+    <updated>2026-12-28T17:07:56Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>## What&apos;s Changed ### 🚀 Features * [voice-authority] Add a private `excerpt` hook to `render_relabeled_history_as_data` for term-aware cuts by @DouweM in https://github.com/pyd...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.33</id>
+    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.33</title>
+    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33" rel="alternate" />
+    <updated>2026-12-28T06:53:21Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Release 0.181.0-alpha.33</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.32</id>
     <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.32</title>
@@ -109,14 +133,6 @@
     <updated>2026-12-24T23:52:51Z</updated>
     <category term="sdk_release" label="SDK Release" />
     <summary>Release 0.181.0-alpha.20</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.19</id>
-    <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.19</title>
-    <link href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19" rel="alternate" />
-    <updated>2026-12-24T22:18:05Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>Release 0.181.0-alpha.19</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:openai/openai-agents-python:v0.30.0</id>
@@ -469,21 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Admin overview: Verify domain ownership with a DNS record. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/verify-domain.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Create your first Workspace</title>
-    <link href="https://docs.mistral.ai/admin/workspaces" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Understand what a Workspace is and create one inside your Organization. (Raw Markdown: https://docs.mistral.ai/admin/workspaces.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/workspaces/usage-limits.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Manage Workspace usage and limits</title>
-    <link href="https://docs.mistral.ai/admin/workspaces/usage-limits" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Monitor Workspace consumption, set Workspace spending limits, and understand rate limits. (Raw Markdown: https://docs.mistral.ai/admin/workspaces/usage-limits.md)</summary>
   </entry>
 </feed>

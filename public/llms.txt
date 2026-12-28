@@ -52,7 +52,7 @@
 - [Model Context Protocol (MCP) — mcp (Python)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `uv add "mcp[cli]"` (v2.4.1) — Preferred API: `FastMCP("server-name")`
 - [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.358) — Preferred API: `claude / claude -p "..." --output-format stream-json`
 - [Claude Code — @anthropic-ai/claude-agent-sdk (TypeScript)](https://code.claude.com/docs/en/features-overview): Install via `npm install @anthropic-ai/claude-agent-sdk` — Preferred API: `query({ prompt, options })`
-- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.181.0-alpha.32) — Preferred API: `codex / codex exec "..."`
+- [OpenAI Codex — @openai/codex (CLI)](https://developers.openai.com/codex): Install via `npm install -g @openai/codex` (rust-v0.181.0-alpha.34) — Preferred API: `codex / codex exec "..."`
 - [OpenAI Codex — @openai/codex-sdk (TypeScript)](https://learn.chatgpt.com/docs/codex-sdk): Install via `npm install @openai/codex-sdk` — Preferred API: `new Codex() -> startThread()`
 - [GitHub Copilot — @github/copilot (CLI)](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview): Install via `npm install -g @github/copilot` — Preferred API: `copilot -p "..." --allow-all-tools`
 - [GitHub Copilot — github/github-mcp-server (Go)](https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/extend-copilot-chat-with-mcp): Install via `docker run -i --rm ghcr.io/github/github-mcp-server` (v2.4.2) — Preferred API: `Remote https://api.githubcopilot.com/mcp/ or local stdio container`
@@ -61,8 +61,8 @@
 - [Vercel AI SDK — ai (TypeScript)](https://ai-sdk.dev/docs/introduction): Install via `npm install ai zod @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google` (ai@6.0.354) — Preferred API: `generateText / streamText / ToolLoopAgent`
 - [LangGraph — langgraph (Python)](https://docs.langchain.com/oss/python/langgraph/quickstart): Install via `pip install -U langgraph` (1.3.6) — Preferred API: `StateGraph / @entrypoint + @task Functional API`
 - [LangGraph — @langchain/langgraph (TypeScript)](https://docs.langchain.com/oss/python/langgraph/overview): Install via `npm install @langchain/langgraph @langchain/core` (@langchain/langgraph@1.8.2) — Preferred API: `new StateGraph(StateAnnotation)`
-- [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.84.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`
-- [PydanticAI — pydantic-evals (Python)](https://pydantic.dev/docs/ai/evals/evals): Install via `uv add pydantic-evals` (v2.84.0) — Preferred API: `Dataset(cases=[...]).evaluate_sync(task_fn)`
+- [PydanticAI — pydantic-ai (Python)](https://pydantic.dev/docs/ai): Install via `uv add pydantic-ai` (v2.85.0) — Preferred API: `Agent('provider:model', deps_type=..., output_type=...)`
+- [PydanticAI — pydantic-evals (Python)](https://pydantic.dev/docs/ai/evals/evals): Install via `uv add pydantic-evals` (v2.85.0) — Preferred API: `Dataset(cases=[...]).evaluate_sync(task_fn)`
 - [Cloudflare Agents — agents (TypeScript)](https://developers.cloudflare.com/agents/): Install via `npm install agents` (agents@0.38.1) — Preferred API: `Agent Durable Object class + McpAgent + Code Mode`
 
 ## Critical Deprecated-Package & Hallucination Traps to Avoid

@@ -1,7 +1,7 @@
 {
   "providerId": "pydantic-ai",
   "providerName": "PydanticAI",
-  "syncedAt": "2026-12-28T03:58:28.817Z",
+  "syncedAt": "2026-12-28T21:50:53.634Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai.pydantic.dev/llms.txt"
@@ -2818,6 +2818,17 @@
   ],
   "releases": [
     {
+      "id": "release:pydantic/pydantic-ai:v2.85.0",
+      "providerId": "pydantic-ai",
+      "providerName": "PydanticAI",
+      "repo": "pydantic/pydantic-ai",
+      "tag": "v2.85.0",
+      "title": "pydantic-ai v2.85.0 (2026-12-28)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "publishedAt": "2026-12-28T17:07:56Z",
+      "summary": "## What's Changed ### 🚀 Features * [voice-authority] Add a private `excerpt` hook to `render_relabeled_history_as_data` for term-aware cuts by @DouweM in https://github.com/pyd..."
+    },
+    {
       "id": "release:pydantic/pydantic-ai:v2.84.0",
       "providerId": "pydantic-ai",
       "providerName": "PydanticAI",
@@ -2948,17 +2959,6 @@
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0",
       "publishedAt": "2026-11-24T23:22:14Z",
       "summary": "## What's Changed ### 🛡️ Security * [GHSA-wm3r-gc4c-q7qg](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-wm3r-gc4c-q7qg) (medium, CVE-2026-136639): Pydantic A..."
-    },
-    {
-      "id": "release:pydantic/pydantic-ai:v1.107.11",
-      "providerId": "pydantic-ai",
-      "providerName": "PydanticAI",
-      "repo": "pydantic/pydantic-ai",
-      "tag": "v1.107.11",
-      "title": "pydantic-ai v1.107.11 (2026-11-24)",
-      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.11",
-      "publishedAt": "2026-11-24T21:24:35Z",
-      "summary": "## What's Changed ### 🛡️ Security * [GHSA-7xcv-6766-v6v5](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7xcv-6766-v6v5) (medium, CVE-2026-136643): Online eva..."
     },
     {
       "id": "release:pydantic/pydantic-ai:v2.73.0",

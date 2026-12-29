@@ -1,7 +1,7 @@
 {
   "providerId": "mistral",
   "providerName": "Mistral AI",
-  "syncedAt": "2026-12-28T21:50:53.634Z",
+  "syncedAt": "2026-12-29T05:22:18.463Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.mistral.ai/llms.txt"
@@ -518,6 +518,13 @@
       "mdUrl": "https://docs.mistral.ai/api/endpoint/beta/observability/datasets/records.md",
       "section": "API Reference",
       "description": "(beta) Observability API - dataset records."
+    },
+    {
+      "title": "Beta Observability Destinations",
+      "url": "https://docs.mistral.ai/api/endpoint/beta/observability/destinations",
+      "mdUrl": "https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md",
+      "section": "API Reference",
+      "description": "(beta) Observability - Destinations API."
     },
     {
       "title": "Beta Observability Evaluations",
@@ -1190,6 +1197,13 @@
       "mdUrl": "https://docs.mistral.ai/inference/quickstarts/send-your-first-request.md",
       "section": "Models and inference",
       "description": "Install the Mistral SDK and get your first answer from a Mistral model in Python, TypeScript, or curl, in about 5 minutes."
+    },
+    {
+      "title": "Rate limits",
+      "url": "https://docs.mistral.ai/inference/rate-limits",
+      "mdUrl": "https://docs.mistral.ai/inference/rate-limits.md",
+      "section": "Models and inference",
+      "description": "Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days."
     },
     {
       "title": "Regional inference",
@@ -3823,20 +3837,6 @@
       "description": "2026-12-21 · What's new · Major release, Models, API"
     },
     {
-      "title": "DeepSeek V4.1 Flash 1214 available on the Mistral API",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release",
-      "mdUrl": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release.md",
-      "section": "Resources",
-      "description": "2026-12-22 · What's new · Models, API"
-    },
-    {
-      "title": "Vibe and Vibe Studio: one unified platform",
-      "url": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform",
-      "mdUrl": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md",
-      "section": "Resources",
-      "description": "2027-02-02 · What's new · Major release, Studio, Vibe Work, Vibe Code"
-    },
-    {
       "title": "MAI-2026-001: Mistral AI Studio API files input filtering and access restriction",
       "url": "https://docs.mistral.ai/resources/release-notes/mai-2026-001-mistral-ai-studio-api-files-input-filtering",
       "mdUrl": "https://docs.mistral.ai/resources/release-notes/mai-2026-001-mistral-ai-studio-api-files-input-filtering.md",
@@ -4170,7 +4170,7 @@
       "url": "https://docs.mistral.ai/studio/agents/getting-started",
       "mdUrl": "https://docs.mistral.ai/studio/agents/getting-started.md",
       "section": "Studio",
-      "description": "Discover Managed Agents, build and chat with a first agent, deploy it with Studio, and move code from the Agents API."
+      "description": "Discover Managed Agents, build and chat with your first agent, deploy it with Studio, and move code from the Agents API."
     },
     {
       "title": "Deploy your agent",
@@ -4740,11 +4740,11 @@
       "description": "Generate speech from text with a saved voice or a reference audio clip, and follow best practices for prompts and audio formats."
     },
     {
-      "title": "Voices",
+      "title": "Voices (deprecated)",
       "url": "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices",
       "mdUrl": "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices.md",
       "section": "Studio",
-      "description": "Save audio samples as reusable voices, then create, list, get, update, delete, and sample them by voice ID."
+      "description": "Deprecated voice management guide. Use the current Voices guide and GET /v2/audio/voices instead."
     },
     {
       "title": "Migrate from Voxtral 2",

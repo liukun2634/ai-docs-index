@@ -5,7 +5,95 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-28T17:39:14Z</updated>
+  <updated>2026-12-29T05:22:18.463Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md:2026-12-29</id>
+    <title>[Mistral AI · New Doc] Beta Observability Destinations</title>
+    <link href="https://docs.mistral.ai/api/endpoint/beta/observability/destinations" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under API Reference: (beta) Observability - Destinations API. (Raw Markdown: https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/inference/rate-limits.md:2026-12-29</id>
+    <title>[Mistral AI · New Doc] Rate limits</title>
+    <link href="https://docs.mistral.ai/inference/rate-limits" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models and inference: Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days. (Raw Markdown: https://docs.mistral.ai/inference/rate-limits.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:mistral:https://docs.mistral.ai/studio/agents/getting-started.md:2026-12-29</id>
+    <title>[Mistral AI · Updated Doc] Get started</title>
+    <link href="https://docs.mistral.ai/studio/agents/getting-started" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Studio): Discover Managed Agents, build and chat with your first agent, deploy it with Studio, and move code from the Agents API. (Raw Markdown: https://docs.mistral.ai/studio/agents/getting-started.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:mistral:https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices.md:2026-12-29</id>
+    <title>[Mistral AI · Updated Doc] Voices (deprecated)</title>
+    <link href="https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Studio): Deprecated voice management guide. Use the current Voices guide and GET /v2/audio/voices instead. (Raw Markdown: https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:mistral:https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release.md:2026-12-29</id>
+    <title>[Mistral AI · Removed Doc] DeepSeek V4.1 Flash 1214 available on the Mistral API</title>
+    <link href="https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Mistral AI llms.txt (Resources). (Raw Markdown: https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:mistral:https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md:2026-12-29</id>
+    <title>[Mistral AI · Removed Doc] Vibe and Vibe Studio: one unified platform</title>
+    <link href="https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from Mistral AI llms.txt (Resources). (Raw Markdown: https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:openai:https://developers.openai.com/api/docs/guides/reasoning-best-practices.md:2026-12-29</id>
+    <title>[OpenAI · Removed Doc] Reasoning best practices</title>
+    <link href="https://developers.openai.com/api/docs/guides/reasoning-best-practices" rel="alternate" />
+    <updated>2026-12-29T05:22:18.463Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from OpenAI llms.txt (Guides). (Raw Markdown: https://developers.openai.com/api/docs/guides/reasoning-best-practices.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:langchain-ai/langgraph:checkpointpostgres==3.3.1</id>
+    <title>[LangGraph · SDK Release] langgraph langgraph-checkpoint-postgres==3.3.1</title>
+    <link href="https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1" rel="alternate" />
+    <updated>2026-12-29T05:17:54Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>Changes since checkpointpostgres==3.3.0 * release(checkpoint-postgres): 3.3.1 (#10353) * feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351) * release(chec...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:langchain-ai/langgraphjs:@langchain/langgraph-checkpoint-postgres@1.3.0</id>
+    <title>[LangGraph · SDK Release] langgraphjs @langchain/langgraph-checkpoint-postgres@1.3.0</title>
+    <link href="https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-checkpoint-postgres%401.3.0" rel="alternate" />
+    <updated>2026-12-29T05:08:05Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Minor Changes - [#3664](https://github.com/langchain-ai/langgraphjs/pull/3664) [`bb3088d`](https://github.com/langchain-ai/langgraphjs/commit/bb3088dacbed335df43ea14db5fcf74...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.355</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.355</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.355" rel="alternate" />
+    <updated>2026-12-29T02:23:42Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - ...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.22</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.22</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.22" rel="alternate" />
+    <updated>2026-12-29T02:12:22Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - fec9dbf: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [9a541c6] - ...</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.34</id>
     <title>[OpenAI Codex · SDK Release] codex 0.181.0-alpha.34</title>
@@ -69,22 +157,6 @@
     <updated>2026-12-27T17:38:43.540Z</updated>
     <category term="doc_updated" label="Updated Doc" />
     <summary>Updated index metadata (providers): Learn how to use ElevenLabs with AI Gateway and the direct provider.</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.354</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.354</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.354" rel="alternate" />
-    <updated>2026-12-27T00:24:08Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - Updated dependencies [40353e3] - Updated dependencies [a709691] - @ai-sdk/gateway@3.0.259</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@5.0.304</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@5.0.304</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%405.0.304" rel="alternate" />
-    <updated>2026-12-27T00:21:35Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - Updated dependencies [78b94c3] - Updated dependencies [43fef7f] - Updated dependencies [0797bb1] - Updated dependencies [aee54b5] - @ai-sdk/gateway@2.0.195 -...</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:doc_updated:mcp:https://modelcontextprotocol.io/community/charter-template.md:2026-12-26</id>
@@ -413,77 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Admin overview: Which audit log events Workflows records for executions, schedules, workers, and hardened deployments, how to read them, and why one action can record two entries. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/content-marking.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Content marking</title>
-    <link href="https://docs.mistral.ai/admin/monitor-comply/content-marking" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Learn about the Organization content-marking setting, who can change it, and how to enable it for Studio. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/content-marking.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/zero-data-retention.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Zero data retention</title>
-    <link href="https://docs.mistral.ai/admin/monitor-comply/zero-data-retention" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Learn what zero data retention covers, which API endpoints are eligible, and how to request it for your Organization. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/zero-data-retention.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Set up your Organization</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Create your Organization, understand Enterprise Accounts, verify your domain, and choose how members sign in. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/create-organization.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Create your Organization</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization/create-organization" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Create your Mistral Organization and add your first members. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/create-organization.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/enterprise-accounts.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Enterprise Accounts</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization/enterprise-accounts" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Understand how Enterprise Accounts fit above Organizations. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/enterprise-accounts.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/sign-in-method.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Choose a sign-in method</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization/sign-in-method" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Compare email domain authentication and SAML SSO to choose how members join and sign in to your Organization. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/sign-in-method.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/sign-in-method/email-domain-authentication.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Email domain authentication</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization/sign-in-method/email-domain-authentication" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Let users with an email address on a verified domain join your Organization, and enable or disable this setting. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/sign-in-method/email-domain-authentication.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Single sign-on (SSO)</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Configure SAML single sign-on so members of your Organization sign in with your corporate identity provider. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/sign-in-method/saml-sso.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/set-up-organization/verify-domain.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Verify your domain</title>
-    <link href="https://docs.mistral.ai/admin/set-up-organization/verify-domain" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Verify domain ownership with a DNS record. (Raw Markdown: https://docs.mistral.ai/admin/set-up-organization/verify-domain.md)</summary>
   </entry>
 </feed>

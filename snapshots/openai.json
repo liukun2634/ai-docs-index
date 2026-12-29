@@ -1,13 +1,13 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-28T21:50:53.634Z",
+  "syncedAt": "2026-12-29T05:22:18.463Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
     "https://developers.openai.com/api/docs/llms.txt"
   ],
-  "docCount": 303,
+  "docCount": 302,
   "docs": [
     {
       "title": "OpenAI Developers",
@@ -1300,13 +1300,6 @@
       "mdUrl": "https://developers.openai.com/api/docs/guides/realtime.md",
       "section": "Guides",
       "description": "Build a browser voice agent with the Realtime API and Agents SDK."
-    },
-    {
-      "title": "Reasoning best practices",
-      "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
-      "mdUrl": "https://developers.openai.com/api/docs/guides/reasoning-best-practices.md",
-      "section": "Guides",
-      "description": "Explore best practices for using o-series reasoning models, like o1 and o3-mini, vs. GPT models—including use cases, how to choose a model, and prompting guidance."
     },
     {
       "title": "Reasoning models",

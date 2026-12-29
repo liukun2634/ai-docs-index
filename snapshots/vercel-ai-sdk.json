@@ -1,7 +1,7 @@
 {
   "providerId": "vercel-ai-sdk",
   "providerName": "Vercel AI SDK",
-  "syncedAt": "2026-12-28T21:50:53.634Z",
+  "syncedAt": "2026-12-29T05:22:18.463Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai-sdk.dev/llms.txt"
@@ -3343,169 +3343,169 @@
   ],
   "releases": [
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@3.0.354",
+      "id": "release:vercel/ai:@ai-sdk/vue@3.0.355",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@3.0.354",
-      "title": "ai @ai-sdk/vue@3.0.354",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.354",
-      "publishedAt": "2026-12-27T00:24:35Z",
-      "summary": "### Patch Changes - ai@6.0.354"
+      "tag": "@ai-sdk/vue@3.0.355",
+      "title": "ai @ai-sdk/vue@3.0.355",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.355",
+      "publishedAt": "2026-12-29T02:24:06Z",
+      "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
     },
     {
-      "id": "release:vercel/ai:ai@6.0.354",
+      "id": "release:vercel/ai:@ai-sdk/svelte@4.0.355",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@6.0.354",
-      "title": "ai ai@6.0.354",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.354",
-      "publishedAt": "2026-12-27T00:24:08Z",
-      "summary": "### Patch Changes - Updated dependencies [40353e3] - Updated dependencies [a709691] - @ai-sdk/gateway@3.0.259"
+      "tag": "@ai-sdk/svelte@4.0.355",
+      "title": "ai @ai-sdk/svelte@4.0.355",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/svelte%404.0.355",
+      "publishedAt": "2026-12-29T02:24:03Z",
+      "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/zai@1.0.15",
+      "id": "release:vercel/ai:@ai-sdk/rsc@2.0.355",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/zai@1.0.15",
-      "title": "ai @ai-sdk/zai@1.0.15",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%401.0.15",
-      "publishedAt": "2026-12-27T00:23:59Z",
-      "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
+      "tag": "@ai-sdk/rsc@2.0.355",
+      "title": "ai @ai-sdk/rsc@2.0.355",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/rsc%402.0.355",
+      "publishedAt": "2026-12-29T02:24:00Z",
+      "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/xai@2.0.107",
+      "id": "release:vercel/ai:ai@6.0.355",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/xai@2.0.107",
-      "title": "ai @ai-sdk/xai@2.0.107",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%402.0.107",
-      "publishedAt": "2026-12-27T00:23:56Z",
-      "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
+      "tag": "ai@6.0.355",
+      "title": "ai ai@6.0.355",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.355",
+      "publishedAt": "2026-12-29T02:23:42Z",
+      "summary": "### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - ..."
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/valibot@1.0.49",
+      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.228",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/valibot@1.0.49",
-      "title": "ai @ai-sdk/valibot@1.0.49",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/valibot%401.0.49",
-      "publishedAt": "2026-12-27T00:23:53Z",
-      "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49"
+      "tag": "@ai-sdk/workflow-harness@1.0.228",
+      "title": "ai @ai-sdk/workflow-harness@1.0.228",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.228",
+      "publishedAt": "2026-12-29T02:13:58Z",
+      "summary": "### Patch Changes - Updated dependencies [7309a12] - Updated dependencies [8dad01b] - @ai-sdk/harness@2.0.16"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@2.0.304",
+      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.144",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@2.0.304",
-      "title": "ai @ai-sdk/vue@2.0.304",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%402.0.304",
-      "publishedAt": "2026-12-27T00:23:50Z",
-      "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - ai@5.0.304"
+      "tag": "@ai-sdk/workflow@2.0.144",
+      "title": "ai @ai-sdk/workflow@2.0.144",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.144",
+      "publishedAt": "2026-12-29T02:13:55Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vercel@1.0.67",
+      "id": "release:vercel/ai:@ai-sdk/vue@4.0.212",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vercel@1.0.67",
-      "title": "ai @ai-sdk/vercel@1.0.67",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vercel%401.0.67",
-      "publishedAt": "2026-12-27T00:23:47Z",
-      "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
+      "tag": "@ai-sdk/vue@4.0.212",
+      "title": "ai @ai-sdk/vue@4.0.212",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.212",
+      "publishedAt": "2026-12-29T02:13:52Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:ai@5.0.304",
+      "id": "release:vercel/ai:@ai-sdk/tui@1.0.213",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@5.0.304",
-      "title": "ai ai@5.0.304",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.304",
-      "publishedAt": "2026-12-27T00:21:35Z",
-      "summary": "### Patch Changes - Updated dependencies [78b94c3] - Updated dependencies [43fef7f] - Updated dependencies [0797bb1] - Updated dependencies [aee54b5] - @ai-sdk/gateway@2.0.195 -..."
+      "tag": "@ai-sdk/tui@1.0.213",
+      "title": "ai @ai-sdk/tui@1.0.213",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.213",
+      "publishedAt": "2026-12-29T02:13:49Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.227",
+      "id": "release:vercel/ai:@ai-sdk/tool-web-fetch@2.0.22",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow-harness@1.0.227",
-      "title": "ai @ai-sdk/workflow-harness@1.0.227",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.227",
-      "publishedAt": "2026-12-27T00:18:56Z",
-      "summary": "### Patch Changes - Updated dependencies [b8fbc9d] - @ai-sdk/harness@2.0.15"
+      "tag": "@ai-sdk/tool-web-fetch@2.0.22",
+      "title": "ai @ai-sdk/tool-web-fetch@2.0.22",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tool-web-fetch%402.0.22",
+      "publishedAt": "2026-12-29T02:13:46Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/workflow@2.0.143",
+      "id": "release:vercel/ai:@ai-sdk/tool-bash@2.0.22",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/workflow@2.0.143",
-      "title": "ai @ai-sdk/workflow@2.0.143",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.143",
-      "publishedAt": "2026-12-27T00:18:53Z",
-      "summary": "### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21"
+      "tag": "@ai-sdk/tool-bash@2.0.22",
+      "title": "ai @ai-sdk/tool-bash@2.0.22",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tool-bash%402.0.22",
+      "publishedAt": "2026-12-29T02:13:43Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/vue@4.0.211",
+      "id": "release:vercel/ai:@ai-sdk/svelte@5.0.212",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@4.0.211",
-      "title": "ai @ai-sdk/vue@4.0.211",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.211",
-      "publishedAt": "2026-12-27T00:18:50Z",
-      "summary": "### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21"
+      "tag": "@ai-sdk/svelte@5.0.212",
+      "title": "ai @ai-sdk/svelte@5.0.212",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/svelte%405.0.212",
+      "publishedAt": "2026-12-29T02:13:40Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/tui@1.0.212",
+      "id": "release:vercel/ai:@ai-sdk/sandbox-vercel@1.0.228",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/tui@1.0.212",
-      "title": "ai @ai-sdk/tui@1.0.212",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.212",
-      "publishedAt": "2026-12-27T00:18:47Z",
-      "summary": "### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21"
+      "tag": "@ai-sdk/sandbox-vercel@1.0.228",
+      "title": "ai @ai-sdk/sandbox-vercel@1.0.228",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/sandbox-vercel%401.0.228",
+      "publishedAt": "2026-12-29T02:13:37Z",
+      "summary": "### Patch Changes - Updated dependencies [7309a12] - Updated dependencies [8dad01b] - @ai-sdk/harness@2.0.16"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/tool-web-fetch@2.0.21",
+      "id": "release:vercel/ai:@ai-sdk/sandbox-just-bash@1.0.228",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/tool-web-fetch@2.0.21",
-      "title": "ai @ai-sdk/tool-web-fetch@2.0.21",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tool-web-fetch%402.0.21",
-      "publishedAt": "2026-12-27T00:18:44Z",
-      "summary": "### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21"
+      "tag": "@ai-sdk/sandbox-just-bash@1.0.228",
+      "title": "ai @ai-sdk/sandbox-just-bash@1.0.228",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/sandbox-just-bash%401.0.228",
+      "publishedAt": "2026-12-29T02:13:34Z",
+      "summary": "### Patch Changes - Updated dependencies [7309a12] - Updated dependencies [8dad01b] - @ai-sdk/harness@2.0.16"
     },
     {
-      "id": "release:vercel/ai:@ai-sdk/tool-bash@2.0.21",
+      "id": "release:vercel/ai:@ai-sdk/rsc@3.0.213",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/tool-bash@2.0.21",
-      "title": "ai @ai-sdk/tool-bash@2.0.21",
-      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tool-bash%402.0.21",
-      "publishedAt": "2026-12-27T00:18:41Z",
-      "summary": "### Patch Changes - Updated dependencies [5c62c90] - ai@7.1.21"
+      "tag": "@ai-sdk/rsc@3.0.213",
+      "title": "ai @ai-sdk/rsc@3.0.213",
+      "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/rsc%403.0.213",
+      "publishedAt": "2026-12-29T02:13:31Z",
+      "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
     },
     {
-      "id": "release:vercel/ai:ai@7.1.21",
+      "id": "release:vercel/ai:ai@7.1.22",
       "providerId": "vercel-ai-sdk",
       "providerName": "Vercel AI SDK",
       "repo": "vercel/ai",
-      "tag": "ai@7.1.21",
-      "title": "ai ai@7.1.21",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.21",
-      "publishedAt": "2026-12-27T00:16:50Z",
-      "summary": "### Patch Changes - 5c62c90: fix(ai): keep raw input on new dynamic tool parts so input streaming can resume, and share static and dynamic tool part updates to reduce bundle siz..."
+      "tag": "ai@7.1.22",
+      "title": "ai ai@7.1.22",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.22",
+      "publishedAt": "2026-12-29T02:12:22Z",
+      "summary": "### Patch Changes - fec9dbf: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [9a541c6] - ..."
     }
   ]
 }

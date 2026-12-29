@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-28T21:50:53.634Z",
+  "generatedAt": "2026-12-29T05:22:18.463Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,14 +11,14 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6249,
+    "totalIndexedDocs": 6248,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 62,
+    "releases7d": 64,
     "releases30d": 208
   },
   "capabilityColumns": [
@@ -207,8 +207,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
-      "indexedDocCount": 303,
+      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "indexedDocCount": 302,
       "docs": [
         {
           "title": "OpenAI Developers",
@@ -1503,13 +1503,6 @@
           "description": "Build a browser voice agent with the Realtime API and Agents SDK."
         },
         {
-          "title": "Reasoning best practices",
-          "url": "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
-          "mdUrl": "https://developers.openai.com/api/docs/guides/reasoning-best-practices.md",
-          "section": "Guides",
-          "description": "Explore best practices for using o-series reasoning models, like o1 and o3-mini, vs. GPT models—including use cases, how to choose a model, and prompting guidance."
-        },
-        {
           "title": "Reasoning models",
           "url": "https://developers.openai.com/api/docs/guides/reasoning",
           "mdUrl": "https://developers.openai.com/api/docs/guides/reasoning.md",
@@ -2519,7 +2512,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11251,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14762,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14871,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15060,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19094,7 +19087,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 1004,
       "docs": [
         {
@@ -19607,6 +19600,13 @@
           "mdUrl": "https://docs.mistral.ai/api/endpoint/beta/observability/datasets/records.md",
           "section": "API Reference",
           "description": "(beta) Observability API - dataset records."
+        },
+        {
+          "title": "Beta Observability Destinations",
+          "url": "https://docs.mistral.ai/api/endpoint/beta/observability/destinations",
+          "mdUrl": "https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md",
+          "section": "API Reference",
+          "description": "(beta) Observability - Destinations API."
         },
         {
           "title": "Beta Observability Evaluations",
@@ -20279,6 +20279,13 @@
           "mdUrl": "https://docs.mistral.ai/inference/quickstarts/send-your-first-request.md",
           "section": "Models and inference",
           "description": "Install the Mistral SDK and get your first answer from a Mistral model in Python, TypeScript, or curl, in about 5 minutes."
+        },
+        {
+          "title": "Rate limits",
+          "url": "https://docs.mistral.ai/inference/rate-limits",
+          "mdUrl": "https://docs.mistral.ai/inference/rate-limits.md",
+          "section": "Models and inference",
+          "description": "Rate limits cap the tokens per minute and requests per second your Organization can send to each model. Your limits depend on your rate limit group, which is set automatically from your spend over the last 30 days."
         },
         {
           "title": "Regional inference",
@@ -22912,20 +22919,6 @@
           "description": "2026-12-21 · What's new · Major release, Models, API"
         },
         {
-          "title": "DeepSeek V4.1 Flash 1214 available on the Mistral API",
-          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release",
-          "mdUrl": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release.md",
-          "section": "Resources",
-          "description": "2026-12-22 · What's new · Models, API"
-        },
-        {
-          "title": "Vibe and Vibe Studio: one unified platform",
-          "url": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform",
-          "mdUrl": "https://docs.mistral.ai/resources/release-notes/2027-02-02-vibe-and-vibe-studio-unified-platform.md",
-          "section": "Resources",
-          "description": "2027-02-02 · What's new · Major release, Studio, Vibe Work, Vibe Code"
-        },
-        {
           "title": "MAI-2026-001: Mistral AI Studio API files input filtering and access restriction",
           "url": "https://docs.mistral.ai/resources/release-notes/mai-2026-001-mistral-ai-studio-api-files-input-filtering",
           "mdUrl": "https://docs.mistral.ai/resources/release-notes/mai-2026-001-mistral-ai-studio-api-files-input-filtering.md",
@@ -23259,7 +23252,7 @@
           "url": "https://docs.mistral.ai/studio/agents/getting-started",
           "mdUrl": "https://docs.mistral.ai/studio/agents/getting-started.md",
           "section": "Studio",
-          "description": "Discover Managed Agents, build and chat with a first agent, deploy it with Studio, and move code from the Agents API."
+          "description": "Discover Managed Agents, build and chat with your first agent, deploy it with Studio, and move code from the Agents API."
         },
         {
           "title": "Deploy your agent",
@@ -23829,11 +23822,11 @@
           "description": "Generate speech from text with a saved voice or a reference audio clip, and follow best practices for prompts and audio formats."
         },
         {
-          "title": "Voices",
+          "title": "Voices (deprecated)",
           "url": "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices",
           "mdUrl": "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/voices.md",
           "section": "Studio",
-          "description": "Save audio samples as reusable voices, then create, list, get, update, delete, and sample them by voice ID."
+          "description": "Deprecated voice management guide. Use the current Voices guide and GET /v2/audio/voices instead."
         },
         {
           "title": "Migrate from Voxtral 2",
@@ -26148,7 +26141,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28718,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30660,7 +30653,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32414,7 +32407,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36521,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36558,8 +36551,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@6.0.354",
-          "latestReleaseAt": "2026-12-27T00:24:08Z"
+          "latestVersion": "ai@6.0.355",
+          "latestReleaseAt": "2026-12-29T02:23:42Z"
         }
       ],
       "deprecatedTraps": [
@@ -36639,7 +36632,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -39977,70 +39970,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@3.0.354",
+          "id": "release:vercel/ai:@ai-sdk/vue@3.0.355",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@3.0.354",
-          "title": "ai @ai-sdk/vue@3.0.354",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.354",
-          "publishedAt": "2026-12-27T00:24:35Z",
-          "summary": "### Patch Changes - ai@6.0.354"
+          "tag": "@ai-sdk/vue@3.0.355",
+          "title": "ai @ai-sdk/vue@3.0.355",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.355",
+          "publishedAt": "2026-12-29T02:24:06Z",
+          "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
         },
         {
-          "id": "release:vercel/ai:ai@6.0.354",
+          "id": "release:vercel/ai:@ai-sdk/svelte@4.0.355",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "ai@6.0.354",
-          "title": "ai ai@6.0.354",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.354",
-          "publishedAt": "2026-12-27T00:24:08Z",
-          "summary": "### Patch Changes - Updated dependencies [40353e3] - Updated dependencies [a709691] - @ai-sdk/gateway@3.0.259"
+          "tag": "@ai-sdk/svelte@4.0.355",
+          "title": "ai @ai-sdk/svelte@4.0.355",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/svelte%404.0.355",
+          "publishedAt": "2026-12-29T02:24:03Z",
+          "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/zai@1.0.15",
+          "id": "release:vercel/ai:@ai-sdk/rsc@2.0.355",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/zai@1.0.15",
-          "title": "ai @ai-sdk/zai@1.0.15",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%401.0.15",
-          "publishedAt": "2026-12-27T00:23:59Z",
-          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
+          "tag": "@ai-sdk/rsc@2.0.355",
+          "title": "ai @ai-sdk/rsc@2.0.355",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/rsc%402.0.355",
+          "publishedAt": "2026-12-29T02:24:00Z",
+          "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/xai@2.0.107",
+          "id": "release:vercel/ai:ai@6.0.355",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/xai@2.0.107",
-          "title": "ai @ai-sdk/xai@2.0.107",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%402.0.107",
-          "publishedAt": "2026-12-27T00:23:56Z",
-          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - @ai-sdk/openai-compatible@1.0.66"
+          "tag": "ai@6.0.355",
+          "title": "ai ai@6.0.355",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.355",
+          "publishedAt": "2026-12-29T02:23:42Z",
+          "summary": "### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - ..."
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/valibot@1.0.49",
+          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.228",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/valibot@1.0.49",
-          "title": "ai @ai-sdk/valibot@1.0.49",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/valibot%401.0.49",
-          "publishedAt": "2026-12-27T00:23:53Z",
-          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49"
+          "tag": "@ai-sdk/workflow-harness@1.0.228",
+          "title": "ai @ai-sdk/workflow-harness@1.0.228",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.228",
+          "publishedAt": "2026-12-29T02:13:58Z",
+          "summary": "### Patch Changes - Updated dependencies [7309a12] - Updated dependencies [8dad01b] - @ai-sdk/harness@2.0.16"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@2.0.304",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.144",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@2.0.304",
-          "title": "ai @ai-sdk/vue@2.0.304",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%402.0.304",
-          "publishedAt": "2026-12-27T00:23:50Z",
-          "summary": "### Patch Changes - Updated dependencies [0797bb1] - @ai-sdk/provider-utils@3.0.49 - ai@5.0.304"
+          "tag": "@ai-sdk/workflow@2.0.144",
+          "title": "ai @ai-sdk/workflow@2.0.144",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.144",
+          "publishedAt": "2026-12-29T02:13:55Z",
+          "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
         }
       ]
     },
@@ -40168,7 +40161,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40432,6 +40425,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:langchain-ai/langgraph:checkpointpostgres==3.3.1",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraph",
+          "tag": "checkpointpostgres==3.3.1",
+          "title": "langgraph langgraph-checkpoint-postgres==3.3.1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+          "publishedAt": "2026-12-29T05:17:54Z",
+          "summary": "Changes since checkpointpostgres==3.3.0 * release(checkpoint-postgres): 3.3.1 (#10353) * feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351) * release(chec..."
+        },
+        {
+          "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-checkpoint-postgres@1.3.0",
+          "providerId": "langgraph",
+          "providerName": "LangGraph",
+          "repo": "langchain-ai/langgraphjs",
+          "tag": "@langchain/langgraph-checkpoint-postgres@1.3.0",
+          "title": "langgraphjs @langchain/langgraph-checkpoint-postgres@1.3.0",
+          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-checkpoint-postgres%401.3.0",
+          "publishedAt": "2026-12-29T05:08:05Z",
+          "summary": "### Minor Changes - [#3664](https://github.com/langchain-ai/langgraphjs/pull/3664) [`bb3088d`](https://github.com/langchain-ai/langgraphjs/commit/bb3088dacbed335df43ea14db5fcf74..."
+        },
+        {
           "id": "release:langchain-ai/langgraph:1.3.6",
           "providerId": "langgraph",
           "providerName": "LangGraph",
@@ -40474,28 +40489,6 @@
           "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-api%401.10.3",
           "publishedAt": "2026-12-22T15:17:51Z",
           "summary": "### Patch Changes - [#3625](https://github.com/langchain-ai/langgraphjs/pull/3625) [`78c4244`](https://github.com/langchain-ai/langgraphjs/commit/78c4244e0bdfcaf2053f3a1247c62a0..."
-        },
-        {
-          "id": "release:langchain-ai/langgraphjs:@langchain/langgraph-ui@1.10.3",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraphjs",
-          "tag": "@langchain/langgraph-ui@1.10.3",
-          "title": "langgraphjs @langchain/langgraph-ui@1.10.3",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph-ui%401.10.3",
-          "publishedAt": "2026-12-22T15:17:48Z",
-          "summary": "No changes in this release."
-        },
-        {
-          "id": "release:langchain-ai/langgraphjs:@langchain/langgraph@1.8.2",
-          "providerId": "langgraph",
-          "providerName": "LangGraph",
-          "repo": "langchain-ai/langgraphjs",
-          "tag": "@langchain/langgraph@1.8.2",
-          "title": "langgraphjs @langchain/langgraph@1.8.2",
-          "url": "https://github.com/langchain-ai/langgraphjs/releases/tag/%40langchain/langgraph%401.8.2",
-          "publishedAt": "2026-12-22T15:17:46Z",
-          "summary": "### Patch Changes - [#3624](https://github.com/langchain-ai/langgraphjs/pull/3624) [`9ff353a`](https://github.com/langchain-ai/langgraphjs/commit/9ff353a70d87221e06647253495a50a..."
         }
       ]
     },
@@ -40609,7 +40602,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43592,7 +43585,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-28T21:50:53.634Z",
+      "syncedAt": "2026-12-29T05:22:18.463Z",
       "indexedDocCount": 148,
       "docs": [
         {

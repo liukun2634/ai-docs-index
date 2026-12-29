@@ -1,5 +1,18 @@
 [
   {
+    "id": "doc_added:mistral:https://docs.mistral.ai/inference/reserved-throughput.md:2026-12-29",
+    "kind": "doc_added",
+    "providerId": "mistral",
+    "providerName": "Mistral AI",
+    "providerCategory": "model_lab",
+    "title": "Reserved Throughput",
+    "summary": "New official doc indexed under Models and inference: Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority.",
+    "url": "https://docs.mistral.ai/inference/reserved-throughput",
+    "mdUrl": "https://docs.mistral.ai/inference/reserved-throughput.md",
+    "section": "Models and inference",
+    "timestamp": "2026-12-29T19:26:38.865Z"
+  },
+  {
     "id": "doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md:2026-12-29",
     "kind": "doc_added",
     "providerId": "mistral",
@@ -3883,19 +3896,6 @@
     "summary": "New official doc added to Mistral AI (Resources).",
     "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-food_diet_companion",
     "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-food_diet_companion.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-github_agent.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Github Automation with Mistral AI Agents",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-github_agent",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-github_agent.md",
     "section": "Resources",
     "timestamp": "2026-12-23T18:27:34.164Z"
   }

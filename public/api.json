@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T05:22:18.463Z",
+  "generatedAt": "2026-12-29T19:26:38.865Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,14 +11,14 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6248,
+    "totalIndexedDocs": 6249,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 64,
+    "releases7d": 43,
     "releases30d": 208
   },
   "capabilityColumns": [
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 302,
       "docs": [
         {
@@ -2512,7 +2512,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11251,7 +11251,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14762,7 +14762,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14871,7 +14871,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15060,7 +15060,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19087,8 +19087,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
-      "indexedDocCount": 1004,
+      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "indexedDocCount": 1005,
       "docs": [
         {
           "title": "Admin overview",
@@ -20293,6 +20293,13 @@
           "mdUrl": "https://docs.mistral.ai/inference/regional-inference.md",
           "section": "Models and inference",
           "description": "Process inference requests in the European Union or the United States through regional endpoints, configured with the SDK or curl."
+        },
+        {
+          "title": "Reserved Throughput",
+          "url": "https://docs.mistral.ai/inference/reserved-throughput",
+          "mdUrl": "https://docs.mistral.ai/inference/reserved-throughput.md",
+          "section": "Models and inference",
+          "description": "Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority."
         },
         {
           "title": "Sampling",
@@ -26141,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28718,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30653,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32407,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36521,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36632,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40161,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40602,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43585,7 +43592,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T05:22:18.463Z",
+      "syncedAt": "2026-12-29T19:26:38.865Z",
       "indexedDocCount": 148,
       "docs": [
         {

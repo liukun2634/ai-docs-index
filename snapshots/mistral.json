@@ -1,12 +1,12 @@
 {
   "providerId": "mistral",
   "providerName": "Mistral AI",
-  "syncedAt": "2026-12-29T05:22:18.463Z",
+  "syncedAt": "2026-12-29T19:26:38.865Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.mistral.ai/llms.txt"
   ],
-  "docCount": 1004,
+  "docCount": 1005,
   "docs": [
     {
       "title": "Admin overview",
@@ -1211,6 +1211,13 @@
       "mdUrl": "https://docs.mistral.ai/inference/regional-inference.md",
       "section": "Models and inference",
       "description": "Process inference requests in the European Union or the United States through regional endpoints, configured with the SDK or curl."
+    },
+    {
+      "title": "Reserved Throughput",
+      "url": "https://docs.mistral.ai/inference/reserved-throughput",
+      "mdUrl": "https://docs.mistral.ai/inference/reserved-throughput.md",
+      "section": "Models and inference",
+      "description": "Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority."
     },
     {
       "title": "Sampling",

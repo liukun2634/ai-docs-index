@@ -5,7 +5,15 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-29T05:22:18.463Z</updated>
+  <updated>2026-12-29T19:26:38.865Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/inference/reserved-throughput.md:2026-12-29</id>
+    <title>[Mistral AI · New Doc] Reserved Throughput</title>
+    <link href="https://docs.mistral.ai/inference/reserved-throughput" rel="alternate" />
+    <updated>2026-12-29T19:26:38.865Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Models and inference: Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority. (Raw Markdown: https://docs.mistral.ai/inference/reserved-throughput.md)</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md:2026-12-29</id>
     <title>[Mistral AI · New Doc] Beta Observability Destinations</title>
@@ -477,13 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Admin overview: Audit log response fields, filters, actor types, target types, and event types. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs/reference.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Workflows audit logs</title>
-    <link href="https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Which audit log events Workflows records for executions, schedules, workers, and hardened deployments, how to read them, and why one action can record two entries. (Raw Markdown: https://docs.mistral.ai/admin/monitor-comply/audit-logs/workflows.md)</summary>
   </entry>
 </feed>

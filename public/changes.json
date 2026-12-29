@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T05:22:18.463Z",
+  "generatedAt": "2026-12-29T19:26:38.865Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 64,
+    "releases7d": 43,
     "releases30d": 208,
-    "totalEvents7d": 364,
+    "totalEvents7d": 343,
     "totalEvents30d": 508
   },
   "velocityByProvider": [
@@ -14,14 +14,14 @@
       "providerId": "mistral",
       "providerName": "Mistral AI",
       "category": "model_lab",
-      "indexedDocs": 1004,
+      "indexedDocs": 1005,
       "docChanges7d": 294,
       "docChanges30d": 294,
-      "releases7d": 3,
+      "releases7d": 0,
       "releases30d": 9,
-      "total7d": 297,
+      "total7d": 294,
       "total30d": 303,
-      "latestActivityAt": "2026-12-29T05:22:18.463Z"
+      "latestActivityAt": "2026-12-29T19:26:38.865Z"
     },
     {
       "providerId": "openai",
@@ -43,9 +43,9 @@
       "indexedDocs": 43,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 8,
+      "releases7d": 2,
       "releases30d": 30,
-      "total7d": 8,
+      "total7d": 2,
       "total30d": 30,
       "latestActivityAt": "2026-12-29T05:17:54.000Z"
     },
@@ -56,9 +56,9 @@
       "indexedDocs": 1352,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 5,
+      "releases7d": 0,
       "releases30d": 26,
-      "total7d": 5,
+      "total7d": 0,
       "total30d": 26,
       "latestActivityAt": "2026-12-22T18:33:13.000Z"
     },
@@ -95,9 +95,9 @@
       "indexedDocs": 249,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 4,
+      "releases7d": 2,
       "releases30d": 15,
-      "total7d": 4,
+      "total7d": 2,
       "total30d": 15,
       "latestActivityAt": "2026-12-24T03:55:01.000Z"
     },
@@ -121,9 +121,9 @@
       "indexedDocs": 148,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 4,
+      "releases7d": 0,
       "releases30d": 15,
-      "total7d": 4,
+      "total7d": 0,
       "total30d": 15,
       "latestActivityAt": "2026-12-22T17:05:15.000Z"
     },
@@ -160,9 +160,9 @@
       "indexedDocs": 564,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 1,
+      "releases7d": 0,
       "releases30d": 2,
-      "total7d": 1,
+      "total7d": 0,
       "total30d": 2,
       "latestActivityAt": "2026-12-22T14:34:40.000Z"
     },
@@ -220,6 +220,19 @@
     }
   ],
   "events": [
+    {
+      "id": "doc_added:mistral:https://docs.mistral.ai/inference/reserved-throughput.md:2026-12-29",
+      "kind": "doc_added",
+      "providerId": "mistral",
+      "providerName": "Mistral AI",
+      "providerCategory": "model_lab",
+      "title": "Reserved Throughput",
+      "summary": "New official doc indexed under Models and inference: Reserved Throughput holds serverless inference capacity exclusively for your Organization at the highest traffic priority.",
+      "url": "https://docs.mistral.ai/inference/reserved-throughput",
+      "mdUrl": "https://docs.mistral.ai/inference/reserved-throughput.md",
+      "section": "Models and inference",
+      "timestamp": "2026-12-29T19:26:38.865Z"
+    },
     {
       "id": "doc_added:mistral:https://docs.mistral.ai/api/endpoint/beta/observability/destinations.md:2026-12-29",
       "kind": "doc_added",
@@ -2299,19 +2312,6 @@
       "summary": "New official doc indexed under Models and inference: Use reasoning models, set reasoning_effort, and handle thinking chunks in responses, streaming, and multi-turn conversations.",
       "url": "https://docs.mistral.ai/inference/conversations/reasoning",
       "mdUrl": "https://docs.mistral.ai/inference/conversations/reasoning.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/conversations/responses.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Responses API",
-      "summary": "New official doc indexed under Models and inference: Generate text from text, image, and file inputs, stream responses, and call functions with the stateless Responses API.",
-      "url": "https://docs.mistral.ai/inference/conversations/responses",
-      "mdUrl": "https://docs.mistral.ai/inference/conversations/responses.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

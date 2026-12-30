@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T19:26:38.865Z",
+  "generatedAt": "2026-12-30T04:16:40.490Z",
   "windowSummary": {
     "docChanges7d": 300,
     "docChanges30d": 300,
-    "releases7d": 43,
+    "releases7d": 35,
     "releases30d": 208,
-    "totalEvents7d": 343,
+    "totalEvents7d": 335,
     "totalEvents30d": 508
   },
   "velocityByProvider": [
@@ -30,9 +30,9 @@
       "indexedDocs": 302,
       "docChanges7d": 1,
       "docChanges30d": 1,
-      "releases7d": 7,
+      "releases7d": 1,
       "releases30d": 41,
-      "total7d": 8,
+      "total7d": 2,
       "total30d": 42,
       "latestActivityAt": "2026-12-29T05:22:18.463Z"
     },
@@ -86,7 +86,7 @@
       "releases30d": 15,
       "total7d": 18,
       "total30d": 18,
-      "latestActivityAt": "2026-12-29T02:24:06.000Z"
+      "latestActivityAt": "2026-12-29T23:53:59.000Z"
     },
     {
       "providerId": "claude-code",
@@ -95,9 +95,9 @@
       "indexedDocs": 249,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 2,
+      "releases7d": 1,
       "releases30d": 15,
-      "total7d": 2,
+      "total7d": 1,
       "total30d": 15,
       "latestActivityAt": "2026-12-24T03:55:01.000Z"
     },
@@ -147,9 +147,9 @@
       "indexedDocs": 418,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 2,
+      "releases7d": 1,
       "releases30d": 9,
-      "total7d": 2,
+      "total7d": 1,
       "total30d": 9,
       "latestActivityAt": "2026-12-28T17:07:56.000Z"
     },
@@ -220,6 +220,34 @@
     }
   ],
   "events": [
+    {
+      "id": "release:vercel/ai:ai@6.0.356",
+      "kind": "sdk_release",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "ai ai@6.0.356",
+      "summary": "### Patch Changes - Updated dependencies [47f9262] - @ai-sdk/gateway@3.0.261",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.356",
+      "mdUrl": null,
+      "repo": "vercel/ai",
+      "tag": "ai@6.0.356",
+      "timestamp": "2026-12-29T23:53:29Z"
+    },
+    {
+      "id": "release:vercel/ai:ai@7.1.23",
+      "kind": "sdk_release",
+      "providerId": "vercel-ai-sdk",
+      "providerName": "Vercel AI SDK",
+      "providerCategory": "framework",
+      "title": "ai ai@7.1.23",
+      "summary": "### Patch Changes - Updated dependencies [b522f28] - @ai-sdk/gateway@4.0.183",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.23",
+      "mdUrl": null,
+      "repo": "vercel/ai",
+      "tag": "ai@7.1.23",
+      "timestamp": "2026-12-29T23:45:13Z"
+    },
     {
       "id": "doc_added:mistral:https://docs.mistral.ai/inference/reserved-throughput.md:2026-12-29",
       "kind": "doc_added",
@@ -351,34 +379,6 @@
       "repo": "langchain-ai/langgraphjs",
       "tag": "@langchain/langgraph-checkpoint-postgres@1.3.0",
       "timestamp": "2026-12-29T05:08:05Z"
-    },
-    {
-      "id": "release:vercel/ai:ai@6.0.355",
-      "kind": "sdk_release",
-      "providerId": "vercel-ai-sdk",
-      "providerName": "Vercel AI SDK",
-      "providerCategory": "framework",
-      "title": "ai ai@6.0.355",
-      "summary": "### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - ...",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.355",
-      "mdUrl": null,
-      "repo": "vercel/ai",
-      "tag": "ai@6.0.355",
-      "timestamp": "2026-12-29T02:23:42Z"
-    },
-    {
-      "id": "release:vercel/ai:ai@7.1.22",
-      "kind": "sdk_release",
-      "providerId": "vercel-ai-sdk",
-      "providerName": "Vercel AI SDK",
-      "providerCategory": "framework",
-      "title": "ai ai@7.1.22",
-      "summary": "### Patch Changes - fec9dbf: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [9a541c6] - ...",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.22",
-      "mdUrl": null,
-      "repo": "vercel/ai",
-      "tag": "ai@7.1.22",
-      "timestamp": "2026-12-29T02:12:22Z"
     },
     {
       "id": "release:openai/codex:rust-v0.181.0-alpha.34",

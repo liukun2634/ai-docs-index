@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-29T19:26:38.865Z",
+  "generatedAt": "2026-12-30T04:16:40.490Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -18,7 +18,7 @@
     "totalDeprecatedTraps": 28,
     "changes7d": 300,
     "changes30d": 300,
-    "releases7d": 43,
+    "releases7d": 35,
     "releases30d": 208
   },
   "capabilityColumns": [
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 302,
       "docs": [
         {
@@ -2512,7 +2512,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11251,7 +11251,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14762,7 +14762,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14871,7 +14871,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15060,7 +15060,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19087,7 +19087,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 1005,
       "docs": [
         {
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30660,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32414,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36558,8 +36558,8 @@
           "releaseTagPrefix": "ai@",
           "docsUrl": "https://ai-sdk.dev/docs/introduction",
           "preferredApi": "generateText / streamText / ToolLoopAgent",
-          "latestVersion": "ai@6.0.355",
-          "latestReleaseAt": "2026-12-29T02:23:42Z"
+          "latestVersion": "ai@6.0.356",
+          "latestReleaseAt": "2026-12-29T23:53:29Z"
         }
       ],
       "deprecatedTraps": [
@@ -36639,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -39977,70 +39977,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:vercel/ai:@ai-sdk/vue@3.0.355",
+          "id": "release:vercel/ai:@ai-sdk/vue@3.0.356",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/vue@3.0.355",
-          "title": "ai @ai-sdk/vue@3.0.355",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.355",
-          "publishedAt": "2026-12-29T02:24:06Z",
-          "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
+          "tag": "@ai-sdk/vue@3.0.356",
+          "title": "ai @ai-sdk/vue@3.0.356",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.356",
+          "publishedAt": "2026-12-29T23:53:59Z",
+          "summary": "### Patch Changes - ai@6.0.356"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/svelte@4.0.355",
+          "id": "release:vercel/ai:ai@6.0.356",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/svelte@4.0.355",
-          "title": "ai @ai-sdk/svelte@4.0.355",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/svelte%404.0.355",
-          "publishedAt": "2026-12-29T02:24:03Z",
-          "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
+          "tag": "ai@6.0.356",
+          "title": "ai ai@6.0.356",
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.356",
+          "publishedAt": "2026-12-29T23:53:29Z",
+          "summary": "### Patch Changes - Updated dependencies [47f9262] - @ai-sdk/gateway@3.0.261"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/rsc@2.0.355",
+          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.229",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/rsc@2.0.355",
-          "title": "ai @ai-sdk/rsc@2.0.355",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/rsc%402.0.355",
-          "publishedAt": "2026-12-29T02:24:00Z",
-          "summary": "### Patch Changes - Updated dependencies [73e67bb] - ai@6.0.355"
+          "tag": "@ai-sdk/workflow-harness@1.0.229",
+          "title": "ai @ai-sdk/workflow-harness@1.0.229",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.229",
+          "publishedAt": "2026-12-29T23:46:55Z",
+          "summary": "### Patch Changes - Updated dependencies [6e0b97f] - @ai-sdk/harness@2.0.17"
         },
         {
-          "id": "release:vercel/ai:ai@6.0.355",
+          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.145",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "ai@6.0.355",
-          "title": "ai ai@6.0.355",
-          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.355",
-          "publishedAt": "2026-12-29T02:23:42Z",
-          "summary": "### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - ..."
+          "tag": "@ai-sdk/workflow@2.0.145",
+          "title": "ai @ai-sdk/workflow@2.0.145",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.145",
+          "publishedAt": "2026-12-29T23:46:52Z",
+          "summary": "### Patch Changes - ai@7.1.23"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow-harness@1.0.228",
+          "id": "release:vercel/ai:@ai-sdk/vue@4.0.213",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow-harness@1.0.228",
-          "title": "ai @ai-sdk/workflow-harness@1.0.228",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.228",
-          "publishedAt": "2026-12-29T02:13:58Z",
-          "summary": "### Patch Changes - Updated dependencies [7309a12] - Updated dependencies [8dad01b] - @ai-sdk/harness@2.0.16"
+          "tag": "@ai-sdk/vue@4.0.213",
+          "title": "ai @ai-sdk/vue@4.0.213",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%404.0.213",
+          "publishedAt": "2026-12-29T23:46:49Z",
+          "summary": "### Patch Changes - ai@7.1.23"
         },
         {
-          "id": "release:vercel/ai:@ai-sdk/workflow@2.0.144",
+          "id": "release:vercel/ai:@ai-sdk/tui@1.0.214",
           "providerId": "vercel-ai-sdk",
           "providerName": "Vercel AI SDK",
           "repo": "vercel/ai",
-          "tag": "@ai-sdk/workflow@2.0.144",
-          "title": "ai @ai-sdk/workflow@2.0.144",
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.144",
-          "publishedAt": "2026-12-29T02:13:55Z",
-          "summary": "### Patch Changes - Updated dependencies [fec9dbf] - ai@7.1.22"
+          "tag": "@ai-sdk/tui@1.0.214",
+          "title": "ai @ai-sdk/tui@1.0.214",
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/tui%401.0.214",
+          "publishedAt": "2026-12-29T23:46:46Z",
+          "summary": "### Patch Changes - ai@7.1.23"
         }
       ]
     },
@@ -40168,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40609,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43592,7 +43592,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-29T19:26:38.865Z",
+      "syncedAt": "2026-12-30T04:16:40.490Z",
       "indexedDocCount": 148,
       "docs": [
         {

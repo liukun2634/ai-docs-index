@@ -5,7 +5,23 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-29T19:26:38.865Z</updated>
+  <updated>2026-12-29T23:53:29Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.356</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.356</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.356" rel="alternate" />
+    <updated>2026-12-29T23:53:29Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [47f9262] - @ai-sdk/gateway@3.0.261</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.23</id>
+    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.23</title>
+    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.23" rel="alternate" />
+    <updated>2026-12-29T23:45:13Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - Updated dependencies [b522f28] - @ai-sdk/gateway@4.0.183</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/inference/reserved-throughput.md:2026-12-29</id>
     <title>[Mistral AI · New Doc] Reserved Throughput</title>
@@ -85,22 +101,6 @@
     <updated>2026-12-29T05:08:05Z</updated>
     <category term="sdk_release" label="SDK Release" />
     <summary>### Minor Changes - [#3664](https://github.com/langchain-ai/langgraphjs/pull/3664) [`bb3088d`](https://github.com/langchain-ai/langgraphjs/commit/bb3088dacbed335df43ea14db5fcf74...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@6.0.355</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@6.0.355</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%406.0.355" rel="alternate" />
-    <updated>2026-12-29T02:23:42Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - 73e67bb: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [e93bd34] - ...</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:release:vercel/ai:ai@7.1.22</id>
-    <title>[Vercel AI SDK · SDK Release] ai ai@7.1.22</title>
-    <link href="https://github.com/vercel/ai/releases/tag/ai%407.1.22" rel="alternate" />
-    <updated>2026-12-29T02:12:22Z</updated>
-    <category term="sdk_release" label="SDK Release" />
-    <summary>### Patch Changes - fec9dbf: fix(ai): index tool parts in `processUIMessageStream` to avoid quadratic lookup cost during tool approval replay - Updated dependencies [9a541c6] - ...</summary>
   </entry>
   <entry>
     <id>urn:ai-docs-index:release:openai/codex:rust-v0.181.0-alpha.34</id>

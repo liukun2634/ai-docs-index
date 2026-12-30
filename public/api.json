@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-30T04:16:40.490Z",
+  "generatedAt": "2026-12-30T18:53:19.872Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6249,
+    "totalIndexedDocs": 6248,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
-    "changes7d": 300,
+    "changes7d": 14,
     "changes30d": 300,
-    "releases7d": 35,
-    "releases30d": 208
+    "releases7d": 44,
+    "releases30d": 207
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 302,
       "docs": [
         {
@@ -2512,7 +2512,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11251,7 +11251,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14762,7 +14762,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14871,7 +14871,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15060,7 +15060,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19087,7 +19087,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 1005,
       "docs": [
         {
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30660,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32414,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36639,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40168,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40609,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
+      "syncedAt": "2026-12-30T18:53:19.872Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43518,8 +43518,8 @@
           "releaseTagPrefix": "agents@",
           "docsUrl": "https://developers.cloudflare.com/agents/",
           "preferredApi": "Agent Durable Object class + McpAgent + Code Mode",
-          "latestVersion": "agents@0.38.1",
-          "latestReleaseAt": "2026-12-22T17:05:15Z"
+          "latestVersion": "agents@0.39.0",
+          "latestReleaseAt": "2026-12-30T14:50:57Z"
         }
       ],
       "deprecatedTraps": [
@@ -43592,8 +43592,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T04:16:40.490Z",
-      "indexedDocCount": 148,
+      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "indexedDocCount": 147,
       "docs": [
         {
           "title": "Agents as tools",
@@ -43839,13 +43839,6 @@
           "mdUrl": "https://developers.cloudflare.com/agents/concepts/workflows/index.md",
           "section": "Concepts",
           "description": "Integrate Cloudflare Workflows with Agents for durable, multi-step background processing with automatic retries."
-        },
-        {
-          "title": "Browser agent",
-          "url": "https://developers.cloudflare.com/agents/examples/browser-agent",
-          "mdUrl": "https://developers.cloudflare.com/agents/examples/browser-agent/index.md",
-          "section": "Examples",
-          "description": "Build an agent that uses Browser Run tools to inspect pages, capture screenshots, scrape rendered content, and debug frontend issues."
         },
         {
           "title": "Chat agent",
@@ -44633,70 +44626,70 @@
       ],
       "recentReleases": [
         {
-          "id": "release:cloudflare/agents:agents@0.38.1",
+          "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.13.1",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
           "repo": "cloudflare/agents",
-          "tag": "agents@0.38.1",
-          "title": "agents agents@0.38.1",
-          "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.38.1",
-          "publishedAt": "2026-12-22T17:05:15Z",
-          "summary": "### Patch Changes - [#4139](https://github.com/cloudflare/agents/pull/4139) [`4b8e9df`](https://github.com/cloudflare/agents/commit/4b8e9dff7357f40879674e0696b1f67ce26d140b) Tha..."
+          "tag": "@cloudflare/ai-chat@0.13.1",
+          "title": "agents @cloudflare/ai-chat@0.13.1",
+          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.13.1",
+          "publishedAt": "2026-12-30T14:51:00Z",
+          "summary": "This release keeps your old chats whole. When `AIChatAgent` converts chats stored by AI SDK v4, it no longer drops the text of a reply that also had reasoning or tool calls, or ..."
         },
         {
-          "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.11",
+          "id": "release:cloudflare/agents:agents@0.39.0",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
           "repo": "cloudflare/agents",
-          "tag": "@cloudflare/codemode@0.5.11",
-          "title": "agents @cloudflare/codemode@0.5.11",
-          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.11",
-          "publishedAt": "2026-12-22T11:12:15Z",
-          "summary": "`DynamicWorkerExecutor` can now cap a sandbox's CPU time and subrequests: `new DynamicWorkerExecutor({ loader, limits: { cpuMs, subRequests } })`. Unlike `timeout`, `cpuMs` also..."
+          "tag": "agents@0.39.0",
+          "title": "agents agents@0.39.0",
+          "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.39.0",
+          "publishedAt": "2026-12-30T14:50:57Z",
+          "summary": "This release supports Pi 1.12 and `capnweb` 0.13, and adds Clef 2 and Clef Omni to `ai.decision()`. It also removes a few old import paths, so read the upgrade notes before you ..."
         },
         {
-          "id": "release:cloudflare/agents:@cloudflare/think@0.26.1",
+          "id": "release:cloudflare/agents:@cloudflare/voice-assemblyai@0.2.1",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
           "repo": "cloudflare/agents",
-          "tag": "@cloudflare/think@0.26.1",
-          "title": "agents @cloudflare/think@0.26.1",
-          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.26.1",
-          "publishedAt": "2026-12-22T11:12:12Z",
-          "summary": "This release fixes what people see when a model call fails or stalls. If you override `onChatError` to hide provider errors, connected tabs now get your text when a call fails f..."
+          "tag": "@cloudflare/voice-assemblyai@0.2.1",
+          "title": "agents @cloudflare/voice-assemblyai@0.2.1",
+          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-assemblyai%400.2.1",
+          "publishedAt": "2026-12-30T14:50:54Z",
+          "summary": "### Patch Changes - [#4014](https://github.com/cloudflare/agents/pull/4014) [`3bbf23d`](https://github.com/cloudflare/agents/commit/3bbf23dcc48b2fc21a137d6b0c470f97eb06b7f0) Tha..."
         },
         {
-          "id": "release:cloudflare/agents:agents@0.38.0",
+          "id": "release:cloudflare/agents:hono-agents@3.0.13",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
           "repo": "cloudflare/agents",
-          "tag": "agents@0.38.0",
-          "title": "agents agents@0.38.0",
-          "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.38.0",
-          "publishedAt": "2026-12-22T11:12:09Z",
-          "summary": "This release moves Pi support to Pi 1.11, and aborting a Pi session now hands back the queued messages it withdrew. If you don't use Pi (`PiHarness`, `agents/models/pi-ai` or Pi..."
+          "tag": "hono-agents@3.0.13",
+          "title": "agents hono-agents@3.0.13",
+          "url": "https://github.com/cloudflare/agents/releases/tag/hono-agents%403.0.13",
+          "publishedAt": "2026-12-30T14:50:51Z",
+          "summary": "### Patch Changes - [#4014](https://github.com/cloudflare/agents/pull/4014) [`3bbf23d`](https://github.com/cloudflare/agents/commit/3bbf23dcc48b2fc21a137d6b0c470f97eb06b7f0) Tha..."
         },
         {
-          "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.10",
+          "id": "release:cloudflare/agents:@cloudflare/voice-elevenlabs@0.2.1",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
           "repo": "cloudflare/agents",
-          "tag": "@cloudflare/codemode@0.5.10",
-          "title": "agents @cloudflare/codemode@0.5.10",
-          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10",
-          "publishedAt": "2026-12-17T16:33:52Z",
-          "summary": "### Patch Changes - [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Tha..."
+          "tag": "@cloudflare/voice-elevenlabs@0.2.1",
+          "title": "agents @cloudflare/voice-elevenlabs@0.2.1",
+          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-elevenlabs%400.2.1",
+          "publishedAt": "2026-12-30T14:50:48Z",
+          "summary": "`ElevenLabsTTS` has a new default voice. ElevenLabs retires the old one, George, on 31 December 2026, so if you don't set `voiceId`, your agent now speaks with Eldrin and will s..."
         },
         {
-          "id": "release:cloudflare/agents:agents@0.37.1",
+          "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.12",
           "providerId": "cloudflare-agents",
           "providerName": "Cloudflare Agents",
           "repo": "cloudflare/agents",
-          "tag": "agents@0.37.1",
-          "title": "agents agents@0.37.1",
-          "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.1",
-          "publishedAt": "2026-12-17T16:33:49Z",
-          "summary": "### Patch Changes - [#4108](https://github.com/cloudflare/agents/pull/4108) [`6a87aad`](https://github.com/cloudflare/agents/commit/6a87aaddaa532d2ce4f2e45ef87ea00c6aed4129) Tha..."
+          "tag": "@cloudflare/codemode@0.5.12",
+          "title": "agents @cloudflare/codemode@0.5.12",
+          "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.12",
+          "publishedAt": "2026-12-30T14:50:45Z",
+          "summary": "This release stops code mode from flooding the model or failing in surprising ways. Large results and logs from the code tools are now cut to about 6,000 tokens, and code with a..."
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-30T04:16:40.490Z",
+  "syncedAt": "2026-12-30T18:53:19.872Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",

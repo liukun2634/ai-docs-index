@@ -1,12 +1,12 @@
 {
   "providerId": "cloudflare-agents",
   "providerName": "Cloudflare Agents",
-  "syncedAt": "2026-12-30T04:16:40.490Z",
+  "syncedAt": "2026-12-30T18:53:19.872Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.cloudflare.com/agents/llms.txt"
   ],
-  "docCount": 148,
+  "docCount": 147,
   "docs": [
     {
       "title": "Agents as tools",
@@ -252,13 +252,6 @@
       "mdUrl": "https://developers.cloudflare.com/agents/concepts/workflows/index.md",
       "section": "Concepts",
       "description": "Integrate Cloudflare Workflows with Agents for durable, multi-step background processing with automatic retries."
-    },
-    {
-      "title": "Browser agent",
-      "url": "https://developers.cloudflare.com/agents/examples/browser-agent",
-      "mdUrl": "https://developers.cloudflare.com/agents/examples/browser-agent/index.md",
-      "section": "Examples",
-      "description": "Build an agent that uses Browser Run tools to inspect pages, capture screenshots, scrape rendered content, and debug frontend issues."
     },
     {
       "title": "Chat agent",
@@ -1046,6 +1039,105 @@
   ],
   "releases": [
     {
+      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.13.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/ai-chat@0.13.1",
+      "title": "agents @cloudflare/ai-chat@0.13.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.13.1",
+      "publishedAt": "2026-12-30T14:51:00Z",
+      "summary": "This release keeps your old chats whole. When `AIChatAgent` converts chats stored by AI SDK v4, it no longer drops the text of a reply that also had reasoning or tool calls, or ..."
+    },
+    {
+      "id": "release:cloudflare/agents:agents@0.39.0",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "agents@0.39.0",
+      "title": "agents agents@0.39.0",
+      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.39.0",
+      "publishedAt": "2026-12-30T14:50:57Z",
+      "summary": "This release supports Pi 1.12 and `capnweb` 0.13, and adds Clef 2 and Clef Omni to `ai.decision()`. It also removes a few old import paths, so read the upgrade notes before you ..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/voice-assemblyai@0.2.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/voice-assemblyai@0.2.1",
+      "title": "agents @cloudflare/voice-assemblyai@0.2.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-assemblyai%400.2.1",
+      "publishedAt": "2026-12-30T14:50:54Z",
+      "summary": "### Patch Changes - [#4014](https://github.com/cloudflare/agents/pull/4014) [`3bbf23d`](https://github.com/cloudflare/agents/commit/3bbf23dcc48b2fc21a137d6b0c470f97eb06b7f0) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:hono-agents@3.0.13",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "hono-agents@3.0.13",
+      "title": "agents hono-agents@3.0.13",
+      "url": "https://github.com/cloudflare/agents/releases/tag/hono-agents%403.0.13",
+      "publishedAt": "2026-12-30T14:50:51Z",
+      "summary": "### Patch Changes - [#4014](https://github.com/cloudflare/agents/pull/4014) [`3bbf23d`](https://github.com/cloudflare/agents/commit/3bbf23dcc48b2fc21a137d6b0c470f97eb06b7f0) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/voice-elevenlabs@0.2.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/voice-elevenlabs@0.2.1",
+      "title": "agents @cloudflare/voice-elevenlabs@0.2.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-elevenlabs%400.2.1",
+      "publishedAt": "2026-12-30T14:50:48Z",
+      "summary": "`ElevenLabsTTS` has a new default voice. ElevenLabs retires the old one, George, on 31 December 2026, so if you don't set `voiceId`, your agent now speaks with Eldrin and will s..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/codemode@0.5.12",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/codemode@0.5.12",
+      "title": "agents @cloudflare/codemode@0.5.12",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.12",
+      "publishedAt": "2026-12-30T14:50:45Z",
+      "summary": "This release stops code mode from flooding the model or failing in surprising ways. Large results and logs from the code tools are now cut to about 6,000 tokens, and code with a..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/think@0.26.2",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/think@0.26.2",
+      "title": "agents @cloudflare/think@0.26.2",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.26.2",
+      "publishedAt": "2026-12-30T14:50:42Z",
+      "summary": "This release lets you use Think with `@cloudflare/computer` 0.11, and stops long tool output being cut in the middle of an emoji. With `agents` 0.39.0, stopping a turn also hand..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/voice-telnyx@0.2.1",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/voice-telnyx@0.2.1",
+      "title": "agents @cloudflare/voice-telnyx@0.2.1",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-telnyx%400.2.1",
+      "publishedAt": "2026-12-30T14:50:39Z",
+      "summary": "### Patch Changes - [#4014](https://github.com/cloudflare/agents/pull/4014) [`3bbf23d`](https://github.com/cloudflare/agents/commit/3bbf23dcc48b2fc21a137d6b0c470f97eb06b7f0) Tha..."
+    },
+    {
+      "id": "release:cloudflare/agents:@cloudflare/voice-deepgram@0.2.2",
+      "providerId": "cloudflare-agents",
+      "providerName": "Cloudflare Agents",
+      "repo": "cloudflare/agents",
+      "tag": "@cloudflare/voice-deepgram@0.2.2",
+      "title": "agents @cloudflare/voice-deepgram@0.2.2",
+      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-deepgram%400.2.2",
+      "publishedAt": "2026-12-30T14:50:36Z",
+      "summary": "This release stops Deepgram transcription from losing what people say. An utterance that Deepgram never marked as final was merged into the next turn or lost. It now arrives on ..."
+    },
+    {
       "id": "release:cloudflare/agents:agents@0.38.1",
       "providerId": "cloudflare-agents",
       "providerName": "Cloudflare Agents",
@@ -1110,105 +1202,6 @@
       "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.1",
       "publishedAt": "2026-12-17T16:33:49Z",
       "summary": "### Patch Changes - [#4108](https://github.com/cloudflare/agents/pull/4108) [`6a87aad`](https://github.com/cloudflare/agents/commit/6a87aaddaa532d2ce4f2e45ef87ea00c6aed4129) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.13.0",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/ai-chat@0.13.0",
-      "title": "agents @cloudflare/ai-chat@0.13.0",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.13.0",
-      "publishedAt": "2026-12-15T21:09:39Z",
-      "summary": "This release adds a `tracing` property that sends each turn's `invoke_agent` span through the `otlp` binding, recording content by default. Pass the same object to `wrapAISDK` i..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/think@0.26.0",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/think@0.26.0",
-      "title": "agents @cloudflare/think@0.26.0",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.26.0",
-      "publishedAt": "2026-12-15T21:09:36Z",
-      "summary": "This release adds a `tracing` property that sends each turn's `invoke_agent`, `chat` and `execute_tool` spans through the `otlp` binding, recording content by default, and remov..."
-    },
-    {
-      "id": "release:cloudflare/agents:agents@0.37.0",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "agents@0.37.0",
-      "title": "agents agents@0.37.0",
-      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.0",
-      "publishedAt": "2026-12-15T21:09:33Z",
-      "summary": "This release sends GenAI spans from the AI SDK, `AIChatAgent` and `Think` through the `otlp` binding, so their model and tool calls show in the Agents view of the Cloudflare das..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/think@0.25.3",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/think@0.25.3",
-      "title": "agents @cloudflare/think@0.25.3",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/think%400.25.3",
-      "publishedAt": "2026-12-15T12:35:33Z",
-      "summary": "### Patch Changes - [#4085](https://github.com/cloudflare/agents/pull/4085) [`2198c75`](https://github.com/cloudflare/agents/commit/2198c75c29ac3219d3ade1cc0fa2aacf74a9cf83) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/ai-chat@0.12.7",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/ai-chat@0.12.7",
-      "title": "agents @cloudflare/ai-chat@0.12.7",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.12.7",
-      "publishedAt": "2026-12-15T12:35:30Z",
-      "summary": "### Patch Changes - [#4083](https://github.com/cloudflare/agents/pull/4083) [`ddeafed`](https://github.com/cloudflare/agents/commit/ddeafedcc9878ba36f7ad63342d4872ab2c73a5d) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:agents@0.36.3",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "agents@0.36.3",
-      "title": "agents agents@0.36.3",
-      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.3",
-      "publishedAt": "2026-12-15T12:35:27Z",
-      "summary": "### Patch Changes - [#4082](https://github.com/cloudflare/agents/pull/4082) [`69947b1`](https://github.com/cloudflare/agents/commit/69947b10deceed777b3224e80d73339d75148d0c) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:@cloudflare/worker-bundler@0.2.8",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "@cloudflare/worker-bundler@0.2.8",
-      "title": "agents @cloudflare/worker-bundler@0.2.8",
-      "url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/worker-bundler%400.2.8",
-      "publishedAt": "2026-12-14T15:16:55Z",
-      "summary": "### Patch Changes - [#4081](https://github.com/cloudflare/agents/pull/4081) [`d215fbd`](https://github.com/cloudflare/agents/commit/d215fbd86e76f8c16524c5e9194cbcb2158ba715) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:agents@0.36.2",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "agents@0.36.2",
-      "title": "agents agents@0.36.2",
-      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.2",
-      "publishedAt": "2026-12-14T15:16:52Z",
-      "summary": "### Patch Changes - [#2785](https://github.com/cloudflare/agents/pull/2785) [`d1508b2`](https://github.com/cloudflare/agents/commit/d1508b2d53bfa20396898c028703c1ebca39713b) Tha..."
-    },
-    {
-      "id": "release:cloudflare/agents:agents@0.36.1",
-      "providerId": "cloudflare-agents",
-      "providerName": "Cloudflare Agents",
-      "repo": "cloudflare/agents",
-      "tag": "agents@0.36.1",
-      "title": "agents agents@0.36.1",
-      "url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.1",
-      "publishedAt": "2026-12-14T12:00:15Z",
-      "summary": "### Patch Changes - [#4073](https://github.com/cloudflare/agents/pull/4073) [`aa82711`](https://github.com/cloudflare/agents/commit/aa82711f44ff27dede56e0ab59e370297109d866) Tha..."
     }
   ]
 }

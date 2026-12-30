@@ -1,5 +1,18 @@
 [
   {
+    "id": "doc_removed:cloudflare-agents:https://developers.cloudflare.com/agents/examples/browser-agent/index.md:2026-12-30",
+    "kind": "doc_removed",
+    "providerId": "cloudflare-agents",
+    "providerName": "Cloudflare Agents",
+    "providerCategory": "framework",
+    "title": "Browser agent",
+    "summary": "Removed or relocated from Cloudflare Agents llms.txt (Examples).",
+    "url": "https://developers.cloudflare.com/agents/examples/browser-agent",
+    "mdUrl": "https://developers.cloudflare.com/agents/examples/browser-agent/index.md",
+    "section": "Examples",
+    "timestamp": "2026-12-30T18:53:19.872Z"
+  },
+  {
     "id": "doc_added:mistral:https://docs.mistral.ai/inference/reserved-throughput.md:2026-12-29",
     "kind": "doc_added",
     "providerId": "mistral",
@@ -3883,19 +3896,6 @@
     "summary": "New official doc added to Mistral AI (Resources).",
     "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-financial_analyst",
     "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-financial_analyst.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-food_diet_companion.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Build NutriSense - An AI-powered food diet companion",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-food_diet_companion",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-food_diet_companion.md",
     "section": "Resources",
     "timestamp": "2026-12-23T18:27:34.164Z"
   }

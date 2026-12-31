@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-31T04:27:39.137Z",
+  "generatedAt": "2026-12-31T19:17:02.952Z",
   "windowSummary": {
-    "docChanges7d": 14,
+    "docChanges7d": 16,
     "docChanges30d": 300,
-    "releases7d": 46,
-    "releases30d": 207,
-    "totalEvents7d": 60,
-    "totalEvents30d": 507
+    "releases7d": 45,
+    "releases30d": 205,
+    "totalEvents7d": 61,
+    "totalEvents30d": 505
   },
   "velocityByProvider": [
     {
@@ -16,25 +16,25 @@
       "category": "model_lab",
       "indexedDocs": 1005,
       "docChanges7d": 7,
-      "docChanges30d": 293,
+      "docChanges30d": 291,
       "releases7d": 1,
       "releases30d": 10,
       "total7d": 8,
-      "total30d": 303,
+      "total30d": 301,
       "latestActivityAt": "2026-12-30T23:56:17.000Z"
     },
     {
       "providerId": "openai",
       "providerName": "OpenAI",
       "category": "model_lab",
-      "indexedDocs": 302,
-      "docChanges7d": 1,
-      "docChanges30d": 1,
-      "releases7d": 3,
-      "releases30d": 40,
+      "indexedDocs": 303,
+      "docChanges7d": 2,
+      "docChanges30d": 2,
+      "releases7d": 2,
+      "releases30d": 39,
       "total7d": 4,
       "total30d": 41,
-      "latestActivityAt": "2026-12-30T20:55:05.000Z"
+      "latestActivityAt": "2026-12-31T19:17:02.952Z"
     },
     {
       "providerId": "langgraph",
@@ -57,9 +57,9 @@
       "docChanges7d": 0,
       "docChanges30d": 0,
       "releases7d": 0,
-      "releases30d": 25,
+      "releases30d": 24,
       "total7d": 0,
-      "total30d": 25,
+      "total30d": 24,
       "latestActivityAt": "2026-12-22T18:33:13.000Z"
     },
     {
@@ -171,13 +171,13 @@
       "providerName": "xAI (Grok)",
       "category": "model_lab",
       "indexedDocs": 627,
-      "docChanges7d": 0,
-      "docChanges30d": 0,
+      "docChanges7d": 1,
+      "docChanges30d": 1,
       "releases7d": 0,
       "releases30d": 0,
-      "total7d": 0,
-      "total30d": 0,
-      "latestActivityAt": "2026-10-23T19:47:17.000Z"
+      "total7d": 1,
+      "total30d": 1,
+      "latestActivityAt": "2026-12-31T19:17:02.952Z"
     },
     {
       "providerId": "deepseek",
@@ -220,6 +220,32 @@
     }
   ],
   "events": [
+    {
+      "id": "doc_updated:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md:2026-12-31",
+      "kind": "doc_updated",
+      "providerId": "xai",
+      "providerName": "xAI (Grok)",
+      "providerCategory": "model_lab",
+      "title": "Limits",
+      "summary": "Updated index metadata (Agent SDK): How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap.",
+      "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits",
+      "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md",
+      "section": "Agent SDK",
+      "timestamp": "2026-12-31T19:17:02.952Z"
+    },
+    {
+      "id": "doc_added:openai:https://developers.openai.com/api/docs/guides/researcher-api.md:2026-12-31",
+      "kind": "doc_added",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "providerCategory": "model_lab",
+      "title": "OpenAI Researcher API",
+      "summary": "New official doc indexed under Guides: Apply for data access through the OpenAI Researcher API and learn how to send your first search.",
+      "url": "https://developers.openai.com/api/docs/guides/researcher-api",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/researcher-api.md",
+      "section": "Guides",
+      "timestamp": "2026-12-31T19:17:02.952Z"
+    },
     {
       "id": "release:mistralai/client-ts:v4.4.0",
       "kind": "sdk_release",
@@ -2291,32 +2317,6 @@
       "summary": "New official doc indexed under Models and inference: Generate answers with Chat Completions or the Responses API, and add vision, reasoning, function calling, structured outputs, and citations.",
       "url": "https://docs.mistral.ai/inference/conversations",
       "mdUrl": "https://docs.mistral.ai/inference/conversations.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/conversations/advanced.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Advanced",
-      "summary": "New official doc indexed under Models and inference: Reduce the cost and latency of conversation requests with prompt caching and predicted outputs.",
-      "url": "https://docs.mistral.ai/inference/conversations/advanced",
-      "mdUrl": "https://docs.mistral.ai/inference/conversations/advanced.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/conversations/advanced/predicted-outputs.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Predicted Outputs",
-      "summary": "New official doc indexed under Models and inference: Reduce response latency by supplying predictable content, for example when modifying code or editing large texts.",
-      "url": "https://docs.mistral.ai/inference/conversations/advanced/predicted-outputs",
-      "mdUrl": "https://docs.mistral.ai/inference/conversations/advanced/predicted-outputs.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

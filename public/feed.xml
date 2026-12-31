@@ -5,7 +5,23 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-30T23:56:17Z</updated>
+  <updated>2026-12-31T19:17:02.952Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md:2026-12-31</id>
+    <title>[xAI (Grok) · Updated Doc] Limits</title>
+    <link href="https://docs.grok.com/build/agents-window/agent-sdk/reference/limits" rel="alternate" />
+    <updated>2026-12-31T19:17:02.952Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated index metadata (Agent SDK): How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap. (Raw Markdown: https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:openai:https://developers.openai.com/api/docs/guides/researcher-api.md:2026-12-31</id>
+    <title>[OpenAI · New Doc] OpenAI Researcher API</title>
+    <link href="https://developers.openai.com/api/docs/guides/researcher-api" rel="alternate" />
+    <updated>2026-12-31T19:17:02.952Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc indexed under Guides: Apply for data access through the OpenAI Researcher API and learn how to send your first search. (Raw Markdown: https://developers.openai.com/api/docs/guides/researcher-api.md)</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:release:mistralai/client-ts:v4.4.0</id>
     <title>[Mistral AI · SDK Release] client-ts typescript - v4.4.0 - 2026-12-30 23:54:55</title>
@@ -469,21 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Admin overview: Configure Microsoft Entra ID to provision users and groups into Mistral with SCIM, protect against accidental deactivation, and verify the result. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/service-accounts.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Service accounts</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/service-accounts" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Give a workload its own non-human identity in a workspace, with its own roles and its own credentials. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/service-accounts.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/user-management.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] User management</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/user-management" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Manage members, invitations, Organization roles, seats, Workspaces, groups, and user API keys, and deactivate or remove members. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/user-management.md)</summary>
   </entry>
 </feed>

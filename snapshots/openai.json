@@ -1,13 +1,13 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-31T04:27:39.137Z",
+  "syncedAt": "2026-12-31T19:17:02.952Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
     "https://developers.openai.com/api/docs/llms.txt"
   ],
-  "docCount": 302,
+  "docCount": 303,
   "docs": [
     {
       "title": "OpenAI Developers",
@@ -1314,6 +1314,13 @@
       "mdUrl": "https://developers.openai.com/api/docs/guides/red-teaming.md",
       "section": "Guides",
       "description": "Learn how red teaming fits into AI evaluation, including Promptfoo open source and OpenAI Red Teaming for enterprise teams."
+    },
+    {
+      "title": "OpenAI Researcher API",
+      "url": "https://developers.openai.com/api/docs/guides/researcher-api",
+      "mdUrl": "https://developers.openai.com/api/docs/guides/researcher-api.md",
+      "section": "Guides",
+      "description": "Apply for data access through the OpenAI Researcher API and learn how to send your first search."
     },
     {
       "title": "Reserved Tier",

@@ -1,5 +1,31 @@
 [
   {
+    "id": "doc_updated:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md:2026-12-31",
+    "kind": "doc_updated",
+    "providerId": "xai",
+    "providerName": "xAI (Grok)",
+    "providerCategory": "model_lab",
+    "title": "Limits",
+    "summary": "Updated index metadata (Agent SDK): How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap.",
+    "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits",
+    "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md",
+    "section": "Agent SDK",
+    "timestamp": "2026-12-31T19:17:02.952Z"
+  },
+  {
+    "id": "doc_added:openai:https://developers.openai.com/api/docs/guides/researcher-api.md:2026-12-31",
+    "kind": "doc_added",
+    "providerId": "openai",
+    "providerName": "OpenAI",
+    "providerCategory": "model_lab",
+    "title": "OpenAI Researcher API",
+    "summary": "New official doc indexed under Guides: Apply for data access through the OpenAI Researcher API and learn how to send your first search.",
+    "url": "https://developers.openai.com/api/docs/guides/researcher-api",
+    "mdUrl": "https://developers.openai.com/api/docs/guides/researcher-api.md",
+    "section": "Guides",
+    "timestamp": "2026-12-31T19:17:02.952Z"
+  },
+  {
     "id": "doc_removed:cloudflare-agents:https://developers.cloudflare.com/agents/examples/browser-agent/index.md:2026-12-30",
     "kind": "doc_removed",
     "providerId": "cloudflare-agents",
@@ -3870,32 +3896,6 @@
     "summary": "New official doc added to Mistral AI (Resources).",
     "url": "https://docs.mistral.ai/resources/cookbooks/concept-deep-dive-tokenization-tool_calling",
     "mdUrl": "https://docs.mistral.ai/resources/cookbooks/concept-deep-dive-tokenization-tool_calling.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/concept-deep-dive-tokenization.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Concept Deep Dive: Tokenization",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/concept-deep-dive-tokenization",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/concept-deep-dive-tokenization.md",
-    "section": "Resources",
-    "timestamp": "2026-12-23T18:27:34.164Z"
-  },
-  {
-    "id": "doc_added:mistral:https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-financial_analyst.md:2026-12-23",
-    "kind": "doc_added",
-    "providerId": "mistral",
-    "providerName": "Mistral AI",
-    "providerCategory": "model_lab",
-    "title": "Financial Analyst with MistralAI Agents API and MCP",
-    "summary": "New official doc added to Mistral AI (Resources).",
-    "url": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-financial_analyst",
-    "mdUrl": "https://docs.mistral.ai/resources/cookbooks/mistral-agents-agents_api-financial_analyst.md",
     "section": "Resources",
     "timestamp": "2026-12-23T18:27:34.164Z"
   }

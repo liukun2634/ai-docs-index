@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-31T04:27:39.137Z",
+  "generatedAt": "2026-12-31T19:17:02.952Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -11,15 +11,15 @@
   },
   "stats": {
     "totalProviders": 16,
-    "totalIndexedDocs": 6248,
+    "totalIndexedDocs": 6249,
     "providersWithLlmsTxt": 13,
     "providersWithDocsMcp": 4,
     "totalCanonicalSdks": 31,
     "totalDeprecatedTraps": 28,
-    "changes7d": 14,
+    "changes7d": 16,
     "changes30d": 300,
-    "releases7d": 46,
-    "releases30d": 207
+    "releases7d": 45,
+    "releases30d": 205
   },
   "capabilityColumns": [
     {
@@ -207,8 +207,8 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
-      "indexedDocCount": 302,
+      "syncedAt": "2026-12-31T19:17:02.952Z",
+      "indexedDocCount": 303,
       "docs": [
         {
           "title": "OpenAI Developers",
@@ -1517,6 +1517,13 @@
           "description": "Learn how red teaming fits into AI evaluation, including Promptfoo open source and OpenAI Red Teaming for enterprise teams."
         },
         {
+          "title": "OpenAI Researcher API",
+          "url": "https://developers.openai.com/api/docs/guides/researcher-api",
+          "mdUrl": "https://developers.openai.com/api/docs/guides/researcher-api.md",
+          "section": "Guides",
+          "description": "Apply for data access through the OpenAI Researcher API and learn how to send your first search."
+        },
+        {
           "title": "Reserved Tier",
           "url": "https://developers.openai.com/api/docs/guides/reserved-tier",
           "mdUrl": "https://developers.openai.com/api/docs/guides/reserved-tier.md",
@@ -2512,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11251,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14762,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14871,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15060,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -15464,7 +15471,7 @@
           "url": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits",
           "mdUrl": "https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md",
           "section": "Agent SDK",
-          "description": "How many deployments and deploys a team can have on Grok Build-managed hosting, and the error a deploy returns at the cap."
+          "description": "How many deployments and deploys a team can have on Grok Build-managed hosting, how many sessions one deployment runs at once, and what happens at each cap."
         },
         {
           "title": "Memory",
@@ -19087,7 +19094,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 1005,
       "docs": [
         {
@@ -26148,7 +26155,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28732,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30660,7 +30667,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32414,7 +32421,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36535,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36639,7 +36646,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40168,7 +40175,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40609,7 +40616,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43592,7 +43599,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-31T04:27:39.137Z",
+      "syncedAt": "2026-12-31T19:17:02.952Z",
       "indexedDocCount": 147,
       "docs": [
         {

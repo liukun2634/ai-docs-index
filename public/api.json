@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-30T18:53:19.872Z",
+  "generatedAt": "2026-12-31T04:27:39.137Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -18,7 +18,7 @@
     "totalDeprecatedTraps": 28,
     "changes7d": 14,
     "changes30d": 300,
-    "releases7d": 44,
+    "releases7d": 46,
     "releases30d": 207
   },
   "capabilityColumns": [
@@ -92,8 +92,8 @@
           "repo": "openai/openai-python",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v3.76.1",
-          "latestReleaseAt": "2026-12-23T03:12:19Z"
+          "latestVersion": "v3.77.0",
+          "latestReleaseAt": "2026-12-30T20:52:45Z"
         },
         {
           "language": "TypeScript",
@@ -102,8 +102,8 @@
           "repo": "openai/openai-node",
           "docsUrl": "https://developers.openai.com/api/docs/quickstart",
           "preferredApi": "client.responses.create(...)",
-          "latestVersion": "v7.82.1",
-          "latestReleaseAt": "2026-12-23T02:50:24Z"
+          "latestVersion": "v7.83.0",
+          "latestReleaseAt": "2026-12-30T20:55:05Z"
         },
         {
           "language": "Python",
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 302,
       "docs": [
         {
@@ -2317,6 +2317,28 @@
       ],
       "recentReleases": [
         {
+          "id": "release:openai/openai-node:v7.83.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-node",
+          "tag": "v7.83.0",
+          "title": "openai-node v7.83.0",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.83.0",
+          "publishedAt": "2026-12-30T20:55:05Z",
+          "summary": "## [7.83.0](https://github.com/openai/openai-node/compare/v7.82.1...v7.83.0) (2026-12-30) ### Compatibility changes If you pass `path` or `defaultBaseURL` to `client.models.list..."
+        },
+        {
+          "id": "release:openai/openai-python:v3.77.0",
+          "providerId": "openai",
+          "providerName": "OpenAI",
+          "repo": "openai/openai-python",
+          "tag": "v3.77.0",
+          "title": "openai-python v3.77.0",
+          "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+          "publishedAt": "2026-12-30T20:52:45Z",
+          "summary": "## [3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29) ### Compatibility notes * **Video inputs.** In stable and beta Responses requests, om..."
+        },
+        {
           "id": "release:openai/openai-agents-python:v0.30.0",
           "providerId": "openai",
           "providerName": "OpenAI",
@@ -2359,28 +2381,6 @@
           "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
           "publishedAt": "2026-12-23T00:37:11Z",
           "summary": "## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ..."
-        },
-        {
-          "id": "release:openai/openai-node:v7.82.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.82.0",
-          "title": "openai-node v7.82.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.82.0",
-          "publishedAt": "2026-12-23T00:36:56Z",
-          "summary": "## [7.82.0](https://github.com/openai/openai-node/compare/v7.81.0...v7.82.0) (2026-12-23) ### Features * **api:** show which project rate limits inherit organization defaults ([..."
-        },
-        {
-          "id": "release:openai/openai-node:v7.81.0",
-          "providerId": "openai",
-          "providerName": "OpenAI",
-          "repo": "openai/openai-node",
-          "tag": "v7.81.0",
-          "title": "openai-node v7.81.0",
-          "url": "https://github.com/openai/openai-node/releases/tag/v7.81.0",
-          "publishedAt": "2026-12-22T19:29:44Z",
-          "summary": "## [7.81.0](https://github.com/openai/openai-node/compare/v7.80.0...v7.81.0) (2026-12-22) ### Features * **api:** add model family and API source cost filters ([#3307](https://g..."
         }
       ]
     },
@@ -2512,7 +2512,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11251,7 +11251,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14762,7 +14762,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14871,7 +14871,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15060,7 +15060,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 627,
       "docs": [
         {
@@ -19013,8 +19013,8 @@
           "repo": "mistralai/client-ts",
           "docsUrl": "https://docs.mistral.ai/getting-started/clients",
           "preferredApi": "new Mistral({ apiKey }) -> client.chat.complete(...)",
-          "latestVersion": "v4.3.0",
-          "latestReleaseAt": "2026-12-22T16:28:13Z"
+          "latestVersion": "v4.4.0",
+          "latestReleaseAt": "2026-12-30T23:56:17Z"
         }
       ],
       "deprecatedTraps": [
@@ -19087,7 +19087,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 1005,
       "docs": [
         {
@@ -25959,6 +25959,17 @@
       ],
       "recentReleases": [
         {
+          "id": "release:mistralai/client-ts:v4.4.0",
+          "providerId": "mistral",
+          "providerName": "Mistral AI",
+          "repo": "mistralai/client-ts",
+          "tag": "v4.4.0",
+          "title": "client-ts typescript - v4.4.0 - 2026-12-30 23:54:55",
+          "url": "https://github.com/mistralai/client-ts/releases/tag/v4.4.0",
+          "publishedAt": "2026-12-30T23:56:17Z",
+          "summary": "### API changes #### Schema changes - Added `voiceLocale` option on realtime speech sessions (`RealtimeSpeechSessionOptions` / `RealtimeSpeechSessionUpdatePayload`). - Added req..."
+        },
+        {
           "id": "release:mistralai/client-ts:v4.3.0",
           "providerId": "mistral",
           "providerName": "Mistral AI",
@@ -26012,17 +26023,6 @@
           "url": "https://github.com/mistralai/client-ts/releases/tag/v4.1.0",
           "publishedAt": "2026-12-16T08:54:27Z",
           "summary": "# Generated by Speakeasy CLI ## 2026-12-01 21:21:46 ### Generated SDK baseline differences The published SDK or generator baseline differs from the baseline used by the OpenAPI ..."
-        },
-        {
-          "id": "release:mistralai/client-ts:v4.0.0",
-          "providerId": "mistral",
-          "providerName": "Mistral AI",
-          "repo": "mistralai/client-ts",
-          "tag": "v4.0.0",
-          "title": "client-ts typescript - v4.0.0 - 2026-11-30 14:13:01",
-          "url": "https://github.com/mistralai/client-ts/releases/tag/v4.0.0",
-          "publishedAt": "2026-12-16T08:54:26Z",
-          "summary": "# Generated by Speakeasy CLI ## 2026-11-30 13:54:33 ### Generated SDK baseline differences The published SDK or generator baseline differs from the baseline used by the OpenAPI ..."
         }
       ]
     },
@@ -26148,7 +26148,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28725,7 +28725,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30660,7 +30660,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32414,7 +32414,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36528,7 +36528,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36639,7 +36639,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40168,7 +40168,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40609,7 +40609,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43592,7 +43592,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2026-12-30T18:53:19.872Z",
+      "syncedAt": "2026-12-31T04:27:39.137Z",
       "indexedDocCount": 147,
       "docs": [
         {

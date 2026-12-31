@@ -1,7 +1,7 @@
 {
   "providerId": "openai",
   "providerName": "OpenAI",
-  "syncedAt": "2026-12-30T18:53:19.872Z",
+  "syncedAt": "2026-12-31T04:27:39.137Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://developers.openai.com/llms.txt",
@@ -2116,6 +2116,28 @@
   ],
   "releases": [
     {
+      "id": "release:openai/openai-node:v7.83.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-node",
+      "tag": "v7.83.0",
+      "title": "openai-node v7.83.0",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.83.0",
+      "publishedAt": "2026-12-30T20:55:05Z",
+      "summary": "## [7.83.0](https://github.com/openai/openai-node/compare/v7.82.1...v7.83.0) (2026-12-30) ### Compatibility changes If you pass `path` or `defaultBaseURL` to `client.models.list..."
+    },
+    {
+      "id": "release:openai/openai-python:v3.77.0",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "repo": "openai/openai-python",
+      "tag": "v3.77.0",
+      "title": "openai-python v3.77.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "publishedAt": "2026-12-30T20:52:45Z",
+      "summary": "## [3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29) ### Compatibility notes * **Video inputs.** In stable and beta Responses requests, om..."
+    },
+    {
       "id": "release:openai/openai-agents-python:v0.30.0",
       "providerId": "openai",
       "providerName": "OpenAI",
@@ -2499,28 +2521,6 @@
       "url": "https://github.com/openai/openai-node/releases/tag/v7.71.0",
       "publishedAt": "2026-12-05T04:19:34Z",
       "summary": "## [7.71.0](https://github.com/openai/openai-node/compare/v7.70.0...v7.71.0) (2026-12-05) ### Features * **api:** group Completions usage and costs by completion window ([#3243]..."
-    },
-    {
-      "id": "release:openai/openai-python:v3.65.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-python",
-      "tag": "v3.65.0",
-      "title": "openai-python v3.65.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
-      "publishedAt": "2026-12-05T04:19:10Z",
-      "summary": "## [3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05) ### Features * **api:** group Completions usage and costs by completion window ([#437..."
-    },
-    {
-      "id": "release:openai/openai-node:v7.70.0",
-      "providerId": "openai",
-      "providerName": "OpenAI",
-      "repo": "openai/openai-node",
-      "tag": "v7.70.0",
-      "title": "openai-node v7.70.0",
-      "url": "https://github.com/openai/openai-node/releases/tag/v7.70.0",
-      "publishedAt": "2026-12-05T02:59:42Z",
-      "summary": "## [7.70.0](https://github.com/openai/openai-node/compare/v7.69.0...v7.70.0) (2026-12-05) ### ⚠ BREAKING CHANGES * **api:** On external storage list, retrieve, and validate resu..."
     },
     {
       "id": "release:openai/openai-agents-python:v1.0.0-alpha.4",

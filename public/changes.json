@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-30T18:53:19.872Z",
+  "generatedAt": "2026-12-31T04:27:39.137Z",
   "windowSummary": {
     "docChanges7d": 14,
     "docChanges30d": 300,
-    "releases7d": 44,
+    "releases7d": 46,
     "releases30d": 207,
-    "totalEvents7d": 58,
+    "totalEvents7d": 60,
     "totalEvents30d": 507
   },
   "velocityByProvider": [
@@ -17,11 +17,11 @@
       "indexedDocs": 1005,
       "docChanges7d": 7,
       "docChanges30d": 293,
-      "releases7d": 0,
-      "releases30d": 9,
-      "total7d": 7,
-      "total30d": 302,
-      "latestActivityAt": "2026-12-29T19:26:38.865Z"
+      "releases7d": 1,
+      "releases30d": 10,
+      "total7d": 8,
+      "total30d": 303,
+      "latestActivityAt": "2026-12-30T23:56:17.000Z"
     },
     {
       "providerId": "openai",
@@ -30,11 +30,11 @@
       "indexedDocs": 302,
       "docChanges7d": 1,
       "docChanges30d": 1,
-      "releases7d": 1,
+      "releases7d": 3,
       "releases30d": 40,
-      "total7d": 2,
+      "total7d": 4,
       "total30d": 41,
-      "latestActivityAt": "2026-12-29T05:22:18.463Z"
+      "latestActivityAt": "2026-12-30T20:55:05.000Z"
     },
     {
       "providerId": "langgraph",
@@ -57,9 +57,9 @@
       "docChanges7d": 0,
       "docChanges30d": 0,
       "releases7d": 0,
-      "releases30d": 26,
+      "releases30d": 25,
       "total7d": 0,
-      "total30d": 26,
+      "total30d": 25,
       "latestActivityAt": "2026-12-22T18:33:13.000Z"
     },
     {
@@ -108,9 +108,9 @@
       "indexedDocs": 249,
       "docChanges7d": 0,
       "docChanges30d": 0,
-      "releases7d": 1,
+      "releases7d": 0,
       "releases30d": 15,
-      "total7d": 1,
+      "total7d": 0,
       "total30d": 15,
       "latestActivityAt": "2026-12-24T03:55:01.000Z"
     },
@@ -220,6 +220,48 @@
     }
   ],
   "events": [
+    {
+      "id": "release:mistralai/client-ts:v4.4.0",
+      "kind": "sdk_release",
+      "providerId": "mistral",
+      "providerName": "Mistral AI",
+      "providerCategory": "model_lab",
+      "title": "client-ts typescript - v4.4.0 - 2026-12-30 23:54:55",
+      "summary": "### API changes #### Schema changes - Added `voiceLocale` option on realtime speech sessions (`RealtimeSpeechSessionOptions` / `RealtimeSpeechSessionUpdatePayload`). - Added req...",
+      "url": "https://github.com/mistralai/client-ts/releases/tag/v4.4.0",
+      "mdUrl": null,
+      "repo": "mistralai/client-ts",
+      "tag": "v4.4.0",
+      "timestamp": "2026-12-30T23:56:17Z"
+    },
+    {
+      "id": "release:openai/openai-node:v7.83.0",
+      "kind": "sdk_release",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "providerCategory": "model_lab",
+      "title": "openai-node v7.83.0",
+      "summary": "## [7.83.0](https://github.com/openai/openai-node/compare/v7.82.1...v7.83.0) (2026-12-30) ### Compatibility changes If you pass `path` or `defaultBaseURL` to `client.models.list...",
+      "url": "https://github.com/openai/openai-node/releases/tag/v7.83.0",
+      "mdUrl": null,
+      "repo": "openai/openai-node",
+      "tag": "v7.83.0",
+      "timestamp": "2026-12-30T20:55:05Z"
+    },
+    {
+      "id": "release:openai/openai-python:v3.77.0",
+      "kind": "sdk_release",
+      "providerId": "openai",
+      "providerName": "OpenAI",
+      "providerCategory": "model_lab",
+      "title": "openai-python v3.77.0",
+      "summary": "## [3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29) ### Compatibility notes * **Video inputs.** In stable and beta Responses requests, om...",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "mdUrl": null,
+      "repo": "openai/openai-python",
+      "tag": "v3.77.0",
+      "timestamp": "2026-12-30T20:52:45Z"
+    },
     {
       "id": "doc_removed:cloudflare-agents:https://developers.cloudflare.com/agents/examples/browser-agent/index.md:2026-12-30",
       "kind": "doc_removed",
@@ -2275,45 +2317,6 @@
       "summary": "New official doc indexed under Models and inference: Reduce response latency by supplying predictable content, for example when modifying code or editing large texts.",
       "url": "https://docs.mistral.ai/inference/conversations/advanced/predicted-outputs",
       "mdUrl": "https://docs.mistral.ai/inference/conversations/advanced/predicted-outputs.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/conversations/advanced/prompt-caching.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Prompt caching",
-      "summary": "New official doc indexed under Models and inference: Reuse computed prompt tokens across requests that share a prefix with prompt_cache_key, check cached tokens, and track billing.",
-      "url": "https://docs.mistral.ai/inference/conversations/advanced/prompt-caching",
-      "mdUrl": "https://docs.mistral.ai/inference/conversations/advanced/prompt-caching.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/conversations/chat-completion.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Chat completions",
-      "summary": "New official doc indexed under Models and inference: Generate text with the Chat Completions API, send chat messages, handle multi-turn conversations, and use OpenAI compatibility.",
-      "url": "https://docs.mistral.ai/inference/conversations/chat-completion",
-      "mdUrl": "https://docs.mistral.ai/inference/conversations/chat-completion.md",
-      "section": "Models and inference",
-      "timestamp": "2026-12-23T18:27:34.164Z"
-    },
-    {
-      "id": "doc_added:mistral:https://docs.mistral.ai/inference/conversations/chat-completion/prompting.md:2026-12-23",
-      "kind": "doc_added",
-      "providerId": "mistral",
-      "providerName": "Mistral AI",
-      "providerCategory": "model_lab",
-      "title": "Prompting",
-      "summary": "New official doc indexed under Models and inference: Write effective prompts for Mistral models with system prompts, structure, formatting, and few-shot examples.",
-      "url": "https://docs.mistral.ai/inference/conversations/chat-completion/prompting",
-      "mdUrl": "https://docs.mistral.ai/inference/conversations/chat-completion/prompting.md",
       "section": "Models and inference",
       "timestamp": "2026-12-23T18:27:34.164Z"
     }

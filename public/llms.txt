@@ -33,8 +33,8 @@
 
 ## Canonical SDKs & Preferred Entrypoints
 
-- [OpenAI — openai (Python)](https://developers.openai.com/api/docs/quickstart): Install via `pip install openai` (v3.76.1) — Preferred API: `client.responses.create(...)`
-- [OpenAI — openai (TypeScript)](https://developers.openai.com/api/docs/quickstart): Install via `npm install openai` (v7.82.1) — Preferred API: `client.responses.create(...)`
+- [OpenAI — openai (Python)](https://developers.openai.com/api/docs/quickstart): Install via `pip install openai` (v3.77.0) — Preferred API: `client.responses.create(...)`
+- [OpenAI — openai (TypeScript)](https://developers.openai.com/api/docs/quickstart): Install via `npm install openai` (v7.83.0) — Preferred API: `client.responses.create(...)`
 - [OpenAI — openai-agents (Python)](https://developers.openai.com/api/docs/guides/agents): Install via `pip install openai-agents` (v0.30.0) — Preferred API: `Agent / Runner.run(...)`
 - [Anthropic — anthropic (Python)](https://platform.claude.com/docs/en/api/client-sdks): Install via `pip install anthropic` (v2.25.0) — Preferred API: `client.messages.create(...)`
 - [Anthropic — @anthropic-ai/sdk (TypeScript)](https://platform.claude.com/docs/en/api/client-sdks): Install via `npm install @anthropic-ai/sdk` (sdk-v1.25.0) — Preferred API: `client.messages.create(...)`
@@ -47,7 +47,7 @@
 - [xAI (Grok) — xai-sdk (Python)](https://docs.grok.com/developers/sdk/python): Install via `pip install xai-sdk` (v1.21.0) — Preferred API: `Client() -> client.chat.create(...)`
 - [xAI (Grok) — @ai-sdk/xai / openai (TypeScript)](https://docs.grok.com/developers/sdk/typescript/structured-outputs): Install via `npm install @ai-sdk/xai ai` — Preferred API: `xai('grok-4') or OpenAI(baseURL="https://api.x.ai/v1")`
 - [Mistral AI — mistralai (Python)](https://docs.mistral.ai/getting-started/clients): Install via `pip install mistralai` (v3.14.0) — Preferred API: `from mistralai import Mistral -> client.chat.complete(...)`
-- [Mistral AI — @mistralai/mistralai (TypeScript)](https://docs.mistral.ai/getting-started/clients): Install via `npm install @mistralai/mistralai` (v4.3.0) — Preferred API: `new Mistral({ apiKey }) -> client.chat.complete(...)`
+- [Mistral AI — @mistralai/mistralai (TypeScript)](https://docs.mistral.ai/getting-started/clients): Install via `npm install @mistralai/mistralai` (v4.4.0) — Preferred API: `new Mistral({ apiKey }) -> client.chat.complete(...)`
 - [Model Context Protocol (MCP) — @modelcontextprotocol/sdk (TypeScript)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `npm install @modelcontextprotocol/sdk zod` (v2.6.0) — Preferred API: `McpServer + StreamableHTTPServerTransport / StdioServerTransport`
 - [Model Context Protocol (MCP) — mcp (Python)](https://modelcontextprotocol.io/docs/develop/build-server): Install via `uv add "mcp[cli]"` (v2.4.1) — Preferred API: `FastMCP("server-name")`
 - [Claude Code — @anthropic-ai/claude-code (CLI)](https://code.claude.com/docs/en/overview): Install via `npm install -g @anthropic-ai/claude-code` (v2.1.358) — Preferred API: `claude / claude -p "..." --output-format stream-json`

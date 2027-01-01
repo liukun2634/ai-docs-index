@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2027-01-01T04:44:24.162Z",
+  "generatedAt": "2027-01-01T19:15:20.553Z",
   "repoUrl": "https://github.com/liukun2634/ai-docs-index",
   "siteUrl": "https://liukun2634.github.io/ai-docs-index/",
   "skillInstall": {
@@ -19,7 +19,7 @@
     "changes7d": 21,
     "changes30d": 300,
     "releases7d": 42,
-    "releases30d": 205
+    "releases30d": 203
   },
   "capabilityColumns": [
     {
@@ -207,7 +207,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 303,
       "docs": [
         {
@@ -2519,7 +2519,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 1352,
       "sdkVersions": {
         "python": "2.25.0",
@@ -11258,7 +11258,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -14769,7 +14769,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -14878,7 +14878,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": [
@@ -15067,7 +15067,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 629,
       "docs": [
         {
@@ -19106,7 +19106,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 1005,
       "docs": [
         {
@@ -26167,7 +26167,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 367,
       "docs": [
         {
@@ -28744,7 +28744,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 249,
       "docs": [
         {
@@ -30679,7 +30679,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 222,
       "docs": [
         {
@@ -32433,7 +32433,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 564,
       "docs": [
         {
@@ -36547,7 +36547,7 @@
         }
       ],
       "llmsTxtStatus": "not_published",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 0,
       "docs": [],
       "recentReleases": []
@@ -36658,7 +36658,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 476,
       "docs": [
         {
@@ -40187,7 +40187,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 43,
       "docs": [
         {
@@ -40628,7 +40628,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 418,
       "docs": [
         {
@@ -43611,7 +43611,7 @@
         }
       ],
       "llmsTxtStatus": "ok",
-      "syncedAt": "2027-01-01T04:44:24.162Z",
+      "syncedAt": "2027-01-01T19:15:20.553Z",
       "indexedDocCount": 147,
       "docs": [
         {

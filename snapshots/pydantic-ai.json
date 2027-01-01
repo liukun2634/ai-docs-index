@@ -1,7 +1,7 @@
 {
   "providerId": "pydantic-ai",
   "providerName": "PydanticAI",
-  "syncedAt": "2026-12-31T19:17:02.952Z",
+  "syncedAt": "2027-01-01T04:44:24.162Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://ai.pydantic.dev/llms.txt"

@@ -1,12 +1,12 @@
 {
   "providerId": "xai",
   "providerName": "xAI (Grok)",
-  "syncedAt": "2026-12-31T19:17:02.952Z",
+  "syncedAt": "2027-01-01T04:44:24.162Z",
   "llmsTxtStatus": "ok",
   "llmsTxtUrls": [
     "https://docs.x.ai/llms.txt"
   ],
-  "docCount": 627,
+  "docCount": 629,
   "docs": [
     {
       "title": "API catalog",
@@ -639,7 +639,7 @@
       "section": "Grok Build — Cloud and APIs"
     },
     {
-      "title": "Models and pricing — Bugbot legacy pricing",
+      "title": "Models and pricing — Legacy Grok Build plans — Bugbot legacy pricing",
       "url": "https://docs.grok.com/build/agents-window/bugbot/legacy-pricing",
       "mdUrl": "https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md",
       "section": "Grok Build — Admin & plans"
@@ -1857,6 +1857,12 @@
       "section": "Grok Build — Admin & plans"
     },
     {
+      "title": "Models and pricing — Grok 5 Beta",
+      "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta",
+      "mdUrl": "https://docs.grok.com/build/agents-window/models/grok-5-beta.md",
+      "section": "Grok Build — Admin & plans"
+    },
+    {
       "title": "Models and pricing — Muse Ember 1.1",
       "url": "https://docs.grok.com/build/agents-window/models/muse-ember-1-1",
       "mdUrl": "https://docs.grok.com/build/agents-window/models/muse-ember-1-1.md",
@@ -2815,9 +2821,9 @@
       "section": "API — Guides"
     },
     {
-      "title": "Get started — Grok 4.7",
-      "url": "https://docs.grok.com/developers/grok-4-7",
-      "mdUrl": "https://docs.grok.com/developers/grok-4-7.md",
+      "title": "Get started — Grok 5 (Beta)",
+      "url": "https://docs.grok.com/developers/grok-5-beta",
+      "mdUrl": "https://docs.grok.com/developers/grok-5-beta.md",
       "section": "API — Guides"
     },
     {
@@ -3034,6 +3040,12 @@
       "title": "Get started — Models",
       "url": "https://docs.grok.com/developers/models",
       "mdUrl": "https://docs.grok.com/developers/models.md",
+      "section": "API — Guides"
+    },
+    {
+      "title": "Get started — Models — Grok 5 Beta",
+      "url": "https://docs.grok.com/developers/models/grok-5-beta",
+      "mdUrl": "https://docs.grok.com/developers/models/grok-5-beta.md",
       "section": "API — Guides"
     },
     {

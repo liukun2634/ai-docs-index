@@ -5,7 +5,63 @@
   <id>https://liukun2634.github.io/ai-docs-index/</id>
   <link href="https://liukun2634.github.io/ai-docs-index/" rel="alternate" />
   <link href="https://liukun2634.github.io/ai-docs-index/feed.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-31T19:17:02.952Z</updated>
+  <updated>2027-01-01T04:44:24.162Z</updated>
+  <entry>
+    <id>urn:ai-docs-index:doc_updated:xai:https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md:2027-01-01</id>
+    <title>[xAI (Grok) · Updated Doc] Models and pricing — Legacy Grok Build plans — Bugbot legacy pricing</title>
+    <link href="https://docs.grok.com/build/agents-window/bugbot/legacy-pricing" rel="alternate" />
+    <updated>2027-01-01T04:44:24.162Z</updated>
+    <category term="doc_updated" label="Updated Doc" />
+    <summary>Updated documentation entry in Grok Build — Admin &amp; plans. (Raw Markdown: https://docs.grok.com/build/agents-window/bugbot/legacy-pricing.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/build/agents-window/models/grok-5-beta.md:2027-01-01</id>
+    <title>[xAI (Grok) · New Doc] Models and pricing — Grok 5 Beta</title>
+    <link href="https://docs.grok.com/build/agents-window/models/grok-5-beta" rel="alternate" />
+    <updated>2027-01-01T04:44:24.162Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (Grok Build — Admin &amp; plans). (Raw Markdown: https://docs.grok.com/build/agents-window/models/grok-5-beta.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/developers/grok-5-beta.md:2027-01-01</id>
+    <title>[xAI (Grok) · New Doc] Get started — Grok 5 (Beta)</title>
+    <link href="https://docs.grok.com/developers/grok-5-beta" rel="alternate" />
+    <updated>2027-01-01T04:44:24.162Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (API — Guides). (Raw Markdown: https://docs.grok.com/developers/grok-5-beta.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_added:xai:https://docs.grok.com/developers/models/grok-5-beta.md:2027-01-01</id>
+    <title>[xAI (Grok) · New Doc] Get started — Models — Grok 5 Beta</title>
+    <link href="https://docs.grok.com/developers/models/grok-5-beta" rel="alternate" />
+    <updated>2027-01-01T04:44:24.162Z</updated>
+    <category term="doc_added" label="New Doc" />
+    <summary>New official doc added to xAI (Grok) (API — Guides). (Raw Markdown: https://docs.grok.com/developers/models/grok-5-beta.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:doc_removed:xai:https://docs.grok.com/developers/grok-4-7.md:2027-01-01</id>
+    <title>[xAI (Grok) · Removed Doc] Get started — Grok 4.7</title>
+    <link href="https://docs.grok.com/developers/grok-4-7" rel="alternate" />
+    <updated>2027-01-01T04:44:24.162Z</updated>
+    <category term="doc_removed" label="Removed Doc" />
+    <summary>Removed or relocated from xAI (Grok) llms.txt (API — Guides). (Raw Markdown: https://docs.grok.com/developers/grok-4-7.md)</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/deepgram@2.1.3</id>
+    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/deepgram@2.1.3</title>
+    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%402.1.3" rel="alternate" />
+    <updated>2026-12-31T20:48:20Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - 2b472f2: fix(deepgram): accept full voice names such as `aura-2-thalia-en` as `voice` and use a default English voice for the `aura`, `aura-2` and `flux` mod...</summary>
+  </entry>
+  <entry>
+    <id>urn:ai-docs-index:release:vercel/ai:@ai-sdk/harness-opencode@2.0.18</id>
+    <title>[Vercel AI SDK · SDK Release] ai @ai-sdk/harness-opencode@2.0.18</title>
+    <link href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/harness-opencode%402.0.18" rel="alternate" />
+    <updated>2026-12-31T20:41:26Z</updated>
+    <category term="sdk_release" label="SDK Release" />
+    <summary>### Patch Changes - f86e2d7: fix(harness-opencode): preserve output on resume after compaction or retry</summary>
+  </entry>
   <entry>
     <id>urn:ai-docs-index:doc_updated:xai:https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md:2026-12-31</id>
     <title>[xAI (Grok) · Updated Doc] Limits</title>
@@ -429,61 +485,5 @@
     <updated>2026-12-23T18:27:34.164Z</updated>
     <category term="doc_added" label="New Doc" />
     <summary>New official doc indexed under Admin overview: Manage members, roles, groups, Connectors, API keys, and machine identities, and control who can do what in your Organization. (Raw Markdown: https://docs.mistral.ai/admin/identity-access.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/api-key-policy.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] API key expiration policy</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/api-key-policy" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Set a maximum validity period for new API keys, and see how Organization and Workspace limits interact with existing keys. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/api-key-policy.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/api-keys.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] API keys</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/api-keys" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Create, review, rotate, and delete API keys across Workspaces, and understand API key types and scope. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/api-keys.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/connectors.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Connectors</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/connectors" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Manage organization app connections and Connector tool access from Admin. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/connectors.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/groups.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] User groups</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/groups" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Group users to manage Workspace access and roles at scale. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/groups.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/roles-permissions.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Roles and permissions (RBAC)</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/roles-permissions" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Predefined Organization and Workspace roles, what each one grants, and how to assign them. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/roles-permissions.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/scim.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] SCIM provisioning</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/scim" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Automatically provision users and groups from your identity provider, manage their lifecycle, and reconcile access with manual sync. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/scim.md)</summary>
-  </entry>
-  <entry>
-    <id>urn:ai-docs-index:doc_added:mistral:https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra.md:2026-12-23</id>
-    <title>[Mistral AI · New Doc] Set up SCIM with Microsoft Entra ID</title>
-    <link href="https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra" rel="alternate" />
-    <updated>2026-12-23T18:27:34.164Z</updated>
-    <category term="doc_added" label="New Doc" />
-    <summary>New official doc indexed under Admin overview: Configure Microsoft Entra ID to provision users and groups into Mistral with SCIM, protect against accidental deactivation, and verify the result. (Raw Markdown: https://docs.mistral.ai/admin/identity-access/scim/microsoft-entra.md)</summary>
   </entry>
 </feed>

@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2027-01-01T19:15:20.553Z",
+  "generatedAt": "2027-01-02T04:11:22.562Z",
   "windowSummary": {
-    "docChanges7d": 21,
+    "docChanges7d": 20,
     "docChanges30d": 300,
     "releases7d": 42,
-    "releases30d": 203,
-    "totalEvents7d": 63,
-    "totalEvents30d": 503
+    "releases30d": 201,
+    "totalEvents7d": 62,
+    "totalEvents30d": 501
   },
   "velocityByProvider": [
     {
@@ -67,11 +67,11 @@
       "providerName": "Model Context Protocol (MCP)",
       "category": "protocol",
       "indexedDocs": 367,
-      "docChanges7d": 2,
+      "docChanges7d": 1,
       "docChanges30d": 2,
       "releases7d": 0,
       "releases30d": 17,
-      "total7d": 2,
+      "total7d": 1,
       "total30d": 19,
       "latestActivityAt": "2026-12-26T17:10:16.314Z"
     },
@@ -135,9 +135,9 @@
       "docChanges7d": 0,
       "docChanges30d": 0,
       "releases7d": 0,
-      "releases30d": 14,
+      "releases30d": 12,
       "total7d": 0,
-      "total30d": 14,
+      "total30d": 12,
       "latestActivityAt": "2026-12-18T16:29:44.000Z"
     },
     {
